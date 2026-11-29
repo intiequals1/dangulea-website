@@ -20062,6 +20062,1030 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-11-29-1",
+      "contentHash": "e0c77733c37642ccfb80aaed23bb11d162dfaecc07e9ee6421b7ae3086eb0836",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-29T10:18:07+00:00",
+          "reviewer": "Codex – tatsächlich gelesener Quellenabgleich",
+          "limitations": [
+            "Berichtet wird die Parlamentsposition und der Ratsvermerk vom 27.11.2026, nicht eine bereits geltende neue Pflicht oder ein individueller Umstellungstermin."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU-Parlament beschließt Position zu digitalen Konformitätsunterlagen",
+              "verdict": "supported",
+              "reason": "Ratsvermerk 16469/26, Seiten 2–5, dokumentiert ausdrücklich die angenommene Parlamentsposition und nennt Omnibus IV; keine abgeschlossene Rechtssetzung behauptet.",
+              "sourceUrls": [
+                "https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+                "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_en.pdf"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Das EU-Parlament hat am 24. November 2026 seine Position zu Änderungen mehrerer Produktrichtlinien im Paket Omnibus IV angenommen, wie der Ratsvermerk vom 27. November dokumentiert.",
+              "verdict": "supported",
+              "reason": "Titelseite datiert 27.11.2026; Seite 2 nennt Abstimmung am 24.11.; Anhang benennt Richtlinien und Omnibus IV.",
+              "sourceUrls": [
+                "https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+                "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_en.pdf"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Text sieht unter anderem für elektrische Betriebsmittel vor, Konformitätsinformationen im digitalen Produktpass bereitzustellen, wenn andere einschlägige EU-Vorschriften die entsprechenden Angaben im Pass verlangen.",
+              "verdict": "supported",
+              "reason": "Artikel 10 Punkt 7 auf Seite 134 fügt Artikel 15 Absatz 5 zur Richtlinie 2014/35/EU ein: DPP-Angaben nur bei entsprechender Anforderung anderer einschlägiger EU-Regelung.",
+              "sourceUrls": [
+                "https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+                "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_en.pdf"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Vermerk beschreibt die Zustimmung des Rates als nächsten Verfahrensschritt; er belegt keine bereits geltende neue Pflicht.",
+              "verdict": "supported",
+              "reason": "Seite 2 formuliert Council should ... approve und would then be adopted. Übergangs-/Umsetzungsartikel enthalten relative künftige Fristen, keinen Nachweis bereits geltender neuer Pflicht.",
+              "sourceUrls": [
+                "https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+                "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_en.pdf"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · PRODUKTDATEN",
+              "verdict": "supported",
+              "reason": "Kategorie EU · PRODUKTDATEN benennt die tatsächlich behandelte Originalorganisation und den Produkt-/Fachbereich, ohne zusätzliche Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+                "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_en.pdf"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU-Parlament plant verknüpfte digitale Produktnachweise",
+              "verdict": "supported",
+              "reason": "Ratsvermerk 16469/26, Seiten 2–5, dokumentiert ausdrücklich die angenommene Parlamentsposition und nennt Omnibus IV; keine abgeschlossene Rechtssetzung behauptet. Vorschautitel erhält diesen begrenzten Kern und keine Termine oder Leistungszahlen.",
+              "sourceUrls": [
+                "https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+                "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_en.pdf"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur EU-Parlamentsposition über digitale Produktnachweise",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das im Build gezeichnete kubistische dokument-Motiv und den geprüften Themenkern; keine zusätzlichen Ereignisse, Fristen oder Messwerte.",
+              "sourceUrls": [
+                "https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+                "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_en.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-29T10:18:07+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenrecherche",
+          "limitations": [
+            "Berichtet wird die Parlamentsposition und der Ratsvermerk vom 27.11.2026, nicht eine bereits geltende neue Pflicht oder ein individueller Umstellungstermin."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU-Parlament beschließt Position zu digitalen Konformitätsunterlagen",
+              "verdict": "supported",
+              "reason": "Kritischer Vergleich mit dem direkt geöffneten EP-Beschlusstext P10_TA(2026)0384 bestätigt Position statt Inkrafttreten; keine Frist oder Pflicht aus dem Titel abgeleitet.",
+              "sourceUrls": [
+                "https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+                "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_en.pdf"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Das EU-Parlament hat am 24. November 2026 seine Position zu Änderungen mehrerer Produktrichtlinien im Paket Omnibus IV angenommen, wie der Ratsvermerk vom 27. November dokumentiert.",
+              "verdict": "supported",
+              "reason": "Datumsgegenrecherche findet aktuellen Ratsvermerk und EP-Original vom 24.11.; ältere erwartete Plenardaten werden nicht übernommen.",
+              "sourceUrls": [
+                "https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+                "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_en.pdf"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Text sieht unter anderem für elektrische Betriebsmittel vor, Konformitätsinformationen im digitalen Produktpass bereitzustellen, wenn andere einschlägige EU-Vorschriften die entsprechenden Angaben im Pass verlangen.",
+              "verdict": "supported",
+              "reason": "Gegenprüfung der operativen Vorschrift erhält die Bedingung anderer einschlägiger DPP-Anforderungen; keine allgemeine Produktpasspflicht behauptet.",
+              "sourceUrls": [
+                "https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+                "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_en.pdf"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Vermerk beschreibt die Zustimmung des Rates als nächsten Verfahrensschritt; er belegt keine bereits geltende neue Pflicht.",
+              "verdict": "supported",
+              "reason": "Ratsvermerk sagt noch erforderliche Zustimmung; die Meldung ordnet ausdrücklich den Stand dieses Dokuments ein, statt einen heutigen vollständigen Rechtsstatus zu erfinden.",
+              "sourceUrls": [
+                "https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+                "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_en.pdf"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · PRODUKTDATEN",
+              "verdict": "supported",
+              "reason": "Kategorie EU · PRODUKTDATEN benennt die tatsächlich behandelte Originalorganisation und den Produkt-/Fachbereich, ohne zusätzliche Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+                "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_en.pdf"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU-Parlament plant verknüpfte digitale Produktnachweise",
+              "verdict": "supported",
+              "reason": "Kritischer Vergleich mit dem direkt geöffneten EP-Beschlusstext P10_TA(2026)0384 bestätigt Position statt Inkrafttreten; keine Frist oder Pflicht aus dem Titel abgeleitet. Vorschautitel erhält diesen begrenzten Kern und keine Termine oder Leistungszahlen.",
+              "sourceUrls": [
+                "https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+                "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_en.pdf"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur EU-Parlamentsposition über digitale Produktnachweise",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das im Build gezeichnete kubistische dokument-Motiv und den geprüften Themenkern; keine zusätzlichen Ereignisse, Fristen oder Messwerte.",
+              "sourceUrls": [
+                "https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+                "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_en.pdf"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"2025/0133\" \"Council\" \"27 November 2026\" adopted",
+              "finding": "Suche führt zum Ratsvermerk 16469/26; dort Seite 2 tatsächlich gelesen: Parlamentsposition angenommen, Rat should approve, erst danach would be adopted. Ältere Drittseiten mit erwarteten Daten nicht als aktuellen Rechtsstatus verwendet.",
+              "sourceUrls": [
+                "https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+                "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_en.pdf"
+              ]
+            },
+            {
+              "query": "\"P10_TA(2026)0384\" \"electrical equipment\" \"passport\"",
+              "finding": "Direkten EP-Beschlusstext zusätzlich geöffnet; operative DPP-Bedingung für elektrische Betriebsmittel im Ratsanhang Artikel 10 Punkt 7 geprüft. Keine allgemeine sofortige DPP-Pflicht aus der Vorlage ableitbar.",
+              "sourceUrls": [
+                "https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+                "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_en.pdf"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "EP-Beschluss 24.11., Ratsdokument 27.11.2026. Keine erfundene absolute Umsetzungsfrist oder schon geltende neue Pflicht.",
+            "scopeAndQualifications": "Nur Position zu mehreren Produktrichtlinien und bedingte DPP-Angaben für elektrische Betriebsmittel; keine generelle Produktpasspflicht.",
+            "sourceIndependence": "Ratsvermerk und EP-Original sind institutionelle Primärunterlagen zum selben Verfahren; keine unabhängige Wirkungsevaluierung behauptet.",
+            "contradictions": "Ältere erwartete Abstimmungstermine nicht übernommen. Aktueller Ratsvermerk und EP-Text stimmen zur angenommenen Position überein; Zustimmung nicht mit Inkrafttreten verwechselt."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-2",
+      "contentHash": "8f7e70f417223eac2fee70aff235c17f6f8bae5f7bdb041771f4217dc89e5c7e",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-29T10:18:07+00:00",
+          "reviewer": "Codex – tatsächlich gelesener Quellenabgleich",
+          "limitations": [
+            "Ausschließlich Databricks-Herstellerdokumentation. Frühere Ablaufdaten bleiben gültig; neues URL-Format nur in unterstützten Regionen, nicht AWS GovCloud/GovCloud DoD. Keine Kontokonfiguration geprüft."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Databricks verschiebt die Ablaufgrenze älterer OpenSharing-Zugangstokens",
+              "verdict": "supported",
+              "reason": "Release Notes vom 24.11. dokumentieren ausdrücklich die Verschiebung der latest automatic expiration date für legacy open-recipient tokens.",
+              "sourceUrls": [
+                "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+                "https://docs.databricks.com/aws/en/release-notes/whats-coming"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Databricks meldet am 24. November eine Änderung für Bearer-Tokens offener OpenSharing-Empfänger, die vor dem 25. Februar 2026 ausgestellt wurden.",
+              "verdict": "supported",
+              "reason": "Der Abschnitt nennt offene Empfänger und vor dem 25.02.2026 ausgestellte Tokens; kein allgemeiner Ablauf aller Databricks-Zugangsdaten.",
+              "sourceUrls": [
+                "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+                "https://docs.databricks.com/aws/en/release-notes/whats-coming"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Deren späteste automatische Ablaufgrenze wird vom 8. Dezember 2026 auf den 25. Februar 2027 verschoben; früher konfigurierte Ablaufdaten bleiben wirksam.",
+              "verdict": "supported",
+              "reason": "Release Notes nennen 08.12.2026 und 25.02.2027. Changes to OpenSharing ergänzt ausdrücklich: earlier configured expiration date bleibt bestehen.",
+              "sourceUrls": [
+                "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+                "https://docs.databricks.com/aws/en/release-notes/whats-coming"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "In den unterstützten Regionen erhalten diese Tokens bei Rotation das empfängerspezifische URL-Format, das laut Dokumentation seit September 2026 ausgerollt wird.",
+              "verdict": "supported",
+              "reason": "Changes to OpenSharing beschreibt September-Rollout und Rotation auf recipient-specific URLs. Die Regionsbegrenzung erhält die ausdrücklich genannten GovCloud-Ausnahmen.",
+              "sourceUrls": [
+                "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+                "https://docs.databricks.com/aws/en/release-notes/whats-coming"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "DATABRICKS · OPENSHARING",
+              "verdict": "supported",
+              "reason": "Kategorie DATABRICKS · OPENSHARING benennt die tatsächlich behandelte Originalorganisation und den Produkt-/Fachbereich, ohne zusätzliche Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+                "https://docs.databricks.com/aws/en/release-notes/whats-coming"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Databricks verschiebt die Ablaufgrenze alter Sharing-Tokens",
+              "verdict": "supported",
+              "reason": "Release Notes vom 24.11. dokumentieren ausdrücklich die Verschiebung der latest automatic expiration date für legacy open-recipient tokens. Vorschautitel erhält diesen begrenzten Kern und keine Termine oder Leistungszahlen.",
+              "sourceUrls": [
+                "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+                "https://docs.databricks.com/aws/en/release-notes/whats-coming"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schlosssymbol zur verschobenen Ablaufgrenze älterer OpenSharing-Tokens",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das im Build gezeichnete kubistische schloss-Motiv und den geprüften Themenkern; keine zusätzlichen Ereignisse, Fristen oder Messwerte.",
+              "sourceUrls": [
+                "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+                "https://docs.databricks.com/aws/en/release-notes/whats-coming"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-29T10:18:07+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenrecherche",
+          "limitations": [
+            "Ausschließlich Databricks-Herstellerdokumentation. Frühere Ablaufdaten bleiben gültig; neues URL-Format nur in unterstützten Regionen, nicht AWS GovCloud/GovCloud DoD. Keine Kontokonfiguration geprüft."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Databricks verschiebt die Ablaufgrenze älterer OpenSharing-Zugangstokens",
+              "verdict": "supported",
+              "reason": "Verschoben wird eine späteste Ablaufgrenze für eine abgegrenzte Tokenklasse, nicht ein sicherheitsfreier universeller Aufschub.",
+              "sourceUrls": [
+                "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+                "https://docs.databricks.com/aws/en/release-notes/whats-coming"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Databricks meldet am 24. November eine Änderung für Bearer-Tokens offener OpenSharing-Empfänger, die vor dem 25. Februar 2026 ausgestellt wurden.",
+              "verdict": "supported",
+              "reason": "Gegenrecherche unterscheidet Ausgabe vor 25.02.2026 von September-URL-Umstellung und von OIDC ohne Bearer-Token.",
+              "sourceUrls": [
+                "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+                "https://docs.databricks.com/aws/en/release-notes/whats-coming"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Deren späteste automatische Ablaufgrenze wird vom 8. Dezember 2026 auf den 25. Februar 2027 verschoben; früher konfigurierte Ablaufdaten bleiben wirksam.",
+              "verdict": "supported",
+              "reason": "Detaildoku bestätigt frühere konfigurierte Enddaten bleiben wirksam; Zahl 25.02.2027 wird nicht als pauschale neue Laufzeit aller Tokens ausgegeben.",
+              "sourceUrls": [
+                "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+                "https://docs.databricks.com/aws/en/release-notes/whats-coming"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "In den unterstützten Regionen erhalten diese Tokens bei Rotation das empfängerspezifische URL-Format, das laut Dokumentation seit September 2026 ausgerollt wird.",
+              "verdict": "supported",
+              "reason": "Regionengegenrecherche findet fehlendes neues Format in AWS GovCloud/GovCloud DoD; die endgültige Aussage ist ausdrücklich auf unterstützte Regionen begrenzt.",
+              "sourceUrls": [
+                "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+                "https://docs.databricks.com/aws/en/release-notes/whats-coming"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "DATABRICKS · OPENSHARING",
+              "verdict": "supported",
+              "reason": "Kategorie DATABRICKS · OPENSHARING benennt die tatsächlich behandelte Originalorganisation und den Produkt-/Fachbereich, ohne zusätzliche Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+                "https://docs.databricks.com/aws/en/release-notes/whats-coming"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Databricks verschiebt die Ablaufgrenze alter Sharing-Tokens",
+              "verdict": "supported",
+              "reason": "Verschoben wird eine späteste Ablaufgrenze für eine abgegrenzte Tokenklasse, nicht ein sicherheitsfreier universeller Aufschub. Vorschautitel erhält diesen begrenzten Kern und keine Termine oder Leistungszahlen.",
+              "sourceUrls": [
+                "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+                "https://docs.databricks.com/aws/en/release-notes/whats-coming"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schlosssymbol zur verschobenen Ablaufgrenze älterer OpenSharing-Tokens",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das im Build gezeichnete kubistische schloss-Motiv und den geprüften Themenkern; keine zusätzlichen Ereignisse, Fristen oder Messwerte.",
+              "sourceUrls": [
+                "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+                "https://docs.databricks.com/aws/en/release-notes/whats-coming"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "site.docs.databricks.com \"February 25, 2027\" \"earlier configured\"",
+              "finding": "Geöffnete Detaildoku bestätigt ausdrücklich frühere konfigurierte Enddaten und unterscheidet Legacy-Ausgabedatum vom URL-Rollout. Kein Beleg für pauschale Verlängerung sämtlicher Tokens.",
+              "sourceUrls": [
+                "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+                "https://docs.databricks.com/aws/en/release-notes/whats-coming"
+              ]
+            },
+            {
+              "query": "site.docs.databricks.com \"OpenSharing\" \"new URL format\" \"GovCloud\"",
+              "finding": "Detaildoku sagt neues Format für GovCloud und GovCloud DoD noch nicht verfügbar. Einschränkung unterstützte Regionen steht im endgültigen Faktenabschnitt.",
+              "sourceUrls": [
+                "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
+                "https://docs.databricks.com/aws/en/release-notes/whats-coming"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "24.11. Meldung; Legacy-Ausgabe vor 25.02.2026; alte Grenze 08.12.2026, neue späteste Grenze 25.02.2027. Frühere Enddaten bleiben.",
+            "scopeAndQualifications": "Nur OpenSharing-Bearer-Tokens offener Empfänger, nicht OIDC oder alle Zugangsdaten; URL-Wechsel regionsbegrenzt.",
+            "sourceIndependence": "Release Notes und Detaildoku stammen beide von Databricks; Weitergaben zählen nicht als unabhängige Bestätigung.",
+            "contradictions": "Release Notes fassen Rotation knapp zusammen, Detaildoku nennt GovCloud-Ausnahmen. Endgültige Fassung erhält beides durch explizite Regionsbegrenzung."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-3",
+      "contentHash": "7e795cca050f120657c059d06bf7fa122bcd18898c6fd8ae39d4f7c218a3f177",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-29T10:18:07+00:00",
+          "reviewer": "Codex – tatsächlich gelesener Quellenabgleich",
+          "limitations": [
+            "Ausschließlich AWS-Anbieterquellen. Identitätskontext ersetzt keine Berechtigungen, bleibt dienst- und rollenwechselabhängig und belegt keine lückenlose Auditspur."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS erweitert die Weitergabe von Identitätskontext über IAM-Rollen",
+              "verdict": "supported",
+              "reason": "AWS-Ankündigung und IAM-Dokumentation beschreiben die Erweiterung des Identitätskontexts über Rollensitzungen, ohne neue pauschale Berechtigung zu behaupten.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 25. November die Erweiterung von Trusted Identity Propagation auf IAM-Föderation und IAM Roles Anywhere angekündigt.",
+              "verdict": "supported",
+              "reason": "Original ist auf 25.11.2026 datiert und benennt IAM federation sowie IAM Roles Anywhere als Erweiterungen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Identitätskontext kann damit aus SAML- oder OIDC-Föderation sowie aus X.509-Zertifikaten an Rollensitzungen gebunden und bei unterstützten Diensten für Autorisierung und CloudTrail-Zuordnung genutzt werden.",
+              "verdict": "supported",
+              "reason": "Originalabsatz nennt SAML/OIDC für Föderation und X.509 bei Roles Anywhere; Eingangsabsatz und IAM-Doku nennen unterstützte Autorisierung und CloudTrail.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut IAM-Dokumentation erteilt dieser Kontext selbst keine Berechtigungen und wird bei Rollenwechseln nur innerhalb der beschriebenen Konto- beziehungsweise Organisationsgrenzen weitergegeben.",
+              "verdict": "supported",
+              "reason": "IAM-Doku, Why use TIP/Important: context does not grant permissions. Understand where TIP context propagates beschreibt Grenze gleiche Organisation bzw. gleiches eigenständiges Ursprungskonto.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · IAM",
+              "verdict": "supported",
+              "reason": "Kategorie AWS · IAM benennt die tatsächlich behandelte Originalorganisation und den Produkt-/Fachbereich, ohne zusätzliche Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS erweitert den Identitätskontext für IAM-Rollen",
+              "verdict": "supported",
+              "reason": "AWS-Ankündigung und IAM-Dokumentation beschreiben die Erweiterung des Identitätskontexts über Rollensitzungen, ohne neue pauschale Berechtigung zu behaupten. Vorschautitel erhält diesen begrenzten Kern und keine Termine oder Leistungszahlen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zur erweiterten Weitergabe von Identitätskontext in AWS IAM",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das im Build gezeichnete kubistische schild-Motiv und den geprüften Themenkern; keine zusätzlichen Ereignisse, Fristen oder Messwerte.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-29T10:18:07+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenrecherche",
+          "limitations": [
+            "Ausschließlich AWS-Anbieterquellen. Identitätskontext ersetzt keine Berechtigungen, bleibt dienst- und rollenwechselabhängig und belegt keine lückenlose Auditspur."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS erweitert die Weitergabe von Identitätskontext über IAM-Rollen",
+              "verdict": "supported",
+              "reason": "Der Titel betrifft Identitätskontext, nicht die automatische Vergabe von Zugriff oder garantierte Vollständigkeit einer Auditspur.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 25. November die Erweiterung von Trusted Identity Propagation auf IAM-Föderation und IAM Roles Anywhere angekündigt.",
+              "verdict": "supported",
+              "reason": "Zweite Suchstrategie findet Weitergaben derselben AWS-Mitteilung, aber keinen unabhängigen Funktionsnachweis; Ankündigung bleibt zugeschrieben.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Identitätskontext kann damit aus SAML- oder OIDC-Föderation sowie aus X.509-Zertifikaten an Rollensitzungen gebunden und bei unterstützten Diensten für Autorisierung und CloudTrail-Zuordnung genutzt werden.",
+              "verdict": "supported",
+              "reason": "Supported-services-Bedingung, Identitätsquelle und CloudTrail-Bezug bleiben erhalten; keine universelle Durchleitung jedes Aufrufs behauptet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut IAM-Dokumentation erteilt dieser Kontext selbst keine Berechtigungen und wird bei Rollenwechseln nur innerhalb der beschriebenen Konto- beziehungsweise Organisationsgrenzen weitergegeben.",
+              "verdict": "supported",
+              "reason": "Grenzentabelle der IAM-Doku: STS lässt Kontext außerhalb der Ursprungskonto-/Organisationsgrenze bei neuen Rollensitzungen fallen; kein Widerspruch zur begrenzten Meldung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · IAM",
+              "verdict": "supported",
+              "reason": "Kategorie AWS · IAM benennt die tatsächlich behandelte Originalorganisation und den Produkt-/Fachbereich, ohne zusätzliche Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS erweitert den Identitätskontext für IAM-Rollen",
+              "verdict": "supported",
+              "reason": "Der Titel betrifft Identitätskontext, nicht die automatische Vergabe von Zugriff oder garantierte Vollständigkeit einer Auditspur. Vorschautitel erhält diesen begrenzten Kern und keine Termine oder Leistungszahlen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zur erweiterten Weitergabe von Identitätskontext in AWS IAM",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das im Build gezeichnete kubistische schild-Motiv und den geprüften Themenkern; keine zusätzlichen Ereignisse, Fristen oder Messwerte.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "site.docs.aws.amazon.com \"Trusted identity propagation\" \"does not grant permissions\" boundary",
+              "finding": "Geöffnete IAM-Doku sagt Kontext erteilt keine Rechte und erläutert Ursprungskonto/-organisation als STS-Weitergabegrenze. Kein universeller Zugriff aus TIP ableitbar.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html"
+              ]
+            },
+            {
+              "query": "\"AWS IAM\" \"November 25, 2026\" \"X.509\"",
+              "finding": "Ergebnisse enthalten Weitergaben der AWS-Mitteilung, keine unabhängige Prüfung. AWS-Original bestätigt Datum, SAML/OIDC sowie X.509; deshalb als Anbieterangabe belassen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "AWS-Ankündigung 25.11.2026; keine Leistungs-, Einsparungs- oder vollständigen Regionszahlen übernommen.",
+            "scopeAndQualifications": "Unterstützte Services, konfigurierte Quellen, geltende IAM-Policies und STS-Grenzen bleiben Voraussetzung.",
+            "sourceIndependence": "AWS-Blog und IAM-Dokumentation gleiche Organisation; keine externe Sicherheitszertifizierung oder getestete Auditvollständigkeit.",
+            "contradictions": "Kontext kann Autorisierung unterstützen, erteilt aber selbst keine Berechtigung. Rollenwechsel und direkte Cross-Org-Ressourcenanfragen sind verschieden; Meldung spricht gezielt von Rollenwechseln."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-4",
+      "contentHash": "afbb37979c232044c1860dcb4ccab59bbc742314e224e1de4819fdbed9cebdaf",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-29T10:18:07+00:00",
+          "reviewer": "Codex – tatsächlich gelesener Quellenabgleich",
+          "limitations": [
+            "Autoren-/Unternehmensquellen ohne unabhängige Replikation. Embedding-Ergebnisse nach zusätzlichem Fine-Tuning; einzelne Benchmark-Läufe und keine isolierende Ablation der Fensteraufgabe."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Knowledgator verbindet Klassifikation und Embedding-Anpassung in kompakten Encodern",
+              "verdict": "supported",
+              "reason": "Blog und Abstract nennen ModernELECTRA als Encoder-Trainingsrezept für Klassifikation und Embedding-Backbones; nicht als bereits einsatzfertigen universellen Retriever.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/knowledgator/modernelectra",
+                "https://arxiv.org/abs/2611.31495",
+                "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Knowledgator erläutert am 26. November ModernELECTRA und die Textencoder EdgeCoder-31M sowie EdgeCoder-Multilingual-61M; die zugehörige Vorveröffentlichung wurde am 23. November eingereicht.",
+              "verdict": "supported",
+              "reason": "Blogdatum 26.11.2026; arXiv-Historie v1 vom 23.11.2026; beide Modellnamen stimmen zwischen Blog, Abstract und Modellkarte überein.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/knowledgator/modernelectra",
+                "https://arxiv.org/abs/2611.31495",
+                "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Trainingsrezept ergänzt die Erkennung ersetzter Tokens um die Rekonstruktion aus benachbarten Fenstergrenzen, damit die Encoder auch als Grundlage für Embedding-Modelle dienen können.",
+              "verdict": "supported",
+              "reason": "Abstract und Blogabschnitt Boundary-Window Reconstruction beschreiben RTD plus Vorhersage aus beiden Fenstergrenzen; Ziel ist die Erhaltung von Information für Embedding-Fine-Tuning.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/knowledgator/modernelectra",
+                "https://arxiv.org/abs/2611.31495",
+                "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die berichteten Embedding-Ergebnisse setzen zusätzliches Fine-Tuning voraus; die Autoren nennen einzelne Benchmark-Läufe und eine fehlende kontrollierte Ablation als Grenzen.",
+              "verdict": "supported",
+              "reason": "Blogabschnitt Embeddings sagt ausdrücklich after fine-tuning, not checkpoint as is. Limitations nennt single runs und keine kontrollierte Ablation ohne window task.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/knowledgator/modernelectra",
+                "https://arxiv.org/abs/2611.31495",
+                "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "KNOWLEDGATOR · EDGECODER",
+              "verdict": "supported",
+              "reason": "Kategorie KNOWLEDGATOR · EDGECODER benennt die tatsächlich behandelte Originalorganisation und den Produkt-/Fachbereich, ohne zusätzliche Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/knowledgator/modernelectra",
+                "https://arxiv.org/abs/2611.31495",
+                "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Knowledgator verbindet Textklassifikation und Embedding-Training",
+              "verdict": "supported",
+              "reason": "Blog und Abstract nennen ModernELECTRA als Encoder-Trainingsrezept für Klassifikation und Embedding-Backbones; nicht als bereits einsatzfertigen universellen Retriever. Vorschautitel erhält diesen begrenzten Kern und keine Termine oder Leistungszahlen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/knowledgator/modernelectra",
+                "https://arxiv.org/abs/2611.31495",
+                "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zum ModernELECTRA-Training kompakter Textencoder",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das im Build gezeichnete kubistische zahnrad-Motiv und den geprüften Themenkern; keine zusätzlichen Ereignisse, Fristen oder Messwerte.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/knowledgator/modernelectra",
+                "https://arxiv.org/abs/2611.31495",
+                "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-29T10:18:07+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenrecherche",
+          "limitations": [
+            "Autoren-/Unternehmensquellen ohne unabhängige Replikation. Embedding-Ergebnisse nach zusätzlichem Fine-Tuning; einzelne Benchmark-Läufe und keine isolierende Ablation der Fensteraufgabe."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Knowledgator verbindet Klassifikation und Embedding-Anpassung in kompakten Encodern",
+              "verdict": "supported",
+              "reason": "Gegenrecherche bestätigt Zweck als Backbone, aber keine pauschale Überlegenheit; Titel und Einordnung sprechen von Anpassung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/knowledgator/modernelectra",
+                "https://arxiv.org/abs/2611.31495",
+                "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Knowledgator erläutert am 26. November ModernELECTRA und die Textencoder EdgeCoder-31M sowie EdgeCoder-Multilingual-61M; die zugehörige Vorveröffentlichung wurde am 23. November eingereicht.",
+              "verdict": "supported",
+              "reason": "Paperdatum 23.11. ist getrennt vom Blogdatum 26.11.; Modellnamen sind keine zusätzlichen ungesicherten Zahlenmessungen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/knowledgator/modernelectra",
+                "https://arxiv.org/abs/2611.31495",
+                "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Trainingsrezept ergänzt die Erkennung ersetzter Tokens um die Rekonstruktion aus benachbarten Fenstergrenzen, damit die Encoder auch als Grundlage für Embedding-Modelle dienen können.",
+              "verdict": "supported",
+              "reason": "Fensteraufgabe im Abstract ist belegt; fehlende Ablation verhindert eine isolierte kausale Zuschreibung von Benchmarkgewinnen, die der Artikel deshalb nicht macht.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/knowledgator/modernelectra",
+                "https://arxiv.org/abs/2611.31495",
+                "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die berichteten Embedding-Ergebnisse setzen zusätzliches Fine-Tuning voraus; die Autoren nennen einzelne Benchmark-Läufe und eine fehlende kontrollierte Ablation als Grenzen.",
+              "verdict": "supported",
+              "reason": "Modellkarte zeigt zusätzlich Schwächen bei mehrsprachigem MTEB und explizites Fine-Tuning. Der Artikel enthält keine behaupteten fertigen Embedding-Leistungen oder allgemeinen Siegerwerte.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/knowledgator/modernelectra",
+                "https://arxiv.org/abs/2611.31495",
+                "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "KNOWLEDGATOR · EDGECODER",
+              "verdict": "supported",
+              "reason": "Kategorie KNOWLEDGATOR · EDGECODER benennt die tatsächlich behandelte Originalorganisation und den Produkt-/Fachbereich, ohne zusätzliche Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/knowledgator/modernelectra",
+                "https://arxiv.org/abs/2611.31495",
+                "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Knowledgator verbindet Textklassifikation und Embedding-Training",
+              "verdict": "supported",
+              "reason": "Gegenrecherche bestätigt Zweck als Backbone, aber keine pauschale Überlegenheit; Titel und Einordnung sprechen von Anpassung. Vorschautitel erhält diesen begrenzten Kern und keine Termine oder Leistungszahlen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/knowledgator/modernelectra",
+                "https://arxiv.org/abs/2611.31495",
+                "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zum ModernELECTRA-Training kompakter Textencoder",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das im Build gezeichnete kubistische zahnrad-Motiv und den geprüften Themenkern; keine zusätzlichen Ereignisse, Fristen oder Messwerte.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/knowledgator/modernelectra",
+                "https://arxiv.org/abs/2611.31495",
+                "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"ModernELECTRA\" \"single runs\" \"ablation\"",
+              "finding": "Blog und tatsächlich gelesene Limitations der Modellkarte bestätigen single seed und fehlende ablation. Kein kausaler Nachweis des zusätzlichen Objectives oder unabhängige Replikation behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/knowledgator/modernelectra",
+                "https://arxiv.org/abs/2611.31495",
+                "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M"
+              ]
+            },
+            {
+              "query": "\"EdgeCoder\" \"MTEB\" \"fine-tuning\" limitations",
+              "finding": "Modellkarte tatsächlich gelesen: MTEB erst nach MS-MARCO-Fine-Tuning; multilingualer Durchschnitt teils schlechter als Baselines. Keine ungeprüfte SOTA- oder sofort-einsatzfertig-Aussage übernommen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/knowledgator/modernelectra",
+                "https://arxiv.org/abs/2611.31495",
+                "https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "23.11. arXiv-Einreichung und 26.11. Blog getrennt. Keine Benchmarkzahlen oder übergreifende Rangbehauptungen übernommen.",
+            "scopeAndQualifications": "Encoder-Backbone und zusätzliches Embedding-Fine-Tuning, nicht fertig optimierter universeller Retrievaldienst.",
+            "sourceIndependence": "Blog, Paper und Modellkarte stammen vom selben Autorenteam. Keine Modellunabhängigkeit oder unabhängige Replikation behauptet.",
+            "contradictions": "Sprach-Tag der Plattform und Modellkartenkörper unterscheiden sich; keine Sprachzahl in die Meldung übernommen. Schwächen und fehlende Ablation schließen eine allgemeine Überlegenheitsbehauptung aus."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-5",
+      "contentHash": "042f86b869c8928a03118a59cb2f5797830f6ff04fe4d16fa25428752e7d0f9e",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-29T10:18:07+00:00",
+          "reviewer": "Codex – tatsächlich gelesener Quellenabgleich",
+          "limitations": [
+            "Ausschließlich NVIDIA-Anbieterquellen. Synthetische Daten sind kein Genauigkeitsnachweis auf realen Geschäftsdokumenten. Teilweise Viewerfehler; keine vollständige Download-, Trainings- oder Nachmessprüfung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "NVIDIA veröffentlicht synthetische Trainingsdaten für strukturierte Dokumentextraktion",
+              "verdict": "supported",
+              "reason": "NVIDIA-Original kündigt drei konkrete synthetische Datensätze an; alle drei Datensatzkarten sind erreichbar und beschreiben öffentliche Daten und Leser.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1",
+                "https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+                "https://docs.nvidia.com/nemotron/nightly/nemotron/parse/workflow.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "NVIDIA beschreibt am 26. November ergänzend zu Nemotron 3.5 Parse drei veröffentlichte Datensätze für Diagramme, Tabellen und mehrsprachige Texterkennung.",
+              "verdict": "supported",
+              "reason": "Blog datiert 26.11.2026 und unterscheidet die Ergänzungen vom vorherigen Modellrelease; drei Links zu Charts, Tables und OCR Multilingual geöffnet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1",
+                "https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+                "https://docs.nvidia.com/nemotron/nightly/nemotron/parse/workflow.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Datensatzkarten dokumentieren synthetische Bilder mit strukturierten Annotationen und stellen Leseanleitungen bereit.",
+              "verdict": "supported",
+              "reason": "Charts-Karte: gerenderte Werte und JSON-Ziele; Tables: HTML/CSS mit strukturierten Zielen; OCR-Karte: Bild/JSON-Vorschauen und Format-/Leseanleitungen. Viewerfehler machen die Kartenbeschreibung nicht unzugänglich.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1",
+                "https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+                "https://docs.nvidia.com/nemotron/nightly/nemotron/parse/workflow.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Hersteller erläutert außerdem ein Trainingsrezept aus überwachter Anpassung und anschließendem Reinforcement Learning mit überprüfbaren Belohnungen.",
+              "verdict": "supported",
+              "reason": "Abschnitt SFT teaches the capability; RLVR improves consistency nennt zuerst SFT, dann RLVR mit GRPO und überprüfbaren Extraktions-/Abschlussbelohnungen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1",
+                "https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+                "https://docs.nvidia.com/nemotron/nightly/nemotron/parse/workflow.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "NVIDIA · NEMOTRON PARSE",
+              "verdict": "supported",
+              "reason": "Kategorie NVIDIA · NEMOTRON PARSE benennt die tatsächlich behandelte Originalorganisation und den Produkt-/Fachbereich, ohne zusätzliche Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1",
+                "https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+                "https://docs.nvidia.com/nemotron/nightly/nemotron/parse/workflow.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "NVIDIA öffnet Trainingsdaten für die Dokumentextraktion",
+              "verdict": "supported",
+              "reason": "NVIDIA-Original kündigt drei konkrete synthetische Datensätze an; alle drei Datensatzkarten sind erreichbar und beschreiben öffentliche Daten und Leser. Vorschautitel erhält diesen begrenzten Kern und keine Termine oder Leistungszahlen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1",
+                "https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+                "https://docs.nvidia.com/nemotron/nightly/nemotron/parse/workflow.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu synthetischen NVIDIA-Trainingsdaten für Dokumentextraktion",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das im Build gezeichnete kubistische dokument-Motiv und den geprüften Themenkern; keine zusätzlichen Ereignisse, Fristen oder Messwerte.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1",
+                "https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+                "https://docs.nvidia.com/nemotron/nightly/nemotron/parse/workflow.html"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-29T10:18:07+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenrecherche",
+          "limitations": [
+            "Ausschließlich NVIDIA-Anbieterquellen. Synthetische Daten sind kein Genauigkeitsnachweis auf realen Geschäftsdokumenten. Teilweise Viewerfehler; keine vollständige Download-, Trainings- oder Nachmessprüfung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "NVIDIA veröffentlicht synthetische Trainingsdaten für strukturierte Dokumentextraktion",
+              "verdict": "supported",
+              "reason": "Datensatzfreigabe und dokumentierte Inhalte sind belegt, keine erfolgreiche vollständige Datenprüfung oder Fehlerfreiheit auf Geschäftsdokumenten behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1",
+                "https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+                "https://docs.nvidia.com/nemotron/nightly/nemotron/parse/workflow.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "NVIDIA beschreibt am 26. November ergänzend zu Nemotron 3.5 Parse drei veröffentlichte Datensätze für Diagramme, Tabellen und mehrsprachige Texterkennung.",
+              "verdict": "supported",
+              "reason": "Blogdatum 26.11.; Meldung bezeichnet zusätzliche Daten, nicht den Tag einer erstmaligen Nemotron-Modellfreigabe.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1",
+                "https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+                "https://docs.nvidia.com/nemotron/nightly/nemotron/parse/workflow.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Datensatzkarten dokumentieren synthetische Bilder mit strukturierten Annotationen und stellen Leseanleitungen bereit.",
+              "verdict": "supported",
+              "reason": "Alle drei Karten tatsächlich gelesen: Inhalte und Leseanleitungen vorhanden, Viewerfehler gleichzeitig sichtbar; das wird in der Einordnung ausdrücklich getrennt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1",
+                "https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+                "https://docs.nvidia.com/nemotron/nightly/nemotron/parse/workflow.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Hersteller erläutert außerdem ein Trainingsrezept aus überwachter Anpassung und anschließendem Reinforcement Learning mit überprüfbaren Belohnungen.",
+              "verdict": "supported",
+              "reason": "NVIDIA-Workflowdoku verlangt eigene Daten, Rewards und held-out evaluation. Keine synthetische Beispielquote oder Hersteller-Speedzahl wird auf reale ERP-Dokumente übertragen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1",
+                "https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+                "https://docs.nvidia.com/nemotron/nightly/nemotron/parse/workflow.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "NVIDIA · NEMOTRON PARSE",
+              "verdict": "supported",
+              "reason": "Kategorie NVIDIA · NEMOTRON PARSE benennt die tatsächlich behandelte Originalorganisation und den Produkt-/Fachbereich, ohne zusätzliche Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1",
+                "https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+                "https://docs.nvidia.com/nemotron/nightly/nemotron/parse/workflow.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "NVIDIA öffnet Trainingsdaten für die Dokumentextraktion",
+              "verdict": "supported",
+              "reason": "Datensatzfreigabe und dokumentierte Inhalte sind belegt, keine erfolgreiche vollständige Datenprüfung oder Fehlerfreiheit auf Geschäftsdokumenten behauptet. Vorschautitel erhält diesen begrenzten Kern und keine Termine oder Leistungszahlen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1",
+                "https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+                "https://docs.nvidia.com/nemotron/nightly/nemotron/parse/workflow.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu synthetischen NVIDIA-Trainingsdaten für Dokumentextraktion",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das im Build gezeichnete kubistische dokument-Motiv und den geprüften Themenkern; keine zusätzlichen Ereignisse, Fristen oder Messwerte.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1",
+                "https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+                "https://docs.nvidia.com/nemotron/nightly/nemotron/parse/workflow.html"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "site.huggingface.co/datasets/nvidia \"Synthetic-Charts-V1\" \"SplitsNotFoundError\"",
+              "finding": "Die auf den Viewerfehler zielende Suche liefert keinen zusätzlichen eigenständigen Beleg. Direkte Datensatzkarten zeigen den Fehler, enthalten aber zugängliche Beschreibungen, Datenreferenzen und Leser; keine vollständige Datenprüfung behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1",
+                "https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+                "https://docs.nvidia.com/nemotron/nightly/nemotron/parse/workflow.html"
+              ]
+            },
+            {
+              "query": "\"Nemotron 3.5 Parse\" \"synthetic\" \"RLVR\" limitations",
+              "finding": "Gezielte Limitationssuche findet NVIDIA-Workflowdokumentation, anschließend geöffnet: eigenes Daten-/Reward-/Evaluationsdesign erforderlich, Beispiel synthetisch. Weitergebende Blogberichte sind keine unabhängige Nachmessung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1",
+                "https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1",
+                "https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+                "https://docs.nvidia.com/nemotron/nightly/nemotron/parse/workflow.html"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "26.11. Ergänzungsblog, drei benannte Datensätze, keine Benchmarkquote oder Geschwindigkeitszahl publiziert.",
+            "scopeAndQualifications": "Dokumentiertes synthetisches Training und Datenveröffentlichung; keine Garantie auf Originalgeschäftsdokumenten, kein ausgeführtes Training.",
+            "sourceIndependence": "NVIDIA-Blog, NVIDIA-Datensätze und NVIDIA-Doku gleiche Organisation; Drittwiedergaben keine eigenständigen Messbelege.",
+            "contradictions": "Viewerfehler stehen neben lesbaren Datensatzkarten und Datenreferenzen, widerlegen nicht deren Beschreibung. Vollständiger Download/Trainingsreproduktion nicht vorgetäuscht."
+          }
+        }
+      ]
     }
   ]
 }

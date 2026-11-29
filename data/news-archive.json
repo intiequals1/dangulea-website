@@ -2,6 +2,76 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-11-29-1",
+      "date": "2026-11-29",
+      "number": 1,
+      "title": "EU-Parlament beschließt Position zu digitalen Konformitätsunterlagen",
+      "text": "Fakten: Das EU-Parlament hat am 24. November 2026 seine Position zu Änderungen mehrerer Produktrichtlinien im Paket Omnibus IV angenommen, wie der Ratsvermerk vom 27. November dokumentiert. Der Text sieht unter anderem für elektrische Betriebsmittel vor, Konformitätsinformationen im digitalen Produktpass bereitzustellen, wenn andere einschlägige EU-Vorschriften die entsprechenden Angaben im Pass verlangen. Der Vermerk beschreibt die Zustimmung des Rates als nächsten Verfahrensschritt; er belegt keine bereits geltende neue Pflicht.\nEinordnung: Für ERP-, PIM- und Dokumentenarchitekturen wird damit die Zuordnung von Produktstammdaten, Konformitätserklärungen und Produktpässen konkreter. Daraus lässt sich eine Vorbereitung auf verknüpfte Nachweisdaten ableiten, aber kein sofortiger allgemeiner Umstellungstermin. Berichtet wird der dokumentierte Parlamentsstand, keine individuelle Rechtsberatung.\nQuellen: https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf",
+      "og": {
+        "og_kategorie": "EU · PRODUKTDATEN",
+        "og_titel": "EU-Parlament plant verknüpfte digitale Produktnachweise",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zur EU-Parlamentsposition über digitale Produktnachweise"
+      }
+    },
+    {
+      "id": "2026-11-29-2",
+      "date": "2026-11-29",
+      "number": 2,
+      "title": "Databricks verschiebt die Ablaufgrenze älterer OpenSharing-Zugangstokens",
+      "text": "Fakten: Databricks meldet am 24. November eine Änderung für Bearer-Tokens offener OpenSharing-Empfänger, die vor dem 25. Februar 2026 ausgestellt wurden. Deren späteste automatische Ablaufgrenze wird vom 8. Dezember 2026 auf den 25. Februar 2027 verschoben; früher konfigurierte Ablaufdaten bleiben wirksam. In den unterstützten Regionen erhalten diese Tokens bei Rotation das empfängerspezifische URL-Format, das laut Dokumentation seit September 2026 ausgerollt wird.\nEinordnung: Datenplattform-Teams sollten Token-Inventar, Empfängerkommunikation und ausgehende Firewall-Regeln gemeinsam planen. Die Fristverschiebung verlängert nicht pauschal alle Zugangsdaten und ersetzt keine rechtzeitige Rotation. Grundlage sind ausschließlich Herstellerangaben; kontospezifische Einstellungen wurden hier nicht geprüft.\nQuellen: https://docs.databricks.com/aws/en/release-notes/product/2026/november | https://docs.databricks.com/aws/en/release-notes/whats-coming",
+      "og": {
+        "og_kategorie": "DATABRICKS · OPENSHARING",
+        "og_titel": "Databricks verschiebt die Ablaufgrenze alter Sharing-Tokens",
+        "og_fakten": [],
+        "og_icon": "schloss",
+        "og_alt": "Kubistische Karte mit Schlosssymbol zur verschobenen Ablaufgrenze älterer OpenSharing-Tokens"
+      }
+    },
+    {
+      "id": "2026-11-29-3",
+      "date": "2026-11-29",
+      "number": 3,
+      "title": "AWS erweitert die Weitergabe von Identitätskontext über IAM-Rollen",
+      "text": "Fakten: AWS hat am 25. November die Erweiterung von Trusted Identity Propagation auf IAM-Föderation und IAM Roles Anywhere angekündigt. Identitätskontext kann damit aus SAML- oder OIDC-Föderation sowie aus X.509-Zertifikaten an Rollensitzungen gebunden und bei unterstützten Diensten für Autorisierung und CloudTrail-Zuordnung genutzt werden. Laut IAM-Dokumentation erteilt dieser Kontext selbst keine Berechtigungen und wird bei Rollenwechseln nur innerhalb der beschriebenen Konto- beziehungsweise Organisationsgrenzen weitergegeben.\nEinordnung: Für geteilte technische Rollen in Datenpipelines oder CI/CD wird die ursprüngliche Arbeitslast nachvollziehbarer. Architekturteams müssen dennoch Identitätsquelle, Richtlinien und unterstützte Dienste gezielt konfigurieren. Anbieterankündigung und Anbieter-Dokumentation sind keine unabhängige Bestätigung einer lückenlosen Auditspur.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/ | https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html",
+      "og": {
+        "og_kategorie": "AWS · IAM",
+        "og_titel": "AWS erweitert den Identitätskontext für IAM-Rollen",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zur erweiterten Weitergabe von Identitätskontext in AWS IAM"
+      }
+    },
+    {
+      "id": "2026-11-29-4",
+      "date": "2026-11-29",
+      "number": 4,
+      "title": "Knowledgator verbindet Klassifikation und Embedding-Anpassung in kompakten Encodern",
+      "text": "Fakten: Knowledgator erläutert am 26. November ModernELECTRA und die Textencoder EdgeCoder-31M sowie EdgeCoder-Multilingual-61M; die zugehörige Vorveröffentlichung wurde am 23. November eingereicht. Das Trainingsrezept ergänzt die Erkennung ersetzter Tokens um die Rekonstruktion aus benachbarten Fenstergrenzen, damit die Encoder auch als Grundlage für Embedding-Modelle dienen können. Die berichteten Embedding-Ergebnisse setzen zusätzliches Fine-Tuning voraus; die Autoren nennen einzelne Benchmark-Läufe und eine fehlende kontrollierte Ablation als Grenzen.\nEinordnung: Für Klassifikation und semantische Suche in Unternehmensdokumenten ist eine kleine gemeinsame Modellbasis interessant. Vor einer Auswahl sind eigene Sprach-, Domänen- und Retrieval-Tests nötig. Hier liegen ausschließlich Autoren- beziehungsweise Unternehmensquellen vor; eine unabhängig bestätigte allgemeine Überlegenheit wird nicht behauptet.\nQuellen: https://huggingface.co/blog/knowledgator/modernelectra | https://arxiv.org/abs/2611.31495 | https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M",
+      "og": {
+        "og_kategorie": "KNOWLEDGATOR · EDGECODER",
+        "og_titel": "Knowledgator verbindet Textklassifikation und Embedding-Training",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zum ModernELECTRA-Training kompakter Textencoder"
+      }
+    },
+    {
+      "id": "2026-11-29-5",
+      "date": "2026-11-29",
+      "number": 5,
+      "title": "NVIDIA veröffentlicht synthetische Trainingsdaten für strukturierte Dokumentextraktion",
+      "text": "Fakten: NVIDIA beschreibt am 26. November ergänzend zu Nemotron 3.5 Parse drei veröffentlichte Datensätze für Diagramme, Tabellen und mehrsprachige Texterkennung. Die Datensatzkarten dokumentieren synthetische Bilder mit strukturierten Annotationen und stellen Leseanleitungen bereit. Der Hersteller erläutert außerdem ein Trainingsrezept aus überwachter Anpassung und anschließendem Reinforcement Learning mit überprüfbaren Belohnungen.\nEinordnung: Das ist für die Anpassung von Dokumentpipelines vor RAG- und ERP-Prozessen relevant: Tabellenstruktur und Lesereihenfolge müssen als Daten erhalten bleiben. Synthetische Trainingspaare belegen jedoch keine Fehlerfreiheit auf echten Geschäftsdokumenten. Die Quellen stammen von NVIDIA; die Web-Vorschauen der Datensätze zeigen teilweise Ladefehler, die dokumentierten Datenbestände wurden hier nicht vollständig heruntergeladen oder nachtrainiert.\nQuellen: https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin | https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1 | https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1 | https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2",
+      "og": {
+        "og_kategorie": "NVIDIA · NEMOTRON PARSE",
+        "og_titel": "NVIDIA öffnet Trainingsdaten für die Dokumentextraktion",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zu synthetischen NVIDIA-Trainingsdaten für Dokumentextraktion"
+      }
+    },
+    {
       "id": "2026-11-28-1",
       "date": "2026-11-28",
       "number": 1,
