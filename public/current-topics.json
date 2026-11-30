@@ -2,8 +2,8 @@
   {
     "id": "erp-brief",
     "title": "ERP-Brief",
-    "lastCheckedAt": "2026-11-23T09:23:13+01:00",
-    "status": "ok",
+    "lastCheckedAt": "2026-11-30T09:09:00+01:00",
+    "status": "access_required",
     "updates": [
       {
         "id": "sap-sicherheit",
@@ -209,8 +209,8 @@
   {
     "id": "erp-postimplementierung",
     "title": "ERP-Postimplementierung",
-    "lastCheckedAt": "2026-11-23T09:23:13+01:00",
-    "status": "ok",
+    "lastCheckedAt": "2026-11-30T09:09:00+01:00",
+    "status": "access_required",
     "updates": [
       {
         "id": "training-wissen",
