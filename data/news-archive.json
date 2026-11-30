@@ -2,6 +2,76 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-11-30-1",
+      "date": "2026-11-30",
+      "number": 1,
+      "title": "DSAG fordert Aufklärung über die Integrität ausgelieferter SAP-Software",
+      "text": "Fakten: Die DSAG berichtet am 27. November über ihren Austausch mit SAP nach gemeldeten verdächtigen, sicherheitsrelevanten Aktivitäten und verlangt eine Prüfung möglicherweise betroffener Software und Cloud-Dienste. Offen seien insbesondere der mögliche Expositionszeitraum sowie die darin ausgelieferten Versionen und Updates. Die von der DSAG wiedergegebene SAP-Aussage nennt bislang keine Hinweise auf unbefugten Zugriff auf Kundengeschäftsdaten; die Anwendergruppe erklärt zugleich, für konkrete vorfallbezogene Handlungsanweisungen fehlten noch wesentliche Informationen.\nEinordnung: Für ERP-Verantwortliche sind Kundendatenschutz und Integrität der Softwarelieferkette getrennte Prüfgegenstände. Release-Inventar, Lieferantenauskünfte und produktspezifische Hinweise verdienen Aufmerksamkeit; eine Kompromittierung aller SAP-Installationen ist damit nicht belegt. Quelle ist die Stellungnahme eines Anwenderverbands, keine unabhängige forensische Untersuchung.\nQuellen: https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/",
+      "og": {
+        "og_kategorie": "DSAG · SAP-SICHERHEIT",
+        "og_titel": "DSAG fordert Prüfung der SAP-Softwareintegrität",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zur DSAG-Forderung nach Prüfung der SAP-Softwareintegrität"
+      }
+    },
+    {
+      "id": "2026-11-30-2",
+      "date": "2026-11-30",
+      "number": 2,
+      "title": "AWS gibt Glue 6.1 mit integrierter Datenherkunft und Systemtabellen frei",
+      "text": "Fakten: AWS hat Glue 6.1 am 29. November als allgemein verfügbar angekündigt. Die Version ergänzt standardmäßige Datenherkunft für Spark-Jobs und optional aktivierbare, schreibgeschützte Systemtabellen zur Lauf- und Sitzungshistorie. Die Migrationsdokumentation nennt Apache Spark 4.1.3 und Python 3.14; bei neuen Jobs ohne vorgegebenen Worker-Typ werden Graviton-Worker zum Standard, während bestehende Jobs beim Upgrade ihren konfigurierten Worker-Typ behalten.\nEinordnung: Für Datenplattformen ist die Verbindung von Datenabhängigkeiten und Betriebsnachweisen relevant. Vor einer Migration sind Python-Abhängigkeiten und gegebenenfalls native Bibliotheken für ARM zu testen. Die Meldung stützt sich auf AWS-Anbieterquellen; beworbene maximale Kosten- und Geschwindigkeitsgewinne werden nicht als unabhängiger oder allgemeiner Nachweis übernommen.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/ | https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html",
+      "og": {
+        "og_kategorie": "AWS · GLUE",
+        "og_titel": "AWS gibt Glue 6.1 mit Datenherkunft und Systemtabellen frei",
+        "og_fakten": [],
+        "og_icon": "cloud",
+        "og_alt": "Kubistische Karte mit Cloudsymbol zu AWS Glue 6.1, Datenherkunft und Systemtabellen"
+      }
+    },
+    {
+      "id": "2026-11-30-3",
+      "date": "2026-11-30",
+      "number": 3,
+      "title": "EU-Rat bereitet Beratungen zu Cloud-Souveränität und KI-Sicherheit vor",
+      "text": "Fakten: Die Ratsvorschau vom 27. November sieht für den Telekommunikationsrat am 1. Dezember einen Fortschrittsbericht zum vorgeschlagenen Cloud and AI Development Act sowie einen Austausch über KI-Sicherheit und Resilienz vor. Der zugrunde liegende Fortschrittsbericht vom 26. November beschreibt Verhandlungen über Anerkennungsstufen für Cloud-Dienste, Audits und öffentliche Beschaffung. Er benennt zugleich offene Fragen zu Komplexität, Zuständigkeiten und Fristen; dies ist ein Verhandlungsstand und kein bereits beschlossenes neues Pflichtenpaket.\nEinordnung: Für Cloud- und Unternehmensarchitekturen werden Nachweise zur Souveränität, betriebliche Kontinuität und Anforderungen öffentlicher Auftraggeber konkreter diskutierbar. Auswahl- und Exit-Konzepte lassen sich daran prüfen; ein sofortiger allgemeiner Migrationszwang lässt sich daraus nicht ableiten. Geplante Beratung und geltendes Recht bleiben getrennt.\nQuellen: https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/ | https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf",
+      "og": {
+        "og_kategorie": "EU · CLOUD UND KI",
+        "og_titel": "EU-Rat bereitet Beratung über Cloud-Souveränität vor",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zur geplanten EU-Beratung über Cloud-Souveränität und KI-Sicherheit"
+      }
+    },
+    {
+      "id": "2026-11-30-4",
+      "date": "2026-11-30",
+      "number": 4,
+      "title": "Hugging Face dokumentiert Host-Engpässe bei verteilter KI-Videoinferenz",
+      "text": "Fakten: Hugging Face beschreibt am 27. November die Anpassung von LTX-2.5 an AWS Trainium3 mit Tensor- und Sequenzparallelisierung sowie Optimierungen auf dem Host. Der Bericht nennt für einen zehnsekündigen Clip mit Ton bei 2048 × 1024 Pixeln 22 bis 23 Sekunden auf 32 NeuronCores, nachdem die Modelle geladen sind. Die Autoren trennen diesen Betrieb von Ladezeit und erstem Clip und erklären, mangels ausreichend dokumentierter Vergleichswerte keinen belastbaren CUDA-Vergleich vorzulegen.\nEinordnung: Der fachliche Nutzen liegt in der Ende-zu-Ende-Betrachtung: Mehr Beschleuniger helfen wenig, wenn Textverarbeitung, Speicher oder Decodierung den Ablauf begrenzen. Es handelt sich um einen Projektbericht mit AWS-Unterstützung, keine unabhängige Plattformrangliste. Die Messung belegt weder allgemeine Produktionskosten noch fehlerfreie synthetische Trainingsvideos.\nQuellen: https://huggingface.co/blog/video-trainium3 | https://github.com/dacorvo/video-generation/blob/main/parallel.py",
+      "og": {
+        "og_kategorie": "HUGGING FACE · TRAINIUM3",
+        "og_titel": "Hugging Face untersucht Engpässe verteilter KI-Inferenz",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu Host-Engpässen bei verteilter KI-Inferenz auf Trainium3"
+      }
+    },
+    {
+      "id": "2026-11-30-5",
+      "date": "2026-11-30",
+      "number": 5,
+      "title": "SuperNav-1.5 verknüpft Agentengedächtnis mit ausführbaren räumlichen Routen",
+      "text": "Fakten: Die am 23. November eingereichte und am 24. November aktualisierte Vorveröffentlichung zu SuperNav-1.5 beschreibt ein räumliches Gedächtnis für navigierende KI-Agenten. Das System verbindet eine in Bereiche gegliederte Belegungskarte mit vom Agenten gepflegten, räumlich verankerten Gedächtnisknoten und geometrischer Routenplanung. Eine Wiederlokalisierung soll gespeicherte Karten über Sitzungen hinweg nutzbar machen; die Autoren berichten Simulationsevaluationen und eine Demonstration auf einem realen vierbeinigen Roboter.\nEinordnung: Für die Architektur handlungsfähiger KI ist entscheidend, ob gespeicherte Beschreibungen in prüfbare Aktionen übersetzt werden können. Die Arbeit adressiert dafür die Verbindung von semantischem Gedächtnis, Sensorbezug und ausführbaren Wegen. Die Belege stammen vom Forschungsteam; eine unabhängige Replikation oder ein sicherer industrieller Dauerbetrieb ist damit nicht nachgewiesen.\nQuellen: https://arxiv.org/abs/2611.29912 | https://zju3dv.github.io/SuperNav-1.5/",
+      "og": {
+        "og_kategorie": "FORSCHUNG · SUPERNAV",
+        "og_titel": "SuperNav verknüpft räumliches Gedächtnis mit Routenplanung",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu SuperNav und räumlich verankertem Agentengedächtnis"
+      }
+    },
+    {
       "id": "2026-11-29-1",
       "date": "2026-11-29",
       "number": 1,
