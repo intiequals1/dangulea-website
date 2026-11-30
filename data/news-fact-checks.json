@@ -21086,6 +21086,952 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-11-30-1",
+      "contentHash": "e185680021db68d8b9b03a4a5246c85154aa3dddd6fd27e04c42ba3ff0279682",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-30T08:40:06+00:00",
+          "reviewer": "Codex – tatsächlich gelesener Quellenabgleich",
+          "limitations": [
+            "DSAG-Stellungnahme als Interessen-/Anwenderquelle; keine eigene Forensik. Kundendaten-Aussage stammt von SAP, konkrete Auswirkungen und Handlungsanweisungen bleiben laut DSAG offen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "DSAG fordert Aufklärung über die Integrität ausgelieferter SAP-Software",
+              "verdict": "supported",
+              "reason": "Die DSAG-Originalstellungnahme fordert ausdrücklich die Prüfung der Integrität ausgelieferter Software und Cloud-Dienste; keine bestätigte Kompromittierung behauptet.",
+              "sourceUrls": [
+                "https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die DSAG berichtet am 27. November über ihren Austausch mit SAP nach gemeldeten verdächtigen, sicherheitsrelevanten Aktivitäten und verlangt eine Prüfung möglicherweise betroffener Software und Cloud-Dienste.",
+              "verdict": "supported",
+              "reason": "Originaldatierung 27.11.2026; Eingang nennt verdächtige Aktivitäten, Austausch und Handlungsbedarf; Abschnitt DSAG erwartet lückenlose Aufklärung nennt Integritätsprüfung.",
+              "sourceUrls": [
+                "https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Offen seien insbesondere der mögliche Expositionszeitraum sowie die darin ausgelieferten Versionen und Updates.",
+              "verdict": "supported",
+              "reason": "Die drei offenen Fragen im Original betreffen möglichen Expositionszeitraum, Kenntniszeitpunkt und ausgelieferte Software-Versionen, Updates und Cloud-Dienste.",
+              "sourceUrls": [
+                "https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die von der DSAG wiedergegebene SAP-Aussage nennt bislang keine Hinweise auf unbefugten Zugriff auf Kundengeschäftsdaten; die Anwendergruppe erklärt zugleich, für konkrete vorfallbezogene Handlungsanweisungen fehlten noch wesentliche Informationen.",
+              "verdict": "supported",
+              "reason": "Abschnitte erste Stellungnahme und konkrete Fragestellungen: SAP-Datenaussage wird ausdrücklich wiedergegeben; zugleich fehlen DSAG Informationen für konkrete Handlungsanweisungen.",
+              "sourceUrls": [
+                "https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "DSAG · SAP-SICHERHEIT",
+              "verdict": "supported",
+              "reason": "Kategorie DSAG · SAP-SICHERHEIT benennt den belegten Urheber und konkreten Fachbereich ohne zusätzliche Freigabe-, Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "DSAG fordert Prüfung der SAP-Softwareintegrität",
+              "verdict": "supported",
+              "reason": "Die DSAG-Originalstellungnahme fordert ausdrücklich die Prüfung der Integrität ausgelieferter Software und Cloud-Dienste; keine bestätigte Kompromittierung behauptet. Vorschautitel bleibt bei diesem begrenzten Kern.",
+              "sourceUrls": [
+                "https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zur DSAG-Forderung nach Prüfung der SAP-Softwareintegrität",
+              "verdict": "supported",
+              "reason": "Beschreibung des gezeichneten kubistischen schild-Motivs und des geprüften Themenkerns; keine zusätzlichen Zahlen oder Leistungsversprechen.",
+              "sourceUrls": [
+                "https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-30T08:40:06+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenrecherche",
+          "limitations": [
+            "DSAG-Stellungnahme als Interessen-/Anwenderquelle; keine eigene Forensik. Kundendaten-Aussage stammt von SAP, konkrete Auswirkungen und Handlungsanweisungen bleiben laut DSAG offen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "DSAG fordert Aufklärung über die Integrität ausgelieferter SAP-Software",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang trennt Forderung nach Integritätsprüfung vom Beleg kompromittierter Kundensysteme.",
+              "sourceUrls": [
+                "https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die DSAG berichtet am 27. November über ihren Austausch mit SAP nach gemeldeten verdächtigen, sicherheitsrelevanten Aktivitäten und verlangt eine Prüfung möglicherweise betroffener Software und Cloud-Dienste.",
+              "verdict": "supported",
+              "reason": "Die Stellungnahme ist vom 27.11. und berichtet SAP-Mitteilung vom Abend 26.11.; daraus kein gesichertes Angriffsdatum abgeleitet.",
+              "sourceUrls": [
+                "https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Offen seien insbesondere der mögliche Expositionszeitraum sowie die darin ausgelieferten Versionen und Updates.",
+              "verdict": "supported",
+              "reason": "Offene Fragen werden nicht als bekannte betroffene Releases oder belastbarer Expositionszeitraum ausgegeben.",
+              "sourceUrls": [
+                "https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die von der DSAG wiedergegebene SAP-Aussage nennt bislang keine Hinweise auf unbefugten Zugriff auf Kundengeschäftsdaten; die Anwendergruppe erklärt zugleich, für konkrete vorfallbezogene Handlungsanweisungen fehlten noch wesentliche Informationen.",
+              "verdict": "supported",
+              "reason": "Die Suche findet Weitergaben, aber keine direkt gelesene zusätzliche SAP-Forensik. Endgültiger Text bleibt ausdrücklich bei DSAG-Wiedergabe, nicht bei Entwarnung für alle Updates.",
+              "sourceUrls": [
+                "https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "DSAG · SAP-SICHERHEIT",
+              "verdict": "supported",
+              "reason": "Kategorie DSAG · SAP-SICHERHEIT benennt den belegten Urheber und konkreten Fachbereich ohne zusätzliche Freigabe-, Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "DSAG fordert Prüfung der SAP-Softwareintegrität",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang trennt Forderung nach Integritätsprüfung vom Beleg kompromittierter Kundensysteme. Vorschautitel bleibt bei diesem begrenzten Kern.",
+              "sourceUrls": [
+                "https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zur DSAG-Forderung nach Prüfung der SAP-Softwareintegrität",
+              "verdict": "supported",
+              "reason": "Beschreibung des gezeichneten kubistischen schild-Motivs und des geprüften Themenkerns; keine zusätzlichen Zahlen oder Leistungsversprechen.",
+              "sourceUrls": [
+                "https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "site.impulsant.dsag.de \"27.11.2026\" \"Informationen\" \"Integrität\"",
+              "finding": "Direkte DSAG-Stellungnahme erneut gelesen: offene Release-/Zeitfragen und fehlende Informationen. Eine Forderung ist kein Nachweis einer bereits festgestellten Lieferkettenkompromittierung.",
+              "sourceUrls": [
+                "https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/"
+              ]
+            },
+            {
+              "query": "site.sap.com \"November 2026\" \"suspicious activity\" customer data",
+              "finding": "Suche liefert keinen direkt zugänglichen zusätzlichen SAP-Forensikbericht; Drittseiten wiederholen SAP-Aussagen oder unbestätigte Medienvorwürfe. Nur die tatsächlich gelesene DSAG-Wiedergabe wird publiziert.",
+              "sourceUrls": [
+                "https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "DSAG 27.11., darin SAP-Mitteilung 26.11.; kein bestätigter Start eines Angriffs oder Zahl betroffener Releases publiziert.",
+            "scopeAndQualifications": "Nur DSAG-Forderung, offene Fragen und zugeschriebene SAP-Datenaussage. Keine bestätigte Codeänderung oder universelle Kundenkompromittierung.",
+            "sourceIndependence": "DSAG ist Anwenderverband und Primärquelle für eigene Forderungen; SAP-Untersuchung wird zugeschrieben, nicht unabhängig bestätigt.",
+            "contradictions": "Drittberichte gehen bei Tokens/Code weiter als öffentliche SAP-Wiedergabe. Diese ungesicherten Details entfallen; fehlende Kundendatenbelege sind keine pauschale Software-Entwarnung."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-2",
+      "contentHash": "eb135772ca925d94d9cc9a3850df1d64e27a84a69ed20d275beba45b719af246",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-30T08:40:06+00:00",
+          "reviewer": "Codex – tatsächlich gelesener Quellenabgleich",
+          "limitations": [
+            "Ausschließlich AWS-Anbieterquellen. Keine unabhängig nachgemessenen Kosten-/Geschwindigkeitsgewinne. Native Abhängigkeiten und bestehende Worker-Konfigurationen sind bei Migration gesondert zu prüfen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS gibt Glue 6.1 mit integrierter Datenherkunft und Systemtabellen frei",
+              "verdict": "supported",
+              "reason": "AWS nennt Glue 6.1 generally available und dokumentiert Lineage sowie Systemtabellen; Titel übernimmt keine beworbenen Maximalgewinne.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+                "https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat Glue 6.1 am 29. November als allgemein verfügbar angekündigt.",
+              "verdict": "supported",
+              "reason": "Ankündigung ist auf 29.11.2026 datiert und bezeichnet Glue 6.1 als allgemein verfügbar.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+                "https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Version ergänzt standardmäßige Datenherkunft für Spark-Jobs und optional aktivierbare, schreibgeschützte Systemtabellen zur Lauf- und Sitzungshistorie.",
+              "verdict": "supported",
+              "reason": "Migrationsdoku Feature highlights unterscheidet standardmäßige Spark-Lineage von opt-in read-only system tables für job-run/session history.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+                "https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Migrationsdokumentation nennt Apache Spark 4.1.3 und Python 3.14; bei neuen Jobs ohne vorgegebenen Worker-Typ werden Graviton-Worker zum Standard, während bestehende Jobs beim Upgrade ihren konfigurierten Worker-Typ behalten.",
+              "verdict": "supported",
+              "reason": "Migrationsdoku nennt Spark 4.1.3 und Python 3.14; Checklist Graviton unterscheidet neue Jobs ohne WorkerType von bestehenden Jobs mit beibehaltenem konfiguriertem Typ.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+                "https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · GLUE",
+              "verdict": "supported",
+              "reason": "Kategorie AWS · GLUE benennt den belegten Urheber und konkreten Fachbereich ohne zusätzliche Freigabe-, Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+                "https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS gibt Glue 6.1 mit Datenherkunft und Systemtabellen frei",
+              "verdict": "supported",
+              "reason": "AWS nennt Glue 6.1 generally available und dokumentiert Lineage sowie Systemtabellen; Titel übernimmt keine beworbenen Maximalgewinne. Vorschautitel bleibt bei diesem begrenzten Kern.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+                "https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zu AWS Glue 6.1, Datenherkunft und Systemtabellen",
+              "verdict": "supported",
+              "reason": "Beschreibung des gezeichneten kubistischen cloud-Motivs und des geprüften Themenkerns; keine zusätzlichen Zahlen oder Leistungsversprechen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+                "https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-30T08:40:06+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenrecherche",
+          "limitations": [
+            "Ausschließlich AWS-Anbieterquellen. Keine unabhängig nachgemessenen Kosten-/Geschwindigkeitsgewinne. Native Abhängigkeiten und bestehende Worker-Konfigurationen sind bei Migration gesondert zu prüfen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS gibt Glue 6.1 mit integrierter Datenherkunft und Systemtabellen frei",
+              "verdict": "supported",
+              "reason": "Titel bezeichnet Anbieterfreigabe und dokumentierte Funktionen, keine garantierte Kostensenkung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+                "https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat Glue 6.1 am 29. November als allgemein verfügbar angekündigt.",
+              "verdict": "supported",
+              "reason": "Originaldatum 29.11.; generally available ist ausdrücklich belegt, nicht aus einer Vorschau abgeleitet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+                "https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Version ergänzt standardmäßige Datenherkunft für Spark-Jobs und optional aktivierbare, schreibgeschützte Systemtabellen zur Lauf- und Sitzungshistorie.",
+              "verdict": "supported",
+              "reason": "Detaildoku bestätigt Opt-in für Systemtabellen; nicht mit automatisch sendender Spark-Lineage verwechselt.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+                "https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Migrationsdokumentation nennt Apache Spark 4.1.3 und Python 3.14; bei neuen Jobs ohne vorgegebenen Worker-Typ werden Graviton-Worker zum Standard, während bestehende Jobs beim Upgrade ihren konfigurierten Worker-Typ behalten.",
+              "verdict": "supported",
+              "reason": "Gegenrecherche und Migration Checklist begrenzen Graviton-Standard auf neue Jobs ohne Typangabe. Kompatibilitätstests bleiben nötig; keine automatische ARM-Umstellung aller Bestandsjobs.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+                "https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · GLUE",
+              "verdict": "supported",
+              "reason": "Kategorie AWS · GLUE benennt den belegten Urheber und konkreten Fachbereich ohne zusätzliche Freigabe-, Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+                "https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS gibt Glue 6.1 mit Datenherkunft und Systemtabellen frei",
+              "verdict": "supported",
+              "reason": "Titel bezeichnet Anbieterfreigabe und dokumentierte Funktionen, keine garantierte Kostensenkung. Vorschautitel bleibt bei diesem begrenzten Kern.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+                "https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zu AWS Glue 6.1, Datenherkunft und Systemtabellen",
+              "verdict": "supported",
+              "reason": "Beschreibung des gezeichneten kubistischen cloud-Motivs und des geprüften Themenkerns; keine zusätzlichen Zahlen oder Leistungsversprechen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+                "https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "site.docs.aws.amazon.com/glue \"6.1\" \"existing jobs\" \"Graviton\"",
+              "finding": "Migrationsdoku tatsächlich gelesen: bestehende Worker-Typen bleiben, nur neue Jobs ohne WorkerType verwenden Graviton standardmäßig. Native x86-Bibliotheken benötigen ARM-Anpassung oder explizite x86-Auswahl.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+                "https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html"
+              ]
+            },
+            {
+              "query": "\"AWS Glue 6.1\" \"lineage\" \"system tables\" \"opt-in\"",
+              "finding": "Migrationsdoku unterscheidet standardmäßige Lineage von optionalen read-only Systemtabellen. Ankündigungsgewinne sind an eigenen Vergleichsaufbau gebunden; keine unabhängige Messung gefunden oder behauptet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+                "https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "29.11.2026; Glue6.1, Spark4.1.3, Python3.14 passen zwischen Original und Detaildoku. Keine Werbe-Prozentwerte publiziert.",
+            "scopeAndQualifications": "Lineage für Spark standardmäßig, Systemtabellen optional; Graviton-Standard nur neue Jobs ohne Vorgabe. Keine Änderung aller bestehenden Worker behauptet.",
+            "sourceIndependence": "Beide Quellen AWS-eigen; keine unabhängige Betriebs-/Kostennachmessung.",
+            "contradictions": "Generische Ankündigung zum Worker-Standard durch explizite Migration Checklist begrenzt; endgültiger Text erhält Bestandsausnahme."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-3",
+      "contentHash": "797958677baeb0141f44c6508a108dd5d9ce78d0868454202648cd3c17348ca8",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-30T08:40:06+00:00",
+          "reviewer": "Codex – tatsächlich gelesener Quellenabgleich",
+          "limitations": [
+            "Geplante Beratung am 01.12.2026 und Verhandlungsstand vom 26.11.; kein geltendes neues Pflichtenpaket oder sofortiger allgemeiner Migrationszwang."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU-Rat bereitet Beratungen zu Cloud-Souveränität und KI-Sicherheit vor",
+              "verdict": "supported",
+              "reason": "Ratsvorschau kündigt künftige Beratung an, nicht Annahme eines Gesetzes.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
+                "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die Ratsvorschau vom 27. November sieht für den Telekommunikationsrat am 1. Dezember einen Fortschrittsbericht zum vorgeschlagenen Cloud and AI Development Act sowie einen Austausch über KI-Sicherheit und Resilienz vor.",
+              "verdict": "supported",
+              "reason": "Vorschau vom 27.11.2026 nennt TTE Telecom am 01.12., CADA-Fortschrittsbericht sowie Austausch zu AI safety/resilience.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
+                "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der zugrunde liegende Fortschrittsbericht vom 26. November beschreibt Verhandlungen über Anerkennungsstufen für Cloud-Dienste, Audits und öffentliche Beschaffung.",
+              "verdict": "supported",
+              "reason": "Ratsdokument 16007/26 trägt Datum 26.11.2026; Abschnitte III 9a/9c/9f betreffen Anerkennungsstufen, Audits und Beschaffung.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
+                "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Er benennt zugleich offene Fragen zu Komplexität, Zuständigkeiten und Fristen; dies ist ein Verhandlungsstand und kein bereits beschlossenes neues Pflichtenpaket.",
+              "verdict": "supported",
+              "reason": "Abschnitt IV nennt offene Anerkennungskomplexität, Zuständigkeiten und Fristen. Vorschlag/Compromise und take note sind kein verabschiedetes Pflichtenpaket.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
+                "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · CLOUD UND KI",
+              "verdict": "supported",
+              "reason": "Kategorie EU · CLOUD UND KI benennt den belegten Urheber und konkreten Fachbereich ohne zusätzliche Freigabe-, Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
+                "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU-Rat bereitet Beratung über Cloud-Souveränität vor",
+              "verdict": "supported",
+              "reason": "Ratsvorschau kündigt künftige Beratung an, nicht Annahme eines Gesetzes. Vorschautitel bleibt bei diesem begrenzten Kern.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
+                "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur geplanten EU-Beratung über Cloud-Souveränität und KI-Sicherheit",
+              "verdict": "supported",
+              "reason": "Beschreibung des gezeichneten kubistischen dokument-Motivs und des geprüften Themenkerns; keine zusätzlichen Zahlen oder Leistungsversprechen.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
+                "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-30T08:40:06+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenrecherche",
+          "limitations": [
+            "Geplante Beratung am 01.12.2026 und Verhandlungsstand vom 26.11.; kein geltendes neues Pflichtenpaket oder sofortiger allgemeiner Migrationszwang."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU-Rat bereitet Beratungen zu Cloud-Souveränität und KI-Sicherheit vor",
+              "verdict": "supported",
+              "reason": "Beratung ist erst vorgesehen; keine General-Approach-Annahme des CADA aus einem anderen Tagesordnungspunkt übertragen.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
+                "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die Ratsvorschau vom 27. November sieht für den Telekommunikationsrat am 1. Dezember einen Fortschrittsbericht zum vorgeschlagenen Cloud and AI Development Act sowie einen Austausch über KI-Sicherheit und Resilienz vor.",
+              "verdict": "supported",
+              "reason": "Aktuelle Agenda ST16109/26 verweist für 01.12. auf 16007/26; älterer Bericht 15300/26 wurde durch den tatsächlich geöffneten Stand vom 26.11. ersetzt.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
+                "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der zugrunde liegende Fortschrittsbericht vom 26. November beschreibt Verhandlungen über Anerkennungsstufen für Cloud-Dienste, Audits und öffentliche Beschaffung.",
+              "verdict": "supported",
+              "reason": "Anerkennung/Audit/Beschaffung sind Themen des Kompromisstexts, keine heutigen Unternehmenspflichten.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
+                "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Er benennt zugleich offene Fragen zu Komplexität, Zuständigkeiten und Fristen; dies ist ein Verhandlungsstand und kein bereits beschlossenes neues Pflichtenpaket.",
+              "verdict": "supported",
+              "reason": "Outstanding issues und Schlussfolgerung bestätigen weitere Verhandlung. Keine Anwendungs-/Migrationsfrist als bereits geltendes Recht übernommen.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
+                "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · CLOUD UND KI",
+              "verdict": "supported",
+              "reason": "Kategorie EU · CLOUD UND KI benennt den belegten Urheber und konkreten Fachbereich ohne zusätzliche Freigabe-, Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
+                "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU-Rat bereitet Beratung über Cloud-Souveränität vor",
+              "verdict": "supported",
+              "reason": "Beratung ist erst vorgesehen; keine General-Approach-Annahme des CADA aus einem anderen Tagesordnungspunkt übertragen. Vorschautitel bleibt bei diesem begrenzten Kern.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
+                "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur geplanten EU-Beratung über Cloud-Souveränität und KI-Sicherheit",
+              "verdict": "supported",
+              "reason": "Beschreibung des gezeichneten kubistischen dokument-Motivs und des geprüften Themenkerns; keine zusätzlichen Zahlen oder Leistungsversprechen.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
+                "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "site.consilium.europa.eu \"16007/26\" \"1 December\"",
+              "finding": "Aktuelle offizielle Agenda ST16109/26 geöffnet: CADA ist progress report 16007/26, KI-Sicherheit exchange of views; general approach gehört zum getrennten MSS-Punkt.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
+                "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf",
+                "https://data.consilium.europa.eu/doc/document/ST-16109-2026-INIT/en/pdf"
+              ]
+            },
+            {
+              "query": "\"16007/26\" \"OUTSTANDING\" \"26 November\"",
+              "finding": "Aktualisierten Bericht 16007/26 vollständig in relevanten Abschnitten gelesen: Datum 26.11., zusätzliche offene Fragen nach Sitzung 24.11.; weiterhin Verhandlung, keine neuen geltenden Fristen.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
+                "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Vorschau27.11., aktualisierter Bericht26.11., Sitzung01.12.2026. Keine relative Vorschlagsfrist in absolutes geltendes Datum umgerechnet.",
+            "scopeAndQualifications": "CADA-Fortschrittsbericht und KI-Sicherheitsaustausch, keine Annahme eines fertigen Gesetzes.",
+            "sourceIndependence": "Ratsvorschau, Bericht und Agenda sind institutionelle Primärquellen desselben Verfahrens; keine Wirksamkeitsstudie.",
+            "contradictions": "Neuere Agenda ersetzt ältere Dokumentzuordnung; final verwendet16007/26. Vorläufige Vorschläge und fortbestehende offene Fragen bleiben sichtbar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-4",
+      "contentHash": "8257e2fdac80cc4bc0b0e7104522df0600798997eb983860a7146e4157237c21",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-30T08:40:06+00:00",
+          "reviewer": "Codex – tatsächlich gelesener Quellenabgleich",
+          "limitations": [
+            "Projektbericht mit AWS-Unterstützung; Warmmessung nach Modellladen, kein kontrollierter CUDA- oder Kostenvergleich und keine Garantie fehlerfreier synthetischer Daten."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Hugging Face dokumentiert Host-Engpässe bei verteilter KI-Videoinferenz",
+              "verdict": "supported",
+              "reason": "Original und Projektcode dokumentieren Host-/Geräteparallelisierung; Titel behauptet keine unabhängige Leistungsrangliste.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/video-trainium3",
+                "https://github.com/dacorvo/video-generation/blob/main/parallel.py"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face beschreibt am 27. November die Anpassung von LTX-2.5 an AWS Trainium3 mit Tensor- und Sequenzparallelisierung sowie Optimierungen auf dem Host.",
+              "verdict": "supported",
+              "reason": "Blogdatum 27.11.; Running on Trainium3 nennt tensor parallelism, sequence parallelism und Hostoptimierung. Projektcode parallel.py enthält Sequenzaufteilung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/video-trainium3",
+                "https://github.com/dacorvo/video-generation/blob/main/parallel.py"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Bericht nennt für einen zehnsekündigen Clip mit Ton bei 2048 × 1024 Pixeln 22 bis 23 Sekunden auf 32 NeuronCores, nachdem die Modelle geladen sind.",
+              "verdict": "supported",
+              "reason": "Originaltabelle und Professional use cases nennen 10 Sekunden Video, Ton, 2048×1024, 32 NeuronCores und 22–23 Sekunden nach Modellladen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/video-trainium3",
+                "https://github.com/dacorvo/video-generation/blob/main/parallel.py"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Autoren trennen diesen Betrieb von Ladezeit und erstem Clip und erklären, mangels ausreichend dokumentierter Vergleichswerte keinen belastbaren CUDA-Vergleich vorzulegen.",
+              "verdict": "supported",
+              "reason": "Two goals verwirft unzureichend dokumentierte CUDA-Zahl; Professional use cases nennt Modellladezeit und langsameren ersten Clip ausdrücklich getrennt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/video-trainium3",
+                "https://github.com/dacorvo/video-generation/blob/main/parallel.py"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "HUGGING FACE · TRAINIUM3",
+              "verdict": "supported",
+              "reason": "Kategorie HUGGING FACE · TRAINIUM3 benennt den belegten Urheber und konkreten Fachbereich ohne zusätzliche Freigabe-, Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/video-trainium3",
+                "https://github.com/dacorvo/video-generation/blob/main/parallel.py"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Hugging Face untersucht Engpässe verteilter KI-Inferenz",
+              "verdict": "supported",
+              "reason": "Original und Projektcode dokumentieren Host-/Geräteparallelisierung; Titel behauptet keine unabhängige Leistungsrangliste. Vorschautitel bleibt bei diesem begrenzten Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/video-trainium3",
+                "https://github.com/dacorvo/video-generation/blob/main/parallel.py"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu Host-Engpässen bei verteilter KI-Inferenz auf Trainium3",
+              "verdict": "supported",
+              "reason": "Beschreibung des gezeichneten kubistischen zahnrad-Motivs und des geprüften Themenkerns; keine zusätzlichen Zahlen oder Leistungsversprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/video-trainium3",
+                "https://github.com/dacorvo/video-generation/blob/main/parallel.py"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-30T08:40:06+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenrecherche",
+          "limitations": [
+            "Projektbericht mit AWS-Unterstützung; Warmmessung nach Modellladen, kein kontrollierter CUDA- oder Kostenvergleich und keine Garantie fehlerfreier synthetischer Daten."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Hugging Face dokumentiert Host-Engpässe bei verteilter KI-Videoinferenz",
+              "verdict": "supported",
+              "reason": "Titel betrifft dokumentierte Engpässe, nicht die schnellste Hardwareplattform.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/video-trainium3",
+                "https://github.com/dacorvo/video-generation/blob/main/parallel.py"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face beschreibt am 27. November die Anpassung von LTX-2.5 an AWS Trainium3 mit Tensor- und Sequenzparallelisierung sowie Optimierungen auf dem Host.",
+              "verdict": "supported",
+              "reason": "Datum und Modellversion stimmen; Anpassung eines bestehenden Modells ist keine neue Modellfreigabe.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/video-trainium3",
+                "https://github.com/dacorvo/video-generation/blob/main/parallel.py"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Bericht nennt für einen zehnsekündigen Clip mit Ton bei 2048 × 1024 Pixeln 22 bis 23 Sekunden auf 32 NeuronCores, nachdem die Modelle geladen sind.",
+              "verdict": "supported",
+              "reason": "Warmmessung bleibt an Auflösung, Ton, Kerne und geladene Modelle gebunden; kein Durchsatz unter Nebenläufigkeit oder Kostenvergleich behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/video-trainium3",
+                "https://github.com/dacorvo/video-generation/blob/main/parallel.py"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Autoren trennen diesen Betrieb von Ladezeit und erstem Clip und erklären, mangels ausreichend dokumentierter Vergleichswerte keinen belastbaren CUDA-Vergleich vorzulegen.",
+              "verdict": "supported",
+              "reason": "Original liefert keinen kontrollierten CUDA-Vergleich. Dessen Ausschluss sowie langsamere Initialisierung sind sichtbar erhalten; API-Angabe wird nicht als unabhängiger Maßstab übernommen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/video-trainium3",
+                "https://github.com/dacorvo/video-generation/blob/main/parallel.py"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "HUGGING FACE · TRAINIUM3",
+              "verdict": "supported",
+              "reason": "Kategorie HUGGING FACE · TRAINIUM3 benennt den belegten Urheber und konkreten Fachbereich ohne zusätzliche Freigabe-, Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/video-trainium3",
+                "https://github.com/dacorvo/video-generation/blob/main/parallel.py"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Hugging Face untersucht Engpässe verteilter KI-Inferenz",
+              "verdict": "supported",
+              "reason": "Titel betrifft dokumentierte Engpässe, nicht die schnellste Hardwareplattform. Vorschautitel bleibt bei diesem begrenzten Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/video-trainium3",
+                "https://github.com/dacorvo/video-generation/blob/main/parallel.py"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu Host-Engpässen bei verteilter KI-Inferenz auf Trainium3",
+              "verdict": "supported",
+              "reason": "Beschreibung des gezeichneten kubistischen zahnrad-Motivs und des geprüften Themenkerns; keine zusätzlichen Zahlen oder Leistungsversprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/video-trainium3",
+                "https://github.com/dacorvo/video-generation/blob/main/parallel.py"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "site.huggingface.co/blog/video-trainium3 \"models are loaded\" \"first clip\"",
+              "finding": "Professional use cases erneut gelesen: 22–23 Sekunden bei geladenen Modellen, etwa drei Minuten Laden und 80 Sekunden erster Clip. Letztere Werte nicht in eine Warmmessung hineinrechnen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/video-trainium3",
+                "https://github.com/dacorvo/video-generation/blob/main/parallel.py"
+              ]
+            },
+            {
+              "query": "\"LTX-2.5\" \"Trainium3\" \"CUDA\" \"comparison\"",
+              "finding": "Original Two goals erklärt unzureichende CUDA-Vergleichsdaten. Projektcode belegt Aufteilung, ist aber keine unabhängige Wiederholung; keine Behauptung besserer CUDA-Leistung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/video-trainium3",
+                "https://github.com/dacorvo/video-generation/blob/main/parallel.py"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "27.11. Bericht; 10s Clip mit Ton,2048×1024,32Kerne,22–23s warm. Lade-/Erstlaufzeiten ausdrücklich getrennt.",
+            "scopeAndQualifications": "Ein optimierter Versuch und veröffentlichter Code, keine allgemeine Kosten-/Energieeffizienz oder garantiert nutzbare Trainingsvideos.",
+            "sourceIndependence": "HF-Projekt mit AWS-Unterstützung offengelegt; Wiederveröffentlichungen des Blogs keine unabhängigen Tests.",
+            "contradictions": "Fehlender CUDA-Kontrolltest, andere Auflösungen und Kaltstart verhindern Plattformrangliste; Artikel behauptet keine."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-5",
+      "contentHash": "d2d590f14005635ad5509d753ea8ec54987d03634d4333e528436246902ee366",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-30T08:40:06+00:00",
+          "reviewer": "Codex – tatsächlich gelesener Quellenabgleich",
+          "limitations": [
+            "Vorveröffentlichung und Eigenmessungen des Forschungsteams ohne unabhängige Replikation. Sensor-/Geometrieabhängigkeit und qualitative Roboterdemonstration belegen keinen sicheren industriellen Dauerbetrieb."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "SuperNav-1.5 verknüpft Agentengedächtnis mit ausführbaren räumlichen Routen",
+              "verdict": "supported",
+              "reason": "Abstract und Projektseite verbinden strukturiertes räumliches Gedächtnis mit ausführbarer geometrischer Navigation; kein industrieller Einsatznachweis behauptet.",
+              "sourceUrls": [
+                "https://arxiv.org/abs/2611.29912",
+                "https://zju3dv.github.io/SuperNav-1.5/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die am 23. November eingereichte und am 24. November aktualisierte Vorveröffentlichung zu SuperNav-1.5 beschreibt ein räumliches Gedächtnis für navigierende KI-Agenten.",
+              "verdict": "supported",
+              "reason": "arXiv-Historie zeigt Einreichung 23.11.2026, v2 am 24.11.; Titel und Abstract nennen SuperNav-1.5 sowie spatial memory.",
+              "sourceUrls": [
+                "https://arxiv.org/abs/2611.29912",
+                "https://zju3dv.github.io/SuperNav-1.5/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das System verbindet eine in Bereiche gegliederte Belegungskarte mit vom Agenten gepflegten, räumlich verankerten Gedächtnisknoten und geometrischer Routenplanung.",
+              "verdict": "supported",
+              "reason": "Abstract und Methodenabschnitt beschreiben area-segmented occupancy map und agent-maintained map-grounded memory nodes sowie geometric navigation.",
+              "sourceUrls": [
+                "https://arxiv.org/abs/2611.29912",
+                "https://zju3dv.github.io/SuperNav-1.5/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Eine Wiederlokalisierung soll gespeicherte Karten über Sitzungen hinweg nutzbar machen; die Autoren berichten Simulationsevaluationen und eine Demonstration auf einem realen vierbeinigen Roboter.",
+              "verdict": "supported",
+              "reason": "Abstract/Methodik erklären agent-guided relocalization für Sitzungswechsel; Originalabschnitt 4.6 nennt Unitree Go2 und qualitative Demonstrationen neben Simulationstests.",
+              "sourceUrls": [
+                "https://arxiv.org/abs/2611.29912",
+                "https://zju3dv.github.io/SuperNav-1.5/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "FORSCHUNG · SUPERNAV",
+              "verdict": "supported",
+              "reason": "Kategorie FORSCHUNG · SUPERNAV benennt den belegten Urheber und konkreten Fachbereich ohne zusätzliche Freigabe-, Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://arxiv.org/abs/2611.29912",
+                "https://zju3dv.github.io/SuperNav-1.5/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "SuperNav verknüpft räumliches Gedächtnis mit Routenplanung",
+              "verdict": "supported",
+              "reason": "Abstract und Projektseite verbinden strukturiertes räumliches Gedächtnis mit ausführbarer geometrischer Navigation; kein industrieller Einsatznachweis behauptet. Vorschautitel bleibt bei diesem begrenzten Kern.",
+              "sourceUrls": [
+                "https://arxiv.org/abs/2611.29912",
+                "https://zju3dv.github.io/SuperNav-1.5/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu SuperNav und räumlich verankertem Agentengedächtnis",
+              "verdict": "supported",
+              "reason": "Beschreibung des gezeichneten kubistischen zahnrad-Motivs und des geprüften Themenkerns; keine zusätzlichen Zahlen oder Leistungsversprechen.",
+              "sourceUrls": [
+                "https://arxiv.org/abs/2611.29912",
+                "https://zju3dv.github.io/SuperNav-1.5/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-11-30T08:40:06+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenrecherche",
+          "limitations": [
+            "Vorveröffentlichung und Eigenmessungen des Forschungsteams ohne unabhängige Replikation. Sensor-/Geometrieabhängigkeit und qualitative Roboterdemonstration belegen keinen sicheren industriellen Dauerbetrieb."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "SuperNav-1.5 verknüpft Agentengedächtnis mit ausführbaren räumlichen Routen",
+              "verdict": "supported",
+              "reason": "Systemdesign ist dokumentiert, aber keine allgemeine Verbesserung jedes Agenten oder nachgewiesene Betriebssicherheit.",
+              "sourceUrls": [
+                "https://arxiv.org/abs/2611.29912",
+                "https://zju3dv.github.io/SuperNav-1.5/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die am 23. November eingereichte und am 24. November aktualisierte Vorveröffentlichung zu SuperNav-1.5 beschreibt ein räumliches Gedächtnis für navigierende KI-Agenten.",
+              "verdict": "supported",
+              "reason": "Einreichung und Update stammen aus arXiv, nicht vom Datum einer aggregierenden Wiederveröffentlichung.",
+              "sourceUrls": [
+                "https://arxiv.org/abs/2611.29912",
+                "https://zju3dv.github.io/SuperNav-1.5/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das System verbindet eine in Bereiche gegliederte Belegungskarte mit vom Agenten gepflegten, räumlich verankerten Gedächtnisknoten und geometrischer Routenplanung.",
+              "verdict": "supported",
+              "reason": "Karte und semantische Knoten werden gekoppelt; Erfolg setzt richtige Geometrie voraus, nicht nur sprachliche Erinnerung.",
+              "sourceUrls": [
+                "https://arxiv.org/abs/2611.29912",
+                "https://zju3dv.github.io/SuperNav-1.5/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Eine Wiederlokalisierung soll gespeicherte Karten über Sitzungen hinweg nutzbar machen; die Autoren berichten Simulationsevaluationen und eine Demonstration auf einem realen vierbeinigen Roboter.",
+              "verdict": "supported",
+              "reason": "Original-Limitations nennt LiDAR/Tiefenfehler und Odometrie-Drift; Real-World-Abschnitt ist qualitative Demonstration. Kein belastbarer industrieller Dauerbetriebsnachweis daraus abgeleitet.",
+              "sourceUrls": [
+                "https://arxiv.org/abs/2611.29912",
+                "https://zju3dv.github.io/SuperNav-1.5/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "FORSCHUNG · SUPERNAV",
+              "verdict": "supported",
+              "reason": "Kategorie FORSCHUNG · SUPERNAV benennt den belegten Urheber und konkreten Fachbereich ohne zusätzliche Freigabe-, Leistungs- oder Rechtsaussage.",
+              "sourceUrls": [
+                "https://arxiv.org/abs/2611.29912",
+                "https://zju3dv.github.io/SuperNav-1.5/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "SuperNav verknüpft räumliches Gedächtnis mit Routenplanung",
+              "verdict": "supported",
+              "reason": "Systemdesign ist dokumentiert, aber keine allgemeine Verbesserung jedes Agenten oder nachgewiesene Betriebssicherheit. Vorschautitel bleibt bei diesem begrenzten Kern.",
+              "sourceUrls": [
+                "https://arxiv.org/abs/2611.29912",
+                "https://zju3dv.github.io/SuperNav-1.5/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu SuperNav und räumlich verankertem Agentengedächtnis",
+              "verdict": "supported",
+              "reason": "Beschreibung des gezeichneten kubistischen zahnrad-Motivs und des geprüften Themenkerns; keine zusätzlichen Zahlen oder Leistungsversprechen.",
+              "sourceUrls": [
+                "https://arxiv.org/abs/2611.29912",
+                "https://zju3dv.github.io/SuperNav-1.5/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"SuperNav-1.5\" \"limitations\" \"relocalization\"",
+              "finding": "Originalpaper Limitations tatsächlich gelesen: LiDAR/Tiefe/Odometrie müssen genau sein, Drift kann Karte verzerren. Semantischer Prior ist keine alleinige geometrische Verifikation.",
+              "sourceUrls": [
+                "https://arxiv.org/abs/2611.29912",
+                "https://zju3dv.github.io/SuperNav-1.5/",
+                "https://arxiv.org/html/2611.29912v2"
+              ]
+            },
+            {
+              "query": "\"SuperNav-1.5\" \"evaluation budget\" \"real\"",
+              "finding": "Projektseite verlangt Vergleich innerhalb gleicher Evaluationsbudgets; Real-World-Abschnitt des Papers beschreibt qualitative Go2-Demonstrationen. Keine pauschale Rangliste oder industrielle Sicherheitsvalidierung behauptet.",
+              "sourceUrls": [
+                "https://arxiv.org/abs/2611.29912",
+                "https://zju3dv.github.io/SuperNav-1.5/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "arXiv23.11.Einreichung/24.11.Update; keine ungeprüften Überlegenheits-Prozentzahlen übernommen.",
+            "scopeAndQualifications": "Räumliches Gedächtnis für Navigation, Simulationen plus qualitative Demonstration; Sensorfehler und Drift begrenzen Übertragbarkeit.",
+            "sourceIndependence": "Paper und Projektseite vom selben Forschungsteam; Suchtreffer wiederholen überwiegend Original, keine unabhängige Replikation.",
+            "contradictions": "Unterschiedliche Zeit-/Schrittbudgets nicht gegeneinander als universeller Sieg verglichen. Geometrieabhängigkeit steht allgemeiner Sicherheitsgarantie entgegen; eine solche wird nicht behauptet."
+          }
+        }
+      ]
     }
   ]
 }
