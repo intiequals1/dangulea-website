@@ -2,8 +2,8 @@
   {
     "id": "erp-brief",
     "title": "ERP-Brief",
-    "lastCheckedAt": "2026-11-30T09:09:00+01:00",
-    "status": "access_required",
+    "lastCheckedAt": "2026-11-30T10:26:33+01:00",
+    "status": "ok",
     "updates": [
       {
         "id": "sap-sicherheit",
@@ -70,10 +70,10 @@
       },
       {
         "id": "utilities-energiedaten",
-        "date": "2026-10-30",
+        "date": "2026-11-30",
         "title": "Utilities und Energiedaten",
-        "summary": "Der Themenblock verbindet Smart-Meter-Verbrauchsdaten mit ERP- und Utilities-Landschaften. Im Fokus stehen Viertelstundenwerte, Datenqualität, Abrechnung, Lieferantenwechsel und konsistente Schnittstellen sowie die Zuordnung zu Verträgen und Marktrollen. Für Migration und Betrieb sind Zeitzonen, Zeitstempel, Einheiten, Korrekturen und fachliche Aggregation zu berücksichtigen. Die EU-Kommission erläutert Interoperabilität und transparente, diskriminierungsfreie Verfahren für den Zugriff auf Wechsel- sowie Mess- und Verbrauchsdaten. Das ist ein bereits bestehender Regelungsrahmen, keine neue Regel vom heutigen Prüftag. Die ergänzende E-Control-Information behandelt 15-Minuten-Messung, Übergangsfristen und Widerspruchsregeln mit Ausnahmen. Für unterschiedliche Verbrauchsgruppen gelten nicht pauschal dieselben Fristen oder Wahlmöglichkeiten.",
-        "relevance": "Themenbereich aus dem ausgewerteten ERP-Briefing.",
+        "summary": "Der Themenblock verbindet Viertelstundenwerte mit ERP- und Utilities-Landschaften: Datenqualität, Abrechnung, Marktrollen und konsistente Schnittstellen. Das österreichische Wirtschafts- und Energieministerium erläutert Viertelstundenmessung als Grundlage dynamischer Tarife, Energiegemeinschaften und flexibler Verbrauchsmodelle. Seine ElWG-Information beschreibt die Umstellung zum Standardfall, berücksichtigt aber Widerspruchsmöglichkeiten und Tageswerte als Standard für Kleinverbrauchende bis 1.500 kWh Jahresverbrauch. Daraus ergibt sich für die Systemgestaltung ein konkreter Prüfbedarf bei Zeitstempeln, Datenzugriff, Tarifzuordnung und Reconciliation; dies ist eine fachliche Ableitung. Die Ministeriumsinformation ersetzt nicht die Prüfung der jeweils geltenden Rechtsgrundlage und Übergangsregeln. Die EU-Quelle ergänzt den bestehenden Rahmen für Interoperabilität und Datenzugriff. Es handelt sich um einen fortgeführten Themenbereich, nicht um eine neue gesetzliche Pflicht vom Prüftag.",
+        "relevance": "Fassung vom 2026-11-30 um 10:26 Uhr (Europe/Vienna); anhand der sechs seit dem letzten erfolgreichen Lauf neu sichtbaren Projekterhebungen und der angegebenen Originalquellen aktualisiert.",
         "sources": [
           {
             "title": "Ergänzend: E-Control – Smart Meter, Viertelstundenwerte und Widerspruchsregeln",
@@ -82,15 +82,19 @@
           {
             "title": "Europäische Kommission – Smart Grids and Meters: Datenzugriff und Interoperabilität",
             "url": "https://energy.ec.europa.eu/topics/markets-and-consumers/smart-grids-and-meters_en"
+          },
+          {
+            "title": "BMwET – Viertelstundenmessung, ElWG und Ausnahmen für Kleinverbrauchende",
+            "url": "https://www.bmwet.gv.at/Services/Infos-FAQ/elwg-infos/elwg-viertelstunden.html"
           }
         ]
       },
       {
         "id": "e-rechnung-vida",
-        "date": "2026-10-21",
+        "date": "2026-11-30",
         "title": "E-Rechnung und digitale Steuerberichterstattung",
-        "summary": "Im Mittelpunkt stehen strukturierte Rechnungsdaten und ihre Verarbeitung entlang von Verkaufs-, Einkaufs- und Finanzprozessen. Weitere Schwerpunkte sind Validierung, Stammdatenqualität und die Integration elektronischer Rechnungs- und Meldeverfahren im Kontext von ViDA.",
-        "relevance": "Themenbereich aus dem ausgewerteten ERP-Briefing.",
+        "summary": "Im Mittelpunkt stehen strukturierte Rechnungsdaten, Stammdatenqualität, steuerliche Validierung und die Integration von Finanz-, Rechnungs- und Meldeverfahren. Die EU-Kommission ordnet ViDA als 2025 beschlossenes, schrittweise umzusetzendes Paket ein. Digitale Berichtspflichten für grenzüberschreitende B2B-Umsätze greifen ab 1. Juli 2030; bestehende nationale Echtzeit-Meldesysteme sind bis 1. Januar 2035 an das EU-Modell anzugleichen. Daraus folgt keine einheitliche sofortige E-Rechnungspflicht für sämtliche österreichischen Inlandsgeschäfte. Für ERP-Architekturen stehen deshalb ein länderbezogener Anforderungskatalog, Datenvalidierung, Schnittstellen, Ausnahmebehandlung und die Abstimmung zwischen Rechnung und Meldung im Fokus. Das ist eine fachliche Ableitung aus dem bestehenden Rahmen. Einzelne nationale Mandate und ihre Fristen müssen gesondert anhand der jeweiligen Originalregelung geprüft werden.",
+        "relevance": "Fassung vom 2026-11-30 um 10:26 Uhr (Europe/Vienna); anhand der sechs seit dem letzten erfolgreichen Lauf neu sichtbaren Projekterhebungen und der angegebenen Originalquellen aktualisiert.",
         "sources": [
           {
             "title": "Europäische Kommission – VAT in the Digital Age",
@@ -209,15 +213,15 @@
   {
     "id": "erp-postimplementierung",
     "title": "ERP-Postimplementierung",
-    "lastCheckedAt": "2026-11-30T09:09:00+01:00",
-    "status": "access_required",
+    "lastCheckedAt": "2026-11-30T10:26:33+01:00",
+    "status": "ok",
     "updates": [
       {
         "id": "training-wissen",
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "title": "Training und Wissenstransfer",
-        "summary": "Im Mittelpunkt stehen Schulungen nach dem Go-live, kontinuierliches Lernen und die Weitergabe von Erfahrungswissen im Arbeitsalltag. Bravo (2022) untersucht Lernabsichten bei 207 ERP-Nutzenden und Altersunterschiede; das Querschnittsdesign belegt weder kausale Trainingseffekte noch objektive Kompetenzgewinne. Pietruszka-Ortyl und Ćwiek (2026) ergänzen eine Untersuchung mit 620 IT-Wissensarbeitenden in Polen zu Wissensarten und Arbeitsmodellen. Ihre Selbstauskünfte zeigen Zusammenhänge, keine Ursachen: Implizites Wissen ist sowohl für Expertenarbeit als auch für die Zusammenführung verteilter Expertise relevant. Die Studie ist nicht ERP-spezifisch und misst weder Nachhaltigkeitswirkungen noch Wissensretention direkt. Das ergänzende SAP-Lernangebot beschreibt die praktische Enablement-Perspektive. Wei und Cao (2025) ergänzen eine Fragebogenstudie über vier ERP-Workshops an einer Hochschule in Hongkong: Von 235 Teilnehmenden lieferten 182 vollständige Antworten über alle Erhebungen. Untersucht werden Selbstwirksamkeit, Lernbegeisterung, Resilienz und wahrgenommene Lernwirksamkeit. Selbstauskünfte, Ausfälle und fehlende langfristige Nachbeobachtung erlauben keinen Nachweis objektiver Wissensretention im betrieblichen ERP-Alltag. Die Arbeit ist neu im Projekt erschlossene ältere Literatur, keine neue Veröffentlichung vom Prüftag.",
-        "relevance": "Fassung vom 2026-11-23 um 09:23 Uhr (Europe/Vienna); anhand der seit dem letzten erfolgreichen Lauf gelesenen Projekterhebungen und Originalquellen aktualisiert.",
+        "summary": "Im Mittelpunkt stehen kontinuierliches Lernen nach dem Go-live, Wissenserhalt und die Weitergabe von Erfahrungswissen. Die bisher erschlossenen Arbeiten zu Lernabsichten (Bravo, 2022), Wissensarbeit (Pietruszka-Ortyl und Ćwiek, 2026) sowie ERP-Workshops (Wei und Cao, 2025) bleiben von objektiv gemessener langfristiger Kompetenz zu unterscheiden. Neu im Projekt erschlossene ältere Literatur von Jayawickrama und Mitautoren (2019) untersucht zwölf ERP-Implementierungen britischer KMU und trennt Wissen über das ERP-Paket von Geschäftsprozesswissen. Dokumentation, Wissensträger, Projektmanagement und Organisationskultur gehören zu ihrem Rahmen für Wissenserhalt. Huynh und Poelmans (Juli 2026) ordnen in einem systematischen Review Trainingsdimensionen, Praktiken und Einflussfaktoren auf Lernen und Transfer. Zugänglich war die Verlagsvorschau, nicht der vollständige Haupttext. Beide Ergänzungen liefern keinen eigenen kausalen Nachweis langfristiger Trainingswirkung. Für die Bewertung sollten Zufriedenheit, Wissenstest, verzögertes Behalten und tatsächliche Aufgabenleistung getrennt erfasst werden; das ist eine methodische Ableitung.",
+        "relevance": "Fassung vom 2026-11-30 um 10:26 Uhr (Europe/Vienna); anhand der sechs seit dem letzten erfolgreichen Lauf neu sichtbaren Projekterhebungen und der angegebenen Originalquellen aktualisiert.",
         "sources": [
           {
             "title": "Bravo (2022) – Understanding ERP post-implementation continuous learning",
@@ -234,15 +238,23 @@
           {
             "title": "Wei und Cao (2025) – ERP-Training: Selbstwirksamkeit, Lernwirksamkeit und Grenzen der Selbstauskünfte",
             "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1590309/full"
+          },
+          {
+            "title": "Jayawickrama et al. (2019) – Wissenserhalt in zwölf ERP-Implementierungen britischer KMU, Autorenmanuskript",
+            "url": "https://kar.kent.ac.uk/75424/"
+          },
+          {
+            "title": "Huynh und Poelmans (2026) – Systematisches Review zu ERP-Training, Verlagsvorschau",
+            "url": "https://link.springer.com/article/10.1007/s10257-026-00733-w"
           }
         ]
       },
       {
         "id": "akzeptanz-nutzung",
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "title": "Nutzerakzeptanz und tatsächliche Systemnutzung",
-        "summary": "Dieser Bereich behandelt den wahrgenommenen Nutzen, die Bedienbarkeit, soziale Einflüsse und unterstützende Bedingungen der ERP-Nutzung. Unterschieden werden die Bereitschaft, ein System zu nutzen, und die tatsächliche Verwendung nach der Einführung. Radić und Mitautorinnen beziehungsweise Mitautoren (Juli 2026) untersuchen 139 aktive ERP-Nutzende im Westbalkan mit einer Fragebogenerhebung und mehreren Analyseverfahren. Aufgabenkompatibilität, wahrgenommener Nutzen und unterstützende Bedingungen werden mit Nutzungseinstellung und berichteter Nutzung in Verbindung gebracht. Die als tatsächliche Nutzung bezeichnete Größe beruht auf Selbstauskünften, nicht auf unabhängig beobachteten Systemprotokollen. Regionale, nichtprobabilistische Stichprobe und Querschnitt begrenzen Übertragbarkeit und Kausalaussagen; mehrere Verfahren schaffen keine unabhängigen Datensätze.",
-        "relevance": "Fassung vom 2026-11-23 um 09:23 Uhr (Europe/Vienna); anhand der seit dem letzten erfolgreichen Lauf gelesenen Projekterhebungen und Originalquellen aktualisiert.",
+        "summary": "Dieser Bereich unterscheidet Nutzungseinstellung, berichtete Systemnutzung, protokollierte Aktivitäten und tatsächliche Aufgabenerledigung. Radić und Mitautoren (Juli 2026) untersuchen 139 aktive ERP-Nutzende im Westbalkan; ihre Nutzungsgröße beruht auf Selbstauskünften. Querschnitt und regionale Stichprobe begrenzen Kausalität und Übertragbarkeit. Die neu erschlossene ältere Studie von Bartelheimer und Mitautoren (Mai 2025) ergänzt eine andere Evidenzebene: An 13 Workarounds in vier Organisationen beschreibt sie drei Kategorien von Abweichungen zwischen Ereignisprotokollen und realer Prozessausführung. Manche Umgehungen bleiben in Logs unsichtbar, andere erzeugen irreführende Spuren. Systemprotokolle sind deshalb kein vollständiger Beleg dafür, wie Arbeit erledigt wird. Die Fälle liefern Mechanismen, keine repräsentativen Häufigkeiten für ERP-Unternehmen. Der Abgleich von Nutzungsdaten mit Interviews und Prozessbeobachtung ist eine daraus abgeleitete Untersuchungsmöglichkeit; Akzeptanz, Regelkonformität und Arbeitserfolg bleiben getrennte Bewertungsfragen.",
+        "relevance": "Fassung vom 2026-11-30 um 10:26 Uhr (Europe/Vienna); anhand der sechs seit dem letzten erfolgreichen Lauf neu sichtbaren Projekterhebungen und der angegebenen Originalquellen aktualisiert.",
         "sources": [
           {
             "title": "ERP Post-Implementation Phase: UTAUT und Nutzerakzeptanz (2023)",
@@ -255,15 +267,19 @@
           {
             "title": "Radić et al. (2026) – What are the key drivers in ERP system usage? Originalstudie",
             "url": "https://link.springer.com/article/10.1186/s43093-026-00911-9"
+          },
+          {
+            "title": "Bartelheimer et al. (2025) – Workarounds und Abweichungen zwischen Prozessausführung und Ereignisprotokollen",
+            "url": "https://link.springer.com/article/10.1007/s12599-025-00943-5"
           }
         ]
       },
       {
         "id": "workarounds-shadow-it",
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "title": "Workarounds und Schatten-IT",
-        "summary": "Untersucht werden Umgehungslösungen und zusätzliche Werkzeuge außerhalb der vorgesehenen Systemlandschaft. Dabei geht es um praktische Nutzerbedürfnisse, Handlungsspielräume und Kontroll- und Sicherheitsfragen. Haag und Eckhardt (2024) beschreiben vier archetypische Praktiken, die Cybersicherheit und Nutzerbedürfnisse gemeinsam adressieren. Ein ISACA-Praxisbeitrag von 2024 ergänzt die vorausschauende Bedarfsklärung, das Erkennen inoffizieller Werkzeuge und deren bewertete Integration oder Ablösung; er ist keine empirische ERP-Studie. Nugraha, Munir und Dirgantari (2025) ergänzen eine Literaturübersicht über 67 Arbeiten zu Schatten-IT und verteilten Arbeitsformen. Sie betrachten veränderte Nutzungsmotive, Risiken und Governance-Ansätze; daraus folgt kein kausaler Nachweis besserer ERP-Ergebnisse. Die Literatur ist nicht durchgehend ERP-spezifisch und umfasst ältere Arbeiten, keine ausschließlich neuen Studien von 2026. Outmazgin, Soffer und Hadar (Februar 2026) entwickeln mit Design-Science-Forschung einen Workaround-Driven Improvement Cycle: Wiederkehrende Umgehungen werden auf Ziel- und Prozesskonflikte untersucht, bevor Verbesserungen ausgewählt werden. Die Entwicklung in drei organisatorischen Kontexten und Demonstration in einem vierten Fall sind kein allgemeiner ERP-Wirksamkeitsnachweis. Van Acken und Mitautoren (2024) ergänzen eine Mixed-Methods-Fallstudie mit 450 Befragungen und 32 Folgeinterviews: Risikobewusstsein und tatsächliche Werkzeugwahl können auseinanderfallen. Workarounds sind Prozessabweichungen; Schatten-IT bezeichnet nicht genehmigte Technik. Beide Begriffe sind nicht gleichzusetzen, und Wissen über Risiken garantiert keine regelkonforme Nutzung.",
-        "relevance": "Fassung vom 2026-11-23 um 09:23 Uhr (Europe/Vienna); anhand der seit dem letzten erfolgreichen Lauf gelesenen Projekterhebungen und Originalquellen aktualisiert.",
+        "summary": "Untersucht werden Prozessumgehungen und zusätzliche Werkzeuge außerhalb der vorgesehenen Systemlandschaft. Workarounds und nicht genehmigte Technik sind nicht gleichzusetzen. Die bisherigen Arbeiten behandeln Nutzerbedürfnisse, Sicherheitsrisiken, den Abstand zwischen Risikowissen und Handeln sowie eine bewertete Integration oder Ablösung. Outmazgin, Soffer und Hadar (2026) entwickeln einen fallbasierten Verbesserungszyklus für wiederkehrende Umgehungen; das ist kein allgemeiner ERP-Wirksamkeitsnachweis. Sultana, Teoh und Karanasios ergänzen eine seit August 2026 online verfügbare qualitative Studie zu zwei blockchainbasierten Lebensmittel-Lieferketten mit 23 Interviews. Sie beschreiben Anpassungen an Daten, Verfahren, Parallelsystemen, Rollen und Architektur sowie deren Übergang in gemeinsame Arbeitspraktiken. Dieser Kontext liefert eine übertragbare Perspektive auf organisatorisches Lernen, keinen direkten ERP-Nachweis. Für ERP ist daraus die Frage abzuleiten, wie lokale Lösungen entstehen, weitergegeben, bewertet und freigegeben oder abgelöst werden. Weder eine pauschale Duldung noch eine nachgewiesene Verringerung von Umgehungen durch zusätzliches Training folgt aus diesen Arbeiten.",
+        "relevance": "Fassung vom 2026-11-30 um 10:26 Uhr (Europe/Vienna); anhand der sechs seit dem letzten erfolgreichen Lauf neu sichtbaren Projekterhebungen und der angegebenen Originalquellen aktualisiert.",
         "sources": [
           {
             "title": "Autonomie, Workarounds und Shadow IT (online 2022, Band 2023)",
@@ -288,6 +304,10 @@
           {
             "title": "Van Acken et al. (2024) – Shadow-IT-Denkmuster und Awareness–Action Gap, Originalpublikation",
             "url": "https://www.usenix.org/conference/soups2024/presentation/van-acken"
+          },
+          {
+            "title": "Sultana, Teoh und Karanasios (2026) – Workarounds als Arbeitspraxis in Blockchain-Lieferketten",
+            "url": "https://doi.org/10.1108/ITP-08-2025-1244"
           }
         ]
       },
