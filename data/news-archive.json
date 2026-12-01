@@ -2,6 +2,76 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-12-01-1",
+      "date": "2026-12-01",
+      "number": 1,
+      "title": "AWS ergänzt vorbeugende Kontrollen für Cloud-Deployments",
+      "text": "Fakten: AWS hat am 30. November 88 zusätzliche verwaltete Kontrollen für CloudFormation und CDK angekündigt, die Datenverlust und Betriebsunterbrechungen bei Änderungen adressieren. Kontrollen für noch genutzte Ressourcen sind laut Anbieter standardmäßig im Warnmodus aktiv: Sie melden einen Befund, lassen das Deployment aber weiterlaufen. Erst im Fail-Modus wird die Änderung vor einem Ressourceneingriff gestoppt; der Geltungsbereich sind über CloudFormation ausgeführte Stack-Operationen, einschließlich CDK und SAM.\nEinordnung: Für Unternehmensarchitektur und KI-gestützte Softwarebereitstellung ist die Unterscheidung zwischen Hinweis und technischer Sperre entscheidend. Teams sollten kritische Datenressourcen, gewünschte Abbruchbedingungen und Freigaben ausdrücklich festlegen. Es handelt sich um AWS-Anbieterangaben, keinen unabhängigen Nachweis lückenlos verhinderter Datenverluste.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+      "og": {
+        "og_kategorie": "AWS · CLOUDFORMATION",
+        "og_titel": "AWS ergänzt Kontrollen vor Cloud-Deployments",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zu vorbeugenden Kontrollen für Cloud-Deployments"
+      }
+    },
+    {
+      "id": "2026-12-01-2",
+      "date": "2026-12-01",
+      "number": 2,
+      "title": "IBM veröffentlicht neue Docling-Modelle für strukturierte Dokumentkonvertierung",
+      "text": "Fakten: IBM hat am 30. November Granite Docling V2 mit den Modellvarianten 500M und 2B vorgestellt. Die offenen Modelle erzeugen aus Seitenbildern DocLang-Ausgaben, die unter anderem Text, Tabellen, Formeln, Positionen und Lesereihenfolge abbilden; Docling kann daraus Markdown, HTML oder JSON erzeugen. IBM veröffentlicht beide Varianten unter Apache 2.0; die gesondert beworbenen Flash-Varianten ordnet der Anbieter seinen watsonx-Angeboten zu.\nEinordnung: Für Dokumentenarchive, RAG und Finanzprozesse ist wichtig, ob Struktur und Herkunft eines extrahierten Werts erhalten bleiben. Die Veröffentlichung liefert dafür Modelle und dokumentierte Ausgabeformate. Hersteller-Benchmarks sind keine unabhängige Bestätigung allgemeiner Fehlerfreiheit; Zahlen, Tabellenzuordnung und fachliche Vollständigkeit brauchen eigene Stichproben und Validierung.\nQuellen: https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models | https://huggingface.co/ibm-granite/granite-docling-v2-500m | https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "og": {
+        "og_kategorie": "IBM · DOCLING",
+        "og_titel": "IBM öffnet neue Modelle für strukturierte Dokumente",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zu IBM Docling und strukturierter Dokumentkonvertierung"
+      }
+    },
+    {
+      "id": "2026-12-01-3",
+      "date": "2026-12-01",
+      "number": 3,
+      "title": "NVIDIA öffnet AutoFA zur Analyse von Fehlern in KI-Agentenläufen",
+      "text": "Fakten: NVIDIA hat AutoFA am 30. November als quelloffenes Werkzeug für die Fehleranalyse vorgestellt. Das Projekt kombiniert die Zuordnung zu bekannten Fehlerklassen mit der Suche nach neuen wiederkehrenden Mustern und wiederverwendbaren Python-Detektoren; dabei werden Modell-, Ausführungsumgebungs- und Aufgabenfehler unterschieden. Das Repository kennzeichnet AutoFA ausdrücklich als Forschungsvorschau, die noch nicht produktionsreif ist und unvollständige oder falsche KI-Befunde liefern kann.\nEinordnung: Für betriebliche KI-Evaluation reicht eine Gesamterfolgsquote kaum zur Auswahl einer Gegenmaßnahme. Die Verbindung von Fehlerklassen und konkreten Ablaufspuren kann Daten-, Modell- und Werkzeugprobleme gezielter untersuchbar machen. Die Belege stammen vom Entwickler; eine automatische Diagnose ist weder unabhängige Ursachenbestätigung noch Freigabe zur unbeaufsichtigten Korrektur.\nQuellen: https://huggingface.co/blog/nvidia/autofa | https://github.com/NVIDIA/AutoFA",
+      "og": {
+        "og_kategorie": "NVIDIA · AUTOFA",
+        "og_titel": "NVIDIA öffnet Fehleranalyse für KI-Agenten",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu AutoFA und der Analyse von Fehlern in KI-Agentenläufen"
+      }
+    },
+    {
+      "id": "2026-12-01-4",
+      "date": "2026-12-01",
+      "number": 4,
+      "title": "Ai2 veröffentlicht eine kontrollierte Reihe kleiner hybrider Sprachmodelle",
+      "text": "Fakten: Ai2 hat am 30. November Olmicro als Reihe von fünf offenen Basismodellen mit 275 Millionen bis 2,7 Milliarden Parametern vorgestellt. Die Veröffentlichung umfasst Trainingsdaten, Code, Evaluationsergebnisse und 1.707 Zwischenstände; die Modelle verbinden rekurrente Schichten mit vollständiger Attention und unterstützen laut Projekt bis zu 64K Kontext. Der technische Bericht unterscheidet Basismodelle von nachtrainierten Varianten und hält fest, dass die Basismodelle kein gezieltes Sicherheitstraining erhalten haben. Für die Langkontext-Erweiterung sind die exakt verwendeten Trainingsdaten laut Repository nicht öffentlich.\nEinordnung: Für Data-Science-Teams sind gemeinsame Trainingsrezepte und Zwischenstände nützlich, um Lernverhalten und Anpassungen vergleichbar zu untersuchen. Kleine Modellgröße und offener Zugang machen daraus keinen einsatzfertigen Unternehmensassistenten. Die Aussagen beruhen auf Projektquellen; Domänenqualität, Sicherheitsverhalten und tatsächlicher Ressourcenbedarf müssen im eigenen Einsatz geprüft werden.\nQuellen: https://huggingface.co/blog/allenai/olmicro | https://allenai.org/papers/olmicro | https://github.com/allenai/olmicro",
+      "og": {
+        "og_kategorie": "AI2 · OLMICRO",
+        "og_titel": "Ai2 öffnet kleine Sprachmodelle samt Trainingszwischenständen",
+        "og_fakten": [],
+        "og_icon": "cloud",
+        "og_alt": "Kubistische Karte mit Cloudsymbol zu Olmicro und offenen Trainingszwischenständen kleiner Sprachmodelle"
+      }
+    },
+    {
+      "id": "2026-12-01-5",
+      "date": "2026-12-01",
+      "number": 5,
+      "title": "Google beschreibt probabilistische Verfeinerung von Klimaprojektionen",
+      "text": "Fakten: Google Research stellt am 30. November GenFocal als probabilistisches Verfahren vor, das grobe Klimasimulationen in regionale Wettersequenzen mit ungefähr 25 Kilometern Rasterweite und zweistündlicher Auflösung überführt. Der Forschungsbericht im Blog beschreibt eine statistische Angleichung nicht tagesgleich gepaarter Klimadaten, anschließende räumlich-zeitliche Verfeinerung und die Verbindung mehrtägiger Sequenzen. Die gezeigten Auswertungen betreffen unter anderem nordatlantische Stürme und Hitze in den USA; sie sind keine Vorhersage konkreter künftiger Ereignisse an einem bestimmten Kalendertag.\nEinordnung: Für Energie- und Infrastrukturplanung sind gemeinsame Extremrisiken über Orte und Zeiträume hinweg relevant. Der Ansatz adressiert deren Datenbasis, ersetzt aber keine regionale Validierung oder betriebliche Risikofreigabe. Hier wurde die Originaldarstellung des Forschungsteams geprüft, keine unabhängige Replikation; eine belastbare Übertragbarkeit auf Österreich wird nicht behauptet.\nQuellen: https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "og": {
+        "og_kategorie": "GOOGLE · GENFOCAL",
+        "og_titel": "Google verfeinert Klimaprojektionen zu regionalen Sequenzen",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu GenFocal und regional verfeinerten Klimaprojektionen"
+      }
+    },
+    {
       "id": "2026-11-30-1",
       "date": "2026-11-30",
       "number": 1,

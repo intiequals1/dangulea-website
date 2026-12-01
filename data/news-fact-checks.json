@@ -22032,6 +22032,1004 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-01-1",
+      "contentHash": "de060b35476f288df1d36b2fb26c3e2eed302364478c5d9b5800b16950c8745a",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-01T07:55:13+00:00",
+          "reviewer": "Codex – tatsächlich durchgeführter Quellenabgleich",
+          "limitations": [
+            "AWS-Anbieterankündigung. Warnmodus blockiert nicht; Schutzbereich auf CloudFormation-Stack-Operationen begrenzt. Kein unabhängig nachgewiesener lückenloser Schutz vor Datenverlust."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS ergänzt vorbeugende Kontrollen für Cloud-Deployments",
+              "verdict": "supported",
+              "reason": "AWS-Originalankündigung trägt den 30.11.2026 und beschreibt neue vorbeugende Deployment-Kontrollen; Titel verspricht keinen lückenlosen Schutz.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 30. November 88 zusätzliche verwaltete Kontrollen für CloudFormation und CDK angekündigt, die Datenverlust und Betriebsunterbrechungen bei Änderungen adressieren.",
+              "verdict": "supported",
+              "reason": "Original, Absatz 1: 88 neue AWS-managed proactive controls, CloudFormation/CDK, data protection und business continuity; ausdrücklich eine Anbieterankündigung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Kontrollen für noch genutzte Ressourcen sind laut Anbieter standardmäßig im Warnmodus aktiv: Sie melden einen Befund, lassen das Deployment aber weiterlaufen.",
+              "verdict": "supported",
+              "reason": "Original, Absatz 2: resource-in-use controls default Warn; report finding and deployment continues. Nicht sämtliche 88 Kontrollen pauschal als zwingende Sperre bezeichnet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Erst im Fail-Modus wird die Änderung vor einem Ressourceneingriff gestoppt; der Geltungsbereich sind über CloudFormation ausgeführte Stack-Operationen, einschließlich CDK und SAM.",
+              "verdict": "supported",
+              "reason": "Original, Absätze 2 und 3: Fail stops before resource changes; ausdrücklich stack operations through CloudFormation einschließlich CDK/SAM.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · CLOUDFORMATION",
+              "verdict": "supported",
+              "reason": "Kategorie AWS · CLOUDFORMATION ordnet dem belegten Urheber und Fachbereich zu; keine zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS ergänzt Kontrollen vor Cloud-Deployments",
+              "verdict": "supported",
+              "reason": "AWS-Originalankündigung trägt den 30.11.2026 und beschreibt neue vorbeugende Deployment-Kontrollen; Titel verspricht keinen lückenlosen Schutz. Verkürzter Vorschautitel bewahrt diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zu vorbeugenden Kontrollen für Cloud-Deployments",
+              "verdict": "supported",
+              "reason": "Beschreibung des tatsächlich gezeichneten kubistischen schild-Motivs mit geprüftem Thema; keine neuen Zahlen, Fristen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-01T07:55:13+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung nach Quellenabgleich",
+          "limitations": [
+            "AWS-Anbieterankündigung. Warnmodus blockiert nicht; Schutzbereich auf CloudFormation-Stack-Operationen begrenzt. Kein unabhängig nachgewiesener lückenloser Schutz vor Datenverlust."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS ergänzt vorbeugende Kontrollen für Cloud-Deployments",
+              "verdict": "supported",
+              "reason": "Gegenprüfung hält Titel auf vorbeugenden Kontrollen und vermeidet eine Garantie für alle Cloud-Eingriffe.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 30. November 88 zusätzliche verwaltete Kontrollen für CloudFormation und CDK angekündigt, die Datenverlust und Betriebsunterbrechungen bei Änderungen adressieren.",
+              "verdict": "supported",
+              "reason": "Gegenrecherche bestätigt Zahl88/Datum in Original. Wiedergebende Nachrichten sind kein zusätzlicher unabhängiger Funktionsnachweis.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Kontrollen für noch genutzte Ressourcen sind laut Anbieter standardmäßig im Warnmodus aktiv: Sie melden einen Befund, lassen das Deployment aber weiterlaufen.",
+              "verdict": "supported",
+              "reason": "Warnmodus ausdrücklich gegen eine automatische Blockierbehauptung geprüft; Original sagt deployment continues.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Erst im Fail-Modus wird die Änderung vor einem Ressourceneingriff gestoppt; der Geltungsbereich sind über CloudFormation ausgeführte Stack-Operationen, einschließlich CDK und SAM.",
+              "verdict": "supported",
+              "reason": "Fail-Modus ist konfigurationsabhängig; nur CloudFormation-Stack-Operationen erfasst. Kein globaler Schutz außerhalb dieses Pfads.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · CLOUDFORMATION",
+              "verdict": "supported",
+              "reason": "Kategorie AWS · CLOUDFORMATION ordnet dem belegten Urheber und Fachbereich zu; keine zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS ergänzt Kontrollen vor Cloud-Deployments",
+              "verdict": "supported",
+              "reason": "Gegenprüfung hält Titel auf vorbeugenden Kontrollen und vermeidet eine Garantie für alle Cloud-Eingriffe. Verkürzter Vorschautitel bewahrt diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zu vorbeugenden Kontrollen für Cloud-Deployments",
+              "verdict": "supported",
+              "reason": "Beschreibung des tatsächlich gezeichneten kubistischen schild-Motivs mit geprüftem Thema; keine neuen Zahlen, Fristen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"CloudFormation\" \"88\" \"Warn\" \"Fail\" \"2026\"",
+              "finding": "Treffer überwiegend Weitergaben; der tatsächlich erneut gelesene AWS-Originalabsatz2 unterscheidet Warn vom Fail-Modus. Kein Beleg, dass Warn Änderungen verhindert.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+              ]
+            },
+            {
+              "query": "\"CloudFormation\" \"proactive controls\" \"November 30\" limitations China",
+              "finding": "Originalabsätze3/4 begrenzen auf CloudFormation-Stack-Operationen und Verfügbarkeit außerhalbAWSChina. Keine Garantie für manuelle oder andereAPI-Änderungen; keine unabhängige Vollschutzmessung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "30.11.2026 und 88 Kontrollen aus der Originalankündigung; keine unbelegten zusätzlichen Kosten- oder Verfügbarkeitsdaten in den Fakten.",
+            "scopeAndQualifications": "Warnmeldungen bei laufenden Änderungen sind von der Fail-Sperre unterschieden; Geltungsbereich nur CloudFormation-Stack-Operationen einschließlich CDK/SAM.",
+            "sourceIndependence": "AWS ist der Hersteller; Weitergaben derselben Ankündigung liefern keine unabhängigen Tests.",
+            "contradictions": "Keine Widersprüche im begrenzten endgültigen Text. Eine standardmäßige Sperre und eine umfassende Cloud-Schutzgarantie werden nicht behauptet."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-2",
+      "contentHash": "9203c9b02264fa891895cab6e6b352227e40313b919d13c559cf99439af335a1",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-01T07:55:13+00:00",
+          "reviewer": "Codex – tatsächlich durchgeführter Quellenabgleich",
+          "limitations": [
+            "IBM-Projektquellen und Eigenbenchmarks, keine unabhängige Replikation. Strukturformat garantiert keine korrekte Extraktion; Flash-Angebote von offenen Basisvarianten getrennt."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "IBM veröffentlicht neue Docling-Modelle für strukturierte Dokumentkonvertierung",
+              "verdict": "supported",
+              "reason": "IBMs datierter Originalbeitrag und beide abrufbaren Modellkarten belegen die Veröffentlichung der Docling-V2-Varianten für strukturierte Seitenkonvertierung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+                "https://arxiv.org/html/2611.37727v1"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "IBM hat am 30. November Granite Docling V2 mit den Modellvarianten 500M und 2B vorgestellt.",
+              "verdict": "supported",
+              "reason": "Originalbeitrag 30.11. nennt Granite Docling V2 2B und 500M; die Bezeichnungen werden verwendet, nicht aus Modellkarten gerundete Gesamtparameterzahlen neu behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+                "https://arxiv.org/html/2611.37727v1"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die offenen Modelle erzeugen aus Seitenbildern DocLang-Ausgaben, die unter anderem Text, Tabellen, Formeln, Positionen und Lesereihenfolge abbilden; Docling kann daraus Markdown, HTML oder JSON erzeugen.",
+              "verdict": "supported",
+              "reason": "Original erklärt DocLang mit Typ, Position, reading order und Elementen; die Modellkarte erklärt DoclingDocument und Export nach Markdown, HTML, JSON. Konvertierbarkeit ist kein Fehlerfreiheitsversprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+                "https://arxiv.org/html/2611.37727v1"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "IBM veröffentlicht beide Varianten unter Apache 2.0; die gesondert beworbenen Flash-Varianten ordnet der Anbieter seinen watsonx-Angeboten zu.",
+              "verdict": "supported",
+              "reason": "Originalbeitrag nennt beide offenen Modelle Apache 2.0 und ordnet 2B Flash/500M Flash Docling for IBM watsonx und watsonx Software zu; gleichermaßen im technischen Originalbericht bestätigt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+                "https://arxiv.org/html/2611.37727v1"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "IBM · DOCLING",
+              "verdict": "supported",
+              "reason": "Kategorie IBM · DOCLING ordnet dem belegten Urheber und Fachbereich zu; keine zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+                "https://arxiv.org/html/2611.37727v1"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "IBM öffnet neue Modelle für strukturierte Dokumente",
+              "verdict": "supported",
+              "reason": "IBMs datierter Originalbeitrag und beide abrufbaren Modellkarten belegen die Veröffentlichung der Docling-V2-Varianten für strukturierte Seitenkonvertierung. Verkürzter Vorschautitel bewahrt diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+                "https://arxiv.org/html/2611.37727v1"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu IBM Docling und strukturierter Dokumentkonvertierung",
+              "verdict": "supported",
+              "reason": "Beschreibung des tatsächlich gezeichneten kubistischen dokument-Motivs mit geprüftem Thema; keine neuen Zahlen, Fristen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+                "https://arxiv.org/html/2611.37727v1"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-01T07:55:13+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung nach Quellenabgleich",
+          "limitations": [
+            "IBM-Projektquellen und Eigenbenchmarks, keine unabhängige Replikation. Strukturformat garantiert keine korrekte Extraktion; Flash-Angebote von offenen Basisvarianten getrennt."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "IBM veröffentlicht neue Docling-Modelle für strukturierte Dokumentkonvertierung",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang trennt offene Basisvarianten von kommerziell angebotenen Flash-Ausführungen und Dokumentformat von Extraktionsqualität.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+                "https://arxiv.org/html/2611.37727v1"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "IBM hat am 30. November Granite Docling V2 mit den Modellvarianten 500M und 2B vorgestellt.",
+              "verdict": "supported",
+              "reason": "Originalblogdatum30.11., technischer Bericht bereits27.11.; Artikel nennt Vorstellung der Modelle amBlogdatum, keine neue Einreichung am30.11.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+                "https://arxiv.org/html/2611.37727v1"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die offenen Modelle erzeugen aus Seitenbildern DocLang-Ausgaben, die unter anderem Text, Tabellen, Formeln, Positionen und Lesereihenfolge abbilden; Docling kann daraus Markdown, HTML oder JSON erzeugen.",
+              "verdict": "supported",
+              "reason": "DocLang beschreibt Struktur, garantiert aber nicht deren richtige Erkennung. Original Limitations nennt verschmolzene Tabellen und ausgelassenen Kleindruck; keine fehlerfreie Finanzdatenextraktion behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+                "https://arxiv.org/html/2611.37727v1"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "IBM veröffentlicht beide Varianten unter Apache 2.0; die gesondert beworbenen Flash-Varianten ordnet der Anbieter seinen watsonx-Angeboten zu.",
+              "verdict": "supported",
+              "reason": "Apache2.0 für die offenen2B/500M-Modelle; Flash ist gesondertes watsonx-Angebot. Keine pauschale Freigabe kommerzieller Varianten aus dem Open-Source-Status abgeleitet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+                "https://arxiv.org/html/2611.37727v1"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "IBM · DOCLING",
+              "verdict": "supported",
+              "reason": "Kategorie IBM · DOCLING ordnet dem belegten Urheber und Fachbereich zu; keine zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+                "https://arxiv.org/html/2611.37727v1"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "IBM öffnet neue Modelle für strukturierte Dokumente",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang trennt offene Basisvarianten von kommerziell angebotenen Flash-Ausführungen und Dokumentformat von Extraktionsqualität. Verkürzter Vorschautitel bewahrt diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+                "https://arxiv.org/html/2611.37727v1"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu IBM Docling und strukturierter Dokumentkonvertierung",
+              "verdict": "supported",
+              "reason": "Beschreibung des tatsächlich gezeichneten kubistischen dokument-Motivs mit geprüftem Thema; keine neuen Zahlen, Fristen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+                "https://arxiv.org/html/2611.37727v1"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Granite Docling V2\" \"Flash\" \"Apache\"",
+              "finding": "Originalblog undOriginalberichtIntroduction bestätigen Apache2.0 für2B/500M, Flash nur den watsonx-Angeboten zugeordnet. Kommerzielle Flash-Varianten nicht als frei identische Gewichte ausgegeben.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+                "https://arxiv.org/html/2611.37727v1"
+              ]
+            },
+            {
+              "query": "\"granite-docling-v2-500m\" \"limitations\" accuracy",
+              "finding": "OriginalberichtSection11 tatsächlich geöffnet: Formeln/Kleindruck/nebeneinanderstehendeTabellen bleibenFehlerquellen; Benchmarks mit überarbeitetenEigenannotationen. Kein 18.49pages/s-Universalleistungsversprechen übernommen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+                "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+                "https://arxiv.org/html/2611.37727v1"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Blog vom 30.11., technischer Bericht vom 27.11.; Modellnamen 500M/2B ohne neue Hochrechnung der Gesamtparameter.",
+            "scopeAndQualifications": "DocLang-Struktur und Exportmöglichkeiten, keine garantierte fehlerfreie Extraktion; Flash-Angebote von offenen Basisvarianten getrennt.",
+            "sourceIndependence": "IBM-Blog, Modellkarten und technischer Bericht gehören derselben Quellorganisation an. Kein unabhängiger Benchmarknachweis.",
+            "contradictions": "Eigenbenchmarks mit überarbeiteter Referenzannotation werden nicht als allgemeine Rangliste übernommen. Tabellen-, Formel- und Kleindruckfehler begrenzen die Einordnung."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-3",
+      "contentHash": "a34e76bcb6326615d4f1b5cd1e499f2e7eee012b9f5ea50138d1f3472482fdf6",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-01T07:55:13+00:00",
+          "reviewer": "Codex – tatsächlich durchgeführter Quellenabgleich",
+          "limitations": [
+            "NVIDIA-Forschungsvorschau, ausdrücklich nicht produktionsreif. KI-Diagnosen können unvollständig oder falsch sein; keine unabhängig bestätigte Ursache und keine automatische Korrekturfreigabe."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "NVIDIA öffnet AutoFA zur Analyse von Fehlern in KI-Agentenläufen",
+              "verdict": "supported",
+              "reason": "NVIDIA-Beitrag 30.11. und öffentliches Repository belegen AutoFA als neues Werkzeug zur Fehleranalyse; kein produktionsreifes System behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/autofa",
+                "https://github.com/NVIDIA/AutoFA"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "NVIDIA hat AutoFA am 30. November als quelloffenes Werkzeug für die Fehleranalyse vorgestellt.",
+              "verdict": "supported",
+              "reason": "Beitrag ist NVIDIA-Original mit Veröffentlichungsdatum 30.11.2026 und verweist auf öffentliches AutoFA-Repository.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/autofa",
+                "https://github.com/NVIDIA/AutoFA"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Projekt kombiniert die Zuordnung zu bekannten Fehlerklassen mit der Suche nach neuen wiederkehrenden Mustern und wiederverwendbaren Python-Detektoren; dabei werden Modell-, Ausführungsumgebungs- und Aufgabenfehler unterschieden.",
+              "verdict": "supported",
+              "reason": "Originalabschnitt How AutoFA works beschreibt Top-down-Taxonomie, Bottom-up-Detektoren in Python und Zuordnung model/harness/task-and-grader; Repository erklärt dieselben zwei Ansätze.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/autofa",
+                "https://github.com/NVIDIA/AutoFA"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Das Repository kennzeichnet AutoFA ausdrücklich als Forschungsvorschau, die noch nicht produktionsreif ist und unvollständige oder falsche KI-Befunde liefern kann.",
+              "verdict": "supported",
+              "reason": "Repository Known limitations tatsächlich gelesen: research preview, not yet ready for production, AI findings may be incomplete or inaccurate. Diese Einschränkung steht im Artikel.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/autofa",
+                "https://github.com/NVIDIA/AutoFA"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "NVIDIA · AUTOFA",
+              "verdict": "supported",
+              "reason": "Kategorie NVIDIA · AUTOFA ordnet dem belegten Urheber und Fachbereich zu; keine zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/autofa",
+                "https://github.com/NVIDIA/AutoFA"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "NVIDIA öffnet Fehleranalyse für KI-Agenten",
+              "verdict": "supported",
+              "reason": "NVIDIA-Beitrag 30.11. und öffentliches Repository belegen AutoFA als neues Werkzeug zur Fehleranalyse; kein produktionsreifes System behauptet. Verkürzter Vorschautitel bewahrt diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/autofa",
+                "https://github.com/NVIDIA/AutoFA"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu AutoFA und der Analyse von Fehlern in KI-Agentenläufen",
+              "verdict": "supported",
+              "reason": "Beschreibung des tatsächlich gezeichneten kubistischen zahnrad-Motivs mit geprüftem Thema; keine neuen Zahlen, Fristen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/autofa",
+                "https://github.com/NVIDIA/AutoFA"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-01T07:55:13+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung nach Quellenabgleich",
+          "limitations": [
+            "NVIDIA-Forschungsvorschau, ausdrücklich nicht produktionsreif. KI-Diagnosen können unvollständig oder falsch sein; keine unabhängig bestätigte Ursache und keine automatische Korrekturfreigabe."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "NVIDIA öffnet AutoFA zur Analyse von Fehlern in KI-Agentenläufen",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang behandelt Diagnose als Forschungswerkzeug, nicht als automatisch richtige Ursachenanalyse oder Produktionsfreigabe.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/autofa",
+                "https://github.com/NVIDIA/AutoFA"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "NVIDIA hat AutoFA am 30. November als quelloffenes Werkzeug für die Fehleranalyse vorgestellt.",
+              "verdict": "supported",
+              "reason": "Erste Veröffentlichung30.11. im Originalblog; Repository aktuell abrufbar, keine späteren Features hineinprojiziert.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/autofa",
+                "https://github.com/NVIDIA/AutoFA"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Projekt kombiniert die Zuordnung zu bekannten Fehlerklassen mit der Suche nach neuen wiederkehrenden Mustern und wiederverwendbaren Python-Detektoren; dabei werden Modell-, Ausführungsumgebungs- und Aufgabenfehler unterschieden.",
+              "verdict": "supported",
+              "reason": "Einstufungen und Detektoren lesen Evaluationsspuren; daraus folgt keine empirisch bewiesene Wirksamkeit der vorgeschlagenen Trainingskorrektur.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/autofa",
+                "https://github.com/NVIDIA/AutoFA"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Das Repository kennzeichnet AutoFA ausdrücklich als Forschungsvorschau, die noch nicht produktionsreif ist und unvollständige oder falsche KI-Befunde liefern kann.",
+              "verdict": "supported",
+              "reason": "Original Known limitations verweigert Produktionsreife und garantiert keine Vollständigkeit; im endgültigen Fakt und Einordnung sichtbar.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/autofa",
+                "https://github.com/NVIDIA/AutoFA"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "NVIDIA · AUTOFA",
+              "verdict": "supported",
+              "reason": "Kategorie NVIDIA · AUTOFA ordnet dem belegten Urheber und Fachbereich zu; keine zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/autofa",
+                "https://github.com/NVIDIA/AutoFA"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "NVIDIA öffnet Fehleranalyse für KI-Agenten",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang behandelt Diagnose als Forschungswerkzeug, nicht als automatisch richtige Ursachenanalyse oder Produktionsfreigabe. Verkürzter Vorschautitel bewahrt diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/autofa",
+                "https://github.com/NVIDIA/AutoFA"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu AutoFA und der Analyse von Fehlern in KI-Agentenläufen",
+              "verdict": "supported",
+              "reason": "Beschreibung des tatsächlich gezeichneten kubistischen zahnrad-Motivs mit geprüftem Thema; keine neuen Zahlen, Fristen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/autofa",
+                "https://github.com/NVIDIA/AutoFA"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "site:github.com/NVIDIA/AutoFA \"not yet ready\" \"production\"",
+              "finding": "OriginalREADME Known limitations nachSuche tatsächlich erneut gelesen: researchpreview, notproductionready; ausgewählteSpuren ankonfigurierteProvider undKI-Befunde überprüfungsbedürftig.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/autofa",
+                "https://github.com/NVIDIA/AutoFA"
+              ]
+            },
+            {
+              "query": "\"AutoFA\" \"31\" \"pooled\" \"baseline\" NVIDIA",
+              "finding": "OriginalblogHowweevaluate erneut gelesen: gepoolteAuswertung beiderAnsätze gleich0.75, getesteteModelle/Benchmarks begrenzt, LLMjudge verwendet. KeineÜberlegenheitsprozentzahl oder bewieseneModellverbesserung publiziert.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/autofa",
+                "https://github.com/NVIDIA/AutoFA"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Blog vom 30.11.; keine Studienprozentwerte oder Nutzungszahlen aus Fremdberichten übernommen.",
+            "scopeAndQualifications": "Forschungswerkzeug für bekannte und neue Fehlerklassen, keine Produktionsfreigabe oder nachgewiesene Wirksamkeit vorgeschlagener Eingriffe.",
+            "sourceIndependence": "Blog und Repository sind NVIDIA-eigene Quellen; weitere Berichte wiederholen überwiegend dieselben Originalbelege.",
+            "contradictions": "Gleichstand im gepoolten Test und LLM-gestützte Bewertung erlauben keine universelle Überlegenheitsbehauptung. Der Produktionsvorbehalt des README steht im Artikel."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-4",
+      "contentHash": "ac847bd9d657465813f92afdd30cb665d365d3638027eac4942afd45c2d6035f",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-01T07:55:13+00:00",
+          "reviewer": "Codex – tatsächlich durchgeführter Quellenabgleich",
+          "limitations": [
+            "Ai2-Projektquellen und Eigenmessungen. Basismodelle ohne gezieltes Sicherheitstraining; exakte Trainingsdaten der Langkontext-Erweiterung nicht öffentlich. Keine universelle Reproduzierbarkeit oder Unternehmensreife."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Ai2 veröffentlicht eine kontrollierte Reihe kleiner hybrider Sprachmodelle",
+              "verdict": "supported",
+              "reason": "Ai2-Beitrag und Repository belegen eine kontrollierte suite of five hybrid base models; kein vollständig sicherheitsangepasster Unternehmensassistent.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Ai2 hat am 30. November Olmicro als Reihe von fünf offenen Basismodellen mit 275 Millionen bis 2,7 Milliarden Parametern vorgestellt.",
+              "verdict": "supported",
+              "reason": "Datierter Ai2-Originalbeitrag 30.11.2026 nennt fünf Größen von 275M bis 2.7B.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Veröffentlichung umfasst Trainingsdaten, Code, Evaluationsergebnisse und 1.707 Zwischenstände; die Modelle verbinden rekurrente Schichten mit vollständiger Attention und unterstützen laut Projekt bis zu 64K Kontext.",
+              "verdict": "supported",
+              "reason": "Ai2-Beitrag nennt Daten, Code, Ergebnisse und1707 Checkpoints; Architekturrekurrenz/Attention und64K im Abschnitt Five sizes. Repository bestätigt1707; exakt verfügbare Daten werden im letzten Fakt ausdrücklich eingeschränkt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der technische Bericht unterscheidet Basismodelle von nachtrainierten Varianten und hält fest, dass die Basismodelle kein gezieltes Sicherheitstraining erhalten haben.",
+              "verdict": "supported",
+              "reason": "Technischer Originalbericht Abschnitt5Safety: base models have not yet received targeted safety training, unterscheidet Base und SFT. Nicht auf alle nachtrainierten Varianten übertragen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            },
+            {
+              "id": "fact-4",
+              "text": "Für die Langkontext-Erweiterung sind die exakt verwendeten Trainingsdaten laut Repository nicht öffentlich.",
+              "verdict": "supported",
+              "reason": "Aktuelle Repository-Fassung Training data and reproducibility: long-context mix uses different sample, exact data is not public; die pauschale Vollreproduzierbarkeit wurde im endgültigen Text ausdrücklich vermieden.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AI2 · OLMICRO",
+              "verdict": "supported",
+              "reason": "Kategorie AI2 · OLMICRO ordnet dem belegten Urheber und Fachbereich zu; keine zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Ai2 öffnet kleine Sprachmodelle samt Trainingszwischenständen",
+              "verdict": "supported",
+              "reason": "Ai2-Beitrag und Repository belegen eine kontrollierte suite of five hybrid base models; kein vollständig sicherheitsangepasster Unternehmensassistent. Verkürzter Vorschautitel bewahrt diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zu Olmicro und offenen Trainingszwischenständen kleiner Sprachmodelle",
+              "verdict": "supported",
+              "reason": "Beschreibung des tatsächlich gezeichneten kubistischen cloud-Motivs mit geprüftem Thema; keine neuen Zahlen, Fristen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-01T07:55:13+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung nach Quellenabgleich",
+          "limitations": [
+            "Ai2-Projektquellen und Eigenmessungen. Basismodelle ohne gezieltes Sicherheitstraining; exakte Trainingsdaten der Langkontext-Erweiterung nicht öffentlich. Keine universelle Reproduzierbarkeit oder Unternehmensreife."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Ai2 veröffentlicht eine kontrollierte Reihe kleiner hybrider Sprachmodelle",
+              "verdict": "supported",
+              "reason": "Finalen Text erneut gegen Bericht/Repository geprüft: kleine offene Basismodelle plus tatsächlich begrenzte Reproduzierbarkeit, keine universelle Modellüberlegenheit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Ai2 hat am 30. November Olmicro als Reihe von fünf offenen Basismodellen mit 275 Millionen bis 2,7 Milliarden Parametern vorgestellt.",
+              "verdict": "supported",
+              "reason": "Fünf Größen275M450M810M1.4B2.7B im Original; kein Austausch von Basis- undSFT-Checkpoints.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Veröffentlichung umfasst Trainingsdaten, Code, Evaluationsergebnisse und 1.707 Zwischenstände; die Modelle verbinden rekurrente Schichten mit vollständiger Attention und unterstützen laut Projekt bis zu 64K Kontext.",
+              "verdict": "supported",
+              "reason": "1707 Checkpoints und64K sind Projektangaben; Zugänglichkeit von Gewichten nicht mit vollständiger exakter Rekonstruktion sämtlicher Trainingsdaten gleichgesetzt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der technische Bericht unterscheidet Basismodelle von nachtrainierten Varianten und hält fest, dass die Basismodelle kein gezieltes Sicherheitstraining erhalten haben.",
+              "verdict": "supported",
+              "reason": "Safety-Abschnitt bestätigt fehlendes gezieltesSafetytraining nur fürBase; spätereSFT-Ergebnisse nicht als Sicherheit derBasismodelle übernommen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            },
+            {
+              "id": "fact-4",
+              "text": "Für die Langkontext-Erweiterung sind die exakt verwendeten Trainingsdaten laut Repository nicht öffentlich.",
+              "verdict": "supported",
+              "reason": "Zweiter gezielter Repository-Abruf bestätigt fehlende exakteLongcontextdaten. Suchindex zeigt ältere Upload-Ankündigung; endgültiger Text folgt aktueller, tatsächlich gelesener Repository-Fassung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AI2 · OLMICRO",
+              "verdict": "supported",
+              "reason": "Kategorie AI2 · OLMICRO ordnet dem belegten Urheber und Fachbereich zu; keine zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Ai2 öffnet kleine Sprachmodelle samt Trainingszwischenständen",
+              "verdict": "supported",
+              "reason": "Finalen Text erneut gegen Bericht/Repository geprüft: kleine offene Basismodelle plus tatsächlich begrenzte Reproduzierbarkeit, keine universelle Modellüberlegenheit. Verkürzter Vorschautitel bewahrt diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zu Olmicro und offenen Trainingszwischenständen kleiner Sprachmodelle",
+              "verdict": "supported",
+              "reason": "Beschreibung des tatsächlich gezeichneten kubistischen cloud-Motivs mit geprüftem Thema; keine neuen Zahlen, Fristen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "site:github.com/allenai/olmicro \"long-context\" \"exact data is not public\"",
+              "finding": "Suchindex lieferte ältereUpload-Ankündigung; aktuelleOriginalREADME erneut geöffnet undgelesen: exactdataisnotpublic fürLongcontexterweiterung. Daher keineVollständigkeitsbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            },
+            {
+              "query": "site:allenai.org \"Olmicro\" \"targeted safety training\"",
+              "finding": "Suchanfrage ergab keine bessereunabhängigeQuelle; tatsächlicherOriginalberichtSection5Safety wurde erneutgelesen: Basismodelle ohnegezieltesSafetytraining; SFTgesondert. WeitereursprünglicheSuchen zu1707/64K führten zumOriginalrepo.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/olmicro",
+                "https://allenai.org/papers/olmicro",
+                "https://github.com/allenai/olmicro"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Fünf Größen von 275M bis 2.7B, 1.707 Checkpoints aus Originalquellen; 64K als Projektangabe, nicht unbelegt in exakt 64.000 Tokens umgerechnet.",
+            "scopeAndQualifications": "Basis- und SFT-Modelle sowie die Ausnahme für Langkontextdaten getrennt; keine behauptete vollständige exakte Wiederholung.",
+            "sourceIndependence": "Ai2-Blog, Bericht und Repository sind ein Projekt; Hosting auf Hugging Face ist keine zweite unabhängige Quelle.",
+            "contradictions": "Der ältere Suchindex kündigt einen Upload an; die aktuelle README nennt eine nicht öffentliche Originalstichprobe. Der endgültige Text folgt diesem tatsächlich gelesenen Stand."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-5",
+      "contentHash": "3c4606210a5919bf22d61510dfb59272022911abad5c8d6a0d3be47e19778ec0",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-01T07:55:13+00:00",
+          "reviewer": "Codex – tatsächlich durchgeführter Quellenabgleich",
+          "limitations": [
+            "Originaldarstellung des Google-Forschungsteams; keine unabhängige Replikation. Tests zu USA/Nordatlantik, keine Österreichvalidierung. Klimastatistik und regionale Sequenzen sind keine Kalenderprognose einzelner Ereignisse."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Google beschreibt probabilistische Verfeinerung von Klimaprojektionen",
+              "verdict": "supported",
+              "reason": "Google-Originalblog 30.11. stellt regionales probabilistisches Downscaling vor; keine erstmalige Veröffentlichung einer neuen Studie am30.11. behauptet.",
+              "sourceUrls": [
+                "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google Research stellt am 30. November GenFocal als probabilistisches Verfahren vor, das grobe Klimasimulationen in regionale Wettersequenzen mit ungefähr 25 Kilometern Rasterweite und zweistündlicher Auflösung überführt.",
+              "verdict": "supported",
+              "reason": "Originalabschnitt Einleitung nennt ungefähr25km und2-hourly weather; Datum30.11. bezieht sich auf diesen Forschungsblog.",
+              "sourceUrls": [
+                "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Forschungsbericht im Blog beschreibt eine statistische Angleichung nicht tagesgleich gepaarter Klimadaten, anschließende räumlich-zeitliche Verfeinerung und die Verbindung mehrtägiger Sequenzen.",
+              "verdict": "supported",
+              "reason": "Originalabschnitt GenFocal overcomes this hurdle: unpaired alignment/rectified flow, conditional diffusion undmulti-day stitching; sachlich zusammengefasst.",
+              "sourceUrls": [
+                "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die gezeigten Auswertungen betreffen unter anderem nordatlantische Stürme und Hitze in den USA; sie sind keine Vorhersage konkreter künftiger Ereignisse an einem bestimmten Kalendertag.",
+              "verdict": "supported",
+              "reason": "Originalauswertungen North Atlantic undUSheat; Abschnitt Zooming in erklärt fehlende Tagespaarung, synthetische und historische Stürme sind verschiedene Ereignisse. Keine konkrete Kalenderprognose.",
+              "sourceUrls": [
+                "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "GOOGLE · GENFOCAL",
+              "verdict": "supported",
+              "reason": "Kategorie GOOGLE · GENFOCAL ordnet dem belegten Urheber und Fachbereich zu; keine zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Google verfeinert Klimaprojektionen zu regionalen Sequenzen",
+              "verdict": "supported",
+              "reason": "Google-Originalblog 30.11. stellt regionales probabilistisches Downscaling vor; keine erstmalige Veröffentlichung einer neuen Studie am30.11. behauptet. Verkürzter Vorschautitel bewahrt diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu GenFocal und regional verfeinerten Klimaprojektionen",
+              "verdict": "supported",
+              "reason": "Beschreibung des tatsächlich gezeichneten kubistischen zahnrad-Motivs mit geprüftem Thema; keine neuen Zahlen, Fristen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-01T07:55:13+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung nach Quellenabgleich",
+          "limitations": [
+            "Originaldarstellung des Google-Forschungsteams; keine unabhängige Replikation. Tests zu USA/Nordatlantik, keine Österreichvalidierung. Klimastatistik und regionale Sequenzen sind keine Kalenderprognose einzelner Ereignisse."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Google beschreibt probabilistische Verfeinerung von Klimaprojektionen",
+              "verdict": "supported",
+              "reason": "Gegenprüfung unterscheidet Veröffentlichung des Forschungsblogs von älteremPaper und Klimaprojektionen von Wettervorhersagen.",
+              "sourceUrls": [
+                "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google Research stellt am 30. November GenFocal als probabilistisches Verfahren vor, das grobe Klimasimulationen in regionale Wettersequenzen mit ungefähr 25 Kilometern Rasterweite und zweistündlicher Auflösung überführt.",
+              "verdict": "supported",
+              "reason": "25km/2h sindRaster- undZeitauflösung, keineMessgenauigkeitsgarantie. Neuigkeit ist datierte technischeDarstellung, nicht behauptetes neues Gesetz oder heutiges Extremereignis.",
+              "sourceUrls": [
+                "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Forschungsbericht im Blog beschreibt eine statistische Angleichung nicht tagesgleich gepaarter Klimadaten, anschließende räumlich-zeitliche Verfeinerung und die Verbindung mehrtägiger Sequenzen.",
+              "verdict": "supported",
+              "reason": "Ungleiche historische/simulierteKalenderdaten sind Kern desVerfahrens; keine zeitlich zugeordneten sturmtaggenauenPrognosen.",
+              "sourceUrls": [
+                "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die gezeigten Auswertungen betreffen unter anderem nordatlantische Stürme und Hitze in den USA; sie sind keine Vorhersage konkreter künftiger Ereignisse an einem bestimmten Kalendertag.",
+              "verdict": "supported",
+              "reason": "GeografischeTestsUSA/Nordatlantik begrenzen Übertragbarkeit; wederÖsterreichvalidierung noch unabhängigeReplikation oder betrieblicheFreigabe unterstellt.",
+              "sourceUrls": [
+                "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "GOOGLE · GENFOCAL",
+              "verdict": "supported",
+              "reason": "Kategorie GOOGLE · GENFOCAL ordnet dem belegten Urheber und Fachbereich zu; keine zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Google verfeinert Klimaprojektionen zu regionalen Sequenzen",
+              "verdict": "supported",
+              "reason": "Gegenprüfung unterscheidet Veröffentlichung des Forschungsblogs von älteremPaper und Klimaprojektionen von Wettervorhersagen. Verkürzter Vorschautitel bewahrt diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu GenFocal und regional verfeinerten Klimaprojektionen",
+              "verdict": "supported",
+              "reason": "Beschreibung des tatsächlich gezeichneten kubistischen zahnrad-Motivs mit geprüftem Thema; keine neuen Zahlen, Fristen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"GenFocal\" \"limitations\" \"climate\" 2026",
+              "finding": "Suche findetNatureOriginal undverwandteDownscalingarbeiten, aber direkteNatureVolltextansicht nichtzugänglich. Deshalb ausschließlich tatsächlichgelesenenGoogleBlog verwendet; keinunabhängigerPapercheck behauptet.",
+              "sourceUrls": [
+                "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+              ]
+            },
+            {
+              "query": "\"GenFocal\" \"25\" \"2-hourly\" \"calendar\"",
+              "finding": "GoogleOriginalabschnitteZooming/GenFocal erneutgelesen:25km/2h, unpairedclimatealignment, modellierteStürmeaufandererZeitachse. Keine VorhersagekonkreterKalendertage oderÜbertragungaufÖsterreich.",
+              "sourceUrls": [
+                "https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "30.11. ist das Blogdatum, nicht das Erstpublikationsdatum der Studie; 25 km und zwei Stunden bezeichnen Auflösung.",
+            "scopeAndQualifications": "Probabilistische Klimasequenzen und Auswertungen für USA/Nordatlantik, keine tagesgenaue Wetterprognose oder österreichische Betriebsvalidierung.",
+            "sourceIndependence": "Der Teamblog ist eine Originaldarstellung. Der Nature-Volltext wurde nicht als gelesen gewertet; keine unabhängige Replikation.",
+            "contradictions": "Synthetische und historische Stürme haben unterschiedliche Kalenderdaten. Der endgültige Text macht diesen Vorbehalt klar und übernimmt keine unbelegten Genauigkeitsprozente."
+          }
+        }
+      ]
     }
   ]
 }
