@@ -2,6 +2,76 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-12-02-1",
+      "date": "2026-12-02",
+      "number": 1,
+      "title": "AWS gibt einen gemeinsamen Geschäftskontext für KI-Agenten frei",
+      "text": "Fakten: AWS hat Context am 1. Dezember als allgemein verfügbaren Dienst angekündigt, der Datenquellen und Dokumente über einen Kontextgraphen für KI-Agenten erschließt. Laut Anbieter können Agenten über MCP auf Begriffe, Berechnungsregeln und Quellen zugreifen; menschlich geprüfte Kuratierungsregeln steuern Änderungen. Die allgemeine Verfügbarkeit umfasst unter anderem Irland; Ontologien, Lernen aus Agentenfeedback und Verbindungen zu Databricks oder Snowflake bleiben dagegen Vorschaufunktionen.\nEinordnung: Für ERP- und Datenarchitekturen ist gemeinsame Geschäftssemantik entscheidend: Dieselbe Kennzahl muss systemübergreifend dieselbe Bedeutung behalten. Zu prüfen sind Datenverantwortung, Berechtigungsweitergabe und die Herkunft verwendeter Regeln. Die Angaben stammen ausschließlich von AWS; die Freigabe belegt weder automatisch korrekte Antworten noch vollständig gelöste Governance.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+      "og": {
+        "og_kategorie": "AWS · CONTEXT",
+        "og_titel": "AWS gibt Geschäftskontext für KI-Agenten frei",
+        "og_fakten": [],
+        "og_icon": "cloud",
+        "og_alt": "Kubistische Karte mit Cloudsymbol zu AWS Context und gemeinsamem Geschäftskontext für KI-Agenten"
+      }
+    },
+    {
+      "id": "2026-12-02-2",
+      "date": "2026-12-02",
+      "number": 2,
+      "title": "Ai2 öffnet simulierte Suchumgebungen für das Training von Rechercheagenten",
+      "text": "Fakten: Ai2 hat am 1. Dezember DR Tulu 2 und das Framework DR-Anything veröffentlicht. DR-Anything erstellt aus Dokumentensammlungen und Ausgangsfragen lokale Suchumgebungen mit Trainingsfragen und Bewertungskriterien; während des Trainings werden vorbereitete Seiten mit BM25 durchsucht. Die Veröffentlichung umfasst Modellgewichte, Code und Trainingsumgebungen; bei den beschriebenen Live-Web-Evaluationen schloss das Team Hugging Face aus Suchtreffern und Seitenabrufen aus, weil dort mehrere Benchmarks liegen.\nEinordnung: Für Data Science wird damit die Gestaltung der Suchumgebung selbst zum kontrollierbaren Trainingsbestandteil. Das kann Experimente mit eigenen Fachkorpora und nachvollziehbaren Suchbedingungen erleichtern. Die Ergebnisse sind Eigenmessungen des Projekts; daraus folgt keine garantierte Übertragung auf beliebige Unternehmensdaten oder fehlerfreie Recherchen.\nQuellen: https://huggingface.co/blog/allenai/dr-tulu2 | https://github.com/allenai/dr-tulu2",
+      "og": {
+        "og_kategorie": "AI2 · DR TULU 2",
+        "og_titel": "Ai2 öffnet Suchumgebungen für das Agententraining",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zu DR Tulu 2 und simulierten Suchumgebungen für Rechercheagenten"
+      }
+    },
+    {
+      "id": "2026-12-02-3",
+      "date": "2026-12-02",
+      "number": 3,
+      "title": "IBM macht Werkzeugwahl und schrittweise Ausführung in CUGA konfigurierbar",
+      "text": "Fakten: IBM Research beschreibt am 1. Dezember Änderungen an CUGA, die mit unverändertem GPT-OSS-120B auf dem Unternehmensagenten-Benchmark VAKRA untersucht wurden. Dazu gehören einzelne Werkzeugaufrufe mit Prüfung des Zwischenergebnisses, eine konfigurierbare Vorauswahl aus großen Werkzeugkatalogen und eine kontrollierte Pipeline für die Endantwort. Der Beitrag begrenzt die Ergebnisse auf einen Benchmark und ein Modell und weist darauf hin, dass jeder berichtete Wert aus einem einzelnen Lauf stammt.\nEinordnung: Für mehrstufige Unternehmensprozesse ist relevant, ob ein Agent erst einen Datensatz liest und danach mit dem tatsächlichen Ergebnis weiterarbeitet. Der Projektbericht zeigt konkrete Ansatzpunkte außerhalb des Sprachmodells. Er ist kein unabhängiger Nachweis allgemeiner Betriebssicherheit oder einer pauschalen Überlegenheit gegenüber anderen Agenten.\nQuellen: https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra | https://github.com/cuga-project/cuga-agent",
+      "og": {
+        "og_kategorie": "IBM · CUGA",
+        "og_titel": "IBM konfiguriert Werkzeugwahl und Ausführung in CUGA",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu CUGA, Werkzeugauswahl und schrittweiser Agentenausführung"
+      }
+    },
+    {
+      "id": "2026-12-02-4",
+      "date": "2026-12-02",
+      "number": 4,
+      "title": "Databricks trennt lokale Agentenkontrollen von Fernzugriff und Reaktion",
+      "text": "Fakten: Databricks beschreibt am 1. Dezember einen Referenzablauf, der OpenShell-Kontrollen für lokale Coding-Agenten mit Unity-Catalog-Berechtigungen und Lakewatch-Auswertung verbindet. Lakewatch ist laut Beitrag in Beta; die vollständige Reaktionsschleife wurde für den beschriebenen Coding-Ablauf noch nicht validiert, und Teile einer früheren Demonstration nutzten manuell geladene Telemetrie. Das Stoppen der lokalen Umgebung beendet zudem nicht automatisch bereits laufende Arbeit in Databricks.\nEinordnung: Für Unternehmensarchitektur und Incident Response müssen Ausführung, Modellzugriff, Datenberechtigungen und Fernaufträge getrennt nachvollziehbar sein. Der Anbieterbeitrag konkretisiert diese Grenzen, liefert aber keine allgemein verfügbare, fertig geprüfte automatische Abwehrlösung. Teams müssen Protokollsammlung, Zuordnung und autorisierte Reaktionen im eigenen Ablauf testen.\nQuellen: https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch",
+      "og": {
+        "og_kategorie": "DATABRICKS · AGENTENSICHERHEIT",
+        "og_titel": "Databricks trennt Agentenkontrollen und Fernzugriffe",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zu lokalen Agentenkontrollen und getrennten Databricks-Fernzugriffen"
+      }
+    },
+    {
+      "id": "2026-12-02-5",
+      "date": "2026-12-02",
+      "number": 5,
+      "title": "GitHub kündigt die Ablehnung von OAuth-Weiterleitungen mit URL-Fragment an",
+      "text": "Fakten: GitHub kündigt am 30. November an, ab 1. Februar 2027 OAuth-Autorisierungsanfragen abzulehnen, deren Weiterleitungsadresse ein URL-Fragment nach dem Zeichen # enthält. Betroffen sind entsprechende Callback-Adressen von GitHub Apps und OAuth Apps; bis zur Durchsetzung werden Warnungen angezeigt. Die Änderung gilt für github.com in Free, Team und Enterprise Cloud, nicht für GitHub Enterprise Server.\nEinordnung: Für integrierte Unternehmensanwendungen ist dies eine konkrete Änderung an einem Authentifizierungsvertrag. Betroffene Teams sollten registrierte Callback-Adressen und den Ablauf nach der Anmeldung gemeinsam prüfen. Die Ankündigung betrifft Fragmente, kein pauschales Verbot aller URL-Parameter, und ist eine angekündigte Plattformregel von GitHub, keine neue gesetzliche Pflicht.\nQuellen: https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
+      "og": {
+        "og_kategorie": "GITHUB · OAUTH",
+        "og_titel": "GitHub setzt Frist für Callback-Adressen mit Fragment",
+        "og_fakten": [],
+        "og_icon": "schloss",
+        "og_alt": "Kubistische Karte mit Schlosssymbol zur GitHub-Frist für OAuth-Callback-Adressen mit URL-Fragment"
+      }
+    },
+    {
       "id": "2026-12-01-1",
       "date": "2026-12-01",
       "number": 1,

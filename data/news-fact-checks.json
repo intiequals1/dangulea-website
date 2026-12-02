@@ -23030,6 +23030,936 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-02-1",
+      "contentHash": "c80a4866db15ed02c7de235a59c5726906c361583f7c893c1e8ca90a47362485",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-02T09:03:22+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Ausschließlich AWS-Anbieterquellen. GA umfasst nicht sämtliche Preview-Funktionen; keine unabhängige Garantie korrekter Antworten oder vollständig gelöster Governance."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS gibt einen gemeinsamen Geschäftskontext für KI-Agenten frei",
+              "verdict": "supported",
+              "reason": "Die AWS-Originalankündigung bezeichnet Context am 01.12. als allgemein verfügbar; der Titel beschränkt sich auf gemeinsamen Geschäftskontext, ohne Antwortqualität zu garantieren.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat Context am 1. Dezember als allgemein verfügbaren Dienst angekündigt, der Datenquellen und Dokumente über einen Kontextgraphen für KI-Agenten erschließt.",
+              "verdict": "supported",
+              "reason": "Die datierte AWS-Ankündigung nennt GA und einen Graphen über bestehende Daten- und Dokumentquellen. Die Freigabe ist eine Herstellerangabe.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Laut Anbieter können Agenten über MCP auf Begriffe, Berechnungsregeln und Quellen zugreifen; menschlich geprüfte Kuratierungsregeln steuern Änderungen.",
+              "verdict": "supported",
+              "reason": "Originalabsätze 2–3 nennen MCP-Werkzeuge, Geschäftsbegriffe, Berechnungen, Quellenherkunft und curation policies with human review. Genau diese Mechanismen sind zusammengefasst.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die allgemeine Verfügbarkeit umfasst unter anderem Irland; Ontologien, Lernen aus Agentenfeedback und Verbindungen zu Databricks oder Snowflake bleiben dagegen Vorschaufunktionen.",
+              "verdict": "supported",
+              "reason": "Der Schlussabsatz nennt Europe (Ireland); der vorherige Absatz kennzeichnet Ontologien, Feedbacklernen und Databricks/Snowflake-Verbindungen ausdrücklich als Preview.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · CONTEXT",
+              "verdict": "supported",
+              "reason": "AWS · CONTEXT bezeichnet den im Original belegten Urheber und Gegenstand; keine zusätzliche Leistungsbehauptung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS gibt Geschäftskontext für KI-Agenten frei",
+              "verdict": "supported",
+              "reason": "Die AWS-Originalankündigung bezeichnet Context am 01.12. als allgemein verfügbar; der Titel beschränkt sich auf gemeinsamen Geschäftskontext, ohne Antwortqualität zu garantieren. Die kurze Vorschau bewahrt diesen begrenzten Aussagekern.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zu AWS Context und gemeinsamem Geschäftskontext für KI-Agenten",
+              "verdict": "supported",
+              "reason": "Geplantes kubistisches cloud-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder Wirkversprechen. Der Build erzeugt das Symbol deterministisch; Sichtkontrolle folgt vor Commit.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-02T09:03:22+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Ausschließlich AWS-Anbieterquellen. GA umfasst nicht sämtliche Preview-Funktionen; keine unabhängige Garantie korrekter Antworten oder vollständig gelöster Governance."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS gibt einen gemeinsamen Geschäftskontext für KI-Agenten frei",
+              "verdict": "supported",
+              "reason": "Die erneute Suche und Lektüre trennen die GA des Kerns von Preview-Funktionen; der endgültige Titel verspricht keine allgemeine Zuverlässigkeit.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+                "https://aws.amazon.com/data/context/features/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat Context am 1. Dezember als allgemein verfügbaren Dienst angekündigt, der Datenquellen und Dokumente über einen Kontextgraphen für KI-Agenten erschließt.",
+              "verdict": "supported",
+              "reason": "Datum 01.12. und GA sind im Original erneut bestätigt. Produktankündigung ist kein unabhängiger Test der Geschäftssemantik.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+                "https://aws.amazon.com/data/context/features/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Laut Anbieter können Agenten über MCP auf Begriffe, Berechnungsregeln und Quellen zugreifen; menschlich geprüfte Kuratierungsregeln steuern Änderungen.",
+              "verdict": "supported",
+              "reason": "Die Prüfung findet ausdrücklich menschliche Kuratierung und Berechtigungsgrenzen, nicht einen selbstständig garantiert richtigen Wissensgraphen. Der Fakt bleibt als Anbieterbeschreibung formuliert.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+                "https://aws.amazon.com/data/context/features/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die allgemeine Verfügbarkeit umfasst unter anderem Irland; Ontologien, Lernen aus Agentenfeedback und Verbindungen zu Databricks oder Snowflake bleiben dagegen Vorschaufunktionen.",
+              "verdict": "supported",
+              "reason": "Features-Seite führt Ontologies als Preview; Original nennt Irland und grenzt weitere Verbindungen/Feedbacklernen ab. Kein vollständiger GA-Status sämtlicher Integrationen unterstellt.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+                "https://aws.amazon.com/data/context/features/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · CONTEXT",
+              "verdict": "supported",
+              "reason": "AWS · CONTEXT bezeichnet den im Original belegten Urheber und Gegenstand; keine zusätzliche Leistungsbehauptung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+                "https://aws.amazon.com/data/context/features/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS gibt Geschäftskontext für KI-Agenten frei",
+              "verdict": "supported",
+              "reason": "Die erneute Suche und Lektüre trennen die GA des Kerns von Preview-Funktionen; der endgültige Titel verspricht keine allgemeine Zuverlässigkeit. Die kurze Vorschau bewahrt diesen begrenzten Aussagekern.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+                "https://aws.amazon.com/data/context/features/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zu AWS Context und gemeinsamem Geschäftskontext für KI-Agenten",
+              "verdict": "supported",
+              "reason": "Geplantes kubistisches cloud-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder Wirkversprechen. Der Build erzeugt das Symbol deterministisch; Sichtkontrolle folgt vor Commit.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+                "https://aws.amazon.com/data/context/features/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"AWS Context\" \"Ontologies\" \"preview\"",
+              "finding": "AWS-Original und Features-Seite tatsächlich geöffnet: Ontologien bleiben Preview. Sekundäre Erstberichte liefern keine unabhängige Qualitätsmessung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+                "https://aws.amazon.com/data/context/features/"
+              ]
+            },
+            {
+              "query": "\"AWS Context\" \"Ireland\" \"permissions\"",
+              "finding": "Ankündigung erneut gelesen: Ireland gehört zur GA; Zugriff folgt Nutzerberechtigungen und Quellen werden angezeigt. Kein allgemeiner Nachweis richtiger Antworten.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+                "https://aws.amazon.com/data/context/features/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Ankündigung 01.12.2026; Irland genannt. Keine Preis- oder Genauigkeitszahl übernommen.",
+            "scopeAndQualifications": "GA des Dienstkerns von Preview für Ontologien/Feedbacklernen/weitere Verbindungen getrennt.",
+            "sourceIndependence": "AWS-Ankündigung und AWS-Features sind dieselbe Anbieterorganisation; keine unabhängige Betriebsvalidierung.",
+            "contradictions": "Kein Widerspruch im begrenzten Text; vermeintlich allumfassende GA und garantierte Korrektheit vermieden."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-2",
+      "contentHash": "63961caa5b827b23ece062e50a53676683a6a500c9b8de5c682beb73b26c9aa1",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-02T09:03:22+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Projektquellen und Eigenmessungen von Ai2. Keine unabhängige Replikation, kein garantierter Transfer auf beliebige Unternehmensdaten und keine Fehlerfreiheitszusage."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Ai2 öffnet simulierte Suchumgebungen für das Training von Rechercheagenten",
+              "verdict": "supported",
+              "reason": "Ai2s datierter Originalbeitrag und die tatsächlich gelesene README belegen offene lokale Suchumgebungen zum Training von Rechercheagenten.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/dr-tulu2",
+                "https://github.com/allenai/dr-tulu2"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Ai2 hat am 1. Dezember DR Tulu 2 und das Framework DR-Anything veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Die Einleitung des Ai2-Beitrags vom 01.12.2026 veröffentlicht DR Tulu 2 und DR-Anything gemeinsam.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/dr-tulu2",
+                "https://github.com/allenai/dr-tulu2"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "DR-Anything erstellt aus Dokumentensammlungen und Ausgangsfragen lokale Suchumgebungen mit Trainingsfragen und Bewertungskriterien; während des Trainings werden vorbereitete Seiten mit BM25 durchsucht.",
+              "verdict": "supported",
+              "reason": "Abschnitt How DR-Anything builds an environment erklärt Dokumente/Seeds, Trainingsfragen, Referenzantworten/Rubriken und vorab ergänzte Webseiten. Die Suchmaschine verwendet BM25; README bestätigt lokale Indizes.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/dr-tulu2",
+                "https://github.com/allenai/dr-tulu2"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Veröffentlichung umfasst Modellgewichte, Code und Trainingsumgebungen; bei den beschriebenen Live-Web-Evaluationen schloss das Team Hugging Face aus Suchtreffern und Seitenabrufen aus, weil dort mehrere Benchmarks liegen.",
+              "verdict": "supported",
+              "reason": "Die Einleitung verlinkt Gewichte, Code und Umgebungen. Der Evaluationsabschnitt begründet den Ausschluss von Hugging Face mit dort gehosteten Benchmarks; die Modellkarte bestätigt blockierte Domains bei Live-Web-Tests.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/dr-tulu2",
+                "https://github.com/allenai/dr-tulu2"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AI2 · DR TULU 2",
+              "verdict": "supported",
+              "reason": "AI2 · DR TULU 2 bezeichnet den im Original belegten Urheber und Gegenstand; keine zusätzliche Leistungsbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/dr-tulu2",
+                "https://github.com/allenai/dr-tulu2"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Ai2 öffnet Suchumgebungen für das Agententraining",
+              "verdict": "supported",
+              "reason": "Ai2s datierter Originalbeitrag und die tatsächlich gelesene README belegen offene lokale Suchumgebungen zum Training von Rechercheagenten. Die kurze Vorschau bewahrt diesen begrenzten Aussagekern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/dr-tulu2",
+                "https://github.com/allenai/dr-tulu2"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu DR Tulu 2 und simulierten Suchumgebungen für Rechercheagenten",
+              "verdict": "supported",
+              "reason": "Geplantes kubistisches dokument-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder Wirkversprechen. Der Build erzeugt das Symbol deterministisch; Sichtkontrolle folgt vor Commit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/dr-tulu2",
+                "https://github.com/allenai/dr-tulu2"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-02T09:03:22+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Projektquellen und Eigenmessungen von Ai2. Keine unabhängige Replikation, kein garantierter Transfer auf beliebige Unternehmensdaten und keine Fehlerfreiheitszusage."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Ai2 öffnet simulierte Suchumgebungen für das Training von Rechercheagenten",
+              "verdict": "supported",
+              "reason": "Gegenprüfung unterscheidet Simulationstraining von Live-Web-Auswertung und universellen Transferbehauptungen. Der Titel bleibt bei veröffentlichten Trainingsumgebungen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/dr-tulu2",
+                "https://github.com/allenai/dr-tulu2",
+                "https://huggingface.co/allenai/DR-Tulu2-4B"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Ai2 hat am 1. Dezember DR Tulu 2 und das Framework DR-Anything veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Veröffentlichung am 01.12. ist im Projektblog belegt; das frühere DR Tulu wird nicht als diese neue Version ausgegeben.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/dr-tulu2",
+                "https://github.com/allenai/dr-tulu2",
+                "https://huggingface.co/allenai/DR-Tulu2-4B"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "DR-Anything erstellt aus Dokumentensammlungen und Ausgangsfragen lokale Suchumgebungen mit Trainingsfragen und Bewertungskriterien; während des Trainings werden vorbereitete Seiten mit BM25 durchsucht.",
+              "verdict": "supported",
+              "reason": "README und Originalabschnitt bestätigen lokale BM25-Suche. Für den Aufbau werden zuvor echte Webseiten gesammelt; der Text behauptet weder einen vollständig internetfreien Prozess noch Nullkosten für das Gesamtsystem.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/dr-tulu2",
+                "https://github.com/allenai/dr-tulu2",
+                "https://huggingface.co/allenai/DR-Tulu2-4B"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Veröffentlichung umfasst Modellgewichte, Code und Trainingsumgebungen; bei den beschriebenen Live-Web-Evaluationen schloss das Team Hugging Face aus Suchtreffern und Seitenabrufen aus, weil dort mehrere Benchmarks liegen.",
+              "verdict": "supported",
+              "reason": "Modellkarte bestätigt blockierte HF-Domains bei Live-Web-Tests; BrowseComp-Plus hat einen festen Korpus. Code und Gewichte sind abrufbar, aber kein unabhängig repliziertes Leistungsversprechen wird daraus abgeleitet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/dr-tulu2",
+                "https://github.com/allenai/dr-tulu2",
+                "https://huggingface.co/allenai/DR-Tulu2-4B"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AI2 · DR TULU 2",
+              "verdict": "supported",
+              "reason": "AI2 · DR TULU 2 bezeichnet den im Original belegten Urheber und Gegenstand; keine zusätzliche Leistungsbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/dr-tulu2",
+                "https://github.com/allenai/dr-tulu2",
+                "https://huggingface.co/allenai/DR-Tulu2-4B"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Ai2 öffnet Suchumgebungen für das Agententraining",
+              "verdict": "supported",
+              "reason": "Gegenprüfung unterscheidet Simulationstraining von Live-Web-Auswertung und universellen Transferbehauptungen. Der Titel bleibt bei veröffentlichten Trainingsumgebungen. Die kurze Vorschau bewahrt diesen begrenzten Aussagekern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/dr-tulu2",
+                "https://github.com/allenai/dr-tulu2",
+                "https://huggingface.co/allenai/DR-Tulu2-4B"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu DR Tulu 2 und simulierten Suchumgebungen für Rechercheagenten",
+              "verdict": "supported",
+              "reason": "Geplantes kubistisches dokument-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder Wirkversprechen. Der Build erzeugt das Symbol deterministisch; Sichtkontrolle folgt vor Commit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/dr-tulu2",
+                "https://github.com/allenai/dr-tulu2",
+                "https://huggingface.co/allenai/DR-Tulu2-4B"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"DR Tulu 2\" \"Hugging Face\" evaluation",
+              "finding": "Originalblog und Modellkarte gelesen: HF-Domains in Live-Web-Tests blockiert, fester Korpus beim Sonderbenchmark. Eigene Benchmarks sind keine unabhängige Bestätigung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/dr-tulu2",
+                "https://github.com/allenai/dr-tulu2",
+                "https://huggingface.co/allenai/DR-Tulu2-4B"
+              ]
+            },
+            {
+              "query": "\"DR-Anything\" \"BM25\" limitations",
+              "finding": "Projekt-README und Aufbauabschnitt gelesen: lokale BM25-Indizes, vorab gesammelte Webseiten. Suchtreffer zum Paper ändern den Unterschied zwischen Aufbaukosten und lokalem Training nicht.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/dr-tulu2",
+                "https://github.com/allenai/dr-tulu2",
+                "https://huggingface.co/allenai/DR-Tulu2-4B"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Projektblog 01.12.2026; keine Benchmarkwerte, Parameter- oder Kostenzahlen publiziert.",
+            "scopeAndQualifications": "Simulation während Training versus echter Webabruf beim Aufbau und Live-Web-Evaluation; kein universeller Transferbeweis.",
+            "sourceIndependence": "Ai2-Blog, Modellkarte und Repository sind Projektquellen; HF/GitHub-Hosting schafft keine unabhängige Replikation.",
+            "contradictions": "Keine widersprüchliche Zahl übernommen. Behauptung fehlender Sim-to-real-Lücke nicht auf beliebige Unternehmensdaten übertragen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-3",
+      "contentHash": "682b14d01f7aa6671c7b523f5c0e27bf52cd61c13cac210d8c6668ce0e81dd9e",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-02T09:03:22+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "IBM-Projektbericht: ein Benchmark, ein Modell und einzelne Läufe. Konfigurationen sind Optionen; keine unabhängige Betriebssicherheits- oder Überlegenheitsbestätigung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "IBM macht Werkzeugwahl und schrittweise Ausführung in CUGA konfigurierbar",
+              "verdict": "supported",
+              "reason": "IBMs Beitrag beschreibt drei konkrete Konfigurationspunkte des CUGA-Harness; die Überschrift behauptet weder ein neues Modell noch eine allgemeine Leistungssteigerung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+                "https://github.com/cuga-project/cuga-agent"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "IBM Research beschreibt am 1. Dezember Änderungen an CUGA, die mit unverändertem GPT-OSS-120B auf dem Unternehmensagenten-Benchmark VAKRA untersucht wurden.",
+              "verdict": "supported",
+              "reason": "Datierung 01.12.2026 und Einleitung nennen GPT-OSS-120B unverändert sowie VAKRA. Die Ergebnistabelle hält dasselbe Modell für CUGA und Referenzagent fest.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+                "https://github.com/cuga-project/cuga-agent"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Dazu gehören einzelne Werkzeugaufrufe mit Prüfung des Zwischenergebnisses, eine konfigurierbare Vorauswahl aus großen Werkzeugkatalogen und eine kontrollierte Pipeline für die Endantwort.",
+              "verdict": "supported",
+              "reason": "Abschnitt Three new configuration points nennt Native Function Calling mit Ergebnisinspektion, konfigurierbaren Shortlister und Final-Answer-Pipeline. Die Konfigurationsbeispiele zeigen auswählbare Einstellungen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+                "https://github.com/cuga-project/cuga-agent"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Beitrag begrenzt die Ergebnisse auf einen Benchmark und ein Modell und weist darauf hin, dass jeder berichtete Wert aus einem einzelnen Lauf stammt.",
+              "verdict": "supported",
+              "reason": "Abschnitt What the numbers do not show nennt einen Benchmark/ein Modell; der Schluss des Bewertungsabsatzes sagt ausdrücklich, jeder Score stamme aus einem Lauf.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+                "https://github.com/cuga-project/cuga-agent"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "IBM · CUGA",
+              "verdict": "supported",
+              "reason": "IBM · CUGA bezeichnet den im Original belegten Urheber und Gegenstand; keine zusätzliche Leistungsbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+                "https://github.com/cuga-project/cuga-agent"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "IBM konfiguriert Werkzeugwahl und Ausführung in CUGA",
+              "verdict": "supported",
+              "reason": "IBMs Beitrag beschreibt drei konkrete Konfigurationspunkte des CUGA-Harness; die Überschrift behauptet weder ein neues Modell noch eine allgemeine Leistungssteigerung. Die kurze Vorschau bewahrt diesen begrenzten Aussagekern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+                "https://github.com/cuga-project/cuga-agent"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu CUGA, Werkzeugauswahl und schrittweiser Agentenausführung",
+              "verdict": "supported",
+              "reason": "Geplantes kubistisches zahnrad-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder Wirkversprechen. Der Build erzeugt das Symbol deterministisch; Sichtkontrolle folgt vor Commit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+                "https://github.com/cuga-project/cuga-agent"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-02T09:03:22+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "IBM-Projektbericht: ein Benchmark, ein Modell und einzelne Läufe. Konfigurationen sind Optionen; keine unabhängige Betriebssicherheits- oder Überlegenheitsbestätigung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "IBM macht Werkzeugwahl und schrittweise Ausführung in CUGA konfigurierbar",
+              "verdict": "supported",
+              "reason": "Gegenprüfung prüft neue Optionen statt vermeintlich geänderter Defaults. Der begrenzte Konfigurationstitel hält diesem Unterschied stand.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+                "https://github.com/cuga-project/cuga-agent"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "IBM Research beschreibt am 1. Dezember Änderungen an CUGA, die mit unverändertem GPT-OSS-120B auf dem Unternehmensagenten-Benchmark VAKRA untersucht wurden.",
+              "verdict": "supported",
+              "reason": "Datiertes Original und Tabelle bestätigen dasselbe GPT-OSS-120B. Keine neue Modellveröffentlichung oder gleiche historische Testsamples behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+                "https://github.com/cuga-project/cuga-agent"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Dazu gehören einzelne Werkzeugaufrufe mit Prüfung des Zwischenergebnisses, eine konfigurierbare Vorauswahl aus großen Werkzeugkatalogen und eine kontrollierte Pipeline für die Endantwort.",
+              "verdict": "supported",
+              "reason": "Konfigurationsbeispiel hat codeact/off als Standard und Function Calling als Option. Der endgültige Text nennt Möglichkeiten, keine flächendeckend aktivierte Default-Sperre.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+                "https://github.com/cuga-project/cuga-agent"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Beitrag begrenzt die Ergebnisse auf einen Benchmark und ein Modell und weist darauf hin, dass jeder berichtete Wert aus einem einzelnen Lauf stammt.",
+              "verdict": "supported",
+              "reason": "Original nennt Single-Run-Ergebnisse und geschätzte Anteile ohne Einzelablation. Keine Ranglisten-, Gewinnprozent- oder allgemeine Sicherheitsbehauptung in der Meldung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+                "https://github.com/cuga-project/cuga-agent"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "IBM · CUGA",
+              "verdict": "supported",
+              "reason": "IBM · CUGA bezeichnet den im Original belegten Urheber und Gegenstand; keine zusätzliche Leistungsbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+                "https://github.com/cuga-project/cuga-agent"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "IBM konfiguriert Werkzeugwahl und Ausführung in CUGA",
+              "verdict": "supported",
+              "reason": "Gegenprüfung prüft neue Optionen statt vermeintlich geänderter Defaults. Der begrenzte Konfigurationstitel hält diesem Unterschied stand. Die kurze Vorschau bewahrt diesen begrenzten Aussagekern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+                "https://github.com/cuga-project/cuga-agent"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu CUGA, Werkzeugauswahl und schrittweiser Agentenausführung",
+              "verdict": "supported",
+              "reason": "Geplantes kubistisches zahnrad-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder Wirkversprechen. Der Build erzeugt das Symbol deterministisch; Sichtkontrolle folgt vor Commit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+                "https://github.com/cuga-project/cuga-agent"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"CUGA\" \"VAKRA\" \"single run\"",
+              "finding": "Originalabschnitt zu Grenzen erneut gelesen: ein Modell/ein Benchmark und Single Run; Eigenbericht, keine unabhängige Replikation.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+                "https://github.com/cuga-project/cuga-agent"
+              ]
+            },
+            {
+              "query": "\"CUGA\" \"VAKRA\" \"default\" \"function_calling\"",
+              "finding": "Konfiguration im Original erneut gelesen: codeact und off bleiben Defaults; function_calling und shortlister sind auswählbar. Meldung vermeidet Überlegenheits- und Default-Behauptungen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+                "https://github.com/cuga-project/cuga-agent"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Original 01.12.2026; Modellbezeichnung GPT-OSS-120B unverändert. Keine Gewinnprozentzahlen übernommen.",
+            "scopeAndQualifications": "Konfigurierbare Optionen; Standard bleibt teils codeact/off. Ein Modell/ein Benchmark/Single Runs begrenzen Ergebnisse.",
+            "sourceIndependence": "IBM-Projektblog und CUGA-Repository keine unabhängigen Evaluatoren; weitere Treffer überwiegend Wiedergaben.",
+            "contradictions": "Abweichende historische Baselines und geschätzte Gewinnanteile begründen keinen allgemeinen Leistungsvergleich. Finaltext verzichtet darauf."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-4",
+      "contentHash": "b1c74aca790e08e95699674ca3da9eb2e933a4209d1e29258cce310f36c3d170",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-02T09:03:22+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Ausschließlich Databricks-Anbieterquelle. Lakewatch in Beta; vollständige Coding-Reaktionsschleife noch nicht validiert, frühere Telemetrie teilweise manuell. Kein automatischer Remote-Stopp."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Databricks trennt lokale Agentenkontrollen von Fernzugriff und Reaktion",
+              "verdict": "supported",
+              "reason": "Der Databricks-Originalbeitrag unterscheidet lokale Runtime, entfernte Berechtigungen und autorisierte Reaktionen; der Titel beschreibt diese Architekturgrenzen.",
+              "sourceUrls": [
+                "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Databricks beschreibt am 1. Dezember einen Referenzablauf, der OpenShell-Kontrollen für lokale Coding-Agenten mit Unity-Catalog-Berechtigungen und Lakewatch-Auswertung verbindet.",
+              "verdict": "supported",
+              "reason": "Beitrag vom 01.12.2026, Einleitung und Referenzablauf verbinden lokale OpenShell-Kontrollen, Unity Catalog und Lakewatch-Auswertung.",
+              "sourceUrls": [
+                "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Lakewatch ist laut Beitrag in Beta; die vollständige Reaktionsschleife wurde für den beschriebenen Coding-Ablauf noch nicht validiert, und Teile einer früheren Demonstration nutzten manuell geladene Telemetrie.",
+              "verdict": "supported",
+              "reason": "FAQ nennt Beta. Abschnitt 5 sagt, die vollständige Schleife sei im Coding-Ablauf noch nicht gelaufen. Abschnitt 4 nennt manuell geladene Telemetrie der früheren Demo.",
+              "sourceUrls": [
+                "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Das Stoppen der lokalen Umgebung beendet zudem nicht automatisch bereits laufende Arbeit in Databricks.",
+              "verdict": "supported",
+              "reason": "Abschnitt 5 erklärt explizit, dass lokales Stoppen laufende Arbeit in Databricks nicht automatisch beendet; Remote-Status und Abbruch sind separat zu prüfen.",
+              "sourceUrls": [
+                "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "DATABRICKS · AGENTENSICHERHEIT",
+              "verdict": "supported",
+              "reason": "DATABRICKS · AGENTENSICHERHEIT bezeichnet den im Original belegten Urheber und Gegenstand; keine zusätzliche Leistungsbehauptung.",
+              "sourceUrls": [
+                "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Databricks trennt Agentenkontrollen und Fernzugriffe",
+              "verdict": "supported",
+              "reason": "Der Databricks-Originalbeitrag unterscheidet lokale Runtime, entfernte Berechtigungen und autorisierte Reaktionen; der Titel beschreibt diese Architekturgrenzen. Die kurze Vorschau bewahrt diesen begrenzten Aussagekern.",
+              "sourceUrls": [
+                "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zu lokalen Agentenkontrollen und getrennten Databricks-Fernzugriffen",
+              "verdict": "supported",
+              "reason": "Geplantes kubistisches schild-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder Wirkversprechen. Der Build erzeugt das Symbol deterministisch; Sichtkontrolle folgt vor Commit.",
+              "sourceUrls": [
+                "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-02T09:03:22+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Ausschließlich Databricks-Anbieterquelle. Lakewatch in Beta; vollständige Coding-Reaktionsschleife noch nicht validiert, frühere Telemetrie teilweise manuell. Kein automatischer Remote-Stopp."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Databricks trennt lokale Agentenkontrollen von Fernzugriff und Reaktion",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang trennt Referenzdesign, Trainingsdemo und noch nicht validierten Coding-Ablauf. Der Titel sagt nicht, dass eine fertige Abwehr allgemein verfügbar sei.",
+              "sourceUrls": [
+                "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Databricks beschreibt am 1. Dezember einen Referenzablauf, der OpenShell-Kontrollen für lokale Coding-Agenten mit Unity-Catalog-Berechtigungen und Lakewatch-Auswertung verbindet.",
+              "verdict": "supported",
+              "reason": "Das Original beschreibt ein vorgeschlagenes Referenzdesign und getrennte lokale/entfernte Verantwortungen. Kein Nachweis einer standardmäßig aktiven Gesamtlösung.",
+              "sourceUrls": [
+                "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Lakewatch ist laut Beitrag in Beta; die vollständige Reaktionsschleife wurde für den beschriebenen Coding-Ablauf noch nicht validiert, und Teile einer früheren Demonstration nutzten manuell geladene Telemetrie.",
+              "verdict": "supported",
+              "reason": "Erneut gelesene Abschnitte 4/5 und FAQ bestätigen manuelle Telemetrie, fehlenden vollständigen Coding-Test und Beta. Die frühere Trainingsdemo wird nicht als Coding-Validierung gewertet.",
+              "sourceUrls": [
+                "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Das Stoppen der lokalen Umgebung beendet zudem nicht automatisch bereits laufende Arbeit in Databricks.",
+              "verdict": "supported",
+              "reason": "Das Original warnt ausdrücklich vor fortlaufender Remote-Arbeit nach lokalem Stoppen. Keine automatische globale Quarantäne oder vollständige Auftragsbeendigung behauptet.",
+              "sourceUrls": [
+                "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "DATABRICKS · AGENTENSICHERHEIT",
+              "verdict": "supported",
+              "reason": "DATABRICKS · AGENTENSICHERHEIT bezeichnet den im Original belegten Urheber und Gegenstand; keine zusätzliche Leistungsbehauptung.",
+              "sourceUrls": [
+                "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Databricks trennt Agentenkontrollen und Fernzugriffe",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang trennt Referenzdesign, Trainingsdemo und noch nicht validierten Coding-Ablauf. Der Titel sagt nicht, dass eine fertige Abwehr allgemein verfügbar sei. Die kurze Vorschau bewahrt diesen begrenzten Aussagekern.",
+              "sourceUrls": [
+                "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zu lokalen Agentenkontrollen und getrennten Databricks-Fernzugriffen",
+              "verdict": "supported",
+              "reason": "Geplantes kubistisches schild-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder Wirkversprechen. Der Build erzeugt das Symbol deterministisch; Sichtkontrolle folgt vor Commit.",
+              "sourceUrls": [
+                "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Lakewatch\" \"coding workflow\" validated",
+              "finding": "Originalabschnitt What is validated erneut gelesen: Live-Schleife der früheren Trainingsdemo, nicht des Coding-Workflows. Daher keine fertig validierte automatische Abwehr.",
+              "sourceUrls": [
+                "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+              ]
+            },
+            {
+              "query": "\"OpenShell\" \"Lakewatch\" \"Beta\" \"manually\"",
+              "finding": "FAQ und Vorbereitung erneut gelesen: Beta, manuelle Telemetrie in früherer Demo, gesonderte Collector/Responder-Konfiguration. Lokaler Stop lässt Remote-Arbeit möglicherweise weiterlaufen.",
+              "sourceUrls": [
+                "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Beitrag 01.12.2026; Beta ohne erfundenes GA-Datum. Keine Erfolgsquote veröffentlicht.",
+            "scopeAndQualifications": "Coding-Referenzdesign ist nicht die frühere Trainingsdemo. Lokales Stoppen ist kein bestätigter Remote-Abbruch.",
+            "sourceIndependence": "Databricks ist Anbieter der beschriebenen Lösung. Wiedergebender Bericht mit auffälliger Indexdatierung zählt nicht als unabhängiger Test.",
+            "contradictions": "Werbliche Vollschutzlesart widerspricht den Einschränkungen. Endgültige Fakten nennen Beta, manuelle Telemetrie und ausstehende Coding-Validierung."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-5",
+      "contentHash": "089a63f08a8e5ea5e9af91e8ed3402946736ced94b2ea1e6d9f1f0412b16f0dc",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-02T09:03:22+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "GitHub-Plattformankündigung zu einem künftigen Termin. Gilt nur für entsprechende fragmenthaltige Callback-Adressen auf github.com, nicht für GHES oder sämtliche URL-Parameter."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "GitHub kündigt die Ablehnung von OAuth-Weiterleitungen mit URL-Fragment an",
+              "verdict": "supported",
+              "reason": "GitHubs datierte Originalankündigung kündigt die Ablehnung fragmenthaltiger Callback-Adressen an; der Titel behandelt eine künftige Plattformänderung.",
+              "sourceUrls": [
+                "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "GitHub kündigt am 30. November an, ab 1. Februar 2027 OAuth-Autorisierungsanfragen abzulehnen, deren Weiterleitungsadresse ein URL-Fragment nach dem Zeichen # enthält.",
+              "verdict": "supported",
+              "reason": "Originaldatum 30.11.2026, erster Absatz nennt 01.02.2027 als Durchsetzungsbeginn. Der nächste Absatz beschreibt das #-Fragment der Callback-Adresse.",
+              "sourceUrls": [
+                "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Betroffen sind entsprechende Callback-Adressen von GitHub Apps und OAuth Apps; bis zur Durchsetzung werden Warnungen angezeigt.",
+              "verdict": "supported",
+              "reason": "Originalabsätze 2–3 nennen GitHub Apps/OAuth Apps und zwischenzeitliche Warnungen in Einstellungen sowie beim Anmelden. Nicht sämtliche Apps pauschal betroffen.",
+              "sourceUrls": [
+                "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Änderung gilt für github.com in Free, Team und Enterprise Cloud, nicht für GitHub Enterprise Server.",
+              "verdict": "supported",
+              "reason": "Der letzte Sachabsatz begrenzt die Änderung auf github.com Free, Team und Enterprise Cloud und schließt GitHub Enterprise Server ausdrücklich aus.",
+              "sourceUrls": [
+                "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "GITHUB · OAUTH",
+              "verdict": "supported",
+              "reason": "GITHUB · OAUTH bezeichnet den im Original belegten Urheber und Gegenstand; keine zusätzliche Leistungsbehauptung.",
+              "sourceUrls": [
+                "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "GitHub setzt Frist für Callback-Adressen mit Fragment",
+              "verdict": "supported",
+              "reason": "GitHubs datierte Originalankündigung kündigt die Ablehnung fragmenthaltiger Callback-Adressen an; der Titel behandelt eine künftige Plattformänderung. Die kurze Vorschau bewahrt diesen begrenzten Aussagekern.",
+              "sourceUrls": [
+                "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schlosssymbol zur GitHub-Frist für OAuth-Callback-Adressen mit URL-Fragment",
+              "verdict": "supported",
+              "reason": "Geplantes kubistisches schloss-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder Wirkversprechen. Der Build erzeugt das Symbol deterministisch; Sichtkontrolle folgt vor Commit.",
+              "sourceUrls": [
+                "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-02T09:03:22+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "GitHub-Plattformankündigung zu einem künftigen Termin. Gilt nur für entsprechende fragmenthaltige Callback-Adressen auf github.com, nicht für GHES oder sämtliche URL-Parameter."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "GitHub kündigt die Ablehnung von OAuth-Weiterleitungen mit URL-Fragment an",
+              "verdict": "supported",
+              "reason": "Gezielte Gegenrecherchen finden dieselbe GitHub-Änderung; der Titel bleibt bei der Ankündigung und erfasst nicht alle URL-Parameter.",
+              "sourceUrls": [
+                "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "GitHub kündigt am 30. November an, ab 1. Februar 2027 OAuth-Autorisierungsanfragen abzulehnen, deren Weiterleitungsadresse ein URL-Fragment nach dem Zeichen # enthält.",
+              "verdict": "supported",
+              "reason": "Original erneut geöffnet: Veröffentlichung 30.11.2026, angekündigte Durchsetzung 01.02.2027. Keine frühere bereits erfolgte Abschaltung behauptet.",
+              "sourceUrls": [
+                "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Betroffen sind entsprechende Callback-Adressen von GitHub Apps und OAuth Apps; bis zur Durchsetzung werden Warnungen angezeigt.",
+              "verdict": "supported",
+              "reason": "Fragment # von Query-Parametern getrennt. Nur entsprechende registrierte/verwendete Callback-Adressen betroffen; Warnphase nicht mit sofortiger Ablehnung gleichgesetzt.",
+              "sourceUrls": [
+                "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Änderung gilt für github.com in Free, Team und Enterprise Cloud, nicht für GitHub Enterprise Server.",
+              "verdict": "supported",
+              "reason": "Cloud-Pläne und Ausnahme GHES im Original gegengeprüft. Keine gesetzliche Pflicht und kein pauschaler Enterprise-Server-Rollout abgeleitet.",
+              "sourceUrls": [
+                "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "GITHUB · OAUTH",
+              "verdict": "supported",
+              "reason": "GITHUB · OAUTH bezeichnet den im Original belegten Urheber und Gegenstand; keine zusätzliche Leistungsbehauptung.",
+              "sourceUrls": [
+                "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "GitHub setzt Frist für Callback-Adressen mit Fragment",
+              "verdict": "supported",
+              "reason": "Gezielte Gegenrecherchen finden dieselbe GitHub-Änderung; der Titel bleibt bei der Ankündigung und erfasst nicht alle URL-Parameter. Die kurze Vorschau bewahrt diesen begrenzten Aussagekern.",
+              "sourceUrls": [
+                "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schlosssymbol zur GitHub-Frist für OAuth-Callback-Adressen mit URL-Fragment",
+              "verdict": "supported",
+              "reason": "Geplantes kubistisches schloss-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder Wirkversprechen. Der Build erzeugt das Symbol deterministisch; Sichtkontrolle folgt vor Commit.",
+              "sourceUrls": [
+                "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"redirect URI fragments\" \"February 1, 2027\"",
+              "finding": "Erneut geöffneter GitHub-Originaleintrag bestätigt Frist 01.02.2027 und vorherige Warnungen; wiedergebende Kalender sind keine zusätzliche Bestätigung.",
+              "sourceUrls": [
+                "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+              ]
+            },
+            {
+              "query": "\"GitHub\" \"fragment\" \"Enterprise Server\" OAuth",
+              "finding": "Originalschluss bestätigt github.com Free/Team/Enterprise Cloud und ausdrückliche Ausnahme GHES. Die Meldung bleibt auf fragmenthaltige OAuth-/GitHub-App-Callbacks beschränkt.",
+              "sourceUrls": [
+                "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Ankündigung 30.11.2026; Durchsetzung 01.02.2027; keine frühere Abschaltung behauptet.",
+            "scopeAndQualifications": "Fragmenthaltige Redirect-URIs entsprechender GitHub/OAuth Apps auf github.com; GHES ausgenommen.",
+            "sourceIndependence": "GitHub ist maßgebliche Plattformquelle; Kalender und Artikel wiederholen die Ankündigung, keine unabhängige Funktionsprüfung.",
+            "contradictions": "RFC-Abschnittsverweis im Original nicht als eigene Rechts-/Normbehauptung übernommen. Fragment nicht mit Query-Parameter verwechselt."
+          }
+        }
+      ]
     }
   ]
 }
