@@ -2,6 +2,76 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-12-03-1",
+      "date": "2026-12-03",
+      "number": 1,
+      "title": "Serica schließt erste SAP-Migrationsphase für übernahmefähige ERP-Prozesse ab",
+      "text": "Fakten: SAP meldet am 2. Dezember, dass Serica Energy S/4HANA Private Cloud über RISE with SAP eingeführt hat. Die erste abgeschlossene Phase betrifft Finanzen, Beschaffung und Arbeitsmanagement für die West of Shetland Gas Plant; die Migration begann im November 2025. Weitere Einführungen etwa von Cloud ALM, GRC und BTP sind geplant, während der Einsatz von Business AI und Joule noch geprüft wird.\nEinordnung: Der fachliche Kern ist die Integration zugekaufter Geschäftsteile in gemeinsame Daten und Prozesse. Der Fall zeigt, warum Datenverantwortung und organisatorisches Änderungsmanagement bereits zur ERP-Migration gehören. Grundlage ist ausschließlich die SAP-Pressemitteilung mit Kundenstatement; weder ein unabhängig gemessener Projekterfolg noch bereits produktiv eingesetzte KI wird behauptet.\nQuellen: https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/",
+      "og": {
+        "og_kategorie": "SAP · S/4HANA",
+        "og_titel": "Serica schließt erste SAP-Migrationsphase ab",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu Sericas erster SAP-Migrationsphase und gemeinsamen ERP-Prozessen"
+      }
+    },
+    {
+      "id": "2026-12-03-2",
+      "date": "2026-12-03",
+      "number": 2,
+      "title": "Ai2 veröffentlicht MolmoWeb 2 für visuelle Browseragenten",
+      "text": "Fakten: Ai2 hat am 2. Dezember MolmoWeb 2 mit Gewichten und Trainingsdaten für drei Modellgrößen von 4B bis 27B vorgestellt. Auf zwei Phasen überwachten Trainings folgt Reinforcement Learning auf echten Webseiten. Für das 27B-Modell berichtet das Team auf Odysseys 46,0 Prozent vollständig gelöste Aufgaben und auf WebTailBench-Refusals eine Ablehnungsquote schädlicher Anfragen von 95,5 Prozent.\nEinordnung: Für die Automatisierung von Weboberflächen sind Aufgabenerfolg und das Unterlassen unzulässiger Aktionen getrennte Qualitätsziele. Der offene Code erleichtert eigene Prüfungen auf den tatsächlich benötigten Masken und Abläufen. Die Zahlen sind Projektmessungen auf unterschiedlichen Benchmarks, keine allgemeine Sicherheitsgarantie oder nachgewiesene Zuverlässigkeit auf betrieblichen Portalen.\nQuellen: https://huggingface.co/blog/allenai/molmoweb2 | https://github.com/allenai/molmoweb",
+      "og": {
+        "og_kategorie": "AI2 · MOLMOWEB 2",
+        "og_titel": "Ai2 öffnet MolmoWeb 2 für visuelle Browseragenten",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zu MolmoWeb 2 und der getrennten Bewertung von Erfolg und Ablehnung"
+      }
+    },
+    {
+      "id": "2026-12-03-3",
+      "date": "2026-12-03",
+      "number": 3,
+      "title": "AWS erprobt isolierte Datenbankzweige für Aurora-Migrationstests",
+      "text": "Fakten: AWS hat am 2. Dezember Database Branching für Aurora PostgreSQL als Vorschau angekündigt. Zweige besitzen eigene Serverless-Rechenleistung und Copy-on-Write-Speicher, sodass Teständerungen die Produktionsdaten nicht verändern. Die Vorschau gilt für PostgreSQL-Versionen ab 17 in Ohio, Frankfurt und Mumbai; die Dokumentation empfiehlt sie ausdrücklich nicht für Produktionsworkloads.\nEinordnung: Für Schemaänderungen durch Entwicklungsteams oder Coding-Agenten können parallele Testzweige den Engpass einer gemeinsamen Testdatenbank verringern. Die technische Isolation ersetzt jedoch keine Prüfung von Zugriffsrechten und der zulässigen Verwendung produktionsnaher Daten. Alle Funktionsangaben stammen von AWS; die Vorschau ist keine allgemeine Produktionsfreigabe.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/ | https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html",
+      "og": {
+        "og_kategorie": "AWS · AURORA POSTGRESQL",
+        "og_titel": "AWS erprobt Datenbankzweige für Migrationstests",
+        "og_fakten": [],
+        "og_icon": "cloud",
+        "og_alt": "Kubistische Karte mit Cloudsymbol zu isolierten Aurora-Datenbankzweigen für Migrationstests"
+      }
+    },
+    {
+      "id": "2026-12-03-4",
+      "date": "2026-12-03",
+      "number": 4,
+      "title": "ServiceNow erweitert EVA-Bench um mehrsprachige Unternehmensdialoge",
+      "text": "Fakten: ServiceNow AI hat am 2. Dezember EVA-Multilingual mit 213 Unternehmensszenarien in neun Sprachen einschließlich Deutsch vorgestellt. Der Benchmark umfasst Kundenservice im Luftverkehr, Personalprozesse im medizinischen Bereich und IT-Service-Management; lokalisierte Daten werden durch sprachbezogene Bewertungsregeln ergänzt. Die Tests verwenden simulierte Anrufende und modellbasierte Bewerter; englische Szenarien wurden dreimal, lokalisierte Szenarien jeweils einmal durchlaufen.\nEinordnung: Für sprachgesteuerte Unternehmensprozesse reicht eine gute englische Ranglistenposition nicht aus: Buchstaben, Kennungen und Tool-Argumente müssen auch im Zielmarkt korrekt übertragen werden. Der Projektbericht erlaubt gezieltere Abnahmetests, belegt aber keine Zuverlässigkeit bei österreichischen Dialekten, realem Hintergrundlärm oder beliebigen weiteren Sprachen. Die Ergebnisse stammen vom Benchmark-Team.\nQuellen: https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "og": {
+        "og_kategorie": "SERVICENOW · EVA-MULTILINGUAL",
+        "og_titel": "ServiceNow prüft Sprachagenten in neun Sprachen",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zu EVA-Multilingual und mehrsprachigen Unternehmensdialogen"
+      }
+    },
+    {
+      "id": "2026-12-03-5",
+      "date": "2026-12-03",
+      "number": 5,
+      "title": "EU-Kommission konsultiert Auslegung neuer Verbote missbräuchlicher KI-Inhalte",
+      "text": "Fakten: Die EU-Kommission hat am 2. Dezember eine Konsultation zu einem Leitlinienentwurf für KI-Systeme zur Erzeugung nicht einvernehmlicher intimer Inhalte und Missbrauchsdarstellungen von Kindern eröffnet. Der Entwurf soll unter anderem Begriffe, Verantwortlichkeiten von Anbietern und Betreibern sowie den Anwendungsbereich und Gegenmaßnahmen erläutern. Rückmeldungen sind bis 8. Januar 2027 um 22 Uhr MEZ möglich; konsultiert wird ein Entwurf, keine abschließend verabschiedete Leitlinie.\nEinordnung: Für KI-Governance ist relevant, wie zulässige Anwendungsfälle abgegrenzt, Missbrauchsrisiken bewertet und Anbieter- sowie Betreiberrollen dokumentiert werden. Organisationen mit entsprechenden generativen Funktionen können die Konsultation für konkrete Umsetzungsfragen nutzen. Die Meldung beschreibt das offizielle Konsultationsverfahren; daraus wird keine pauschale Pflicht für jedes KI-Projekt abgeleitet.\nQuellen: https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+      "og": {
+        "og_kategorie": "EU · KI-GOVERNANCE",
+        "og_titel": "EU konsultiert Leitlinien zu missbräuchlichen KI-Inhalten",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zur EU-Konsultation über die Auslegung von Verboten für KI-Inhalte"
+      }
+    },
+    {
       "id": "2026-12-02-1",
       "date": "2026-12-02",
       "number": 1,

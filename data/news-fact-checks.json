@@ -23960,6 +23960,936 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-03-1",
+      "contentHash": "0007e8eef553ecaeecd5a896250d27b3b22658c02e239847c59ee86c70966527",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-03T09:19:37+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Ausschließlich SAP-Pressemitteilung mit Kundenstatement; keine unabhängige Wirkungsmessung. Erste Migrationsphase abgeschlossen, weitere Module geplant und KI/Joule erst in Prüfung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Serica schließt erste SAP-Migrationsphase für übernahmefähige ERP-Prozesse ab",
+              "verdict": "supported",
+              "reason": "SAPs datierte Pressemitteilung berichtet die abgeschlossene erste Phase und nennt die Übernahmeintegration als Ziel. Der Titel behauptet keinen Abschluss der gesamten Transformationsroadmap.",
+              "sourceUrls": [
+                "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "SAP meldet am 2. Dezember, dass Serica Energy S/4HANA Private Cloud über RISE with SAP eingeführt hat.",
+              "verdict": "supported",
+              "reason": "Originaleinleitung vom 02.12.2026 nennt deployed S/4HANA Private Cloud via RISE with SAP. Die Meldung schreibt dies ausdrücklich SAP zu.",
+              "sourceUrls": [
+                "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die erste abgeschlossene Phase betrifft Finanzen, Beschaffung und Arbeitsmanagement für die West of Shetland Gas Plant; die Migration begann im November 2025.",
+              "verdict": "supported",
+              "reason": "Originalabsatz 3 nennt finance, supply function, work management, West of Shetland Gas Plant und Beginn November 2025; Folgeabsatz bestätigt die abgeschlossene erste Phase.",
+              "sourceUrls": [
+                "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Weitere Einführungen etwa von Cloud ALM, GRC und BTP sind geplant, während der Einsatz von Business AI und Joule noch geprüft wird.",
+              "verdict": "supported",
+              "reason": "Originalabsatz zur Roadmap nennt künftige Erweiterungen um Cloud ALM, GRC und BTP sowie exploring Business AI/Joule. Geplant und geprüft sind im endgültigen Fakt erhalten.",
+              "sourceUrls": [
+                "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SAP · S/4HANA",
+              "verdict": "supported",
+              "reason": "SAP · S/4HANA ordnet dem belegten Urheber und Gegenstand zu; keine neue Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Serica schließt erste SAP-Migrationsphase ab",
+              "verdict": "supported",
+              "reason": "SAPs datierte Pressemitteilung berichtet die abgeschlossene erste Phase und nennt die Übernahmeintegration als Ziel. Der Titel behauptet keinen Abschluss der gesamten Transformationsroadmap. Verkürzte Vorschau hält diesen Aussagekern; keine weiteren Zahlen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu Sericas erster SAP-Migrationsphase und gemeinsamen ERP-Prozessen",
+              "verdict": "supported",
+              "reason": "Beschreibung des vom bestehenden Build deterministisch erzeugten kubistischen zahnrad-Symbols und des geprüften Themas. Keine zusätzliche Behauptung; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-03T09:19:37+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Ausschließlich SAP-Pressemitteilung mit Kundenstatement; keine unabhängige Wirkungsmessung. Erste Migrationsphase abgeschlossen, weitere Module geplant und KI/Joule erst in Prüfung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Serica schließt erste SAP-Migrationsphase für übernahmefähige ERP-Prozesse ab",
+              "verdict": "supported",
+              "reason": "Gegenprüfung trennt erste abgeschlossene Migration von künftigem Ausbau; übernahmefähig ist das erklärte Architekturziel, kein unabhängig gemessener Geschäftserfolg.",
+              "sourceUrls": [
+                "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "SAP meldet am 2. Dezember, dass Serica Energy S/4HANA Private Cloud über RISE with SAP eingeführt hat.",
+              "verdict": "supported",
+              "reason": "Veröffentlichungsdatum 02.12. erneut im Original geprüft; das ist der Berichtszeitpunkt, kein behaupteter Go-live exakt an diesem Tag.",
+              "sourceUrls": [
+                "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die erste abgeschlossene Phase betrifft Finanzen, Beschaffung und Arbeitsmanagement für die West of Shetland Gas Plant; die Migration begann im November 2025.",
+              "verdict": "supported",
+              "reason": "Beginn November 2025 und erste abgeschlossene Phase sind belegt. Acht Monate aus der Quelle wurden nicht zu einer erfundenen Abschlussdatierung oder einem Projektvergleich umgerechnet.",
+              "sourceUrls": [
+                "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Weitere Einführungen etwa von Cloud ALM, GRC und BTP sind geplant, während der Einsatz von Business AI und Joule noch geprüft wird.",
+              "verdict": "supported",
+              "reason": "Kritisch erneut gelesen: Cloud ALM/GRC/BTP liegen in der Roadmap, AI/Joule wird erst geprüft. Keine bereits produktive KI behauptet.",
+              "sourceUrls": [
+                "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SAP · S/4HANA",
+              "verdict": "supported",
+              "reason": "SAP · S/4HANA ordnet dem belegten Urheber und Gegenstand zu; keine neue Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Serica schließt erste SAP-Migrationsphase ab",
+              "verdict": "supported",
+              "reason": "Gegenprüfung trennt erste abgeschlossene Migration von künftigem Ausbau; übernahmefähig ist das erklärte Architekturziel, kein unabhängig gemessener Geschäftserfolg. Verkürzte Vorschau hält diesen Aussagekern; keine weiteren Zahlen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu Sericas erster SAP-Migrationsphase und gemeinsamen ERP-Prozessen",
+              "verdict": "supported",
+              "reason": "Beschreibung des vom bestehenden Build deterministisch erzeugten kubistischen zahnrad-Symbols und des geprüften Themas. Keine zusätzliche Behauptung; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Serica\" \"SAP\" \"December 2\" \"2026\" migration Joule",
+              "finding": "Die Suche führt zur SAP-Mitteilung, keine belastbare unabhängige Wirkungsmessung gefunden. Original-Roadmap erneut geprüft: KI/Joule erst exploring.",
+              "sourceUrls": [
+                "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/"
+              ]
+            },
+            {
+              "query": "\"Serica\" \"S/4HANA\" \"eight months\" deployment",
+              "finding": "Original berichtet acht Monate und erste abgeschlossene Phase. Veröffentlichung und Abschluss nicht gleichgesetzt; weitere Einführungen ausdrücklich geplant.",
+              "sourceUrls": [
+                "https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "SAP-Bericht 02.12.2026; Migrationsbeginn November 2025. Kein erfundener Go-live-Tag oder quantifizierter Nutzen.",
+            "scopeAndQualifications": "Erste Phase mit Finanzen/Supply/Work Management für Gaswerk; spätere Module und mögliche KI getrennt.",
+            "sourceIndependence": "SAP-Pressemitteilung mit Kundenstatement ist eine interessengebundene Quelle, keine unabhängige Projektprüfung.",
+            "contradictions": "Kein Widerspruch im begrenzten Text. Gesamtroadmap und KI sind nicht als bereits abgeschlossen dargestellt."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-2",
+      "contentHash": "d5fc589cb0a2a43df95586c19b56aac2920dd9fc55c9efa5131b696a1338beee",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-03T09:19:37+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Ai2-Projektmessungen auf unterschiedlichen Benchmarks, keine unabhängige allgemeine Sicherheitsvalidierung. Login- und Zahlungsabläufe waren kein Trainingsschwerpunkt; nicht alle schädlichen Anfragen werden abgelehnt."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Ai2 veröffentlicht MolmoWeb 2 für visuelle Browseragenten",
+              "verdict": "supported",
+              "reason": "Datierter Ai2-Projektbeitrag und tatsächlich gelesene README belegen die Veröffentlichung visueller Browseragenten; kein universeller autonomer Unternehmensassistent behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmoweb2",
+                "https://github.com/allenai/molmoweb"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Ai2 hat am 2. Dezember MolmoWeb 2 mit Gewichten und Trainingsdaten für drei Modellgrößen von 4B bis 27B vorgestellt.",
+              "verdict": "supported",
+              "reason": "Ai2-Beitrag vom 02.12. nennt veröffentlichte Gewichte und Daten in drei Größen zwischen 4B und 27B. Repository führt 4B, 9B und 27B auf.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmoweb2",
+                "https://github.com/allenai/molmoweb"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Auf zwei Phasen überwachten Trainings folgt Reinforcement Learning auf echten Webseiten.",
+              "verdict": "supported",
+              "reason": "Abschnitt Learning through RL nennt zwei SFT-Phasen und anschließendes RL auf Live-Webseiten; README-Modelltabelle bestätigt diese Reihenfolge.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmoweb2",
+                "https://github.com/allenai/molmoweb"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Für das 27B-Modell berichtet das Team auf Odysseys 46,0 Prozent vollständig gelöste Aufgaben und auf WebTailBench-Refusals eine Ablehnungsquote schädlicher Anfragen von 95,5 Prozent.",
+              "verdict": "supported",
+              "reason": "Ai2-Beitrag nennt für 27B auf Odysseys 46,0 Prozent perfect completion und 95,5 Prozent Refusal auf WebTailBench-Refusals. Verschiedene Benchmarks und Maße werden im Text getrennt bezeichnet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmoweb2",
+                "https://github.com/allenai/molmoweb"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AI2 · MOLMOWEB 2",
+              "verdict": "supported",
+              "reason": "AI2 · MOLMOWEB 2 ordnet dem belegten Urheber und Gegenstand zu; keine neue Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmoweb2",
+                "https://github.com/allenai/molmoweb"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Ai2 öffnet MolmoWeb 2 für visuelle Browseragenten",
+              "verdict": "supported",
+              "reason": "Datierter Ai2-Projektbeitrag und tatsächlich gelesene README belegen die Veröffentlichung visueller Browseragenten; kein universeller autonomer Unternehmensassistent behauptet. Verkürzte Vorschau hält diesen Aussagekern; keine weiteren Zahlen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmoweb2",
+                "https://github.com/allenai/molmoweb"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu MolmoWeb 2 und der getrennten Bewertung von Erfolg und Ablehnung",
+              "verdict": "supported",
+              "reason": "Beschreibung des vom bestehenden Build deterministisch erzeugten kubistischen dokument-Symbols und des geprüften Themas. Keine zusätzliche Behauptung; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmoweb2",
+                "https://github.com/allenai/molmoweb"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-03T09:19:37+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Ai2-Projektmessungen auf unterschiedlichen Benchmarks, keine unabhängige allgemeine Sicherheitsvalidierung. Login- und Zahlungsabläufe waren kein Trainingsschwerpunkt; nicht alle schädlichen Anfragen werden abgelehnt."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Ai2 veröffentlicht MolmoWeb 2 für visuelle Browseragenten",
+              "verdict": "supported",
+              "reason": "Gegenprüfung begrenzt die Veröffentlichung auf visuelles Webhandeln und trennt Erfolg, Ablehnung und tatsächliche Sicherheit. Kein Ranglistensieg über alle Modelle behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmoweb2",
+                "https://github.com/allenai/molmoweb",
+                "https://huggingface.co/allenai/molmoweb2_27B"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Ai2 hat am 2. Dezember MolmoWeb 2 mit Gewichten und Trainingsdaten für drei Modellgrößen von 4B bis 27B vorgestellt.",
+              "verdict": "supported",
+              "reason": "Blog und Repository stimmen in drei Modellgrößen überein; anderslautende Sekundärangaben zu 13B nicht übernommen. Modellbezeichnungen sind keine neu berechneten Gesamtparameterzahlen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmoweb2",
+                "https://github.com/allenai/molmoweb",
+                "https://huggingface.co/allenai/molmoweb2_27B"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Auf zwei Phasen überwachten Trainings folgt Reinforcement Learning auf echten Webseiten.",
+              "verdict": "supported",
+              "reason": "Zwei SFT-Stufen plus RL erneut gegen Modelltabelle geprüft. Live-Webtraining ist nicht eine allgemeine Validierung betrieblicher Login-/Zahlungsabläufe.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmoweb2",
+                "https://github.com/allenai/molmoweb",
+                "https://huggingface.co/allenai/molmoweb2_27B"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Für das 27B-Modell berichtet das Team auf Odysseys 46,0 Prozent vollständig gelöste Aufgaben und auf WebTailBench-Refusals eine Ablehnungsquote schädlicher Anfragen von 95,5 Prozent.",
+              "verdict": "supported",
+              "reason": "46,0 gehört ausschließlich zum 27B-Modell und Odysseys perfect; 95,5 zur Refusal-Quote eines anderen Tests. Modellkarte warnt vor verbleibenden schädlichen Aktionen und wiederholungsabhängigen Ergebnissen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmoweb2",
+                "https://github.com/allenai/molmoweb",
+                "https://huggingface.co/allenai/molmoweb2_27B"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AI2 · MOLMOWEB 2",
+              "verdict": "supported",
+              "reason": "AI2 · MOLMOWEB 2 ordnet dem belegten Urheber und Gegenstand zu; keine neue Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmoweb2",
+                "https://github.com/allenai/molmoweb",
+                "https://huggingface.co/allenai/molmoweb2_27B"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Ai2 öffnet MolmoWeb 2 für visuelle Browseragenten",
+              "verdict": "supported",
+              "reason": "Gegenprüfung begrenzt die Veröffentlichung auf visuelles Webhandeln und trennt Erfolg, Ablehnung und tatsächliche Sicherheit. Kein Ranglistensieg über alle Modelle behauptet. Verkürzte Vorschau hält diesen Aussagekern; keine weiteren Zahlen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmoweb2",
+                "https://github.com/allenai/molmoweb",
+                "https://huggingface.co/allenai/molmoweb2_27B"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu MolmoWeb 2 und der getrennten Bewertung von Erfolg und Ablehnung",
+              "verdict": "supported",
+              "reason": "Beschreibung des vom bestehenden Build deterministisch erzeugten kubistischen dokument-Symbols und des geprüften Themas. Keine zusätzliche Behauptung; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmoweb2",
+                "https://github.com/allenai/molmoweb",
+                "https://huggingface.co/allenai/molmoweb2_27B"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"MolmoWeb 2\" \"95.5\" \"limitations\"",
+              "finding": "Modellkarte tatsächlich geöffnet: Login/Payments kein Trainingsfokus, Single-Turn-Aufgaben, zusammengesetzte Fehler; 95,5 ist kein vollständiger Schutz.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmoweb2",
+                "https://github.com/allenai/molmoweb",
+                "https://huggingface.co/allenai/molmoweb2_27B"
+              ]
+            },
+            {
+              "query": "\"MolmoWeb 2\" \"46.0\" \"62K\" \"34\"",
+              "finding": "Blog nennt rund 34K Trajektorien, aktuelles Repository 62K. Keine Datenmengenzahl in finalen Artikel übernommen. Ergebnis 46,0 stimmt im Original und in der Repo-Tabelle für 27B überein.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmoweb2",
+                "https://github.com/allenai/molmoweb",
+                "https://huggingface.co/allenai/molmoweb2_27B"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Blog 02.12.2026, drei Größen 4B bis 27B. 46,0 Odysseys perfect und 95,5 Refusal getrennt.",
+            "scopeAndQualifications": "Visueller Browseragent, keine Desktop-/Coding-Allzweckfunktion. Benchmarkwerte garantieren keinen sicheren Betrieb.",
+            "sourceIndependence": "Ai2-Blog, Repository und Modellkarte gehören zum selben Projekt; Hosting bei HF ist keine unabhängige Replikation.",
+            "contradictions": "34K versus 62K Trajektorien in Blog/Repo nicht aufgelöst und nicht übernommen. Keine Ranglisten- oder Datenvollständigkeitsbehauptung im finalen Text."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-3",
+      "contentHash": "f3b7c7a8070328708e8d9ba2602d0f1561b6a23a6f9ee4f1ef1e42e83b26b3f7",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-03T09:19:37+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "AWS-Herstellerangaben. Preview für PostgreSQL 17+ in drei Regionen; Dokumentation empfiehlt keine Produktionsworkloads. Isolation ersetzt keine Berechtigungs- und Datenschutzprüfung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS erprobt isolierte Datenbankzweige für Aurora-Migrationstests",
+              "verdict": "supported",
+              "reason": "AWS-Originalankündigung und User Guide belegen isolierte Testzweige als Preview. Erprobt im Titel verhindert eine allgemeine Produktionsfreigabe.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+                "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 2. Dezember Database Branching für Aurora PostgreSQL als Vorschau angekündigt.",
+              "verdict": "supported",
+              "reason": "Originaldatum 02.12.2026, Titel und erster Absatz bezeichnen Database Branching für Aurora PostgreSQL ausdrücklich als Preview.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+                "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Zweige besitzen eigene Serverless-Rechenleistung und Copy-on-Write-Speicher, sodass Teständerungen die Produktionsdaten nicht verändern.",
+              "verdict": "supported",
+              "reason": "Ankündigung Absatz 2 und User Guide Einleitung nennen eigenes Serverless Compute und Copy-on-Write; Tests verändern weder Produktionsdaten noch andere Branches.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+                "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Vorschau gilt für PostgreSQL-Versionen ab 17 in Ohio, Frankfurt und Mumbai; die Dokumentation empfiehlt sie ausdrücklich nicht für Produktionsworkloads.",
+              "verdict": "supported",
+              "reason": "User Guide nennt Version 17 und höher in Ohio, Frankfurt und Mumbai und rät explizit von Produktionsworkloads ab. Ankündigung bestätigt Versionen/Regionen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+                "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · AURORA POSTGRESQL",
+              "verdict": "supported",
+              "reason": "AWS · AURORA POSTGRESQL ordnet dem belegten Urheber und Gegenstand zu; keine neue Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+                "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS erprobt Datenbankzweige für Migrationstests",
+              "verdict": "supported",
+              "reason": "AWS-Originalankündigung und User Guide belegen isolierte Testzweige als Preview. Erprobt im Titel verhindert eine allgemeine Produktionsfreigabe. Verkürzte Vorschau hält diesen Aussagekern; keine weiteren Zahlen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+                "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zu isolierten Aurora-Datenbankzweigen für Migrationstests",
+              "verdict": "supported",
+              "reason": "Beschreibung des vom bestehenden Build deterministisch erzeugten kubistischen cloud-Symbols und des geprüften Themas. Keine zusätzliche Behauptung; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+                "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-03T09:19:37+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "AWS-Herstellerangaben. Preview für PostgreSQL 17+ in drei Regionen; Dokumentation empfiehlt keine Produktionsworkloads. Isolation ersetzt keine Berechtigungs- und Datenschutzprüfung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS erprobt isolierte Datenbankzweige für Aurora-Migrationstests",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang unterscheidet Testzweige von produktiver Datenbanknutzung; im Titel bleibt Vorschau/Erprobung erkennbar.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+                "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 2. Dezember Database Branching für Aurora PostgreSQL als Vorschau angekündigt.",
+              "verdict": "supported",
+              "reason": "Ankündigung vom 02.12. erneut gelesen, User Guide ausdrücklich Preview. Keine allgemein verfügbare Produktionsfunktion behauptet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+                "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Zweige besitzen eigene Serverless-Rechenleistung und Copy-on-Write-Speicher, sodass Teständerungen die Produktionsdaten nicht verändern.",
+              "verdict": "supported",
+              "reason": "Isolation schützt vor Testschreibzugriffen auf den Elternbestand; daraus folgt keine garantierte Datenanonymisierung oder unbegrenzte Zugriffssicherheit. Die Einordnung fordert eigene Berechtigungsprüfung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+                "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Vorschau gilt für PostgreSQL-Versionen ab 17 in Ohio, Frankfurt und Mumbai; die Dokumentation empfiehlt sie ausdrücklich nicht für Produktionsworkloads.",
+              "verdict": "supported",
+              "reason": "Originaldokumentation bestätigt 17+, drei Regionen und ausdrückliche Nichtempfehlung für Produktionsworkloads. Kein weltweiter Rollout und kein kostenfreier Gesamtdienst behauptet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+                "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · AURORA POSTGRESQL",
+              "verdict": "supported",
+              "reason": "AWS · AURORA POSTGRESQL ordnet dem belegten Urheber und Gegenstand zu; keine neue Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+                "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS erprobt Datenbankzweige für Migrationstests",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang unterscheidet Testzweige von produktiver Datenbanknutzung; im Titel bleibt Vorschau/Erprobung erkennbar. Verkürzte Vorschau hält diesen Aussagekern; keine weiteren Zahlen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+                "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zu isolierten Aurora-Datenbankzweigen für Migrationstests",
+              "verdict": "supported",
+              "reason": "Beschreibung des vom bestehenden Build deterministisch erzeugten kubistischen cloud-Symbols und des geprüften Themas. Keine zusätzliche Behauptung; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+                "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Aurora\" \"database branching\" \"preview\" \"production workloads\"",
+              "finding": "User Guide tatsächlich erneut gelesen: Preview-Verhalten kann sich ändern, für Produktionsworkloads nicht empfohlen. Keine fremden Empfehlungen zur sofortigen Produktion übernommen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+                "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html"
+              ]
+            },
+            {
+              "query": "\"Aurora PostgreSQL\" \"branching\" \"Frankfurt\" \"17\"",
+              "finding": "Ankündigung und User Guide bestätigen Version 17+ und genau Ohio/Frankfurt/Mumbai. Andere Postgres-Anbieter sind kein Nachweis für Auroras Funktionsumfang.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
+                "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "AWS-Ankündigung 02.12.2026, PostgreSQL 17+, Ohio/Frankfurt/Mumbai aus Originaldokumentation.",
+            "scopeAndQualifications": "Copy-on-Write für Tests, Preview und keine Empfehlung produktiver Workloads ausdrücklich sichtbar.",
+            "sourceIndependence": "AWS-Ankündigung und User Guide sind derselbe Hersteller; kein unabhängiger Sicherheits-/Leistungsnachweis.",
+            "contradictions": "Werbliche Sicherheit nicht zur vollständigen Datenschutzgarantie erweitert. Dokumentierter Preview-Vorbehalt bestimmt den finalen Text."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-4",
+      "contentHash": "a09f37922f87dc105858aeb825e20f44a65815587041967e8358d165cea04823",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-03T09:19:37+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "ServiceNow-Projektbericht mit synthetischen Anrufenden und LLM-Bewertern. Lokalisierte englische Szenarien, neun Sprachen und unterschiedlich viele Trials; keine österreichische Dialekt-/Lärmvalidierung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "ServiceNow erweitert EVA-Bench um mehrsprachige Unternehmensdialoge",
+              "verdict": "supported",
+              "reason": "ServiceNow-AI-Originalbeitrag führt EVA-Multilingual als neue Erweiterung des vorhandenen EVA-Bench ein; kein neuer operativer Sprachdienst behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "ServiceNow AI hat am 2. Dezember EVA-Multilingual mit 213 Unternehmensszenarien in neun Sprachen einschließlich Deutsch vorgestellt.",
+              "verdict": "supported",
+              "reason": "Datiert 02.12.2026, Einleitung nennt 213 Szenarien in neun Sprachen; Sprachliste enthält Deutsch. Neun insgesamt, nicht neun zusätzlich.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Benchmark umfasst Kundenservice im Luftverkehr, Personalprozesse im medizinischen Bereich und IT-Service-Management; lokalisierte Daten werden durch sprachbezogene Bewertungsregeln ergänzt.",
+              "verdict": "supported",
+              "reason": "Abschnitt Extending EVA nennt airline CSM, medical HR und ITSM; erklärt lokalisierte Anruferdaten und language-aware judge guidance.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Tests verwenden simulierte Anrufende und modellbasierte Bewerter; englische Szenarien wurden dreimal, lokalisierte Szenarien jeweils einmal durchlaufen.",
+              "verdict": "supported",
+              "reason": "Limitations nennt synthetic voices, simulated callers, LLM judges und drei englische gegenüber einem lokalisierten Trial. Artikel hält diese Einschränkung fest.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SERVICENOW · EVA-MULTILINGUAL",
+              "verdict": "supported",
+              "reason": "SERVICENOW · EVA-MULTILINGUAL ordnet dem belegten Urheber und Gegenstand zu; keine neue Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "ServiceNow prüft Sprachagenten in neun Sprachen",
+              "verdict": "supported",
+              "reason": "ServiceNow-AI-Originalbeitrag führt EVA-Multilingual als neue Erweiterung des vorhandenen EVA-Bench ein; kein neuer operativer Sprachdienst behauptet. Verkürzte Vorschau hält diesen Aussagekern; keine weiteren Zahlen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu EVA-Multilingual und mehrsprachigen Unternehmensdialogen",
+              "verdict": "supported",
+              "reason": "Beschreibung des vom bestehenden Build deterministisch erzeugten kubistischen dokument-Symbols und des geprüften Themas. Keine zusätzliche Behauptung; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-03T09:19:37+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "ServiceNow-Projektbericht mit synthetischen Anrufenden und LLM-Bewertern. Lokalisierte englische Szenarien, neun Sprachen und unterschiedlich viele Trials; keine österreichische Dialekt-/Lärmvalidierung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "ServiceNow erweitert EVA-Bench um mehrsprachige Unternehmensdialoge",
+              "verdict": "supported",
+              "reason": "Gegenprüfung trennt mehrsprachigen Benchmark von realem Callcenter-Nachweis. Überschrift und Vorschau nennen neun Sprachen insgesamt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "ServiceNow AI hat am 2. Dezember EVA-Multilingual mit 213 Unternehmensszenarien in neun Sprachen einschließlich Deutsch vorgestellt.",
+              "verdict": "supported",
+              "reason": "213 Szenarien in insgesamt neun Sprachen mit Deutsch aus Einleitung/Sprachliste erneut geprüft. Nicht 213 neue Szenarien je zusätzlicher Sprache behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Benchmark umfasst Kundenservice im Luftverkehr, Personalprozesse im medizinischen Bereich und IT-Service-Management; lokalisierte Daten werden durch sprachbezogene Bewertungsregeln ergänzt.",
+              "verdict": "supported",
+              "reason": "Englische Geschäftsszenarien werden lokalisiert, keine originär kulturübergreifend erhobenen Regionalabläufe. Genau diese Grenze erklärt die Einordnung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Tests verwenden simulierte Anrufende und modellbasierte Bewerter; englische Szenarien wurden dreimal, lokalisierte Szenarien jeweils einmal durchlaufen.",
+              "verdict": "supported",
+              "reason": "Limitations erneut gelesen: synthetische Anrufende, LLM judges, drei versus ein Trial. Keine Dialekt- oder Hintergrundlärmvalidierung und keine allgemein gültige Rangliste publiziert.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SERVICENOW · EVA-MULTILINGUAL",
+              "verdict": "supported",
+              "reason": "SERVICENOW · EVA-MULTILINGUAL ordnet dem belegten Urheber und Gegenstand zu; keine neue Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "ServiceNow prüft Sprachagenten in neun Sprachen",
+              "verdict": "supported",
+              "reason": "Gegenprüfung trennt mehrsprachigen Benchmark von realem Callcenter-Nachweis. Überschrift und Vorschau nennen neun Sprachen insgesamt. Verkürzte Vorschau hält diesen Aussagekern; keine weiteren Zahlen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu EVA-Multilingual und mehrsprachigen Unternehmensdialogen",
+              "verdict": "supported",
+              "reason": "Beschreibung des vom bestehenden Build deterministisch erzeugten kubistischen dokument-Symbols und des geprüften Themas. Keine zusätzliche Behauptung; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"EVA-Multilingual\" \"trials\" \"simulated\"",
+              "finding": "Original Limitations erneut gelesen: drei englische und ein lokalisierter Trial, simulierte synthetische Stimmen. Sekundäre Zusammenfassungen replizieren keine Evaluation.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+              ]
+            },
+            {
+              "query": "\"EVA-Multilingual\" \"213\" \"9\" \"limitations\"",
+              "finding": "Originaleinleitung, Sprachliste und Grenzen belegen 213 Szenarien/neun Sprachen; darunter Deutsch. Keine Validierung beliebiger Dialekte und keine native Erhebung regionaler Szenarien.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Original 02.12.2026; 213 Szenarien, neun Sprachen insgesamt; englisch drei Trials, lokalisiert ein Trial.",
+            "scopeAndQualifications": "Lokalisierte englische Szenarien, simulierte Stimmen und LLM judges; keine österreichischen Dialekt-/Lärmtests behauptet.",
+            "sourceIndependence": "ServiceNow-AI-Team evaluiert eigenen Benchmark; keine unabhängige Replikation, andere Treffer überwiegend Wiedergaben.",
+            "contradictions": "Neun zusätzliche Sprachen wäre falsch; Vorschau nennt neun insgesamt. Ergebnisse werden nicht auf alle Sprachagenten verallgemeinert."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-5",
+      "contentHash": "be1f3afc28678ea8a6831d54eb383c09cf8ed51a3e48279aba1c5f9344ab44b6",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-03T09:19:37+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Offizielle Beschreibung einer Konsultation zum Leitlinienentwurf, keine abschließende Rechtsberatung oder finale Leitlinie. PDF-Volltext nicht zugänglich; keine Aussagen aus dessen ungelesenen Detailregeln."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU-Kommission konsultiert Auslegung neuer Verbote missbräuchlicher KI-Inhalte",
+              "verdict": "supported",
+              "reason": "Die vollständig gelesene offizielle Konsultationsseite nennt einen Leitlinienentwurf zu neuen KI-Verboten. Titel behauptet kein neues eigenständiges Gesetz und keine finale Leitlinie.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission hat am 2. Dezember eine Konsultation zu einem Leitlinienentwurf für KI-Systeme zur Erzeugung nicht einvernehmlicher intimer Inhalte und Missbrauchsdarstellungen von Kindern eröffnet.",
+              "verdict": "supported",
+              "reason": "Offizielle Seite trägt Veröffentlichung und Eröffnung 02.12.2026; beschreibt die beiden betroffenen Inhaltskategorien. Die Meldung enthält keine realen Betroffenen oder Darstellungen.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Entwurf soll unter anderem Begriffe, Verantwortlichkeiten von Anbietern und Betreibern sowie den Anwendungsbereich und Gegenmaßnahmen erläutern.",
+              "verdict": "supported",
+              "reason": "Originalabsatz zum Zweck nennt Begriffe, Anbieter-/Betreiberverantwortung, innerhalb/außerhalb des Anwendungsbereichs und geeignete Mitigationsmaßnahmen.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Rückmeldungen sind bis 8. Januar 2027 um 22 Uhr MEZ möglich; konsultiert wird ein Entwurf, keine abschließend verabschiedete Leitlinie.",
+              "verdict": "supported",
+              "reason": "Abschnitt Public consultation nennt 08.01.2027, 22:00 CET, entsprechend MEZ. Dokument wird durchgehend draft addendum genannt.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · KI-GOVERNANCE",
+              "verdict": "supported",
+              "reason": "EU · KI-GOVERNANCE ordnet dem belegten Urheber und Gegenstand zu; keine neue Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU konsultiert Leitlinien zu missbräuchlichen KI-Inhalten",
+              "verdict": "supported",
+              "reason": "Die vollständig gelesene offizielle Konsultationsseite nennt einen Leitlinienentwurf zu neuen KI-Verboten. Titel behauptet kein neues eigenständiges Gesetz und keine finale Leitlinie. Verkürzte Vorschau hält diesen Aussagekern; keine weiteren Zahlen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zur EU-Konsultation über die Auslegung von Verboten für KI-Inhalte",
+              "verdict": "supported",
+              "reason": "Beschreibung des vom bestehenden Build deterministisch erzeugten kubistischen schild-Symbols und des geprüften Themas. Keine zusätzliche Behauptung; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-03T09:19:37+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Offizielle Beschreibung einer Konsultation zum Leitlinienentwurf, keine abschließende Rechtsberatung oder finale Leitlinie. PDF-Volltext nicht zugänglich; keine Aussagen aus dessen ungelesenen Detailregeln."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU-Kommission konsultiert Auslegung neuer Verbote missbräuchlicher KI-Inhalte",
+              "verdict": "supported",
+              "reason": "Gegenprüfung hält Konsultationsentwurf und bereits geltende Verbote auseinander. Titel beschreibt Auslegungsarbeit, kein Inkrafttreten einer finalen Leitlinie.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+                "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission hat am 2. Dezember eine Konsultation zu einem Leitlinienentwurf für KI-Systeme zur Erzeugung nicht einvernehmlicher intimer Inhalte und Missbrauchsdarstellungen von Kindern eröffnet.",
+              "verdict": "supported",
+              "reason": "Offizielle Konsultationsseite erneut gelesen: Eröffnung 02.12.2026. Die bestehende Verbotsrechtslage wird nicht aus dem noch nicht verabschiedeten Entwurf abgeleitet.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+                "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Entwurf soll unter anderem Begriffe, Verantwortlichkeiten von Anbietern und Betreibern sowie den Anwendungsbereich und Gegenmaßnahmen erläutern.",
+              "verdict": "supported",
+              "reason": "Die Website beschreibt die Themen des Entwurfs; der nicht zugängliche PDF-Volltext wurde nicht als gelesen gewertet. Keine konkreten Ausnahmen oder Einzelfallpflichten aus dem PDF behauptet.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+                "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Rückmeldungen sind bis 8. Januar 2027 um 22 Uhr MEZ möglich; konsultiert wird ein Entwurf, keine abschließend verabschiedete Leitlinie.",
+              "verdict": "supported",
+              "reason": "Frist 08.01.2027 22:00 CET erneut am Original geprüft; MEZ ist derselbe Zeitbezug. Draft bleibt Draft trotz bereits geltender Verbote.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+                "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · KI-GOVERNANCE",
+              "verdict": "supported",
+              "reason": "EU · KI-GOVERNANCE ordnet dem belegten Urheber und Gegenstand zu; keine neue Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+                "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU konsultiert Leitlinien zu missbräuchlichen KI-Inhalten",
+              "verdict": "supported",
+              "reason": "Gegenprüfung hält Konsultationsentwurf und bereits geltende Verbote auseinander. Titel beschreibt Auslegungsarbeit, kein Inkrafttreten einer finalen Leitlinie. Verkürzte Vorschau hält diesen Aussagekern; keine weiteren Zahlen oder Wirkversprechen.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+                "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zur EU-Konsultation über die Auslegung von Verboten für KI-Inhalte",
+              "verdict": "supported",
+              "reason": "Beschreibung des vom bestehenden Build deterministisch erzeugten kubistischen schild-Symbols und des geprüften Themas. Keine zusätzliche Behauptung; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+                "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "site:digital-strategy.ec.europa.eu \"non-consensual\" \"8 January 2027\" guidelines draft",
+              "finding": "Offizielle Konsultation und verlinkte Leitlinienseite gelesen: Draft Addendum, Schluss 08.01.2027 um 22:00 CET. Keine finale Verabschiedung gefunden.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+                "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act"
+              ]
+            },
+            {
+              "query": "\"guidelines\" \"prohibited practices\" \"2 December 2026\" \"consultation\" final",
+              "finding": "Weitere Treffer unterscheiden bestehende Verbote von Entwurf zur Auslegung. Finaltext bleibt bei tatsächlich gelesener offizieller Verfahrensbeschreibung; PDF-Abruf fehlgeschlagen und nicht als Beleg verwendet.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+                "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Eröffnung 02.12.2026; Rückmeldungen bis 08.01.2027 22 Uhr MEZ, identisch mit CET.",
+            "scopeAndQualifications": "Konsultation zur Auslegung spezifischer Verbote, keine finale Leitlinie und keine pauschale Pflicht aller KI-Projekte.",
+            "sourceIndependence": "EU-Kommission ist offizielle Verfahrensquelle; weitergebende Medien keine unabhängige Rechtsauslegung.",
+            "contradictions": "Bestehende Verbote und Entwurfstatus getrennt. Unzugänglicher PDF-Volltext nicht als gelesen ausgewiesen oder zur Begründung konkreter Ausnahmen genutzt."
+          }
+        }
+      ]
     }
   ]
 }
