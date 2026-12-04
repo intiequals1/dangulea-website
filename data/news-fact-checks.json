@@ -24890,6 +24890,934 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-04-1",
+      "contentHash": "b9ff34d4888cfa2d18d4543d3b1b829db29b49ea8baa4273beaa185e6b599270",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-04T08:07:36+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Amtliche Stichprobenerhebung ausgewählter Branchen ab zehn Beschäftigten; Befragung Februar–Juli 2026. Technologieeinsatz ist kein Nachweis erfolgreicher Integration oder Produktivitätswirkung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Statistik Austria meldet deutlich mehr KI-Nutzung in Unternehmen",
+              "verdict": "supported",
+              "reason": "Amtliche Pressemitteilung vom 01.12.2026 berichtet mehr KI-Verwendung. Titel beschreibt den berichteten Technologieeinsatz, keine bewiesene Produktivitätswirkung.",
+              "sourceUrls": [
+                "https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Statistik Austria berichtet am 1. Dezember, dass 2026 rund 48 Prozent der erfassten Unternehmen KI nutzten, nach rund 30 Prozent im Vorjahr.",
+              "verdict": "supported",
+              "reason": "Original-PDF Seite 1 nennt 48 Prozent 2026 gegenüber 30 Prozent 2025. Die Rundung ist in beiden Fällen ausdrücklich erhalten.",
+              "sourceUrls": [
+                "https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Bei Unternehmen mit 10 bis 249 Beschäftigten erreichten 79 Prozent ein grundlegendes Digitalisierungsniveau, definiert als Nutzung von mindestens vier der zwölf erfassten Technologien.",
+              "verdict": "supported",
+              "reason": "Seite 1 nennt 79 Prozent KMU, Seite 2 definiert KMU als 10–249 Beschäftigte; Seite 4 definiert grundlegend als mindestens vier von zwölf Indikatoren.",
+              "sourceUrls": [
+                "https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Stichprobenerhebung umfasste rund 6.200 Unternehmen ab zehn Beschäftigten in ausgewählten Wirtschaftszweigen; befragt wurde von Februar bis Juli 2026.",
+              "verdict": "supported",
+              "reason": "Methodenabschnitt Seite 4 nennt rund 6.200 Unternehmen ab zehn Beschäftigten in ausgewählten Branchen und Erhebung Februar bis Juli 2026.",
+              "sourceUrls": [
+                "https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "STATISTIK AUSTRIA · KI",
+              "verdict": "supported",
+              "reason": "STATISTIK AUSTRIA · KI ordnet dem belegten Urheber/Fachbereich zu, ohne zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Österreichs Unternehmen nutzen häufiger KI",
+              "verdict": "supported",
+              "reason": "Amtliche Pressemitteilung vom 01.12.2026 berichtet mehr KI-Verwendung. Titel beschreibt den berichteten Technologieeinsatz, keine bewiesene Produktivitätswirkung. Verkürzte Vorschau erhält diesen begrenzten Kern, insbesondere Sprach- oder Verfahrensgrenzen.",
+              "sourceUrls": [
+                "https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur KI-Nutzung österreichischer Unternehmen laut Statistik Austria",
+              "verdict": "supported",
+              "reason": "Beschreibung des bestehenden deterministischen kubistischen dokument-Motivs und des geprüften Themas. Keine neuen Zahlen oder Wirkversprechen; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-04T08:07:36+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Amtliche Stichprobenerhebung ausgewählter Branchen ab zehn Beschäftigten; Befragung Februar–Juli 2026. Technologieeinsatz ist kein Nachweis erfolgreicher Integration oder Produktivitätswirkung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Statistik Austria meldet deutlich mehr KI-Nutzung in Unternehmen",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang begrenzt den Titel auf die erfasste Unternehmenspopulation; Digitalisierung nicht mit Erfolg oder Kernprozessintegration gleichgesetzt.",
+              "sourceUrls": [
+                "https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Statistik Austria berichtet am 1. Dezember, dass 2026 rund 48 Prozent der erfassten Unternehmen KI nutzten, nach rund 30 Prozent im Vorjahr.",
+              "verdict": "supported",
+              "reason": "Jahr 2026, Bericht 01.12. und Vorjahr 2025 erneut im PDF gelesen. Gerundete 48/30 nicht in exakte Wachstums- oder Kausalitätswerte umgerechnet.",
+              "sourceUrls": [
+                "https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Bei Unternehmen mit 10 bis 249 Beschäftigten erreichten 79 Prozent ein grundlegendes Digitalisierungsniveau, definiert als Nutzung von mindestens vier der zwölf erfassten Technologien.",
+              "verdict": "supported",
+              "reason": "79 Prozent beziehen sich auf KMU 10–249, nicht alle Unternehmen oder Kleinstbetriebe. Indikator zählt Technologien und misst keine Reife einzelner KI-Systeme.",
+              "sourceUrls": [
+                "https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Stichprobenerhebung umfasste rund 6.200 Unternehmen ab zehn Beschäftigten in ausgewählten Wirtschaftszweigen; befragt wurde von Februar bis Juli 2026.",
+              "verdict": "supported",
+              "reason": "Methodenteil erneut geprüft: ausgewählte Wirtschaftszweige, mindestens zehn Beschäftigte, Februar–Juli. Nicht Vollerhebung aller österreichischen Betriebe oder Stand Dezember.",
+              "sourceUrls": [
+                "https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "STATISTIK AUSTRIA · KI",
+              "verdict": "supported",
+              "reason": "STATISTIK AUSTRIA · KI ordnet dem belegten Urheber/Fachbereich zu, ohne zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Österreichs Unternehmen nutzen häufiger KI",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang begrenzt den Titel auf die erfasste Unternehmenspopulation; Digitalisierung nicht mit Erfolg oder Kernprozessintegration gleichgesetzt. Verkürzte Vorschau erhält diesen begrenzten Kern, insbesondere Sprach- oder Verfahrensgrenzen.",
+              "sourceUrls": [
+                "https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur KI-Nutzung österreichischer Unternehmen laut Statistik Austria",
+              "verdict": "supported",
+              "reason": "Beschreibung des bestehenden deterministischen kubistischen dokument-Motivs und des geprüften Themas. Keine neuen Zahlen oder Wirkversprechen; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Statistik Austria\" \"2026\" \"48\" \"KI\" \"6200\"",
+              "finding": "Treffer verweist auf amtliche Erhebung; PDF tatsächlich erneut gelesen. 48/30 sind gerundet, rund 6.200 und Mindestgröße zehn aus Methodenteil bestätigt.",
+              "sourceUrls": [
+                "https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf"
+              ]
+            },
+            {
+              "query": "\"20261201IKTU2026\" \"79\" \"10\" \"249\"",
+              "finding": "Gezielte Suche liefert keine bessere unabhängige Messung. Originaltabelle und Methodik begrenzen 79 Prozent auf 10–249 Beschäftigte und mindestens vier der zwölf Technologien.",
+              "sourceUrls": [
+                "https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Bericht 01.12.2026, Erhebungsjahr 2026/Vergleich 2025; gerundet 48/30, 79 Prozent KMU und rund 6.200 aus Original.",
+            "scopeAndQualifications": "Unternehmen ab zehn Beschäftigten in ausgewählten Branchen; KMU 10–249. Befragung Februar–Juli statt Dezemberstand.",
+            "sourceIndependence": "Amtliche Originalerhebung; weitere Presseberichte wiederholen dieselbe Statistik und sind keine zweite Stichprobe.",
+            "contradictions": "Keine Kausalitätsaussage über Produktivität. Andere E-Commerce-Zahlen im PDF nicht übernommen; die ausgewählten KI-/KMU-/Methodenaussagen stimmen überein."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-2",
+      "contentHash": "d5d5f3cc6830d35aa1dabc38fc1a2228c4d86a6a5fc694fb556ccbba456edae4",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-04T08:07:36+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Ausschließlich Salesforce-Projektquellen. Englisch, Text-/Tool-Ausgabe und rundenbasierter Ablauf; externe TTS nötig, Full Duplex nur angekündigt. Keine unabhängige Betriebssicherheitsvalidierung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Salesforce veröffentlicht offenes Modell für englische Sprachagenten",
+              "verdict": "supported",
+              "reason": "Salesforce-Originalbeitrag und Modellkarte belegen die offene Veröffentlichung; Englisch im Titel verhindert eine unbelegte Mehrsprachigkeitszusage.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+                "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Salesforce hat am 3. Dezember SOV-Omni-1-Mini mit offenen Modellgewichten unter Apache 2.0 vorgestellt.",
+              "verdict": "supported",
+              "reason": "Originalbeitrag datiert 03.12.2026 und nennt veröffentlichte Gewichte unter Apache 2.0; Lizenzangabe im Modellkopf und Abschnitt License bestätigt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+                "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Modell verarbeitet Audio zusammen mit Textkontext und erzeugt Text oder strukturierte Werkzeugaufrufe; für gesprochene Antworten ist ein zusätzliches Text-to-Speech-System nötig.",
+              "verdict": "supported",
+              "reason": "Modellkarte Input/Output und Limitations nennen Audio plus Textkontext, Text oder Tool Calls als Ausgabe und ein separates TTS für Audioantworten.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+                "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Modellkarte begrenzt die Sprachunterstützung auf Englisch und beschreibt einen rundenbasierten Ablauf; Vollduplex-Gespräche sind erst angekündigt.",
+              "verdict": "supported",
+              "reason": "Tatsächlich gelesener Limitations-Abschnitt: English only, Text output, Turn-based not full-duplex; Full Duplex und Mehrsprachigkeit sind künftige Angebote.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+                "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SALESFORCE · SOV-OMNI",
+              "verdict": "supported",
+              "reason": "SALESFORCE · SOV-OMNI ordnet dem belegten Urheber/Fachbereich zu, ohne zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+                "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Salesforce öffnet Modell für englische Sprachagenten",
+              "verdict": "supported",
+              "reason": "Salesforce-Originalbeitrag und Modellkarte belegen die offene Veröffentlichung; Englisch im Titel verhindert eine unbelegte Mehrsprachigkeitszusage. Verkürzte Vorschau erhält diesen begrenzten Kern, insbesondere Sprach- oder Verfahrensgrenzen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+                "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu englischen Sprachagenten und strukturierten Werkzeugaufrufen",
+              "verdict": "supported",
+              "reason": "Beschreibung des bestehenden deterministischen kubistischen zahnrad-Motivs und des geprüften Themas. Keine neuen Zahlen oder Wirkversprechen; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+                "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-04T08:07:36+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Ausschließlich Salesforce-Projektquellen. Englisch, Text-/Tool-Ausgabe und rundenbasierter Ablauf; externe TTS nötig, Full Duplex nur angekündigt. Keine unabhängige Betriebssicherheitsvalidierung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Salesforce veröffentlicht offenes Modell für englische Sprachagenten",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang trennt offenes Sprachmodell, Agenten-Harness und Sprachausgabe. Titel hält die ausdrücklich englische Beschränkung fest.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+                "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Salesforce hat am 3. Dezember SOV-Omni-1-Mini mit offenen Modellgewichten unter Apache 2.0 vorgestellt.",
+              "verdict": "supported",
+              "reason": "Originalblog und Modellkarte bestätigen Apache 2.0 als Projektlizenz und Vorstellung 03.12.; keine universelle kommerzielle Compliance-Zusage oder zusätzliche Freigabe erteilt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+                "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Modell verarbeitet Audio zusammen mit Textkontext und erzeugt Text oder strukturierte Werkzeugaufrufe; für gesprochene Antworten ist ein zusätzliches Text-to-Speech-System nötig.",
+              "verdict": "supported",
+              "reason": "TTS ist ein separates System. Marketingformulierung speech-to-speech nicht als interne Audioerzeugung ausgegeben; Text-/Tool-Ausgabe ist der engere belegte Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+                "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Modellkarte begrenzt die Sprachunterstützung auf Englisch und beschreibt einen rundenbasierten Ablauf; Vollduplex-Gespräche sind erst angekündigt.",
+              "verdict": "supported",
+              "reason": "Limitations erneut gelesen: nur English und abgeschlossene Nutzerturns; kommende Full-Duplex-Version ist noch kein veröffentlichtes Feature.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+                "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SALESFORCE · SOV-OMNI",
+              "verdict": "supported",
+              "reason": "SALESFORCE · SOV-OMNI ordnet dem belegten Urheber/Fachbereich zu, ohne zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+                "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Salesforce öffnet Modell für englische Sprachagenten",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang trennt offenes Sprachmodell, Agenten-Harness und Sprachausgabe. Titel hält die ausdrücklich englische Beschränkung fest. Verkürzte Vorschau erhält diesen begrenzten Kern, insbesondere Sprach- oder Verfahrensgrenzen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+                "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu englischen Sprachagenten und strukturierten Werkzeugaufrufen",
+              "verdict": "supported",
+              "reason": "Beschreibung des bestehenden deterministischen kubistischen zahnrad-Motivs und des geprüften Themas. Keine neuen Zahlen oder Wirkversprechen; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+                "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"SOV-Omni-1-Mini\" \"English\" \"full-duplex\"",
+              "finding": "Original-Modellkarte erneut geöffnet: English only, Turn-based not full-duplex. Sekundäre Artikel wiederholen diese Grenzen, replizieren aber keinen Betrieb.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+                "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+              ]
+            },
+            {
+              "query": "\"SOV-Omni-1-Mini\" \"Apache\" \"text output\"",
+              "finding": "Blog und Modellkarte erneut gegengeprüft: Apache 2.0, text/tool output, externe TTS. Unterschiedliche τ-Voice-Angaben in Blog/Modellkarte nicht übernommen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+                "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Vorstellung 03.12.2026; keine fraglichen Benchmarkprozente oder Latenzen übernommen.",
+            "scopeAndQualifications": "Audioeingabe und Text-/Tool-Ausgabe, English only und turn-based. Zukünftiges Full Duplex nicht eingeführt.",
+            "sourceIndependence": "Salesforce-Blog und Modellkarte dieselbe Projektorganisation; HF-Hosting und Wiederholungsartikel sind keine unabhängige Validierung.",
+            "contradictions": "Blog nennt 44,9 bei τ-Voice 2.0, Modellkarte 72,9 bei anderem τ-Voice-Eintrag. Endtext vermeidet Vergleich dieser nicht gleichgesetzten Protokolle vollständig."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-3",
+      "contentHash": "ab5b6fe80af469aa93e90bdc70d960aef6a9f18c5bb423bab487f32c3fda2e1c",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-04T08:07:36+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Ai2-Projektbeschreibung und Eigenmessungen. Hauptrepository kündigt Code noch an; vollständige Trainingspipeline dort nicht verfügbar. Keine industrielle Sicherheitsvalidierung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Ai2 stellt Molmo 3 für räumliches Bildverständnis vor",
+              "verdict": "supported",
+              "reason": "Ai2s datierter Originalbeitrag stellt räumliches Bildverständnis vor. Titel behauptet keine industrielle Einsatzfreigabe oder vollständig offene Trainingspipeline.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmo3",
+                "https://github.com/allenai/molmo3"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Ai2 hat am 3. Dezember Molmo 3 in den Varianten 4B und 8B vorgestellt.",
+              "verdict": "supported",
+              "reason": "Blogdatum 03.12.2026 und Einleitung nennen Molmo 3 4B und 8B; die Bezeichnungen sind Modellvarianten, keine eigene Parameterzählung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmo3",
+                "https://github.com/allenai/molmo3"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Laut Projekt verbindet das Modell unter anderem Tiefenschätzung, Objektlokalisierung und Segmentierung und kann zusätzliche Tiefenkarten verarbeiten.",
+              "verdict": "supported",
+              "reason": "Abschnitte Einleitung und Pointing/Segmentation beschreiben Tiefe, Lokalisation und Segmentierung sowie Depth Maps als zusätzlichen Input. Aussage bleibt dem Projekt zugeschrieben.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmo3",
+                "https://github.com/allenai/molmo3"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Das verlinkte Repository kündigt den Code beim Abruf jedoch noch mit dem Hinweis Code coming soon an.",
+              "verdict": "supported",
+              "reason": "Repository tatsächlich geöffnet: nur assets, LICENSE und README sichtbar; README enthält Code coming soon. Dies begrenzt ausdrücklich die pauschale Code-Ankündigung im Blog.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmo3",
+                "https://github.com/allenai/molmo3"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AI2 · MOLMO 3",
+              "verdict": "supported",
+              "reason": "AI2 · MOLMO 3 ordnet dem belegten Urheber/Fachbereich zu, ohne zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmo3",
+                "https://github.com/allenai/molmo3"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Ai2 verbindet Bildverständnis mit räumlicher Geometrie",
+              "verdict": "supported",
+              "reason": "Ai2s datierter Originalbeitrag stellt räumliches Bildverständnis vor. Titel behauptet keine industrielle Einsatzfreigabe oder vollständig offene Trainingspipeline. Verkürzte Vorschau erhält diesen begrenzten Kern, insbesondere Sprach- oder Verfahrensgrenzen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmo3",
+                "https://github.com/allenai/molmo3"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu Molmo 3, Tiefenschätzung und räumlicher Objektlokalisierung",
+              "verdict": "supported",
+              "reason": "Beschreibung des bestehenden deterministischen kubistischen dokument-Motivs und des geprüften Themas. Keine neuen Zahlen oder Wirkversprechen; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmo3",
+                "https://github.com/allenai/molmo3"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-04T08:07:36+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Ai2-Projektbeschreibung und Eigenmessungen. Hauptrepository kündigt Code noch an; vollständige Trainingspipeline dort nicht verfügbar. Keine industrielle Sicherheitsvalidierung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Ai2 stellt Molmo 3 für räumliches Bildverständnis vor",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang trennt räumliche Fähigkeiten laut Eigenbericht von tatsächlicher Code-Verfügbarkeit und von sicherer Robotersteuerung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmo3",
+                "https://github.com/allenai/molmo3"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Ai2 hat am 3. Dezember Molmo 3 in den Varianten 4B und 8B vorgestellt.",
+              "verdict": "supported",
+              "reason": "Original nennt 4B/8B am 03.12.2026; keine Benchmark-Rangliste oder quantifizierte Überlegenheit im Endtext.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmo3",
+                "https://github.com/allenai/molmo3"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Laut Projekt verbindet das Modell unter anderem Tiefenschätzung, Objektlokalisierung und Segmentierung und kann zusätzliche Tiefenkarten verarbeiten.",
+              "verdict": "supported",
+              "reason": "Tiefenkarte als optionaler zusätzlicher Input ist im Original beschrieben. Keine garantierte metrische Messgenauigkeit oder industrielle Validierung abgeleitet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmo3",
+                "https://github.com/allenai/molmo3"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Das verlinkte Repository kündigt den Code beim Abruf jedoch noch mit dem Hinweis Code coming soon an.",
+              "verdict": "supported",
+              "reason": "README erneut gelesen: Code coming soon. Inferenzcode an anderen Stellen nicht pauschal ausgeschlossen; nur verlinktes Hauptrepository und fehlende vollständige Trainingspipeline eingegrenzt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmo3",
+                "https://github.com/allenai/molmo3"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AI2 · MOLMO 3",
+              "verdict": "supported",
+              "reason": "AI2 · MOLMO 3 ordnet dem belegten Urheber/Fachbereich zu, ohne zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmo3",
+                "https://github.com/allenai/molmo3"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Ai2 verbindet Bildverständnis mit räumlicher Geometrie",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang trennt räumliche Fähigkeiten laut Eigenbericht von tatsächlicher Code-Verfügbarkeit und von sicherer Robotersteuerung. Verkürzte Vorschau erhält diesen begrenzten Kern, insbesondere Sprach- oder Verfahrensgrenzen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmo3",
+                "https://github.com/allenai/molmo3"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu Molmo 3, Tiefenschätzung und räumlicher Objektlokalisierung",
+              "verdict": "supported",
+              "reason": "Beschreibung des bestehenden deterministischen kubistischen dokument-Motivs und des geprüften Themas. Keine neuen Zahlen oder Wirkversprechen; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmo3",
+                "https://github.com/allenai/molmo3"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Molmo 3\" \"Code coming soon\"",
+              "finding": "Nach Suche Hauptrepository erneut tatsächlich gelesen: README sagt Code coming soon. Deshalb keine vollständige Code-/Trainingsdatenverfügbarkeit behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmo3",
+                "https://github.com/allenai/molmo3"
+              ]
+            },
+            {
+              "query": "\"Molmo 3\" \"limitations\" \"depth maps\"",
+              "finding": "Originalblog beschreibt Depth Maps und räumliche Fähigkeiten als Projektarbeit; einzelne spezialisierte Modelle bleiben bei manchen Aufgaben stärker. Keine universelle Überlegenheit oder Sicherheitsfreigabe publiziert.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/molmo3",
+                "https://github.com/allenai/molmo3"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Originaldatum 03.12.2026, Varianten 4B/8B. Keine Messfehler-, Trainingsmengen- oder Benchmarkzahl behauptet.",
+            "scopeAndQualifications": "Bildgeometrie laut Projekt, keine sichere industrielle Robotersteuerung. Tatsächlicher Hauptrepository-Stand begrenzt Offenheitsbehauptung.",
+            "sourceIndependence": "Ai2-Blog und Repository sind Projektquellen; andere Artikel keine unabhängige Replikation.",
+            "contradictions": "Blog kündigt offenen Code an, Hauptrepo sagt Code coming soon. Genau diese Grenze steht in Fakten und Einordnung; keine pauschale Behauptung, sämtlicher Inferenzcode fehle."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-4",
+      "contentHash": "d06f7dfdd8bf01182b75d3e2fdca998791df7316a6f6e93d02ba8675cbe11e1c",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-04T08:07:36+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "HF/Besimple-Diagnosetest für englische Aufnahmen mit Modellbewerter. Historische und aktuelle Bewertungsverfahren nicht austauschbar; kein universeller Qualitäts- oder Sicherheitsnachweis."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Open ASR Leaderboard prüft mit Voice Code Bench die Genauigkeit kritischer Kennungen",
+              "verdict": "supported",
+              "reason": "Originalblog vom 02.12.2026 beschreibt die zusätzliche Prüfung kritischer Werte auf dem vorhandenen Open ASR Leaderboard; keine erstmalige Erfindung des älteren Datensatzes behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/voice-code-bench",
+                "https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face berichtet am 2. Dezember über die Aufnahme von Voice Code Bench in die englischen Kurzformat-Ergebnisse des Open ASR Leaderboards.",
+              "verdict": "supported",
+              "reason": "Originalblog nennt Aufnahme in English short-form results; Datum 02.12.2026. Neues Ereignis ist Integration und zugehörige Bewertungsdarstellung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/voice-code-bench",
+                "https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der von Besimple entwickelte Test enthält 300 menschlich eingesprochene englische Arbeitsplatzaufnahmen mit 1.482 annotierten Werten.",
+              "verdict": "supported",
+              "reason": "Blog nennt Besimple, 300 menschliche englische Arbeitsplatz-Clips und 1.482 annotierte Werte; Projekt-README bestätigt Zahl und englischen Datenbereich.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/voice-code-bench",
+                "https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Neben der Wortfehlerrate wird die korrekte Wiedergewinnung dieser Werte bewertet; das dokumentierte Verfahren verwendet dafür einen festgelegten Qwen3.8-27B-Checkpoint als Modellbewerter.",
+              "verdict": "supported",
+              "reason": "README erklärt WER und gesondertes CTEM sowie fest gepinnten Qwen3.8-27B-Checkpoint im Scoring Protocol. Modellbewertung wird nicht als unfehlbarer Exact-Match-Test beschrieben.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/voice-code-bench",
+                "https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "HUGGING FACE · SPRACHERKENNUNG",
+              "verdict": "supported",
+              "reason": "HUGGING FACE · SPRACHERKENNUNG ordnet dem belegten Urheber/Fachbereich zu, ohne zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/voice-code-bench",
+                "https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Sprachbenchmark prüft kritische Kennungen gesondert",
+              "verdict": "supported",
+              "reason": "Originalblog vom 02.12.2026 beschreibt die zusätzliche Prüfung kritischer Werte auf dem vorhandenen Open ASR Leaderboard; keine erstmalige Erfindung des älteren Datensatzes behauptet. Verkürzte Vorschau erhält diesen begrenzten Kern, insbesondere Sprach- oder Verfahrensgrenzen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/voice-code-bench",
+                "https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur gesonderten Bewertung kritischer Werte in Sprachtranskripten",
+              "verdict": "supported",
+              "reason": "Beschreibung des bestehenden deterministischen kubistischen dokument-Motivs und des geprüften Themas. Keine neuen Zahlen oder Wirkversprechen; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/voice-code-bench",
+                "https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-04T08:07:36+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "HF/Besimple-Diagnosetest für englische Aufnahmen mit Modellbewerter. Historische und aktuelle Bewertungsverfahren nicht austauschbar; kein universeller Qualitäts- oder Sicherheitsnachweis."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Open ASR Leaderboard prüft mit Voice Code Bench die Genauigkeit kritischer Kennungen",
+              "verdict": "supported",
+              "reason": "Gegenprüfung hält Integration und Diagnostik auseinander: Datensatz besteht schon länger; keine neue Universalrangliste für alle Sprachsysteme.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/voice-code-bench",
+                "https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face berichtet am 2. Dezember über die Aufnahme von Voice Code Bench in die englischen Kurzformat-Ergebnisse des Open ASR Leaderboards.",
+              "verdict": "supported",
+              "reason": "Datum 02.12. betrifft Blog/Leaderboard-Aufnahme, nicht Erstveröffentlichung des Datensatzes. English short-form ist die Leaderboard-Kategorie.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/voice-code-bench",
+                "https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der von Besimple entwickelte Test enthält 300 menschlich eingesprochene englische Arbeitsplatzaufnahmen mit 1.482 annotierten Werten.",
+              "verdict": "supported",
+              "reason": "300 und 1.482 im Original/README gegengeprüft; fremder Suchtreffer enthält abweichend 30 im Fließtext, deshalb nicht übernommen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/voice-code-bench",
+                "https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Neben der Wortfehlerrate wird die korrekte Wiedergewinnung dieser Werte bewertet; das dokumentierte Verfahren verwendet dafür einen festgelegten Qwen3.8-27B-Checkpoint als Modellbewerter.",
+              "verdict": "supported",
+              "reason": "Scoring Protocol erneut gelesen: gepinnter Qwen-Judge, historische GPT-Bewertungen getrennt, leichte Wiederholungsstreuung. Keine Vermischung von Protokollen, WER und Entitätsgenauigkeit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/voice-code-bench",
+                "https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "HUGGING FACE · SPRACHERKENNUNG",
+              "verdict": "supported",
+              "reason": "HUGGING FACE · SPRACHERKENNUNG ordnet dem belegten Urheber/Fachbereich zu, ohne zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/voice-code-bench",
+                "https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Sprachbenchmark prüft kritische Kennungen gesondert",
+              "verdict": "supported",
+              "reason": "Gegenprüfung hält Integration und Diagnostik auseinander: Datensatz besteht schon länger; keine neue Universalrangliste für alle Sprachsysteme. Verkürzte Vorschau erhält diesen begrenzten Kern, insbesondere Sprach- oder Verfahrensgrenzen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/voice-code-bench",
+                "https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur gesonderten Bewertung kritischer Werte in Sprachtranskripten",
+              "verdict": "supported",
+              "reason": "Beschreibung des bestehenden deterministischen kubistischen dokument-Motivs und des geprüften Themas. Keine neuen Zahlen oder Wirkversprechen; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/voice-code-bench",
+                "https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Voice Code Bench\" \"Qwen3.8\" \"1482\"",
+              "finding": "Originalblog und README bestätigen 300 Aufnahmen/1.482 Werte, gepinnter Qwen3.8-Judge. Sekundärer Treffer mit 30 statt 300 verworfen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/voice-code-bench",
+                "https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md"
+              ]
+            },
+            {
+              "query": "\"VoiceCodeBench\" \"historical\" \"GPT\" \"CTEM\"",
+              "finding": "README Scoring Protocol gelesen: historische GPT-Scores nicht als Qwen-Ergebnisse umetikettieren; BF16/FP8 getrennt und Wiederholungsstreuung vorhanden. Endtext enthält keine Ranglistenprozente.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/voice-code-bench",
+                "https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Blog 02.12.2026; 300 englische Aufnahmen und 1.482 annotierte Werte aus Original. Nicht Datensatz-Erstveröffentlichung.",
+            "scopeAndQualifications": "Englischer Diagnosetest, getrennte WER/Entitätsmetrik mit Modellbewerter; kein Universal-Sicherheitsmaß.",
+            "sourceIndependence": "HF/Besimple-Projektquellen und Implementierungsdokumentation; keine unabhängige Garantie der Judge-Entscheidungen.",
+            "contradictions": "Historischer GPT-Score und aktueller Qwen-Judge nicht vermischt. Sekundärer 30-Clip-Fehler widerspricht Original und wurde verworfen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-5",
+      "contentHash": "63b7c16d23140753e56d2d65a83000253e647f22ee3bce9c6d113f8d394709b0",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-04T08:07:36+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Wiedergegeben wird ausschließlich die vorläufige Position der EU-Kommission. Keine endgültige Entscheidung oder Sanktion abgeleitet; Langfassung beim Öffnen nicht zugänglich und nicht als gelesen gewertet."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU-Kommission beanstandet vorläufig Metas Risikokontrollen für Betrugsanzeigen",
+              "verdict": "supported",
+              "reason": "Offizielle Kommissionsseite vom 03.12.2026 enthält ausdrücklich preliminary findings zu Risikokontrollen. Titel erhält den vorläufigen Verfahrensstand.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission teilte am 3. Dezember mit, sie habe bei Meta vorläufig einen Verstoß gegen den Digital Services Act beim Schutz vor Betrugsanzeigen auf Facebook und Instagram festgestellt.",
+              "verdict": "supported",
+              "reason": "Originaleinleitung nennt Meta, Facebook und Instagram sowie vorläufigen DSA-Verstoß bezüglich Schutz vor Scam Ads. Die Meldung schreibt die Feststellung der Kommission zu.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Im Mittelpunkt stehen die Risikobewertung und Maßnahmen zur Risikominderung.",
+              "verdict": "supported",
+              "reason": "Originalabsatz 3 nennt ausdrücklich risk assessment and mitigation measures als Fokus.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Nach Angaben der Kommission erzeugten Millionen täuschender Anzeigen Milliarden Impressionen in der EU.",
+              "verdict": "supported",
+              "reason": "Originalabsatz 2 nennt millions of deceptive advertisements und billions of impressions in der EU; keine exakt gezählten Anzeigen oder finanziellen Schäden daraus berechnet.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · PLATTFORM-GOVERNANCE",
+              "verdict": "supported",
+              "reason": "EU · PLATTFORM-GOVERNANCE ordnet dem belegten Urheber/Fachbereich zu, ohne zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU beanstandet vorläufig Metas Risikokontrollen",
+              "verdict": "supported",
+              "reason": "Offizielle Kommissionsseite vom 03.12.2026 enthält ausdrücklich preliminary findings zu Risikokontrollen. Titel erhält den vorläufigen Verfahrensstand. Verkürzte Vorschau erhält diesen begrenzten Kern, insbesondere Sprach- oder Verfahrensgrenzen.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zur vorläufigen EU-Beanstandung von Metas Kontrollen gegen Betrugsanzeigen",
+              "verdict": "supported",
+              "reason": "Beschreibung des bestehenden deterministischen kubistischen schild-Motivs und des geprüften Themas. Keine neuen Zahlen oder Wirkversprechen; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-04T08:07:36+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Wiedergegeben wird ausschließlich die vorläufige Position der EU-Kommission. Keine endgültige Entscheidung oder Sanktion abgeleitet; Langfassung beim Öffnen nicht zugänglich und nicht als gelesen gewertet."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU-Kommission beanstandet vorläufig Metas Risikokontrollen für Betrugsanzeigen",
+              "verdict": "supported",
+              "reason": "Gegenprüfung trennt vorläufige Kommissionsposition von einer endgültigen Entscheidung und einer bereits festgesetzten Geldbuße.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission teilte am 3. Dezember mit, sie habe bei Meta vorläufig einen Verstoß gegen den Digital Services Act beim Schutz vor Betrugsanzeigen auf Facebook und Instagram festgestellt.",
+              "verdict": "supported",
+              "reason": "Datum 03.12. und preliminary status erneut auf offizieller Seite geprüft. Andere Medien erwähnen Metas Widerspruch; Text erklärt ausdrücklich nur Kommissionsposition.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Im Mittelpunkt stehen die Risikobewertung und Maßnahmen zur Risikominderung.",
+              "verdict": "supported",
+              "reason": "Fokus Risikobewertung und Gegenmaßnahmen im Original; nicht jedes einzelne Vorkommen wird als eigenständiger bewiesener Rechtsverstoß ausgegeben.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Nach Angaben der Kommission erzeugten Millionen täuschender Anzeigen Milliarden Impressionen in der EU.",
+              "verdict": "supported",
+              "reason": "Millionen/Milliarden sind gerundete Kommissionsangaben über Anzeigen und Impressionen. Impressionen nicht als Nutzerzahl oder bezifferter Schaden dargestellt.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · PLATTFORM-GOVERNANCE",
+              "verdict": "supported",
+              "reason": "EU · PLATTFORM-GOVERNANCE ordnet dem belegten Urheber/Fachbereich zu, ohne zusätzliche Leistungs- oder Freigabebehauptung.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU beanstandet vorläufig Metas Risikokontrollen",
+              "verdict": "supported",
+              "reason": "Gegenprüfung trennt vorläufige Kommissionsposition von einer endgültigen Entscheidung und einer bereits festgesetzten Geldbuße. Verkürzte Vorschau erhält diesen begrenzten Kern, insbesondere Sprach- oder Verfahrensgrenzen.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zur vorläufigen EU-Beanstandung von Metas Kontrollen gegen Betrugsanzeigen",
+              "verdict": "supported",
+              "reason": "Beschreibung des bestehenden deterministischen kubistischen schild-Motivs und des geprüften Themas. Keine neuen Zahlen oder Wirkversprechen; Sichtkontrolle der erzeugten Bilder vor Commit.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Meta\" \"3 December 2026\" \"preliminary\" \"scam\" decision",
+              "finding": "Offizielle Kommissionsseite erneut gelesen: preliminary, risk assessment/mitigation und Millionen Anzeigen/Milliarden Impressionen. Keine finale Entscheidung oder verhängte Buße behauptet.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+              ]
+            },
+            {
+              "query": "\"Commission\" \"Meta\" \"risk assessment\" \"scam advertisements\" \"2026\" response",
+              "finding": "Weitere Berichte nennen Metas Widerspruch und Verteidigungsrechte. Kommissions-Langfassung auf Presscorner/PDF beim Öffnen nicht zugänglich; nicht als gelesen gewertet. Finaltext bleibt bei den tatsächlich gelesenen drei Originalabsätzen.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Offizielle Mitteilung 03.12.2026; Millionen Anzeigen und Milliarden Impressionen ohne erfundene Präzision.",
+            "scopeAndQualifications": "Vorläufige Kommissionsposition, Facebook/Instagram und Risiko-/Mitigationskontrollen. Keine definitive Schuld oder Sanktion.",
+            "sourceIndependence": "EU-Kommission als maßgebliche Verfahrensquelle; sie ist Partei der Untersuchung, keine unabhängige gerichtliche Entscheidung.",
+            "contradictions": "Metas Widerspruch in Sekundärtreffern bedeutet keine Widerlegung des Ereignisses der Mitteilung. Die Meldung begrenzt sich ausdrücklich auf diese Position und leitet keine endgültigen Folgen ab."
+          }
+        }
+      ]
     }
   ]
 }
