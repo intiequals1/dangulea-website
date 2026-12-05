@@ -25818,6 +25818,922 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-05-1",
+      "contentHash": "86d13346909e7abb0d1b2148931844ae6958a9dc5cab741700f2f2a21725602e",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-05T11:14:50+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Grundlage ist ausschließlich eine SAP-Kundengeschichte; sie belegt weder einen vollständig abgeschlossenen Rollout noch unabhängig gemessene Effizienzgewinne."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Rose+Krieger verbindet Engineering und ERP in der SAP-Cloud",
+              "verdict": "supported",
+              "reason": "SAP-Kundenbericht vom 04.12. beschreibt die laufende Verbindung von Engineering und operativen Prozessen; Titel behauptet keine abgeschlossene Migration.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "SAP beschreibt am 4. Dezember, wie RK Rose+Krieger mit SAP S/4HANA Cloud Public Edition und SAP Integrated Product Development Produktdaten mit Fertigung und Einkauf verbinden will.",
+              "verdict": "supported",
+              "reason": "Einleitung und Bridging the divide nennen beide SAP-Produkte, Produktinformationen und Engineering/Produktion/Einkauf. Arbeitsziel bleibt durch verbinden will begrenzt.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Als Ausgangsproblem nennt der Kundenbericht getrennte CAD-, PLM- und ERP-Systeme mit manuellen Übergaben.",
+              "verdict": "supported",
+              "reason": "Exposing the cracks beschreibt getrennte CAD/PLM/ERP-Anwendungen, verteilte Produktdaten und manuelle Überbrückung durch Mitarbeitende.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Den Product Design Assistant prüft das Unternehmen dem Bericht zufolge als mögliche Unterstützung; zugleich baut es einen KI-Governance-Rahmen auf.",
+              "verdict": "supported",
+              "reason": "Absatz nach Kundenquote sagt exploring für Product Design Assistant und building an AI governance framework. Prüft als mögliche Unterstützung ist enger als ein produktiver Einsatz.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SAP · PRODUKTDATEN",
+              "verdict": "supported",
+              "reason": "SAP · PRODUKTDATEN bezeichnet den im Original belegten Urheber/Fachbereich; keine zusätzlichen technischen, zeitlichen oder rechtlichen Aussagen.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Rose+Krieger verbindet Engineering und ERP",
+              "verdict": "supported",
+              "reason": "SAP-Kundenbericht vom 04.12. beschreibt die laufende Verbindung von Engineering und operativen Prozessen; Titel behauptet keine abgeschlossene Migration. Verkürzte Vorschau hält diesen Kern ohne neue Erfolgs-, Termin- oder Sicherheitsbehauptung fest.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zur geplanten Verbindung von Engineering und ERP bei Rose+Krieger",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das vorhandene kubistische zahnrad-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder technischen Erfolge. Erzeugte Grafik wird vor Commit sichtbar kontrolliert.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-05T11:14:50+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Grundlage ist ausschließlich eine SAP-Kundengeschichte; sie belegt weder einen vollständig abgeschlossenen Rollout noch unabhängig gemessene Effizienzgewinne."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Rose+Krieger verbindet Engineering und ERP in der SAP-Cloud",
+              "verdict": "supported",
+              "reason": "Gegenrecherche ergab keine unabhängigen Messungen oder präzisen Go-live-Termin. Laufende Verbindung ist belegt; vollständige Umsetzung und Effizienzgewinn ausdrücklich ausgeschlossen.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "SAP beschreibt am 4. Dezember, wie RK Rose+Krieger mit SAP S/4HANA Cloud Public Edition und SAP Integrated Product Development Produktdaten mit Fertigung und Einkauf verbinden will.",
+              "verdict": "supported",
+              "reason": "Working to connect und aims im Original erneut gegen Kundenquote single source of truth abgewogen. Artikel übernimmt das begrenzte Vorhaben statt eines flächendeckenden Rolloutnachweises.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Als Ausgangsproblem nennt der Kundenbericht getrennte CAD-, PLM- und ERP-Systeme mit manuellen Übergaben.",
+              "verdict": "supported",
+              "reason": "Getrennte CAD/PLM/ERP-Systeme sind das berichtete Ausgangsproblem, nicht als heutiger Zustand aller Standorte oder nachgewiesene aktuelle Störung ausgegeben.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Den Product Design Assistant prüft das Unternehmen dem Bericht zufolge als mögliche Unterstützung; zugleich baut es einen KI-Governance-Rahmen auf.",
+              "verdict": "supported",
+              "reason": "Exploring könnte durch erprobt fälschlich tatsächliche Tests suggerieren; endgültige Fassung deshalb auf prüft als mögliche Unterstützung begrenzt. Governance befindet sich im Aufbau.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SAP · PRODUKTDATEN",
+              "verdict": "supported",
+              "reason": "SAP · PRODUKTDATEN bezeichnet den im Original belegten Urheber/Fachbereich; keine zusätzlichen technischen, zeitlichen oder rechtlichen Aussagen.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Rose+Krieger verbindet Engineering und ERP",
+              "verdict": "supported",
+              "reason": "Gegenrecherche ergab keine unabhängigen Messungen oder präzisen Go-live-Termin. Laufende Verbindung ist belegt; vollständige Umsetzung und Effizienzgewinn ausdrücklich ausgeschlossen. Verkürzte Vorschau hält diesen Kern ohne neue Erfolgs-, Termin- oder Sicherheitsbehauptung fest.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zur geplanten Verbindung von Engineering und ERP bei Rose+Krieger",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das vorhandene kubistische zahnrad-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder technischen Erfolge. Erzeugte Grafik wird vor Commit sichtbar kontrolliert.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"RK Rose+Krieger\" \"SAP\" \"December 4, 2026\" rollout",
+              "finding": "Suche liefert SAP-Kundenbericht, keinen unabhängigen Rolloutabschluss. Tatsächlicher Originaltext sagt working to connect, aims und could; kein Abschlussdatum publiziert.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+              ]
+            },
+            {
+              "query": "\"RK Rose+Krieger\" \"Product Design Assistant\" exploring",
+              "finding": "Gezielte Suche nach Assistant-Verfügbarkeit liefert keine unabhängige Einführung. SAP-Originalabsatz gelesen: exploring und could help; AI governance building. Finaltext entsprechend begrenzt.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Berichtsdatum 04.12.2026; keine erfundenen Go-live-Termine oder Erfolgsprozente.",
+            "scopeAndQualifications": "SAP-Kundengeschichte; laufende Integration, Assistant nur mögliche Unterstützung, Governance im Aufbau.",
+            "sourceIndependence": "SAP-Autoren aus Produktmarketing und Kundenquote sind Interessenquellen, keine unabhängigen Implementierungsmessungen.",
+            "contradictions": "Kundenquote single source of truth versus prospektive Prosa: finale Fassung lässt vollständigen Rollout und Effizienzbeweise ausdrücklich offen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-2",
+      "contentHash": "84442700c1cc0b0d21e80cfb13cbc11a768ef4a769f784a0f4af03370f1dcf8c",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-05T11:14:50+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Aussagen stammen aus Qwen- und Hugging-Face-Projektquellen; unabhängige Leistungs- oder Betriebssicherheitsnachweise werden daraus nicht abgeleitet. Ein großes Kontextfenster garantiert keine zuverlässige Wiedergewinnung jedes Details."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Qwen4 verbindet hybride Aufmerksamkeit mit multimodaler Verarbeitung",
+              "verdict": "supported",
+              "reason": "HF-Beitrag und Qwen-Modellkarte beschreiben Gated DeltaNet plus Qwen Sparse Attention und multimodale Eingaben. Kein Benchmark-Superlativ im Titel.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qwen4",
+                "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face erläutert am 4. Dezember die Architektur des veröffentlichten Qwen4-35B-A3B: Sie kombiniert Gated DeltaNet mit spärlicher Aufmerksamkeit und verarbeitet Text, Bilder und Videos zu Textausgaben.",
+              "verdict": "supported",
+              "reason": "Blogeinleitung vom 04.12. nennt veröffentlichte Gewichte, hybride Architektur, Text/Bild/Video als Input und Text als Output.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qwen4",
+                "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die offizielle Modellkarte nennt ein natives Kontextfenster von einer Million Token und Apache 2.0 als Lizenz.",
+              "verdict": "supported",
+              "reason": "Modellkarte License apache-2.0 und Highlights nennen natives 1.000.000-Token-Fenster. Kapazität nicht als fehlerfreie Detailwiedergewinnung dargestellt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qwen4",
+                "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Zusätzlich zu den namensgebenden 35 Milliarden Modellparametern führt sie rund 20 Milliarden N-Gramm-Embedding- und zwei Milliarden MTP-Parameter auf.",
+              "verdict": "supported",
+              "reason": "Model Overview der tatsächlich gelesenen Qwen-Karte nennt 35B plus 20B n-gram embedding und 2B MTP. Nur gerundete Komponenten wiedergegeben; keine falsche 35B-Gesamtsumme.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qwen4",
+                "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "QWEN · QWEN4",
+              "verdict": "supported",
+              "reason": "QWEN · QWEN4 bezeichnet den im Original belegten Urheber/Fachbereich; keine zusätzlichen technischen, zeitlichen oder rechtlichen Aussagen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qwen4",
+                "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Qwen4 kombiniert hybride Aufmerksamkeit und Bildverarbeitung",
+              "verdict": "supported",
+              "reason": "HF-Beitrag und Qwen-Modellkarte beschreiben Gated DeltaNet plus Qwen Sparse Attention und multimodale Eingaben. Kein Benchmark-Superlativ im Titel. Verkürzte Vorschau hält diesen Kern ohne neue Erfolgs-, Termin- oder Sicherheitsbehauptung fest.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qwen4",
+                "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu Qwen4, multimodaler Verarbeitung und zusätzlichem Parameterspeicher",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das vorhandene kubistische dokument-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder technischen Erfolge. Erzeugte Grafik wird vor Commit sichtbar kontrolliert.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qwen4",
+                "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-05T11:14:50+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Aussagen stammen aus Qwen- und Hugging-Face-Projektquellen; unabhängige Leistungs- oder Betriebssicherheitsnachweise werden daraus nicht abgeleitet. Ein großes Kontextfenster garantiert keine zuverlässige Wiedergewinnung jedes Details."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Qwen4 verbindet hybride Aufmerksamkeit mit multimodaler Verarbeitung",
+              "verdict": "supported",
+              "reason": "Gegenprüfung trennt tatsächlich beschriebene Architektur von Herstellerleistungsbehauptungen. Kein Qualitätsrang oder universelles On-device-Versprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qwen4",
+                "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face erläutert am 4. Dezember die Architektur des veröffentlichten Qwen4-35B-A3B: Sie kombiniert Gated DeltaNet mit spärlicher Aufmerksamkeit und verarbeitet Text, Bilder und Videos zu Textausgaben.",
+              "verdict": "supported",
+              "reason": "Text/Bild/Video sind Eingaben. Keine native Audioausgabe oder Aktionsausführung daraus abgeleitet; datiert wird der HF-Erklärbeitrag, nicht ein ungesicherter allererster Release.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qwen4",
+                "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die offizielle Modellkarte nennt ein natives Kontextfenster von einer Million Token und Apache 2.0 als Lizenz.",
+              "verdict": "supported",
+              "reason": "1M ist gerundete native Kontextkapazität. Keine garantierte Genauigkeit bei maximaler Länge; Apache-2.0 ist Modelllizenz, keine allgemeine Compliance-Zusage.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qwen4",
+                "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Zusätzlich zu den namensgebenden 35 Milliarden Modellparametern führt sie rund 20 Milliarden N-Gramm-Embedding- und zwei Milliarden MTP-Parameter auf.",
+              "verdict": "supported",
+              "reason": "HF-Blog rundet PLE/main auf etwa 56B, Modellkarte listet zusätzlich MTP. Keine scheinpräzise Gesamtsumme oder Gleichsetzung aktiver Parameter und Gewichtsspeicher; Komponenten werden explizit der Modellkarte zugeschrieben.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qwen4",
+                "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "QWEN · QWEN4",
+              "verdict": "supported",
+              "reason": "QWEN · QWEN4 bezeichnet den im Original belegten Urheber/Fachbereich; keine zusätzlichen technischen, zeitlichen oder rechtlichen Aussagen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qwen4",
+                "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Qwen4 kombiniert hybride Aufmerksamkeit und Bildverarbeitung",
+              "verdict": "supported",
+              "reason": "Gegenprüfung trennt tatsächlich beschriebene Architektur von Herstellerleistungsbehauptungen. Kein Qualitätsrang oder universelles On-device-Versprechen. Verkürzte Vorschau hält diesen Kern ohne neue Erfolgs-, Termin- oder Sicherheitsbehauptung fest.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qwen4",
+                "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu Qwen4, multimodaler Verarbeitung und zusätzlichem Parameterspeicher",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das vorhandene kubistische dokument-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder technischen Erfolge. Erzeugte Grafik wird vor Commit sichtbar kontrolliert.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qwen4",
+                "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Qwen4-35B-A3B\" \"20B\" \"2B\" parameters",
+              "finding": "Offizielle Modellkarte und vLLM-Projekttreffer führen 35B plus 20B und 2B auf. Modellkarte tatsächlich gelesen; Komponenten statt irreführender Gesamtgröße übernommen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qwen4",
+                "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+              ]
+            },
+            {
+              "query": "\"Qwen4\" \"1M\" limitations memory PLE",
+              "finding": "Suchtreffer diskutieren CPU/GPU-Offloading und abweichende Gesamtzählung. HF-Blog und Modellkarte tatsächlich geöffnet: PLE/MTP-Zählung ist zu unterscheiden. Keine Hardwarefit- oder Qualitätsgarantie aus 1M-Kontext.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qwen4",
+                "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "HF-Beitrag 04.12.; Modellkarte 35B plus rund20B und2B; 1M gerundet, keine Benchmarkzahlen.",
+            "scopeAndQualifications": "Multimodaler Textoutput, hybride Aufmerksamkeit, Kontextkapazität ohne Genauigkeitsgarantie. Selbsthosting kein pauschales Geräteversprechen.",
+            "sourceIndependence": "Qwen und HF-Veröffentlichungsquellen, keine unabhängige Benchmark-Replikation; HF-Hosting anderer Quellen zählt nicht als zusätzliche Bestätigung.",
+            "contradictions": "Etwa56B Blogsumme und separate2B-MTP-Kartenangabe nicht vermischt. Finaltext nennt zugeschriebene Komponenten und keine gesamte Dateigröße."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-3",
+      "contentHash": "b43edabb3cfbe9a7a8120a03c1ab3c4a9ba4ca8f4ec77e24d3488f9147a8aa01",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-05T11:14:50+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Grundlage sind ausschließlich Projektquellen; berichtete Benchmarkvorteile ersetzen keine Abnahme mit eigenen Belegen und keine Kontrolle fehlerhafter Extraktionen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "PaddleOCR-VL 1.8 setzt bei Dokumentfehlern vor der Datennutzung an",
+              "verdict": "supported",
+              "reason": "Paddle-Projektblog beschreibt Dokumentparser und verbleibende Layout-/Erkennungsfehler. Titel verspricht keine Fehlerfreiheit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+                "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "PaddlePaddle stellt am 4. Dezember PaddleOCR-VL 1.8 für die Dokumentverarbeitung vor.",
+              "verdict": "supported",
+              "reason": "Blog veröffentlicht am 04.12.2026 stellt Version 1.8 vor; kein behaupteter erstmaliger Veröffentlichungszeitpunkt der schon am 02.12. eingereichten Arbeit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+                "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Pipeline trennt Layoutanalyse und regionenweise Erkennung; neu ist PP-DocLayoutV4, während die Architektur des 0,9-Milliarden-Parameter-Erkennungsmodells erhalten bleibt und dessen Gewichte aktualisiert werden.",
+              "verdict": "supported",
+              "reason": "Blogabsätze 74/75/171: zweistufiges Layout plus region recognition, PP-DocLayoutV4 und unveränderte 0.9B-Erkennerarchitektur bei neuen Gewichten.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+                "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Projektbericht adressiert fotografierte und verformte Seiten, seltene Schriftzeichen sowie Engpässe bei vielen parallelen Anfragen.",
+              "verdict": "supported",
+              "reason": "Einleitung nennt photographed/deformed documents, long-tail scripts/rare characters und high-concurrency bottlenecks. Keine Zahlen zur allgemeinen Fehlerreduktion abgeleitet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+                "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "PADDLEPADDLE · DOKUMENT-KI",
+              "verdict": "supported",
+              "reason": "PADDLEPADDLE · DOKUMENT-KI bezeichnet den im Original belegten Urheber/Fachbereich; keine zusätzlichen technischen, zeitlichen oder rechtlichen Aussagen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+                "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "PaddleOCR-VL 1.8 überarbeitet die Dokument-Pipeline",
+              "verdict": "supported",
+              "reason": "Paddle-Projektblog beschreibt Dokumentparser und verbleibende Layout-/Erkennungsfehler. Titel verspricht keine Fehlerfreiheit. Verkürzte Vorschau hält diesen Kern ohne neue Erfolgs-, Termin- oder Sicherheitsbehauptung fest.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+                "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur Layoutanalyse und regionenweisen Erkennung mit PaddleOCR-VL 1.8",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das vorhandene kubistische dokument-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder technischen Erfolge. Erzeugte Grafik wird vor Commit sichtbar kontrolliert.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+                "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-05T11:14:50+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Grundlage sind ausschließlich Projektquellen; berichtete Benchmarkvorteile ersetzen keine Abnahme mit eigenen Belegen und keine Kontrolle fehlerhafter Extraktionen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "PaddleOCR-VL 1.8 setzt bei Dokumentfehlern vor der Datennutzung an",
+              "verdict": "supported",
+              "reason": "Gegenprüfung konzentriert sich auf erhaltene Erkennerarchitektur versus neue Layoutstufe. Qualität der Eingangsdaten als Einsatzzweck, keine automatisch korrekten ERP-Buchungen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+                "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "PaddlePaddle stellt am 4. Dezember PaddleOCR-VL 1.8 für die Dokumentverarbeitung vor.",
+              "verdict": "supported",
+              "reason": "ArXiv nennt Einreichung am 02.12.; Blog vom 04.12. ist Vorstellung und nicht zwingend erster Release. Genau diese zurückhaltende Form steht im Artikel.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+                "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Pipeline trennt Layoutanalyse und regionenweise Erkennung; neu ist PP-DocLayoutV4, während die Architektur des 0,9-Milliarden-Parameter-Erkennungsmodells erhalten bleibt und dessen Gewichte aktualisiert werden.",
+              "verdict": "supported",
+              "reason": "0.9B bezieht sich nur auf Erkennermodell, nicht Gesamtpipeline. PP-DocLayoutV4 ersetzt die Layoutstufe; unveränderte Erkennerarchitektur bedeutet nicht unveränderte Gewichte.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+                "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Projektbericht adressiert fotografierte und verformte Seiten, seltene Schriftzeichen sowie Engpässe bei vielen parallelen Anfragen.",
+              "verdict": "supported",
+              "reason": "CHAOS-Ergebnisse im Original zeigen verbleibende Halluzinationen trotz Fortschritt. Artikel enthält daher keine Fehlerfreiheit, Benchmark-Universalität oder ungeprüfte Übernahme extrahierter Daten.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+                "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "PADDLEPADDLE · DOKUMENT-KI",
+              "verdict": "supported",
+              "reason": "PADDLEPADDLE · DOKUMENT-KI bezeichnet den im Original belegten Urheber/Fachbereich; keine zusätzlichen technischen, zeitlichen oder rechtlichen Aussagen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+                "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "PaddleOCR-VL 1.8 überarbeitet die Dokument-Pipeline",
+              "verdict": "supported",
+              "reason": "Gegenprüfung konzentriert sich auf erhaltene Erkennerarchitektur versus neue Layoutstufe. Qualität der Eingangsdaten als Einsatzzweck, keine automatisch korrekten ERP-Buchungen. Verkürzte Vorschau hält diesen Kern ohne neue Erfolgs-, Termin- oder Sicherheitsbehauptung fest.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+                "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur Layoutanalyse und regionenweisen Erkennung mit PaddleOCR-VL 1.8",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das vorhandene kubistische dokument-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder technischen Erfolge. Erzeugte Grafik wird vor Commit sichtbar kontrolliert.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+                "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"PaddleOCR-VL-1.8\" \"PP-DocLayoutV4\" architecture weights",
+              "finding": "ArXiv-Originalabstract tatsächlich gelesen: zweistufig, 0.9B-Erkenner und neuer PP-DocLayoutV4. Einreichung 02.12.; Blog 04.12. keine Erstveröffentlichungsbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+                "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+                "https://arxiv.org/abs/2612.04209"
+              ]
+            },
+            {
+              "query": "\"PaddleOCR-VL-1.8\" \"CHAOS\" hallucination limitations",
+              "finding": "Suche zeigt CHAOS-Faithfulness-Einschränkungen. Gelesener Projektblog nennt nur 31.41 faithful accuracy und verbleibende Halluzinationen im speziellen Test. Kein genereller Korrektheitsnachweis.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+                "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+                "https://arxiv.org/abs/2612.04209"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Vorstellung im Blog 04.12., Paper-Einreichung 02.12.; 0.9B ausschließlich Erkenner.",
+            "scopeAndQualifications": "Erhaltene Erkennerarchitektur, neue Gewichte und LayoutV4; kein unverändertes Gesamtsystem und keine fehlerfreie Extraktion.",
+            "sourceIndependence": "Paddle-Blog, Modellkarte und Originalpaper dasselbe Projekt; kein unabhängiger Korrektheitsbeweis.",
+            "contradictions": "Temporäre Web-Abruffehler beim Blog nicht als Lektüre gezählt; erfolgreicher Abruf lieferte relevante Architektur- und Effizienzabschnitte. CHAOS begrenzt Erfolgsmarketing."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-4",
+      "contentHash": "404bf0235bb2e0ad7f0c9fb6f3dcd6673de77bc642488f7ffde7eeaa9ef65081",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-05T11:14:50+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Erfolgsraten stammen aus Simulationsbenchmarks; ein kontrollierter Erfolgsvergleich auf einem physischen Roboter steht noch aus. Herstellerquelle und Auswahl der Trainingsstände anhand der Benchmarks begrenzen die Aussagekraft."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Multiverse Computing komprimiert Robotikmodelle für Edge-Rechner",
+              "verdict": "supported",
+              "reason": "Originalbeitrag von Multiverse vom 04.12. zeigt verkleinerte VLA-Modelle und tatsächlich gemessene Ausführung auf Edge-Hardware; keine industrielle Freigabe.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Multiverse Computing stellt am 4. Dezember Ash-Droid und Ash-Libero vor, abgeleitet aus zwei Varianten des Robotikmodells π0.5.",
+              "verdict": "supported",
+              "reason": "Einleitung/What we did: Ash-Droid und Ash-Libero aus DROID- bzw. LIBERO-Varianten von Physical Intelligence π0.5 abgeleitet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Nach eigenen Messungen reduziert das Projekt deren Parameterumfang um rund 60 Prozent und führt beide Ash-Modelle auf einem Jetson Orin Nano Super mit acht Gigabyte Speicher aus.",
+              "verdict": "supported",
+              "reason": "Originaltabelle: 3.62B auf 1.51B bzw. 1.46B, somit gerundet 60 Prozent weniger; Jetson Orin Nano Super 8 GB führt beide aus. Alle Angaben als eigene Projektmessungen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die angegebenen Erfolgsraten stammen aus Simulationsbenchmarks; ein kontrollierter Erfolgsvergleich auf einem physischen Roboter steht laut Projekt noch aus.",
+              "verdict": "supported",
+              "reason": "Scope of these results nennt ausschließlich simulierte Task-Success-Tests und kontrollierten Erfolgsvergleich auf realem Roboter als nächsten Schritt. Grenze ausdrücklich im Faktenabschnitt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "MULTIVERSE · EDGE-KI",
+              "verdict": "supported",
+              "reason": "MULTIVERSE · EDGE-KI bezeichnet den im Original belegten Urheber/Fachbereich; keine zusätzlichen technischen, zeitlichen oder rechtlichen Aussagen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Multiverse verkleinert Robotikmodelle für Edge-Rechner",
+              "verdict": "supported",
+              "reason": "Originalbeitrag von Multiverse vom 04.12. zeigt verkleinerte VLA-Modelle und tatsächlich gemessene Ausführung auf Edge-Hardware; keine industrielle Freigabe. Verkürzte Vorschau hält diesen Kern ohne neue Erfolgs-, Termin- oder Sicherheitsbehauptung fest.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu komprimierten Ash-Robotikmodellen für lokale Edge-Rechner",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das vorhandene kubistische zahnrad-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder technischen Erfolge. Erzeugte Grafik wird vor Commit sichtbar kontrolliert.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-05T11:14:50+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Erfolgsraten stammen aus Simulationsbenchmarks; ein kontrollierter Erfolgsvergleich auf einem physischen Roboter steht noch aus. Herstellerquelle und Auswahl der Trainingsstände anhand der Benchmarks begrenzen die Aussagekraft."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Multiverse Computing komprimiert Robotikmodelle für Edge-Rechner",
+              "verdict": "supported",
+              "reason": "Kompaktheit und lokale Ausführung bleiben vom erfolgreichen Roboterbetrieb getrennt. Es wird keine Sicherheitszertifizierung oder geprüfte Serienfertigung behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Multiverse Computing stellt am 4. Dezember Ash-Droid und Ash-Libero vor, abgeleitet aus zwei Varianten des Robotikmodells π0.5.",
+              "verdict": "supported",
+              "reason": "Zwei Ausgangscheckpoints, nach Kompression zusätzliches Fine-tuning; Verbesserungen nicht ausschließlich Kompression zugeschrieben.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Nach eigenen Messungen reduziert das Projekt deren Parameterumfang um rund 60 Prozent und führt beide Ash-Modelle auf einem Jetson Orin Nano Super mit acht Gigabyte Speicher aus.",
+              "verdict": "supported",
+              "reason": "58.3/59.7 Prozent runden auf rund 60. Original π0.5 kann mit anderer PyTorch-Pipeline ebenfalls auf Jetson laufen; deshalb keine Behauptung, nur Ash passe grundsätzlich auf Edge-Rechner.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die angegebenen Erfolgsraten stammen aus Simulationsbenchmarks; ein kontrollierter Erfolgsvergleich auf einem physischen Roboter steht laut Projekt noch aus.",
+              "verdict": "supported",
+              "reason": "Scope erneut gelesen: Simulation, eigene Runs und Checkpointauswahl anhand Benchmarks. Physische Hardwaremessung der Latenz nicht mit physischer Aufgabenerfolgsvalidierung verwechselt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "MULTIVERSE · EDGE-KI",
+              "verdict": "supported",
+              "reason": "MULTIVERSE · EDGE-KI bezeichnet den im Original belegten Urheber/Fachbereich; keine zusätzlichen technischen, zeitlichen oder rechtlichen Aussagen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Multiverse verkleinert Robotikmodelle für Edge-Rechner",
+              "verdict": "supported",
+              "reason": "Kompaktheit und lokale Ausführung bleiben vom erfolgreichen Roboterbetrieb getrennt. Es wird keine Sicherheitszertifizierung oder geprüfte Serienfertigung behauptet. Verkürzte Vorschau hält diesen Kern ohne neue Erfolgs-, Termin- oder Sicherheitsbehauptung fest.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu komprimierten Ash-Robotikmodellen für lokale Edge-Rechner",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das vorhandene kubistische zahnrad-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder technischen Erfolge. Erzeugte Grafik wird vor Commit sichtbar kontrolliert.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Ash-Droid\" \"Scope\" simulation benchmarks checkpoint",
+              "finding": "Scope im Original erneut gelesen: alle Task-Success-Ergebnisse Simulation; Checkpoints anhand Benchmarks gewählt. Fremde Wiederholungsartikel sind keine unabhängigen Replikationen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+              ]
+            },
+            {
+              "query": "\"Ash-Libero\" \"JetPack\" original pi0.5 memory",
+              "finding": "Originalfußnote tatsächlich gelesen: PyTorch-Team führt Original mit anderer Software/aufgeteilter Pipeline auf Jetson aus. Kein allgemeiner Unmöglichkeitsvergleich im Artikel; nur gemessene Ash-Ausführung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Bericht 04.12.; 58.3/59.7 Prozent Parameterreduktion rund60; Jetson8GB. Keine ungeprüften Durchsatzgarantien.",
+            "scopeAndQualifications": "Eigenmessungen auf Hardware versus ausschließlich simulierte Erfolgsraten; keine industrielle Sicherheitsfreigabe.",
+            "sourceIndependence": "Multiverse-eigene Tests; zweites internes Team keine unabhängige Organisation. Herstellerquelle sichtbar benannt.",
+            "contradictions": "Original passt mit angepasster anderer Pipeline ebenfalls auf Jetson. Artikel enthält keine absolute Behauptung des Gegenteils. Checkpointauswahl ist sichtbare Grenze."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-5",
+      "contentHash": "d95febc1fd11b1acb4c95c6f285acf9280fa3fc85c9b0df284a89486f6b8ac62",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-05T11:14:50+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Die Meldung betrifft das Evaluierungsverfahren bestehender Regeln, keine bereits beschlossene neue Pflicht und keine endgültige Gesetzesänderung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU-Kommission startet Evaluierung des Digital Services Act",
+              "verdict": "supported",
+              "reason": "Kommissionsmitteilung beschreibt Call for evidence als Bestandteil der DSA-Evaluierung; Titel verweist auf diesen konkreten Verfahrensschritt, keine neue Gesetzespflicht.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission hat eine Rückmeldemöglichkeit zur Evaluierung des Digital Services Act eröffnet; sie läuft vom 4. Dezember 2026 bis zum 22. Januar 2027.",
+              "verdict": "supported",
+              "reason": "Originalmitteilung nennt offene Rückmeldung vom 04.12.2026 bis 22.01.2027; amtliche Konsultationsseite bestätigt die Frist.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Geprüft werden unter anderem der erfasste Dienstekreis, das Zusammenspiel mit anderen Vorschriften sowie Melde- und Beschwerdeverfahren.",
+              "verdict": "supported",
+              "reason": "Originalabsatz 12 und Konsultationsabschnitt nennen scope of services, interplay with other legislation, notice-and-action und internal complaint-handling.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Kommission plant ergänzende gezielte Konsultationen und strebt den Abschluss der Evaluierung bis November 2027 an.",
+              "verdict": "supported",
+              "reason": "Originalabsatz 15 nennt geplante gezielte Konsultationen und Abschlussziel November 2027, nicht bereits vorliegende Ergebnisse.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · DIGITAL SERVICES ACT",
+              "verdict": "supported",
+              "reason": "EU · DIGITAL SERVICES ACT bezeichnet den im Original belegten Urheber/Fachbereich; keine zusätzlichen technischen, zeitlichen oder rechtlichen Aussagen.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU holt Erfahrungen zum Digital Services Act ein",
+              "verdict": "supported",
+              "reason": "Kommissionsmitteilung beschreibt Call for evidence als Bestandteil der DSA-Evaluierung; Titel verweist auf diesen konkreten Verfahrensschritt, keine neue Gesetzespflicht. Verkürzte Vorschau hält diesen Kern ohne neue Erfolgs-, Termin- oder Sicherheitsbehauptung fest.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur EU-Evaluierung des Digital Services Act und ihren Rückmeldungen",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das vorhandene kubistische dokument-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder technischen Erfolge. Erzeugte Grafik wird vor Commit sichtbar kontrolliert.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-05T11:14:50+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Die Meldung betrifft das Evaluierungsverfahren bestehender Regeln, keine bereits beschlossene neue Pflicht und keine endgültige Gesetzesänderung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU-Kommission startet Evaluierung des Digital Services Act",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang trennt Evaluierung/Rückmeldemöglichkeit von Gesetzesänderung und Durchsetzungsverfahren. Keine individuellen Handlungspflichten aus dem Call abgeleitet.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission hat eine Rückmeldemöglichkeit zur Evaluierung des Digital Services Act eröffnet; sie läuft vom 4. Dezember 2026 bis zum 22. Januar 2027.",
+              "verdict": "supported",
+              "reason": "Offizielle Konsultationsseite bestätigt Öffnung/Schluss. Footer Last update 02.12. ist Redaktionsmetadatum und widerspricht nicht der ausdrücklich ausgewiesenen Öffnung 04.12.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Geprüft werden unter anderem der erfasste Dienstekreis, das Zusammenspiel mit anderen Vorschriften sowie Melde- und Beschwerdeverfahren.",
+              "verdict": "supported",
+              "reason": "Prüfumfang umfasst Dienste und Verfahren. Keine Aussage, dass alle Unternehmenswebseiten jetzt neue Plattformkontrollen einführen müssten.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Kommission plant ergänzende gezielte Konsultationen und strebt den Abschluss der Evaluierung bis November 2027 an.",
+              "verdict": "supported",
+              "reason": "Konsultationsseite verweist auf Artikel 91 und Abschluss im November 2027. Geplante Konsultationen nicht bereits abgeschlossen; keine vorweggenommenen Ergebnisse.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · DIGITAL SERVICES ACT",
+              "verdict": "supported",
+              "reason": "EU · DIGITAL SERVICES ACT bezeichnet den im Original belegten Urheber/Fachbereich; keine zusätzlichen technischen, zeitlichen oder rechtlichen Aussagen.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU holt Erfahrungen zum Digital Services Act ein",
+              "verdict": "supported",
+              "reason": "Kritischer Durchgang trennt Evaluierung/Rückmeldemöglichkeit von Gesetzesänderung und Durchsetzungsverfahren. Keine individuellen Handlungspflichten aus dem Call abgeleitet. Verkürzte Vorschau hält diesen Kern ohne neue Erfolgs-, Termin- oder Sicherheitsbehauptung fest.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur EU-Evaluierung des Digital Services Act und ihren Rückmeldungen",
+              "verdict": "supported",
+              "reason": "Alt-Text beschreibt das vorhandene kubistische dokument-Motiv mit geprüftem Thema; keine zusätzlichen Zahlen oder technischen Erfolge. Erzeugte Grafik wird vor Commit sichtbar kontrolliert.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "site:ec.europa.eu \"Digital Services Act\" \"22 January 2027\" evaluation",
+              "finding": "Amtliche Konsultationsseite geöffnet und gelesen: 04.12.2026 bis 22.01.2027, Evaluierung bestehender Regulierung statt neuer Gesetzgebung.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation"
+              ]
+            },
+            {
+              "query": "\"DSA\" \"November 2027\" \"evaluation\" \"4 December 2026\"",
+              "finding": "Konsultationsseite und Pressemitteilung tatsächlich gelesen: Artikel-91-Evaluierung/Planung bis November 2027. Sekundärtreffer wiederholen Mitteilung und gelten nicht als unabhängige Rechtsprüfung.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Call04.12.2026–22.01.2027, Abschlussziel November2027 aus amtlichen Texten.",
+            "scopeAndQualifications": "Überprüfung bestehender Regeln, keine neue Pflicht, keine abgeschlossene Gesetzesänderung.",
+            "sourceIndependence": "Kommission ist Verfahrensorgan; Pressewiederholungen keine weitere Rechtsauslegung. Konsultationsseite desselben Organs prüft Details.",
+            "contradictions": "Footer-Redaktionsdatum02.12. nicht Öffnungsdatum. Pressemeldung und formale Call-Angaben stimmen in Frist und Ziel überein."
+          }
+        }
+      ]
     }
   ]
 }
