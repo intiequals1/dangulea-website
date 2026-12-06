@@ -26734,6 +26734,950 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-06-1",
+      "contentHash": "c338350eb964636366ac1070be1ba449e328db2b493cf48059e05d0e6a3a2426",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-06T05:34:20+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Die Analyse gibt ausdrücklich die Sicht ihrer Autoren wieder, keine offizielle Position der EU-Kommission; ihre Nutzungszahlen beziehen sich auf2025 und sind keine neue Vollerhebung für2026."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "ECFIN-Analyse warnt vor Abhängigkeiten in Europas KI-Infrastruktur",
+              "verdict": "supported",
+              "reason": "ECFIN ThinkBite Seite 2 beschreibt Infrastruktur-/Lieferkettenkonzentration und Versorgungsrisiken. Titel gibt die Analyse wieder, keinen bereits eingetretenen Ausfall.",
+              "sourceUrls": [
+                "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+                "https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Ein am 4. Dezember veröffentlichter ECFIN ThinkBite untersucht Europas KI-Nutzung und die zugrunde liegende Infrastruktur.",
+              "verdict": "supported",
+              "reason": "Publikationsseite datiert 04.12.2026; PDF-Titel und drei tatsächlich gelesene Seiten behandeln KI-Nutzung und -Produktion, Cloud, Rechenkapazität und Lieferketten.",
+              "sourceUrls": [
+                "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+                "https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Autoren beziffern den Anteil KI-nutzender EU-Unternehmen für 2025 auf etwa 20 Prozent, nach acht Prozent 2023; sie nennen fehlende Kompetenzen sowie Rechts-, Datenschutz- und Datenqualitätsfragen als Hemmnisse.",
+              "verdict": "supported",
+              "reason": "PDF Seiten 1/2: rund20 Prozent 2025 nach8 Prozent2023, fehlende Fähigkeiten sowie Rechts-/Datenschutzbedenken und Datenverfügbarkeit/-qualität. Jahre ausdrücklich erhalten.",
+              "sourceUrls": [
+                "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+                "https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Zugleich verweisen sie auf die Konzentration von Cloud-Diensten, Rechenzentren und KI-Lieferketten sowie Risiken für die Versorgungssicherheit.",
+              "verdict": "supported",
+              "reason": "PDF Seite2 nennt US-Konzentration privater Investitionen/Rechenzentren und geografisch konzentrierte Hardware-/Infrastrukturketten mit Risiken für security of supply.",
+              "sourceUrls": [
+                "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+                "https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "ECFIN · KI-INFRASTRUKTUR",
+              "verdict": "supported",
+              "reason": "ECFIN · KI-INFRASTRUKTUR ordnet dem belegten Urheber/Fachgebiet zu; keine zusätzliche Qualitäts-, Verfügbarkeits- oder Rechtsbehauptung.",
+              "sourceUrls": [
+                "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+                "https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "ECFIN-Autoren analysieren Europas KI-Abhängigkeiten",
+              "verdict": "supported",
+              "reason": "ECFIN ThinkBite Seite 2 beschreibt Infrastruktur-/Lieferkettenkonzentration und Versorgungsrisiken. Titel gibt die Analyse wieder, keinen bereits eingetretenen Ausfall. Verkürzte Vorschau erhält den begrenzten Kern, insbesondere Autoren-, Vorschau- oder Regionalbezug.",
+              "sourceUrls": [
+                "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+                "https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zu Europas KI-Infrastruktur und den Abhängigkeiten laut ECFIN-Analyse",
+              "verdict": "supported",
+              "reason": "Alt-Text des bestehenden deterministischen kubistischen cloud-Motivs beschreibt das geprüfte Thema ohne Zusatzbehauptung. Sichtkontrolle der erzeugten Grafik vor Commit.",
+              "sourceUrls": [
+                "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+                "https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-06T05:34:20+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Die Analyse gibt ausdrücklich die Sicht ihrer Autoren wieder, keine offizielle Position der EU-Kommission; ihre Nutzungszahlen beziehen sich auf2025 und sind keine neue Vollerhebung für2026."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "ECFIN-Analyse warnt vor Abhängigkeiten in Europas KI-Infrastruktur",
+              "verdict": "supported",
+              "reason": "Gegenprüfung trennt Autorenanalyse von amtlicher politischer Festlegung und tatsächlichem Lieferausfall. Titel als Analyse kenntlich.",
+              "sourceUrls": [
+                "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+                "https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Ein am 4. Dezember veröffentlichter ECFIN ThinkBite untersucht Europas KI-Nutzung und die zugrunde liegende Infrastruktur.",
+              "verdict": "supported",
+              "reason": "Ein unpassender einleitender Webseiten-Satz über grenzüberschreitende Finanzpositionen widerspricht dem KI-Titel; PDF tatsächlich gelesen und als Inhaltsbeleg verwendet. Keine Finanzbehauptung übernommen.",
+              "sourceUrls": [
+                "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+                "https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Autoren beziffern den Anteil KI-nutzender EU-Unternehmen für 2025 auf etwa 20 Prozent, nach acht Prozent 2023; sie nennen fehlende Kompetenzen sowie Rechts-, Datenschutz- und Datenqualitätsfragen als Hemmnisse.",
+              "verdict": "supported",
+              "reason": "20 Prozent betreffen ausdrücklich2025, nicht den Veröffentlichungsmonat2026; Kompetenzen/Rechtsfragen und Datenqualität sind Autorenbefunde, kein Kausalexperiment.",
+              "sourceUrls": [
+                "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+                "https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Zugleich verweisen sie auf die Konzentration von Cloud-Diensten, Rechenzentren und KI-Lieferketten sowie Risiken für die Versorgungssicherheit.",
+              "verdict": "supported",
+              "reason": "Versorgungsrisiko ist eine mögliche Folge konzentrierter Infrastruktur, kein nachgewiesener Ausfall. Fehlende EU-Produktion nicht mit fehlender Nutzung gleichgesetzt.",
+              "sourceUrls": [
+                "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+                "https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "ECFIN · KI-INFRASTRUKTUR",
+              "verdict": "supported",
+              "reason": "ECFIN · KI-INFRASTRUKTUR ordnet dem belegten Urheber/Fachgebiet zu; keine zusätzliche Qualitäts-, Verfügbarkeits- oder Rechtsbehauptung.",
+              "sourceUrls": [
+                "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+                "https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "ECFIN-Autoren analysieren Europas KI-Abhängigkeiten",
+              "verdict": "supported",
+              "reason": "Gegenprüfung trennt Autorenanalyse von amtlicher politischer Festlegung und tatsächlichem Lieferausfall. Titel als Analyse kenntlich. Verkürzte Vorschau erhält den begrenzten Kern, insbesondere Autoren-, Vorschau- oder Regionalbezug.",
+              "sourceUrls": [
+                "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+                "https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zu Europas KI-Infrastruktur und den Abhängigkeiten laut ECFIN-Analyse",
+              "verdict": "supported",
+              "reason": "Alt-Text des bestehenden deterministischen kubistischen cloud-Motivs beschreibt das geprüfte Thema ohne Zusatzbehauptung. Sichtkontrolle der erzeugten Grafik vor Commit.",
+              "sourceUrls": [
+                "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+                "https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"ECFIN\" \"AI in Europe\" \"20%\" \"2025\"",
+              "finding": "Gezielte Suche ergibt Original-PDF mit20 Prozent für2025; PDF tatsächlich geöffnet, Zahlen und Jahre erneut geprüft. Keine neue2026Vollerhebung.",
+              "sourceUrls": [
+                "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+                "https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf"
+              ]
+            },
+            {
+              "query": "\"AI in Europe: Catching up\" \"Views expressed\" \"2026\"",
+              "finding": "Original-PDF Seite3 und Webseite Disclaimer gelesen: Sicht der Autoren, nicht offizielle Kommissionsposition. Andere Analysen sind keine unabhängige Replikation dieses ThinkBites.",
+              "sourceUrls": [
+                "https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en",
+                "https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Veröffentlichung04.12.2026; Quote etwa20Prozent2025,8Prozent2023. Keine Aktualisierung auf2026 ohne Daten.",
+            "scopeAndQualifications": "Autorenanalyse zu Adoption/Produktion und Risiken; keine beobachtete Produktivitätssteigerung oder allgemeine Cloud-Ausfallprognose.",
+            "sourceIndependence": "ECFIN-Originalanalyse auf früheren Daten/Report; Disclaimer schließt Gleichsetzung mit offizieller Kommissionsposition aus.",
+            "contradictions": "Webseiten-Teasersatz zu Finanzexposures unpassend; dreiseitiges KI-PDF stimmt mit restlichem Text überein. Nur dessen belegte KI-Aussagen übernommen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-2",
+      "contentHash": "474d9b691683699b603ea39ef959f5fcff7d8e7f09a60413e6b053aab5a2f1c3",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-06T05:34:20+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Empfehlungen im EUCC-Zertifizierungskontext, kein pauschales Verbot und keine allgemeine Umstellungsfrist. Bestehende Systeme werden dadurch nicht automatisch unsicher."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "ENISA veröffentlicht aktualisierte Kryptografie-Leitlinien für EUCC",
+              "verdict": "supported",
+              "reason": "ENISA-Publikationsseite vom03.12. nennt Applicable version ECCG ACM version3 für EUCC. Aktualisierte Leitlinien statt allgemeines Gesetz.",
+              "sourceUrls": [
+                "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en",
+                "https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf",
+                "https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "ENISA hat am 3. Dezember die Version 3 der Agreed Cryptographic Mechanisms für das EUCC-Zertifizierungsschema veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Offizielle Seite Files und Description: ACMv3 veröffentlicht03.12., vorher öffentliche Prüfung bisJuli2026; PDF Version3.0 Dezember2026 tatsächlich geöffnet.",
+              "sourceUrls": [
+                "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en",
+                "https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf",
+                "https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Dokument empfiehlt für langfristig vertraulich zu haltende Informationen die priorisierte Einführung hybrider Verfahren, die Post-Quanten-Kryptografie mit klassisch sicheren Mechanismen kombinieren.",
+              "verdict": "supported",
+              "reason": "ACMv3 PDF Abschnitt1.4 Seite10 priorisiert Anwendungen mit langfristiger Vertraulichkeit, empfiehlt hybride Kombination von PQC mit klassisch sicheren asymmetrischen Verfahren und/oder symmetrischem Schlüsselaustausch.",
+              "sourceUrls": [
+                "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en",
+                "https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf",
+                "https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die zusätzlich veröffentlichte Liste zurückgestufter Verfahren erklärt ausdrücklich, dass sie keine offizielle schwarze Liste veralteter Algorithmen ist.",
+              "verdict": "supported",
+              "reason": "Begleit-PDF Deprecated ACM mechanisms Seite2 Disclaimer ausdrücklich keine offizielle Blacklist; historische Liste früher enthaltener Verfahren.",
+              "sourceUrls": [
+                "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en",
+                "https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf",
+                "https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "ENISA · KRYPTOGRAFIE",
+              "verdict": "supported",
+              "reason": "ENISA · KRYPTOGRAFIE ordnet dem belegten Urheber/Fachgebiet zu; keine zusätzliche Qualitäts-, Verfügbarkeits- oder Rechtsbehauptung.",
+              "sourceUrls": [
+                "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en",
+                "https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf",
+                "https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "ENISA aktualisiert Kryptografie-Leitlinien für EUCC",
+              "verdict": "supported",
+              "reason": "ENISA-Publikationsseite vom03.12. nennt Applicable version ECCG ACM version3 für EUCC. Aktualisierte Leitlinien statt allgemeines Gesetz. Verkürzte Vorschau erhält den begrenzten Kern, insbesondere Autoren-, Vorschau- oder Regionalbezug.",
+              "sourceUrls": [
+                "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en",
+                "https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf",
+                "https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schlosssymbol zu EUCC-Kryptografie-Leitlinien und hybriden Post-Quanten-Verfahren",
+              "verdict": "supported",
+              "reason": "Alt-Text des bestehenden deterministischen kubistischen schloss-Motivs beschreibt das geprüfte Thema ohne Zusatzbehauptung. Sichtkontrolle der erzeugten Grafik vor Commit.",
+              "sourceUrls": [
+                "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en",
+                "https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf",
+                "https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-06T05:34:20+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Empfehlungen im EUCC-Zertifizierungskontext, kein pauschales Verbot und keine allgemeine Umstellungsfrist. Bestehende Systeme werden dadurch nicht automatisch unsicher."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "ENISA veröffentlicht aktualisierte Kryptografie-Leitlinien für EUCC",
+              "verdict": "supported",
+              "reason": "Prüfung trennt veröffentlichte ACMv3 von älteren Entwürfen und einer Rechtsvorschrift. Aktualisierte Empfehlungen im spezifischen EUCC-Kontext.",
+              "sourceUrls": [
+                "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en",
+                "https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf",
+                "https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "ENISA hat am 3. Dezember die Version 3 der Agreed Cryptographic Mechanisms für das EUCC-Zertifizierungsschema veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Sekundärer Radar-Treffer behauptet noch v2 anwendbar/v3Draft. Aktuelle offizielle Seite nennt v3 ausdrücklich Applicable version und03.12.; dem aktualisierten Original gefolgt.",
+              "sourceUrls": [
+                "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en",
+                "https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf",
+                "https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Dokument empfiehlt für langfristig vertraulich zu haltende Informationen die priorisierte Einführung hybrider Verfahren, die Post-Quanten-Kryptografie mit klassisch sicheren Mechanismen kombinieren.",
+              "verdict": "supported",
+              "reason": "PQC-Hybridisierung wird für langfristig vertrauliche Informationen priorisiert. Keine Behauptung, jedes Verfahren sei generell unsicher oder alle Unternehmen müssten sofort umstellen.",
+              "sourceUrls": [
+                "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en",
+                "https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf",
+                "https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die zusätzlich veröffentlichte Liste zurückgestufter Verfahren erklärt ausdrücklich, dass sie keine offizielle schwarze Liste veralteter Algorithmen ist.",
+              "verdict": "supported",
+              "reason": "Disclaimer der Deprecated-Liste erneut gelesen: keine offizielle Blacklist und Abwesenheit keine Sicherheitsbewertung. Keine pauschalen Algorithmusverbote daraus abgeleitet.",
+              "sourceUrls": [
+                "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en",
+                "https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf",
+                "https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "ENISA · KRYPTOGRAFIE",
+              "verdict": "supported",
+              "reason": "ENISA · KRYPTOGRAFIE ordnet dem belegten Urheber/Fachgebiet zu; keine zusätzliche Qualitäts-, Verfügbarkeits- oder Rechtsbehauptung.",
+              "sourceUrls": [
+                "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en",
+                "https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf",
+                "https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "ENISA aktualisiert Kryptografie-Leitlinien für EUCC",
+              "verdict": "supported",
+              "reason": "Prüfung trennt veröffentlichte ACMv3 von älteren Entwürfen und einer Rechtsvorschrift. Aktualisierte Empfehlungen im spezifischen EUCC-Kontext. Verkürzte Vorschau erhält den begrenzten Kern, insbesondere Autoren-, Vorschau- oder Regionalbezug.",
+              "sourceUrls": [
+                "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en",
+                "https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf",
+                "https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schlosssymbol zu EUCC-Kryptografie-Leitlinien und hybriden Post-Quanten-Verfahren",
+              "verdict": "supported",
+              "reason": "Alt-Text des bestehenden deterministischen kubistischen schloss-Motivs beschreibt das geprüfte Thema ohne Zusatzbehauptung. Sichtkontrolle der erzeugten Grafik vor Commit.",
+              "sourceUrls": [
+                "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en",
+                "https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf",
+                "https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"EUCC\" \"ACM\" \"version 3\" \"December 2026\" hybrid",
+              "finding": "Suche findet aktuelle offizielle Applicable-version-Seite und veralteten Radar-Eintrag v3Draft. Original03.12. und PDF-Version3.0 maßgeblich; PQC-Abschnitt1.4 tatsächlich erneut gelesen.",
+              "sourceUrls": [
+                "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en",
+                "https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf",
+                "https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf"
+              ]
+            },
+            {
+              "query": "\"Deprecated ACM mechanisms\" \"blacklist\"",
+              "finding": "Begleit-PDF Seite2 nach Suche erneut geöffnet: keine offizielle Blacklist. Historische Aufnahme/Ausschluss ist kein allgemeines Rechtsverbot.",
+              "sourceUrls": [
+                "https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en",
+                "https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf",
+                "https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Offizielle Seite03.12.2026, ACMv3.0Dezember2026; keine erfundene Migrationsfrist.",
+            "scopeAndQualifications": "EUCC-Zertifizierungsempfehlungen, langfristige Vertraulichkeit und hybride Lösungen. Kein universelles Verbot.",
+            "sourceIndependence": "ENISA veröffentlicht ECCG-Gruppendokumente; Begleitliste gleicher Zusammenhang, keine unabhängige Gefährdungsstudie.",
+            "contradictions": "Veralteter Draft/v2-Radar-Treffer widerspricht aktueller Originalseite. Deprecated-Liste selbst warnt vor Blacklist-Interpretation; genau diese Grenze publiziert."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-3",
+      "contentHash": "e1a318d3269ede54b9613fe803f07b0c71835131d1aecddcd2ce1dba6315144a",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-06T05:34:20+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Ausschließlich Anbieterquellen. Gemeinsame Ablage belegt weder sichere Images noch unabhängig gemessene Leistungsvorteile; unreferenzierte Images werden automatisch bereinigt."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Hugging Face ergänzt Container-Repositories neben Modellen und Daten",
+              "verdict": "supported",
+              "reason": "Offizielles Changelog stellt Container-Repositories neben Modellen, Datasets und Spaces vor; keine erstmalige Erfindung von OCI behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/changelog/enable-container-repos",
+                "https://huggingface.co/docs/hub/containers"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face hat am 4. Dezember die aktivierbaren Container-Repositories auf seinem Hub angekündigt.",
+              "verdict": "supported",
+              "reason": "Changelogdatum04.12.2026 und Text nennen Aktivierung in persönlichen oder Organisations-Einstellungen.",
+              "sourceUrls": [
+                "https://huggingface.co/changelog/enable-container-repos",
+                "https://huggingface.co/docs/hub/containers"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Sie speichern Docker- und andere OCI-Images in der Registry cr.hf.co; laut Dokumentation nutzen sie dieselben Organisationsmitglieder, Rollen und Zugriffstoken wie andere Hub-Repositories.",
+              "verdict": "supported",
+              "reason": "Offizielle Doku Einführung/Why Host: Docker/OCI, cr.hf.co und dieselben Organisationsmitglieder, Rollen, Sichtbarkeit und User Access Tokens.",
+              "sourceUrls": [
+                "https://huggingface.co/changelog/enable-container-repos",
+                "https://huggingface.co/docs/hub/containers"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Images zählen zum Speicher der Organisation, und nicht mehr durch Tags referenzierte Images werden automatisch bereinigt.",
+              "verdict": "supported",
+              "reason": "Doku Pricing/Deleting Images/Garbage Collection tatsächlich gelesen: Organisationsspeicher; nicht von Tags direkt oder über Multiarch referenzierte Images werden automatisch gelöscht.",
+              "sourceUrls": [
+                "https://huggingface.co/changelog/enable-container-repos",
+                "https://huggingface.co/docs/hub/containers"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "HUGGING FACE · CONTAINER",
+              "verdict": "supported",
+              "reason": "HUGGING FACE · CONTAINER ordnet dem belegten Urheber/Fachgebiet zu; keine zusätzliche Qualitäts-, Verfügbarkeits- oder Rechtsbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/changelog/enable-container-repos",
+                "https://huggingface.co/docs/hub/containers"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Hugging Face ergänzt Repositories für Container-Images",
+              "verdict": "supported",
+              "reason": "Offizielles Changelog stellt Container-Repositories neben Modellen, Datasets und Spaces vor; keine erstmalige Erfindung von OCI behauptet. Verkürzte Vorschau erhält den begrenzten Kern, insbesondere Autoren-, Vorschau- oder Regionalbezug.",
+              "sourceUrls": [
+                "https://huggingface.co/changelog/enable-container-repos",
+                "https://huggingface.co/docs/hub/containers"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu Container-Repositories neben Modellen und Daten auf Hugging Face",
+              "verdict": "supported",
+              "reason": "Alt-Text des bestehenden deterministischen kubistischen zahnrad-Motivs beschreibt das geprüfte Thema ohne Zusatzbehauptung. Sichtkontrolle der erzeugten Grafik vor Commit.",
+              "sourceUrls": [
+                "https://huggingface.co/changelog/enable-container-repos",
+                "https://huggingface.co/docs/hub/containers"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-06T05:34:20+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Ausschließlich Anbieterquellen. Gemeinsame Ablage belegt weder sichere Images noch unabhängig gemessene Leistungsvorteile; unreferenzierte Images werden automatisch bereinigt."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Hugging Face ergänzt Container-Repositories neben Modellen und Daten",
+              "verdict": "supported",
+              "reason": "Gegenprüfung trennt Repos für ausführbare Images von Modellgewichten und einem automatischen Sicherheitsnachweis. Neue gemeinsame Ablage ist belegt.",
+              "sourceUrls": [
+                "https://huggingface.co/changelog/enable-container-repos",
+                "https://huggingface.co/docs/hub/containers"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face hat am 4. Dezember die aktivierbaren Container-Repositories auf seinem Hub angekündigt.",
+              "verdict": "supported",
+              "reason": "04.12. betrifft Changelog Aktivierung, nicht alle früheren Experimente oder eine erfundene globale Freigabegarantie.",
+              "sourceUrls": [
+                "https://huggingface.co/changelog/enable-container-repos",
+                "https://huggingface.co/docs/hub/containers"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Sie speichern Docker- und andere OCI-Images in der Registry cr.hf.co; laut Dokumentation nutzen sie dieselben Organisationsmitglieder, Rollen und Zugriffstoken wie andere Hub-Repositories.",
+              "verdict": "supported",
+              "reason": "Gemeinsame Organisationsrollen erlauben öffentlich/private Repos; gleiche Tokens bedeuten nicht unbeschränkten Zugriff jedes Nutzers. Doku verlangt passende Rollen/ResourceGroups.",
+              "sourceUrls": [
+                "https://huggingface.co/changelog/enable-container-repos",
+                "https://huggingface.co/docs/hub/containers"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Images zählen zum Speicher der Organisation, und nicht mehr durch Tags referenzierte Images werden automatisch bereinigt.",
+              "verdict": "supported",
+              "reason": "Garbage Collection erfasst nicht alle alten Versionen, sondern nur nicht mehr referenzierte Images. Digest allein verhindert Bereinigung nicht; deshalb Aufbewahrung konkret als Planungsaufgabe genannt.",
+              "sourceUrls": [
+                "https://huggingface.co/changelog/enable-container-repos",
+                "https://huggingface.co/docs/hub/containers"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "HUGGING FACE · CONTAINER",
+              "verdict": "supported",
+              "reason": "HUGGING FACE · CONTAINER ordnet dem belegten Urheber/Fachgebiet zu; keine zusätzliche Qualitäts-, Verfügbarkeits- oder Rechtsbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/changelog/enable-container-repos",
+                "https://huggingface.co/docs/hub/containers"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Hugging Face ergänzt Repositories für Container-Images",
+              "verdict": "supported",
+              "reason": "Gegenprüfung trennt Repos für ausführbare Images von Modellgewichten und einem automatischen Sicherheitsnachweis. Neue gemeinsame Ablage ist belegt. Verkürzte Vorschau erhält den begrenzten Kern, insbesondere Autoren-, Vorschau- oder Regionalbezug.",
+              "sourceUrls": [
+                "https://huggingface.co/changelog/enable-container-repos",
+                "https://huggingface.co/docs/hub/containers"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu Container-Repositories neben Modellen und Daten auf Hugging Face",
+              "verdict": "supported",
+              "reason": "Alt-Text des bestehenden deterministischen kubistischen zahnrad-Motivs beschreibt das geprüfte Thema ohne Zusatzbehauptung. Sichtkontrolle der erzeugten Grafik vor Commit.",
+              "sourceUrls": [
+                "https://huggingface.co/changelog/enable-container-repos",
+                "https://huggingface.co/docs/hub/containers"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "site:huggingface.co/docs/hub/containers \"Garbage Collection\" \"tags\"",
+              "finding": "Offizielle Doku tatsächlich geöffnet: nur unreferenzierte Images/Layers werden bereinigt; Digest-Nutzung erfordert verbleibenden Tag. Kein unveränderliches Archiv garantiert.",
+              "sourceUrls": [
+                "https://huggingface.co/changelog/enable-container-repos",
+                "https://huggingface.co/docs/hub/containers"
+              ]
+            },
+            {
+              "query": "\"Enable Container Repos\" \"Dec 4\" permissions security",
+              "finding": "Changelog und Doku gelesen: Aktivierung04.12., Mitglieder/Rollen/Sichtbarkeit und Tokens; keine unabhängigen Leistungs- oder Sicherheitsmessungen durch diesen Release.",
+              "sourceUrls": [
+                "https://huggingface.co/changelog/enable-container-repos",
+                "https://huggingface.co/docs/hub/containers"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Changelog04.12.2026. Keine Preise, Geschwindigkeits- oder Speicherersparniszahlen im Artikel.",
+            "scopeAndQualifications": "Standard-OCI/Docker-Registry neben Modell/Dataset-Repos; Bereinigung nur ohne Tags/indirekte Multiarch-Referenzen.",
+            "sourceIndependence": "Hugging-Face-Anbieterquellen, kein unabhängiger Image-Sicherheits- oder Leistungstest.",
+            "contradictions": "Schnellerer Xet-Transfer nicht mit billigerem Speicher gleichgesetzt; Kompressionsunterschiede können gegenteilige Speicherung bedeuten. Artikel vermeidet Leistungs- und Kostengarantie."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-4",
+      "contentHash": "0893e46174b2035fff97c823065822c772041f16c13915eb0de1a0613ffd3d42",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-06T05:34:20+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Anbieterbeschreibung einer öffentlichen Vorschau. Funktionstools ohne MCP-Server-Updates; Modellsteuerung ersetzt keine Backendautorisierung. Keine unabhängig bestätigten Einsparungen oder Sicherheitsgarantie."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Google erprobt geänderte Agentenregeln bei erhaltenem Gesprächs-Cache",
+              "verdict": "supported",
+              "reason": "Google beschreibt Vorschau für Regel-/Toolwechsel während einer Sitzung bei weiterhin cachefähigen vorherigen Turns. Erprobt hält den Vorschaucharakter.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google hat am 3. Dezember eine öffentliche Vorschau für Änderungen von Systemanweisungen und Werkzeugen während laufender Gespräche in der Gemini Interactions API vorgestellt.",
+              "verdict": "supported",
+              "reason": "Google-Blogdatum03.12.2026, Einleitung und Schluss nennen Public Preview in Gemini Interactions API. Keine allgemeine Verfügbarkeit oder Enterprise-Plattform-Freigabe behauptet.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Ein zusätzlicher system_input-Schritt soll frühere Gesprächsteile im Prompt-Cache belassen, während neue Regeln wirksam werden.",
+              "verdict": "supported",
+              "reason": "Absatz vor How mid-conversation tool updates: system_input hängt am Turn-Rand an, frühere Tokens identisch und Cache wiederverwendbar. Als Anbieterfunktion, nicht eigene Messung formuliert.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Das Aktualisieren von Werkzeugen ist derzeit auf Funktionstools beschränkt; MCP-Server-Werkzeuge werden dabei nicht unterstützt.",
+              "verdict": "supported",
+              "reason": "Abschnitt How mid-conversation tool updates: nur function tools mit added_tools/removed_tools; MCP server tools nicht unterstützt. Grenze im Faktenabschnitt.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "GOOGLE · GEMINI API",
+              "verdict": "supported",
+              "reason": "GOOGLE · GEMINI API ordnet dem belegten Urheber/Fachgebiet zu; keine zusätzliche Qualitäts-, Verfügbarkeits- oder Rechtsbehauptung.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Google erprobt Regelwechsel in laufenden Agentensitzungen",
+              "verdict": "supported",
+              "reason": "Google beschreibt Vorschau für Regel-/Toolwechsel während einer Sitzung bei weiterhin cachefähigen vorherigen Turns. Erprobt hält den Vorschaucharakter. Verkürzte Vorschau erhält den begrenzten Kern, insbesondere Autoren-, Vorschau- oder Regionalbezug.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zu geänderten Agentenregeln und Werkzeugen in der Gemini-API-Vorschau",
+              "verdict": "supported",
+              "reason": "Alt-Text des bestehenden deterministischen kubistischen schild-Motivs beschreibt das geprüfte Thema ohne Zusatzbehauptung. Sichtkontrolle der erzeugten Grafik vor Commit.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-06T05:34:20+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Anbieterbeschreibung einer öffentlichen Vorschau. Funktionstools ohne MCP-Server-Updates; Modellsteuerung ersetzt keine Backendautorisierung. Keine unabhängig bestätigten Einsparungen oder Sicherheitsgarantie."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Google erprobt geänderte Agentenregeln bei erhaltenem Gesprächs-Cache",
+              "verdict": "supported",
+              "reason": "Google-eigene Beschreibung einer Vorschau; erhaltene Cachefähigkeit nicht als garantierte Einsparung oder neue unabhängige Sicherheitskontrolle dargestellt.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google hat am 3. Dezember eine öffentliche Vorschau für Änderungen von Systemanweisungen und Werkzeugen während laufender Gespräche in der Gemini Interactions API vorgestellt.",
+              "verdict": "supported",
+              "reason": "Original nennt Public Preview und v1beta. Enterprise Agent Platform erst angekündigt; keine fertige Enterprise-Einführung behauptet.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Ein zusätzlicher system_input-Schritt soll frühere Gesprächsteile im Prompt-Cache belassen, während neue Regeln wirksam werden.",
+              "verdict": "supported",
+              "reason": "Cache bleibt für den unveränderten Präfix; Top-level instruction/tools sollen gleich bleiben. Kein beliebiges Überschreiben des Präfix bei garantiertem Cache behauptet.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Das Aktualisieren von Werkzeugen ist derzeit auf Funktionstools beschränkt; MCP-Server-Werkzeuge werden dabei nicht unterstützt.",
+              "verdict": "supported",
+              "reason": "Sekundärtreffer zitiert Social-Post mit MCP-Beispiel, offizieller Blog schließt MCP server tools ausdrücklich aus. Finaltext hält diese enge Unterstützung. Backendautorisierung bleibt Empfehlung.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "GOOGLE · GEMINI API",
+              "verdict": "supported",
+              "reason": "GOOGLE · GEMINI API ordnet dem belegten Urheber/Fachgebiet zu; keine zusätzliche Qualitäts-, Verfügbarkeits- oder Rechtsbehauptung.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Google erprobt Regelwechsel in laufenden Agentensitzungen",
+              "verdict": "supported",
+              "reason": "Google-eigene Beschreibung einer Vorschau; erhaltene Cachefähigkeit nicht als garantierte Einsparung oder neue unabhängige Sicherheitskontrolle dargestellt. Verkürzte Vorschau erhält den begrenzten Kern, insbesondere Autoren-, Vorschau- oder Regionalbezug.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zu geänderten Agentenregeln und Werkzeugen in der Gemini-API-Vorschau",
+              "verdict": "supported",
+              "reason": "Alt-Text des bestehenden deterministischen kubistischen schild-Motivs beschreibt das geprüfte Thema ohne Zusatzbehauptung. Sichtkontrolle der erzeugten Grafik vor Commit.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Gemini\" \"mid-conversation\" \"MCP\" \"preview\"",
+              "finding": "Suche liefert offiziellen Blog und widersprüchliches Social-Post-Zitat in Sekundärtreffer. Blog tatsächlich gelesen: Funktionstools unterstützt, MCP-Updates nicht; Vorschau bleibt sichtbar.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+              ]
+            },
+            {
+              "query": "\"Gemini\" \"system_input\" \"authorize every\" cache",
+              "finding": "Originalabsatz411 tatsächlich gelesen: Orchestrierungssteuerung ersetzt keine Backendautorisierung und untrusted content gehört nicht in system_input. Keine Sicherheitsgarantie behauptet.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Original03.12.2026; PublicPreview und v1beta, keine quantifizierten Latenz-/Kostenwerte publiziert.",
+            "scopeAndQualifications": "Funktionstools, erhaltene vorherige Turns bei unverändertem Präfix; keine MCP-Toolwechsel oder Enterprise-GA.",
+            "sourceIndependence": "Ausschließlich Google-Anbieterquelle; wiedergebende Artikel keine unabhängigen Benchmarks.",
+            "contradictions": "MCP-Beispiel in Sekundärzitat nicht übernommen. Original empfiehlt Backendautorisierung; im Endtext empfiehlt statt verlangt, keine Pflicht aus Marketing abgeleitet."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-5",
+      "contentHash": "9c5d882ae37e0d86a2c0e75fdd60197622ce36394cd28415206a3615b2969232",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-06T05:34:20+00:00",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Ausschließlich AWS-Ankündigung. Konkrete Megaport-Anbindung nur SanJose/NorthernVirginia, SLA bis DirectConnect-Port und MACsec bis PartnerEdge. Keine unabhängig gemessene Ende-zu-Ende-Verfügbarkeit."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS gibt Megaport-Anbindung für verwaltete Hybridnetze regional frei",
+              "verdict": "supported",
+              "reason": "AWS-Originalmeldung gibt Megaport-Anbindung regional allgemein frei. Titel enthält regional und belegt keinen weltweiten Rollout.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 4. Dezember Interconnect – last mile mit Megaport allgemein verfügbar gemacht; die Mitteilung begrenzt diese Anbindung auf die Metropolregionen San Jose und Northern Virginia.",
+              "verdict": "supported",
+              "reason": "Originaldatum04.12.2026, Einleitung GA und Schlussabsatz SanJose/NorthernVirginia. Netzreichweite1200Rechenzentren/31Länder nicht als Freigabeliste verwendet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Laut AWS umfasst eine Verbindung standardmäßig zwei physisch getrennte Standorte mit vier redundanten Links; der Verkehr zwischen AWS und Partner-Edge-Geräten wird standardmäßig mit MACsec verschlüsselt.",
+              "verdict": "supported",
+              "reason": "Originalabsatz208 nennt standardmäßig zwei physisch getrennte Standorte, vier redundante Links und MACsec für AWS bis Partner-Edge-Geräte.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die genannte Verfügbarkeitszusage von 99,99 Prozent reicht bis zum Direct-Connect-Port.",
+              "verdict": "supported",
+              "reason": "Originalabsatz208 begrenzt 99.99% availability SLA auf den DirectConnect-Port; im Text keine gemessene End-to-End-Zuverlässigkeit.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · HYBRIDNETZE",
+              "verdict": "supported",
+              "reason": "AWS · HYBRIDNETZE ordnet dem belegten Urheber/Fachgebiet zu; keine zusätzliche Qualitäts-, Verfügbarkeits- oder Rechtsbehauptung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS gibt Megaport-Anbindung in zwei US-Metropolregionen frei",
+              "verdict": "supported",
+              "reason": "AWS-Originalmeldung gibt Megaport-Anbindung regional allgemein frei. Titel enthält regional und belegt keinen weltweiten Rollout. Verkürzte Vorschau erhält den begrenzten Kern, insbesondere Autoren-, Vorschau- oder Regionalbezug.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zur regionalen Megaport-Anbindung an AWS und ihrer Verfügbarkeitsgrenze",
+              "verdict": "supported",
+              "reason": "Alt-Text des bestehenden deterministischen kubistischen cloud-Motivs beschreibt das geprüfte Thema ohne Zusatzbehauptung. Sichtkontrolle der erzeugten Grafik vor Commit.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-06T05:34:20+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Ausschließlich AWS-Ankündigung. Konkrete Megaport-Anbindung nur SanJose/NorthernVirginia, SLA bis DirectConnect-Port und MACsec bis PartnerEdge. Keine unabhängig gemessene Ende-zu-Ende-Verfügbarkeit."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS gibt Megaport-Anbindung für verwaltete Hybridnetze regional frei",
+              "verdict": "supported",
+              "reason": "Gegenprüfung prüft neue Megaport-GA statt älterer AT&T-/Lumen-Ankündigungen; nur diese konkrete Partnerschaft und regionale Freigabe.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 4. Dezember Interconnect – last mile mit Megaport allgemein verfügbar gemacht; die Mitteilung begrenzt diese Anbindung auf die Metropolregionen San Jose und Northern Virginia.",
+              "verdict": "supported",
+              "reason": "Suchtreffer mit weltweit im Titel verkürzt Netzgröße und GA-Standorte irreführend. Original-Schluss begrenzt auf zwei US-Metros; keine österreichische oder EU-Verfügbarkeit behauptet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Laut AWS umfasst eine Verbindung standardmäßig zwei physisch getrennte Standorte mit vier redundanten Links; der Verkehr zwischen AWS und Partner-Edge-Geräten wird standardmäßig mit MACsec verschlüsselt.",
+              "verdict": "supported",
+              "reason": "MACsec schützt benannte AWS/Partner-Edge-Strecke, nicht automatisch jede Anwendung bis zum Endgerät. Zwei Standorte/vier Links sind Anbieterstandard, kein eigener Ausfalltest.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die genannte Verfügbarkeitszusage von 99,99 Prozent reicht bis zum Direct-Connect-Port.",
+              "verdict": "supported",
+              "reason": "99.99 ist vertragliche Anbieter-SLA bis DirectConnect-Port, kein gemessener Dienstpegel aller Systeme. Der Artikel erhält diese Systemgrenze ausdrücklich.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · HYBRIDNETZE",
+              "verdict": "supported",
+              "reason": "AWS · HYBRIDNETZE ordnet dem belegten Urheber/Fachgebiet zu; keine zusätzliche Qualitäts-, Verfügbarkeits- oder Rechtsbehauptung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS gibt Megaport-Anbindung in zwei US-Metropolregionen frei",
+              "verdict": "supported",
+              "reason": "Gegenprüfung prüft neue Megaport-GA statt älterer AT&T-/Lumen-Ankündigungen; nur diese konkrete Partnerschaft und regionale Freigabe. Verkürzte Vorschau erhält den begrenzten Kern, insbesondere Autoren-, Vorschau- oder Regionalbezug.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zur regionalen Megaport-Anbindung an AWS und ihrer Verfügbarkeitsgrenze",
+              "verdict": "supported",
+              "reason": "Alt-Text des bestehenden deterministischen kubistischen cloud-Motivs beschreibt das geprüfte Thema ohne Zusatzbehauptung. Sichtkontrolle der erzeugten Grafik vor Commit.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Interconnect\" \"Megaport\" \"December 4, 2026\" \"San Jose\"",
+              "finding": "AWS-Original erneut tatsächlich gelesen: GA04.12. mit SanJose/NorthernVirginia. Weltweiter Sekundärtitel verworfen, Netzreichweite nicht gleich lokale GA-Verfügbarkeit.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+              ]
+            },
+            {
+              "query": "\"Interconnect\" \"99.99%\" \"Direct Connect port\" \"Megaport\"",
+              "finding": "Suche zeigt ältere Lumen/AT&T-Ankündigungen und wiedergebende Meldungen. Tatsächlicher Megaport-Originalabsatz208 nennt99.99Prozent nur bis DirectConnect-Port, keine End-to-End-Messung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "GA04.12.2026;2physischgetrennteStandorte,4Links,99.99ProzentSLA. Angaben eindeutig AWS zugeschrieben.",
+            "scopeAndQualifications": "SanJose/NorthernVirginia, MACsec AWS bis PartnerEdge und SLA bis DirectConnect-Port. Keine Ende-zu-Ende-/EU-Freigabe.",
+            "sourceIndependence": "AWS-Originalankündigung; Wiederholungsseiten/andere Providerankündigungen sind keine unabhängige Verfügbarkeitsmessung.",
+            "contradictions": "Netz31Länder/1200Rechenzentren und weltweit-Sekundärtitel nicht als Megaport-GA-Standorte ausgegeben. Ältere AT&T-Freigabe nicht mit diesem Launch verwechselt."
+          }
+        }
+      ]
     }
   ]
 }
