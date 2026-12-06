@@ -2,6 +2,76 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-12-06-1",
+      "date": "2026-12-06",
+      "number": 1,
+      "title": "ECFIN-Analyse warnt vor Abhängigkeiten in Europas KI-Infrastruktur",
+      "text": "Fakten: Ein am 4. Dezember veröffentlichter ECFIN ThinkBite untersucht Europas KI-Nutzung und die zugrunde liegende Infrastruktur. Die Autoren beziffern den Anteil KI-nutzender EU-Unternehmen für 2025 auf etwa 20 Prozent, nach acht Prozent 2023; sie nennen fehlende Kompetenzen sowie Rechts-, Datenschutz- und Datenqualitätsfragen als Hemmnisse. Zugleich verweisen sie auf die Konzentration von Cloud-Diensten, Rechenzentren und KI-Lieferketten sowie Risiken für die Versorgungssicherheit.\nEinordnung: Für Unternehmensarchitektur und KI-Einführung ist die Unterscheidung zwischen breiter Nutzung und eigener Infrastrukturkompetenz entscheidend. Anbieterabhängigkeiten, verfügbare Daten und betriebliche Fähigkeiten gehören gemeinsam in die Planung. Die Analyse gibt ausdrücklich die Sicht ihrer Autoren wieder, keine offizielle Position der EU-Kommission; ihre Nutzungszahlen beziehen sich auf 2025 und sind keine neue Vollerhebung für 2026.\nQuellen: https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en | https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf",
+      "og": {
+        "og_kategorie": "ECFIN · KI-INFRASTRUKTUR",
+        "og_titel": "ECFIN-Autoren analysieren Europas KI-Abhängigkeiten",
+        "og_fakten": [],
+        "og_icon": "cloud",
+        "og_alt": "Kubistische Karte mit Cloudsymbol zu Europas KI-Infrastruktur und den Abhängigkeiten laut ECFIN-Analyse"
+      }
+    },
+    {
+      "id": "2026-12-06-2",
+      "date": "2026-12-06",
+      "number": 2,
+      "title": "ENISA veröffentlicht aktualisierte Kryptografie-Leitlinien für EUCC",
+      "text": "Fakten: ENISA hat am 3. Dezember die Version 3 der Agreed Cryptographic Mechanisms für das EUCC-Zertifizierungsschema veröffentlicht. Das Dokument empfiehlt für langfristig vertraulich zu haltende Informationen die priorisierte Einführung hybrider Verfahren, die Post-Quanten-Kryptografie mit klassisch sicheren Mechanismen kombinieren. Die zusätzlich veröffentlichte Liste zurückgestufter Verfahren erklärt ausdrücklich, dass sie keine offizielle schwarze Liste veralteter Algorithmen ist.\nEinordnung: Für Produktentwicklung und Sicherheitsarchitektur liefert die Fassung eine konkrete Grundlage, Kryptografie-Bestände, Schutzdauer und Migrationspfade zu prüfen. Empfehlungen im Zertifizierungskontext sind dabei von einem pauschalen Verbot oder einer allgemeinen Umstellungsfrist zu unterscheiden. Die Meldung behauptet weder, bestehende Systeme seien dadurch automatisch unsicher, noch, eine bestimmte Migration sei für jedes Unternehmen bereits verpflichtend.\nQuellen: https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en | https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf | https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf",
+      "og": {
+        "og_kategorie": "ENISA · KRYPTOGRAFIE",
+        "og_titel": "ENISA aktualisiert Kryptografie-Leitlinien für EUCC",
+        "og_fakten": [],
+        "og_icon": "schloss",
+        "og_alt": "Kubistische Karte mit Schlosssymbol zu EUCC-Kryptografie-Leitlinien und hybriden Post-Quanten-Verfahren"
+      }
+    },
+    {
+      "id": "2026-12-06-3",
+      "date": "2026-12-06",
+      "number": 3,
+      "title": "Hugging Face ergänzt Container-Repositories neben Modellen und Daten",
+      "text": "Fakten: Hugging Face hat am 4. Dezember die aktivierbaren Container-Repositories auf seinem Hub angekündigt. Sie speichern Docker- und andere OCI-Images in der Registry cr.hf.co; laut Dokumentation nutzen sie dieselben Organisationsmitglieder, Rollen und Zugriffstoken wie andere Hub-Repositories. Images zählen zum Speicher der Organisation, und nicht mehr durch Tags referenzierte Images werden automatisch bereinigt.\nEinordnung: Damit rücken Modellgewichte, Daten und ausführbare Laufzeitumgebungen organisatorisch näher zusammen. Für reproduzierbare KI-Deployments bleiben feste Versionen, Zugriffsrechte und Aufbewahrung wichtig; insbesondere ist ein bereinigtes Repository kein dauerhaftes Release-Archiv. Grundlage sind ausschließlich Anbieterquellen. Die gemeinsame Ablage belegt weder sichere Images noch unabhängig gemessene Leistungsvorteile.\nQuellen: https://huggingface.co/changelog/enable-container-repos | https://huggingface.co/docs/hub/containers",
+      "og": {
+        "og_kategorie": "HUGGING FACE · CONTAINER",
+        "og_titel": "Hugging Face ergänzt Repositories für Container-Images",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu Container-Repositories neben Modellen und Daten auf Hugging Face"
+      }
+    },
+    {
+      "id": "2026-12-06-4",
+      "date": "2026-12-06",
+      "number": 4,
+      "title": "Google erprobt geänderte Agentenregeln bei erhaltenem Gesprächs-Cache",
+      "text": "Fakten: Google hat am 3. Dezember eine öffentliche Vorschau für Änderungen von Systemanweisungen und Werkzeugen während laufender Gespräche in der Gemini Interactions API vorgestellt. Ein zusätzlicher system_input-Schritt soll frühere Gesprächsteile im Prompt-Cache belassen, während neue Regeln wirksam werden. Das Aktualisieren von Werkzeugen ist derzeit auf Funktionstools beschränkt; MCP-Server-Werkzeuge werden dabei nicht unterstützt.\nEinordnung: Für lang laufende Unternehmensagenten ist relevant, Regeln und verfügbare Aktionen an veränderte Betriebszustände anzupassen, ohne die gesamte Historie erneut zu verarbeiten. Solche Modellsteuerung ersetzt keine Berechtigungsprüfung: Google empfiehlt weiterhin die Autorisierung jedes Funktionsaufrufs im Backend. Es handelt sich um eine Anbieterbeschreibung einer Vorschau, nicht um unabhängig bestätigte Einsparungen oder eine Sicherheitsgarantie.\nQuellen: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "og": {
+        "og_kategorie": "GOOGLE · GEMINI API",
+        "og_titel": "Google erprobt Regelwechsel in laufenden Agentensitzungen",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zu geänderten Agentenregeln und Werkzeugen in der Gemini-API-Vorschau"
+      }
+    },
+    {
+      "id": "2026-12-06-5",
+      "date": "2026-12-06",
+      "number": 5,
+      "title": "AWS gibt Megaport-Anbindung für verwaltete Hybridnetze regional frei",
+      "text": "Fakten: AWS hat am 4. Dezember Interconnect – last mile mit Megaport allgemein verfügbar gemacht; die Mitteilung begrenzt diese Anbindung auf die Metropolregionen San Jose und Northern Virginia. Laut AWS umfasst eine Verbindung standardmäßig zwei physisch getrennte Standorte mit vier redundanten Links; der Verkehr zwischen AWS und Partner-Edge-Geräten wird standardmäßig mit MACsec verschlüsselt. Die genannte Verfügbarkeitszusage von 99,99 Prozent reicht bis zum Direct-Connect-Port.\nEinordnung: Für Hybridarchitekturen sind nicht nur Bandbreite, sondern Redundanz, Verschlüsselungsstrecke und die Grenze der Verfügbarkeitszusage entscheidend. Das große Megaport-Netz darf nicht mit einer bereits weltweiten oder österreichischen Freigabe dieser konkreten Anbindung verwechselt werden. Grundlage ist ausschließlich die AWS-Ankündigung; eine unabhängig gemessene Ende-zu-Ende-Verfügbarkeit wird nicht behauptet.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+      "og": {
+        "og_kategorie": "AWS · HYBRIDNETZE",
+        "og_titel": "AWS gibt Megaport-Anbindung in zwei US-Metropolregionen frei",
+        "og_fakten": [],
+        "og_icon": "cloud",
+        "og_alt": "Kubistische Karte mit Cloudsymbol zur regionalen Megaport-Anbindung an AWS und ihrer Verfügbarkeitsgrenze"
+      }
+    },
+    {
       "id": "2026-12-05-1",
       "date": "2026-12-05",
       "number": 1,
