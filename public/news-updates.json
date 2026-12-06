@@ -1,5 +1,425 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "Täglicher Überblick: KI, Technologie, ERP, Nachhaltigkeit und Ethik",
+    "text": "1. ECFIN-Analyse warnt vor Abhängigkeiten in Europas KI-Infrastruktur\nFakten: Ein am 4. Dezember veröffentlichter ECFIN ThinkBite untersucht Europas KI-Nutzung und die zugrunde liegende Infrastruktur. Die Autoren beziffern den Anteil KI-nutzender EU-Unternehmen für 2025 auf etwa 20 Prozent, nach acht Prozent 2023; sie nennen fehlende Kompetenzen sowie Rechts-, Datenschutz- und Datenqualitätsfragen als Hemmnisse. Zugleich verweisen sie auf die Konzentration von Cloud-Diensten, Rechenzentren und KI-Lieferketten sowie Risiken für die Versorgungssicherheit.\nEinordnung: Für Unternehmensarchitektur und KI-Einführung ist die Unterscheidung zwischen breiter Nutzung und eigener Infrastrukturkompetenz entscheidend. Anbieterabhängigkeiten, verfügbare Daten und betriebliche Fähigkeiten gehören gemeinsam in die Planung. Die Analyse gibt ausdrücklich die Sicht ihrer Autoren wieder, keine offizielle Position der EU-Kommission; ihre Nutzungszahlen beziehen sich auf 2025 und sind keine neue Vollerhebung für 2026.\nQuellen: https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en | https://economy-finance.ec.europa.eu/document/download/1cfe9d2f-33a4-4db0-9fad-7d233ef4ae36_en?filename=tb004_en.pdf\n\n2. ENISA veröffentlicht aktualisierte Kryptografie-Leitlinien für EUCC\nFakten: ENISA hat am 3. Dezember die Version 3 der Agreed Cryptographic Mechanisms für das EUCC-Zertifizierungsschema veröffentlicht. Das Dokument empfiehlt für langfristig vertraulich zu haltende Informationen die priorisierte Einführung hybrider Verfahren, die Post-Quanten-Kryptografie mit klassisch sicheren Mechanismen kombinieren. Die zusätzlich veröffentlichte Liste zurückgestufter Verfahren erklärt ausdrücklich, dass sie keine offizielle schwarze Liste veralteter Algorithmen ist.\nEinordnung: Für Produktentwicklung und Sicherheitsarchitektur liefert die Fassung eine konkrete Grundlage, Kryptografie-Bestände, Schutzdauer und Migrationspfade zu prüfen. Empfehlungen im Zertifizierungskontext sind dabei von einem pauschalen Verbot oder einer allgemeinen Umstellungsfrist zu unterscheiden. Die Meldung behauptet weder, bestehende Systeme seien dadurch automatisch unsicher, noch, eine bestimmte Migration sei für jedes Unternehmen bereits verpflichtend.\nQuellen: https://certification.enisa.europa.eu/publications/eucc-guidelines-cryptography_en | https://certification.enisa.europa.eu/document/download/66de2afa-4863-4115-8253-855a557b6967_en?filename=202612-eccg-acm-3.0.pdf | https://certification.enisa.europa.eu/document/download/06aa244e-4ff5-4cdb-84a7-b89260f85b4f_en?filename=ACMv3.0_deprecated_mechanisms_v1.0_0.pdf\n\n3. Hugging Face ergänzt Container-Repositories neben Modellen und Daten\nFakten: Hugging Face hat am 4. Dezember die aktivierbaren Container-Repositories auf seinem Hub angekündigt. Sie speichern Docker- und andere OCI-Images in der Registry cr.hf.co; laut Dokumentation nutzen sie dieselben Organisationsmitglieder, Rollen und Zugriffstoken wie andere Hub-Repositories. Images zählen zum Speicher der Organisation, und nicht mehr durch Tags referenzierte Images werden automatisch bereinigt.\nEinordnung: Damit rücken Modellgewichte, Daten und ausführbare Laufzeitumgebungen organisatorisch näher zusammen. Für reproduzierbare KI-Deployments bleiben feste Versionen, Zugriffsrechte und Aufbewahrung wichtig; insbesondere ist ein bereinigtes Repository kein dauerhaftes Release-Archiv. Grundlage sind ausschließlich Anbieterquellen. Die gemeinsame Ablage belegt weder sichere Images noch unabhängig gemessene Leistungsvorteile.\nQuellen: https://huggingface.co/changelog/enable-container-repos | https://huggingface.co/docs/hub/containers\n\n4. Google erprobt geänderte Agentenregeln bei erhaltenem Gesprächs-Cache\nFakten: Google hat am 3. Dezember eine öffentliche Vorschau für Änderungen von Systemanweisungen und Werkzeugen während laufender Gespräche in der Gemini Interactions API vorgestellt. Ein zusätzlicher system_input-Schritt soll frühere Gesprächsteile im Prompt-Cache belassen, während neue Regeln wirksam werden. Das Aktualisieren von Werkzeugen ist derzeit auf Funktionstools beschränkt; MCP-Server-Werkzeuge werden dabei nicht unterstützt.\nEinordnung: Für lang laufende Unternehmensagenten ist relevant, Regeln und verfügbare Aktionen an veränderte Betriebszustände anzupassen, ohne die gesamte Historie erneut zu verarbeiten. Solche Modellsteuerung ersetzt keine Berechtigungsprüfung: Google empfiehlt weiterhin die Autorisierung jedes Funktionsaufrufs im Backend. Es handelt sich um eine Anbieterbeschreibung einer Vorschau, nicht um unabhängig bestätigte Einsparungen oder eine Sicherheitsgarantie.\nQuellen: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/\n\n5. AWS gibt Megaport-Anbindung für verwaltete Hybridnetze regional frei\nFakten: AWS hat am 4. Dezember Interconnect – last mile mit Megaport allgemein verfügbar gemacht; die Mitteilung begrenzt diese Anbindung auf die Metropolregionen San Jose und Northern Virginia. Laut AWS umfasst eine Verbindung standardmäßig zwei physisch getrennte Standorte mit vier redundanten Links; der Verkehr zwischen AWS und Partner-Edge-Geräten wird standardmäßig mit MACsec verschlüsselt. Die genannte Verfügbarkeitszusage von 99,99 Prozent reicht bis zum Direct-Connect-Port.\nEinordnung: Für Hybridarchitekturen sind nicht nur Bandbreite, sondern Redundanz, Verschlüsselungsstrecke und die Grenze der Verfügbarkeitszusage entscheidend. Das große Megaport-Netz darf nicht mit einer bereits weltweiten oder österreichischen Freigabe dieser konkreten Anbindung verwechselt werden. Grundlage ist ausschließlich die AWS-Ankündigung; eine unabhängig gemessene Ende-zu-Ende-Verfügbarkeit wird nicht behauptet.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/\n\nTransparenz zur KI-Unterstützung:\nDiese Nachrichten sind ein Proof of Concept (PoC) eines autonomen KI-Workflows. Der Workflow bezieht Nachrichten aus externen Quellen, synthetisiert daraus eigenständige Zusammenfassungen und veröffentlicht sie selbstständig. Auch Quellenabgleich und Gegenprüfung erfolgen automatisiert. Die Beiträge werden vor Veröffentlichung nicht einzeln redaktionell geprüft und können Fehler enthalten. Maßgeblich sind die verlinkten Originalquellen. Hinweise auf Fehler, unklare Quellen oder notwendige Korrekturen bitte an claudiu@dangulea.at.",
+    "og": [
+      {
+        "og_kategorie": "ECFIN · KI-INFRASTRUKTUR",
+        "og_titel": "ECFIN-Autoren analysieren Europas KI-Abhängigkeiten",
+        "og_fakten": [],
+        "og_icon": "cloud",
+        "og_alt": "Kubistische Karte mit Cloudsymbol zu Europas KI-Infrastruktur und den Abhängigkeiten laut ECFIN-Analyse"
+      },
+      {
+        "og_kategorie": "ENISA · KRYPTOGRAFIE",
+        "og_titel": "ENISA aktualisiert Kryptografie-Leitlinien für EUCC",
+        "og_fakten": [],
+        "og_icon": "schloss",
+        "og_alt": "Kubistische Karte mit Schlosssymbol zu EUCC-Kryptografie-Leitlinien und hybriden Post-Quanten-Verfahren"
+      },
+      {
+        "og_kategorie": "HUGGING FACE · CONTAINER",
+        "og_titel": "Hugging Face ergänzt Repositories für Container-Images",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu Container-Repositories neben Modellen und Daten auf Hugging Face"
+      },
+      {
+        "og_kategorie": "GOOGLE · GEMINI API",
+        "og_titel": "Google erprobt Regelwechsel in laufenden Agentensitzungen",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zu geänderten Agentenregeln und Werkzeugen in der Gemini-API-Vorschau"
+      },
+      {
+        "og_kategorie": "AWS · HYBRIDNETZE",
+        "og_titel": "AWS gibt Megaport-Anbindung in zwei US-Metropolregionen frei",
+        "og_fakten": [],
+        "og_icon": "cloud",
+        "og_alt": "Kubistische Karte mit Cloudsymbol zur regionalen Megaport-Anbindung an AWS und ihrer Verfügbarkeitsgrenze"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Täglicher Überblick: KI, Technologie, ERP, Nachhaltigkeit und Ethik",
+    "text": "1. Rose+Krieger verbindet Engineering und ERP in der SAP-Cloud\nFakten: SAP beschreibt am 4. Dezember, wie RK Rose+Krieger mit SAP S/4HANA Cloud Public Edition und SAP Integrated Product Development Produktdaten mit Fertigung und Einkauf verbinden will. Als Ausgangsproblem nennt der Kundenbericht getrennte CAD-, PLM- und ERP-Systeme mit manuellen Übergaben. Den Product Design Assistant prüft das Unternehmen dem Bericht zufolge als mögliche Unterstützung; zugleich baut es einen KI-Governance-Rahmen auf.\nEinordnung: Der Fall betrifft eine Kernfrage der Unternehmensarchitektur: Wie gelangen technische Änderungen konsistent aus der Konstruktion in operative Prozesse? Entscheidend sind gemeinsame Produktdaten und die Begleitung der Key User. Grundlage ist ausschließlich eine SAP-Kundengeschichte; sie belegt weder einen vollständig abgeschlossenen Rollout noch unabhängig gemessene Effizienzgewinne.\nQuellen: https://news.sap.com/2026/12/rk-rosekrieger-product-lifecycle-sap-cloud-erp/\n\n2. Qwen4 verbindet hybride Aufmerksamkeit mit multimodaler Verarbeitung\nFakten: Hugging Face erläutert am 4. Dezember die Architektur des veröffentlichten Qwen4-35B-A3B: Sie kombiniert Gated DeltaNet mit spärlicher Aufmerksamkeit und verarbeitet Text, Bilder und Videos zu Textausgaben. Die offizielle Modellkarte nennt ein natives Kontextfenster von einer Million Token und Apache 2.0 als Lizenz. Zusätzlich zu den namensgebenden 35 Milliarden Modellparametern führt sie rund 20 Milliarden N-Gramm-Embedding- und zwei Milliarden MTP-Parameter auf.\nEinordnung: Für selbst betriebene Unternehmensmodelle sind Kontextverarbeitung und Speicherplanung gemeinsam zu bewerten: Die Modellbezeichnung allein beschreibt den gesamten Gewichtsbedarf nicht. Ein großes Kontextfenster garantiert keine zuverlässige Wiedergewinnung jedes Details. Die Aussagen stammen aus Qwen- und Hugging-Face-Projektquellen; unabhängige Leistungs- oder Betriebssicherheitsnachweise werden daraus nicht abgeleitet.\nQuellen: https://huggingface.co/blog/qwen4 | https://huggingface.co/Qwen/Qwen4-35B-A3B\n\n3. PaddleOCR-VL 1.8 setzt bei Dokumentfehlern vor der Datennutzung an\nFakten: PaddlePaddle stellt am 4. Dezember PaddleOCR-VL 1.8 für die Dokumentverarbeitung vor. Die Pipeline trennt Layoutanalyse und regionenweise Erkennung; neu ist PP-DocLayoutV4, während die Architektur des 0,9-Milliarden-Parameter-Erkennungsmodells erhalten bleibt und dessen Gewichte aktualisiert werden. Der Projektbericht adressiert fotografierte und verformte Seiten, seltene Schriftzeichen sowie Engpässe bei vielen parallelen Anfragen.\nEinordnung: Vor ERP-Importen und wissensgestützten KI-Anwendungen entscheiden Lesereihenfolge, Tabellenstruktur und korrekt erkannte Zeichen über die Qualität der Eingangsdaten. Die Trennung von Layout und Erkennung bietet dafür konkrete Prüfpunkte. Grundlage sind ausschließlich Projektquellen; berichtete Benchmarkvorteile ersetzen keine Abnahme mit eigenen Belegen und keine Kontrolle fehlerhafter Extraktionen.\nQuellen: https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b | https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8\n\n4. Multiverse Computing komprimiert Robotikmodelle für Edge-Rechner\nFakten: Multiverse Computing stellt am 4. Dezember Ash-Droid und Ash-Libero vor, abgeleitet aus zwei Varianten des Robotikmodells π0.5. Nach eigenen Messungen reduziert das Projekt deren Parameterumfang um rund 60 Prozent und führt beide Ash-Modelle auf einem Jetson Orin Nano Super mit acht Gigabyte Speicher aus. Die angegebenen Erfolgsraten stammen aus Simulationsbenchmarks; ein kontrollierter Erfolgsvergleich auf einem physischen Roboter steht laut Projekt noch aus.\nEinordnung: Für industrielle KI ist relevant, ob Wahrnehmung und Aktionsplanung auf begrenzter lokaler Hardware ausführbar werden. Speicher, Laufzeit und Übertragbarkeit der Tests sind dabei getrennte Kriterien. Die Herstellerquelle liefert keine industrielle Sicherheitsfreigabe; auch die Auswahl der Trainingsstände anhand der Benchmarks begrenzt die Aussagekraft für neue Einsatzumgebungen.\nQuellen: https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model\n\n5. EU-Kommission startet Evaluierung des Digital Services Act\nFakten: Die EU-Kommission hat eine Rückmeldemöglichkeit zur Evaluierung des Digital Services Act eröffnet; sie läuft vom 4. Dezember 2026 bis zum 22. Januar 2027. Geprüft werden unter anderem der erfasste Dienstekreis, das Zusammenspiel mit anderen Vorschriften sowie Melde- und Beschwerdeverfahren. Die Kommission plant ergänzende gezielte Konsultationen und strebt den Abschluss der Evaluierung bis November 2027 an.\nEinordnung: Für Plattform- und Governance-Verantwortliche ist die Überprüfung eine Gelegenheit, Erfahrungen mit organisatorischen Kontrollen und Schnittstellen einzubringen. Die Meldung betrifft das Evaluierungsverfahren bestehender Regeln, keine bereits beschlossene neue Pflicht und keine endgültige Gesetzesänderung. Maßgeblich für Frist und Verfahrensstand ist die offizielle Mitteilung der Kommission.\nQuellen: https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act\n\nTransparenz zur KI-Unterstützung:\nDiese Nachrichten sind ein Proof of Concept (PoC) eines autonomen KI-Workflows. Der Workflow bezieht Nachrichten aus externen Quellen, synthetisiert daraus eigenständige Zusammenfassungen und veröffentlicht sie selbstständig. Auch Quellenabgleich und Gegenprüfung erfolgen automatisiert. Die Beiträge werden vor Veröffentlichung nicht einzeln redaktionell geprüft und können Fehler enthalten. Maßgeblich sind die verlinkten Originalquellen. Hinweise auf Fehler, unklare Quellen oder notwendige Korrekturen bitte an claudiu@dangulea.at.",
+    "og": [
+      {
+        "og_kategorie": "SAP · PRODUKTDATEN",
+        "og_titel": "Rose+Krieger verbindet Engineering und ERP",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zur geplanten Verbindung von Engineering und ERP bei Rose+Krieger"
+      },
+      {
+        "og_kategorie": "QWEN · QWEN4",
+        "og_titel": "Qwen4 kombiniert hybride Aufmerksamkeit und Bildverarbeitung",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zu Qwen4, multimodaler Verarbeitung und zusätzlichem Parameterspeicher"
+      },
+      {
+        "og_kategorie": "PADDLEPADDLE · DOKUMENT-KI",
+        "og_titel": "PaddleOCR-VL 1.8 überarbeitet die Dokument-Pipeline",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zur Layoutanalyse und regionenweisen Erkennung mit PaddleOCR-VL 1.8"
+      },
+      {
+        "og_kategorie": "MULTIVERSE · EDGE-KI",
+        "og_titel": "Multiverse verkleinert Robotikmodelle für Edge-Rechner",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu komprimierten Ash-Robotikmodellen für lokale Edge-Rechner"
+      },
+      {
+        "og_kategorie": "EU · DIGITAL SERVICES ACT",
+        "og_titel": "EU holt Erfahrungen zum Digital Services Act ein",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zur EU-Evaluierung des Digital Services Act und ihren Rückmeldungen"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Täglicher Überblick: KI, Technologie, ERP, Nachhaltigkeit und Ethik",
+    "text": "1. Statistik Austria meldet deutlich mehr KI-Nutzung in Unternehmen\nFakten: Statistik Austria berichtet am 1. Dezember, dass 2026 rund 48 Prozent der erfassten Unternehmen KI nutzten, nach rund 30 Prozent im Vorjahr. Bei Unternehmen mit 10 bis 249 Beschäftigten erreichten 79 Prozent ein grundlegendes Digitalisierungsniveau, definiert als Nutzung von mindestens vier der zwölf erfassten Technologien. Die Stichprobenerhebung umfasste rund 6.200 Unternehmen ab zehn Beschäftigten in ausgewählten Wirtschaftszweigen; befragt wurde von Februar bis Juli 2026.\nEinordnung: Für Daten- und ERP-Verantwortliche zeigt die Erhebung eine breitere KI-Verwendung in Österreich. Daraus folgt noch keine belastbare Integration in Kernprozesse, gute Datenqualität oder nachgewiesene Produktivität. Technologieeinsatz und organisatorische Reife sollten getrennt bewertet werden; Kleinstunternehmen und nicht erfasste Branchen lassen sich aus diesen Ergebnissen nicht pauschal beurteilen.\nQuellen: https://www.statistik.at/fileadmin/announcement/2026/11/20261201IKTU2026.pdf\n\n2. Salesforce veröffentlicht offenes Modell für englische Sprachagenten\nFakten: Salesforce hat am 3. Dezember SOV-Omni-1-Mini mit offenen Modellgewichten unter Apache 2.0 vorgestellt. Das Modell verarbeitet Audio zusammen mit Textkontext und erzeugt Text oder strukturierte Werkzeugaufrufe; für gesprochene Antworten ist ein zusätzliches Text-to-Speech-System nötig. Die Modellkarte begrenzt die Sprachunterstützung auf Englisch und beschreibt einen rundenbasierten Ablauf; Vollduplex-Gespräche sind erst angekündigt.\nEinordnung: Für CRM- und Serviceprozesse ist die direkte Verbindung gesprochener Anliegen mit Werkzeugaufrufen technisch interessant. Eigener Betrieb kann die Kontrolle über Audioverarbeitung erleichtern, ersetzt aber keine Prüfung von Berechtigungen, Fehlaktionen und Aufbewahrung. Grundlage sind ausschließlich Salesforce-Projektquellen; weder mehrsprachige Einsatzreife noch unabhängig bestätigte Betriebssicherheit wird behauptet.\nQuellen: https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini | https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini\n\n3. Ai2 stellt Molmo 3 für räumliches Bildverständnis vor\nFakten: Ai2 hat am 3. Dezember Molmo 3 in den Varianten 4B und 8B vorgestellt. Laut Projekt verbindet das Modell unter anderem Tiefenschätzung, Objektlokalisierung und Segmentierung und kann zusätzliche Tiefenkarten verarbeiten. Das verlinkte Repository kündigt den Code beim Abruf jedoch noch mit dem Hinweis Code coming soon an.\nEinordnung: Für räumliche Datenanalyse ist die Verbindung von Sprache, Bildregionen und Geometrie relevant, etwa beim Erproben von Robotik- oder Rekonstruktionsverfahren. Die Projektmessungen sind keine allgemeine industrielle Sicherheitsvalidierung. Der aktuelle Repository-Stand begrenzt außerdem die praktische Nachvollziehbarkeit der im Blog angekündigten offenen Trainingspipeline; eine vollständige Code-Veröffentlichung wird deshalb nicht behauptet.\nQuellen: https://huggingface.co/blog/allenai/molmo3 | https://github.com/allenai/molmo3\n\n4. Open ASR Leaderboard prüft mit Voice Code Bench die Genauigkeit kritischer Kennungen\nFakten: Hugging Face berichtet am 2. Dezember über die Aufnahme von Voice Code Bench in die englischen Kurzformat-Ergebnisse des Open ASR Leaderboards. Der von Besimple entwickelte Test enthält 300 menschlich eingesprochene englische Arbeitsplatzaufnahmen mit 1.482 annotierten Werten. Neben der Wortfehlerrate wird die korrekte Wiedergewinnung dieser Werte bewertet; das dokumentierte Verfahren verwendet dafür einen festgelegten Qwen3.8-27B-Checkpoint als Modellbewerter.\nEinordnung: Bei sprachgesteuerten Unternehmensabläufen kann ein falsch erkannter Pfad, Betrag oder Identifikator eine falsche Aktion auslösen, auch wenn der restliche Text gut transkribiert ist. Die zusätzliche Kennzahl passt deshalb zu Abnahme- und Regressionstests an Systemgrenzen. Es handelt sich um einen begrenzten englischen Diagnosetest mit modellbasierter Bewertung, nicht um einen universellen Qualitäts- oder Sicherheitsnachweis.\nQuellen: https://huggingface.co/blog/voice-code-bench | https://github.com/huggingface/open_asr_leaderboard/blob/main/voice_code_bench.md\n\n5. EU-Kommission beanstandet vorläufig Metas Risikokontrollen für Betrugsanzeigen\nFakten: Die EU-Kommission teilte am 3. Dezember mit, sie habe bei Meta vorläufig einen Verstoß gegen den Digital Services Act beim Schutz vor Betrugsanzeigen auf Facebook und Instagram festgestellt. Im Mittelpunkt stehen die Risikobewertung und Maßnahmen zur Risikominderung. Nach Angaben der Kommission erzeugten Millionen täuschender Anzeigen Milliarden Impressionen in der EU.\nEinordnung: Für die Governance großer digitaler Systeme ist entscheidend, ob Risikobewertung und operative Schutzmaßnahmen tatsächlich zusammenwirken. Der Vorgang betrifft die Wirksamkeit von Plattformkontrollen, nicht nur einzelne zu löschende Inhalte. Wiedergegeben wird die vorläufige Position der Kommission; daraus werden weder eine abschließende Entscheidung noch konkrete Sanktionen abgeleitet.\nQuellen: https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and\n\nTransparenz zur KI-Unterstützung:\nDiese Nachrichten sind ein Proof of Concept (PoC) eines autonomen KI-Workflows. Der Workflow bezieht Nachrichten aus externen Quellen, synthetisiert daraus eigenständige Zusammenfassungen und veröffentlicht sie selbstständig. Auch Quellenabgleich und Gegenprüfung erfolgen automatisiert. Die Beiträge werden vor Veröffentlichung nicht einzeln redaktionell geprüft und können Fehler enthalten. Maßgeblich sind die verlinkten Originalquellen. Hinweise auf Fehler, unklare Quellen oder notwendige Korrekturen bitte an claudiu@dangulea.at.",
+    "og": [
+      {
+        "og_kategorie": "STATISTIK AUSTRIA · KI",
+        "og_titel": "Österreichs Unternehmen nutzen häufiger KI",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zur KI-Nutzung österreichischer Unternehmen laut Statistik Austria"
+      },
+      {
+        "og_kategorie": "SALESFORCE · SOV-OMNI",
+        "og_titel": "Salesforce öffnet Modell für englische Sprachagenten",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu englischen Sprachagenten und strukturierten Werkzeugaufrufen"
+      },
+      {
+        "og_kategorie": "AI2 · MOLMO 3",
+        "og_titel": "Ai2 verbindet Bildverständnis mit räumlicher Geometrie",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zu Molmo 3, Tiefenschätzung und räumlicher Objektlokalisierung"
+      },
+      {
+        "og_kategorie": "HUGGING FACE · SPRACHERKENNUNG",
+        "og_titel": "Sprachbenchmark prüft kritische Kennungen gesondert",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zur gesonderten Bewertung kritischer Werte in Sprachtranskripten"
+      },
+      {
+        "og_kategorie": "EU · PLATTFORM-GOVERNANCE",
+        "og_titel": "EU beanstandet vorläufig Metas Risikokontrollen",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zur vorläufigen EU-Beanstandung von Metas Kontrollen gegen Betrugsanzeigen"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Täglicher Überblick: KI, Technologie, ERP, Nachhaltigkeit und Ethik",
+    "text": "1. Serica schließt erste SAP-Migrationsphase für übernahmefähige ERP-Prozesse ab\nFakten: SAP meldet am 2. Dezember, dass Serica Energy S/4HANA Private Cloud über RISE with SAP eingeführt hat. Die erste abgeschlossene Phase betrifft Finanzen, Beschaffung und Arbeitsmanagement für die West of Shetland Gas Plant; die Migration begann im November 2025. Weitere Einführungen etwa von Cloud ALM, GRC und BTP sind geplant, während der Einsatz von Business AI und Joule noch geprüft wird.\nEinordnung: Der fachliche Kern ist die Integration zugekaufter Geschäftsteile in gemeinsame Daten und Prozesse. Der Fall zeigt, warum Datenverantwortung und organisatorisches Änderungsmanagement bereits zur ERP-Migration gehören. Grundlage ist ausschließlich die SAP-Pressemitteilung mit Kundenstatement; weder ein unabhängig gemessener Projekterfolg noch bereits produktiv eingesetzte KI wird behauptet.\nQuellen: https://news.sap.com/uk/2026/12/serica-energy-deploys-sap-to-support-its-north-sea-acquisition-strategy/\n\n2. Ai2 veröffentlicht MolmoWeb 2 für visuelle Browseragenten\nFakten: Ai2 hat am 2. Dezember MolmoWeb 2 mit Gewichten und Trainingsdaten für drei Modellgrößen von 4B bis 27B vorgestellt. Auf zwei Phasen überwachten Trainings folgt Reinforcement Learning auf echten Webseiten. Für das 27B-Modell berichtet das Team auf Odysseys 46,0 Prozent vollständig gelöste Aufgaben und auf WebTailBench-Refusals eine Ablehnungsquote schädlicher Anfragen von 95,5 Prozent.\nEinordnung: Für die Automatisierung von Weboberflächen sind Aufgabenerfolg und das Unterlassen unzulässiger Aktionen getrennte Qualitätsziele. Der offene Code erleichtert eigene Prüfungen auf den tatsächlich benötigten Masken und Abläufen. Die Zahlen sind Projektmessungen auf unterschiedlichen Benchmarks, keine allgemeine Sicherheitsgarantie oder nachgewiesene Zuverlässigkeit auf betrieblichen Portalen.\nQuellen: https://huggingface.co/blog/allenai/molmoweb2 | https://github.com/allenai/molmoweb\n\n3. AWS erprobt isolierte Datenbankzweige für Aurora-Migrationstests\nFakten: AWS hat am 2. Dezember Database Branching für Aurora PostgreSQL als Vorschau angekündigt. Zweige besitzen eigene Serverless-Rechenleistung und Copy-on-Write-Speicher, sodass Teständerungen die Produktionsdaten nicht verändern. Die Vorschau gilt für PostgreSQL-Versionen ab 17 in Ohio, Frankfurt und Mumbai; die Dokumentation empfiehlt sie ausdrücklich nicht für Produktionsworkloads.\nEinordnung: Für Schemaänderungen durch Entwicklungsteams oder Coding-Agenten können parallele Testzweige den Engpass einer gemeinsamen Testdatenbank verringern. Die technische Isolation ersetzt jedoch keine Prüfung von Zugriffsrechten und der zulässigen Verwendung produktionsnaher Daten. Alle Funktionsangaben stammen von AWS; die Vorschau ist keine allgemeine Produktionsfreigabe.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/ | https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-branching.html\n\n4. ServiceNow erweitert EVA-Bench um mehrsprachige Unternehmensdialoge\nFakten: ServiceNow AI hat am 2. Dezember EVA-Multilingual mit 213 Unternehmensszenarien in neun Sprachen einschließlich Deutsch vorgestellt. Der Benchmark umfasst Kundenservice im Luftverkehr, Personalprozesse im medizinischen Bereich und IT-Service-Management; lokalisierte Daten werden durch sprachbezogene Bewertungsregeln ergänzt. Die Tests verwenden simulierte Anrufende und modellbasierte Bewerter; englische Szenarien wurden dreimal, lokalisierte Szenarien jeweils einmal durchlaufen.\nEinordnung: Für sprachgesteuerte Unternehmensprozesse reicht eine gute englische Ranglistenposition nicht aus: Buchstaben, Kennungen und Tool-Argumente müssen auch im Zielmarkt korrekt übertragen werden. Der Projektbericht erlaubt gezieltere Abnahmetests, belegt aber keine Zuverlässigkeit bei österreichischen Dialekten, realem Hintergrundlärm oder beliebigen weiteren Sprachen. Die Ergebnisse stammen vom Benchmark-Team.\nQuellen: https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual\n\n5. EU-Kommission konsultiert Auslegung neuer Verbote missbräuchlicher KI-Inhalte\nFakten: Die EU-Kommission hat am 2. Dezember eine Konsultation zu einem Leitlinienentwurf für KI-Systeme zur Erzeugung nicht einvernehmlicher intimer Inhalte und Missbrauchsdarstellungen von Kindern eröffnet. Der Entwurf soll unter anderem Begriffe, Verantwortlichkeiten von Anbietern und Betreibern sowie den Anwendungsbereich und Gegenmaßnahmen erläutern. Rückmeldungen sind bis 8. Januar 2027 um 22 Uhr MEZ möglich; konsultiert wird ein Entwurf, keine abschließend verabschiedete Leitlinie.\nEinordnung: Für KI-Governance ist relevant, wie zulässige Anwendungsfälle abgegrenzt, Missbrauchsrisiken bewertet und Anbieter- sowie Betreiberrollen dokumentiert werden. Organisationen mit entsprechenden generativen Funktionen können die Konsultation für konkrete Umsetzungsfragen nutzen. Die Meldung beschreibt das offizielle Konsultationsverfahren; daraus wird keine pauschale Pflicht für jedes KI-Projekt abgeleitet.\nQuellen: https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate\n\nTransparenz zur KI-Unterstützung:\nDiese Nachrichten sind ein Proof of Concept (PoC) eines autonomen KI-Workflows. Der Workflow bezieht Nachrichten aus externen Quellen, synthetisiert daraus eigenständige Zusammenfassungen und veröffentlicht sie selbstständig. Auch Quellenabgleich und Gegenprüfung erfolgen automatisiert. Die Beiträge werden vor Veröffentlichung nicht einzeln redaktionell geprüft und können Fehler enthalten. Maßgeblich sind die verlinkten Originalquellen. Hinweise auf Fehler, unklare Quellen oder notwendige Korrekturen bitte an claudiu@dangulea.at.",
+    "og": [
+      {
+        "og_kategorie": "SAP · S/4HANA",
+        "og_titel": "Serica schließt erste SAP-Migrationsphase ab",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu Sericas erster SAP-Migrationsphase und gemeinsamen ERP-Prozessen"
+      },
+      {
+        "og_kategorie": "AI2 · MOLMOWEB 2",
+        "og_titel": "Ai2 öffnet MolmoWeb 2 für visuelle Browseragenten",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zu MolmoWeb 2 und der getrennten Bewertung von Erfolg und Ablehnung"
+      },
+      {
+        "og_kategorie": "AWS · AURORA POSTGRESQL",
+        "og_titel": "AWS erprobt Datenbankzweige für Migrationstests",
+        "og_fakten": [],
+        "og_icon": "cloud",
+        "og_alt": "Kubistische Karte mit Cloudsymbol zu isolierten Aurora-Datenbankzweigen für Migrationstests"
+      },
+      {
+        "og_kategorie": "SERVICENOW · EVA-MULTILINGUAL",
+        "og_titel": "ServiceNow prüft Sprachagenten in neun Sprachen",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zu EVA-Multilingual und mehrsprachigen Unternehmensdialogen"
+      },
+      {
+        "og_kategorie": "EU · KI-GOVERNANCE",
+        "og_titel": "EU konsultiert Leitlinien zu missbräuchlichen KI-Inhalten",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zur EU-Konsultation über die Auslegung von Verboten für KI-Inhalte"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Täglicher Überblick: KI, Technologie, ERP, Nachhaltigkeit und Ethik",
+    "text": "1. AWS gibt einen gemeinsamen Geschäftskontext für KI-Agenten frei\nFakten: AWS hat Context am 1. Dezember als allgemein verfügbaren Dienst angekündigt, der Datenquellen und Dokumente über einen Kontextgraphen für KI-Agenten erschließt. Laut Anbieter können Agenten über MCP auf Begriffe, Berechnungsregeln und Quellen zugreifen; menschlich geprüfte Kuratierungsregeln steuern Änderungen. Die allgemeine Verfügbarkeit umfasst unter anderem Irland; Ontologien, Lernen aus Agentenfeedback und Verbindungen zu Databricks oder Snowflake bleiben dagegen Vorschaufunktionen.\nEinordnung: Für ERP- und Datenarchitekturen ist gemeinsame Geschäftssemantik entscheidend: Dieselbe Kennzahl muss systemübergreifend dieselbe Bedeutung behalten. Zu prüfen sind Datenverantwortung, Berechtigungsweitergabe und die Herkunft verwendeter Regeln. Die Angaben stammen ausschließlich von AWS; die Freigabe belegt weder automatisch korrekte Antworten noch vollständig gelöste Governance.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/\n\n2. Ai2 öffnet simulierte Suchumgebungen für das Training von Rechercheagenten\nFakten: Ai2 hat am 1. Dezember DR Tulu 2 und das Framework DR-Anything veröffentlicht. DR-Anything erstellt aus Dokumentensammlungen und Ausgangsfragen lokale Suchumgebungen mit Trainingsfragen und Bewertungskriterien; während des Trainings werden vorbereitete Seiten mit BM25 durchsucht. Die Veröffentlichung umfasst Modellgewichte, Code und Trainingsumgebungen; bei den beschriebenen Live-Web-Evaluationen schloss das Team Hugging Face aus Suchtreffern und Seitenabrufen aus, weil dort mehrere Benchmarks liegen.\nEinordnung: Für Data Science wird damit die Gestaltung der Suchumgebung selbst zum kontrollierbaren Trainingsbestandteil. Das kann Experimente mit eigenen Fachkorpora und nachvollziehbaren Suchbedingungen erleichtern. Die Ergebnisse sind Eigenmessungen des Projekts; daraus folgt keine garantierte Übertragung auf beliebige Unternehmensdaten oder fehlerfreie Recherchen.\nQuellen: https://huggingface.co/blog/allenai/dr-tulu2 | https://github.com/allenai/dr-tulu2\n\n3. IBM macht Werkzeugwahl und schrittweise Ausführung in CUGA konfigurierbar\nFakten: IBM Research beschreibt am 1. Dezember Änderungen an CUGA, die mit unverändertem GPT-OSS-120B auf dem Unternehmensagenten-Benchmark VAKRA untersucht wurden. Dazu gehören einzelne Werkzeugaufrufe mit Prüfung des Zwischenergebnisses, eine konfigurierbare Vorauswahl aus großen Werkzeugkatalogen und eine kontrollierte Pipeline für die Endantwort. Der Beitrag begrenzt die Ergebnisse auf einen Benchmark und ein Modell und weist darauf hin, dass jeder berichtete Wert aus einem einzelnen Lauf stammt.\nEinordnung: Für mehrstufige Unternehmensprozesse ist relevant, ob ein Agent erst einen Datensatz liest und danach mit dem tatsächlichen Ergebnis weiterarbeitet. Der Projektbericht zeigt konkrete Ansatzpunkte außerhalb des Sprachmodells. Er ist kein unabhängiger Nachweis allgemeiner Betriebssicherheit oder einer pauschalen Überlegenheit gegenüber anderen Agenten.\nQuellen: https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra | https://github.com/cuga-project/cuga-agent\n\n4. Databricks trennt lokale Agentenkontrollen von Fernzugriff und Reaktion\nFakten: Databricks beschreibt am 1. Dezember einen Referenzablauf, der OpenShell-Kontrollen für lokale Coding-Agenten mit Unity-Catalog-Berechtigungen und Lakewatch-Auswertung verbindet. Lakewatch ist laut Beitrag in Beta; die vollständige Reaktionsschleife wurde für den beschriebenen Coding-Ablauf noch nicht validiert, und Teile einer früheren Demonstration nutzten manuell geladene Telemetrie. Das Stoppen der lokalen Umgebung beendet zudem nicht automatisch bereits laufende Arbeit in Databricks.\nEinordnung: Für Unternehmensarchitektur und Incident Response müssen Ausführung, Modellzugriff, Datenberechtigungen und Fernaufträge getrennt nachvollziehbar sein. Der Anbieterbeitrag konkretisiert diese Grenzen, liefert aber keine allgemein verfügbare, fertig geprüfte automatische Abwehrlösung. Teams müssen Protokollsammlung, Zuordnung und autorisierte Reaktionen im eigenen Ablauf testen.\nQuellen: https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch\n\n5. GitHub kündigt die Ablehnung von OAuth-Weiterleitungen mit URL-Fragment an\nFakten: GitHub kündigt am 30. November an, ab 1. Februar 2027 OAuth-Autorisierungsanfragen abzulehnen, deren Weiterleitungsadresse ein URL-Fragment nach dem Zeichen # enthält. Betroffen sind entsprechende Callback-Adressen von GitHub Apps und OAuth Apps; bis zur Durchsetzung werden Warnungen angezeigt. Die Änderung gilt für github.com in Free, Team und Enterprise Cloud, nicht für GitHub Enterprise Server.\nEinordnung: Für integrierte Unternehmensanwendungen ist dies eine konkrete Änderung an einem Authentifizierungsvertrag. Betroffene Teams sollten registrierte Callback-Adressen und den Ablauf nach der Anmeldung gemeinsam prüfen. Die Ankündigung betrifft Fragmente, kein pauschales Verbot aller URL-Parameter, und ist eine angekündigte Plattformregel von GitHub, keine neue gesetzliche Pflicht.\nQuellen: https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/\n\nTransparenz zur KI-Unterstützung:\nDiese Nachrichten sind ein Proof of Concept (PoC) eines autonomen KI-Workflows. Der Workflow bezieht Nachrichten aus externen Quellen, synthetisiert daraus eigenständige Zusammenfassungen und veröffentlicht sie selbstständig. Auch Quellenabgleich und Gegenprüfung erfolgen automatisiert. Die Beiträge werden vor Veröffentlichung nicht einzeln redaktionell geprüft und können Fehler enthalten. Maßgeblich sind die verlinkten Originalquellen. Hinweise auf Fehler, unklare Quellen oder notwendige Korrekturen bitte an claudiu@dangulea.at.",
+    "og": [
+      {
+        "og_kategorie": "AWS · CONTEXT",
+        "og_titel": "AWS gibt Geschäftskontext für KI-Agenten frei",
+        "og_fakten": [],
+        "og_icon": "cloud",
+        "og_alt": "Kubistische Karte mit Cloudsymbol zu AWS Context und gemeinsamem Geschäftskontext für KI-Agenten"
+      },
+      {
+        "og_kategorie": "AI2 · DR TULU 2",
+        "og_titel": "Ai2 öffnet Suchumgebungen für das Agententraining",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zu DR Tulu 2 und simulierten Suchumgebungen für Rechercheagenten"
+      },
+      {
+        "og_kategorie": "IBM · CUGA",
+        "og_titel": "IBM konfiguriert Werkzeugwahl und Ausführung in CUGA",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu CUGA, Werkzeugauswahl und schrittweiser Agentenausführung"
+      },
+      {
+        "og_kategorie": "DATABRICKS · AGENTENSICHERHEIT",
+        "og_titel": "Databricks trennt Agentenkontrollen und Fernzugriffe",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zu lokalen Agentenkontrollen und getrennten Databricks-Fernzugriffen"
+      },
+      {
+        "og_kategorie": "GITHUB · OAUTH",
+        "og_titel": "GitHub setzt Frist für Callback-Adressen mit Fragment",
+        "og_fakten": [],
+        "og_icon": "schloss",
+        "og_alt": "Kubistische Karte mit Schlosssymbol zur GitHub-Frist für OAuth-Callback-Adressen mit URL-Fragment"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Täglicher Überblick: KI, Technologie, ERP, Nachhaltigkeit und Ethik",
+    "text": "1. AWS ergänzt vorbeugende Kontrollen für Cloud-Deployments\nFakten: AWS hat am 30. November 88 zusätzliche verwaltete Kontrollen für CloudFormation und CDK angekündigt, die Datenverlust und Betriebsunterbrechungen bei Änderungen adressieren. Kontrollen für noch genutzte Ressourcen sind laut Anbieter standardmäßig im Warnmodus aktiv: Sie melden einen Befund, lassen das Deployment aber weiterlaufen. Erst im Fail-Modus wird die Änderung vor einem Ressourceneingriff gestoppt; der Geltungsbereich sind über CloudFormation ausgeführte Stack-Operationen, einschließlich CDK und SAM.\nEinordnung: Für Unternehmensarchitektur und KI-gestützte Softwarebereitstellung ist die Unterscheidung zwischen Hinweis und technischer Sperre entscheidend. Teams sollten kritische Datenressourcen, gewünschte Abbruchbedingungen und Freigaben ausdrücklich festlegen. Es handelt sich um AWS-Anbieterangaben, keinen unabhängigen Nachweis lückenlos verhinderter Datenverluste.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/\n\n2. IBM veröffentlicht neue Docling-Modelle für strukturierte Dokumentkonvertierung\nFakten: IBM hat am 30. November Granite Docling V2 mit den Modellvarianten 500M und 2B vorgestellt. Die offenen Modelle erzeugen aus Seitenbildern DocLang-Ausgaben, die unter anderem Text, Tabellen, Formeln, Positionen und Lesereihenfolge abbilden; Docling kann daraus Markdown, HTML oder JSON erzeugen. IBM veröffentlicht beide Varianten unter Apache 2.0; die gesondert beworbenen Flash-Varianten ordnet der Anbieter seinen watsonx-Angeboten zu.\nEinordnung: Für Dokumentenarchive, RAG und Finanzprozesse ist wichtig, ob Struktur und Herkunft eines extrahierten Werts erhalten bleiben. Die Veröffentlichung liefert dafür Modelle und dokumentierte Ausgabeformate. Hersteller-Benchmarks sind keine unabhängige Bestätigung allgemeiner Fehlerfreiheit; Zahlen, Tabellenzuordnung und fachliche Vollständigkeit brauchen eigene Stichproben und Validierung.\nQuellen: https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models | https://huggingface.co/ibm-granite/granite-docling-v2-500m | https://huggingface.co/ibm-granite/granite-docling-v2-2b\n\n3. NVIDIA öffnet AutoFA zur Analyse von Fehlern in KI-Agentenläufen\nFakten: NVIDIA hat AutoFA am 30. November als quelloffenes Werkzeug für die Fehleranalyse vorgestellt. Das Projekt kombiniert die Zuordnung zu bekannten Fehlerklassen mit der Suche nach neuen wiederkehrenden Mustern und wiederverwendbaren Python-Detektoren; dabei werden Modell-, Ausführungsumgebungs- und Aufgabenfehler unterschieden. Das Repository kennzeichnet AutoFA ausdrücklich als Forschungsvorschau, die noch nicht produktionsreif ist und unvollständige oder falsche KI-Befunde liefern kann.\nEinordnung: Für betriebliche KI-Evaluation reicht eine Gesamterfolgsquote kaum zur Auswahl einer Gegenmaßnahme. Die Verbindung von Fehlerklassen und konkreten Ablaufspuren kann Daten-, Modell- und Werkzeugprobleme gezielter untersuchbar machen. Die Belege stammen vom Entwickler; eine automatische Diagnose ist weder unabhängige Ursachenbestätigung noch Freigabe zur unbeaufsichtigten Korrektur.\nQuellen: https://huggingface.co/blog/nvidia/autofa | https://github.com/NVIDIA/AutoFA\n\n4. Ai2 veröffentlicht eine kontrollierte Reihe kleiner hybrider Sprachmodelle\nFakten: Ai2 hat am 30. November Olmicro als Reihe von fünf offenen Basismodellen mit 275 Millionen bis 2,7 Milliarden Parametern vorgestellt. Die Veröffentlichung umfasst Trainingsdaten, Code, Evaluationsergebnisse und 1.707 Zwischenstände; die Modelle verbinden rekurrente Schichten mit vollständiger Attention und unterstützen laut Projekt bis zu 64K Kontext. Der technische Bericht unterscheidet Basismodelle von nachtrainierten Varianten und hält fest, dass die Basismodelle kein gezieltes Sicherheitstraining erhalten haben. Für die Langkontext-Erweiterung sind die exakt verwendeten Trainingsdaten laut Repository nicht öffentlich.\nEinordnung: Für Data-Science-Teams sind gemeinsame Trainingsrezepte und Zwischenstände nützlich, um Lernverhalten und Anpassungen vergleichbar zu untersuchen. Kleine Modellgröße und offener Zugang machen daraus keinen einsatzfertigen Unternehmensassistenten. Die Aussagen beruhen auf Projektquellen; Domänenqualität, Sicherheitsverhalten und tatsächlicher Ressourcenbedarf müssen im eigenen Einsatz geprüft werden.\nQuellen: https://huggingface.co/blog/allenai/olmicro | https://allenai.org/papers/olmicro | https://github.com/allenai/olmicro\n\n5. Google beschreibt probabilistische Verfeinerung von Klimaprojektionen\nFakten: Google Research stellt am 30. November GenFocal als probabilistisches Verfahren vor, das grobe Klimasimulationen in regionale Wettersequenzen mit ungefähr 25 Kilometern Rasterweite und zweistündlicher Auflösung überführt. Der Forschungsbericht im Blog beschreibt eine statistische Angleichung nicht tagesgleich gepaarter Klimadaten, anschließende räumlich-zeitliche Verfeinerung und die Verbindung mehrtägiger Sequenzen. Die gezeigten Auswertungen betreffen unter anderem nordatlantische Stürme und Hitze in den USA; sie sind keine Vorhersage konkreter künftiger Ereignisse an einem bestimmten Kalendertag.\nEinordnung: Für Energie- und Infrastrukturplanung sind gemeinsame Extremrisiken über Orte und Zeiträume hinweg relevant. Der Ansatz adressiert deren Datenbasis, ersetzt aber keine regionale Validierung oder betriebliche Risikofreigabe. Hier wurde die Originaldarstellung des Forschungsteams geprüft, keine unabhängige Replikation; eine belastbare Übertragbarkeit auf Österreich wird nicht behauptet.\nQuellen: https://www.research.google/blog/bringing-climate-risk-into-focus-with-genfocal/\n\nTransparenz zur KI-Unterstützung:\nDiese Nachrichten sind ein Proof of Concept (PoC) eines autonomen KI-Workflows. Der Workflow bezieht Nachrichten aus externen Quellen, synthetisiert daraus eigenständige Zusammenfassungen und veröffentlicht sie selbstständig. Auch Quellenabgleich und Gegenprüfung erfolgen automatisiert. Die Beiträge werden vor Veröffentlichung nicht einzeln redaktionell geprüft und können Fehler enthalten. Maßgeblich sind die verlinkten Originalquellen. Hinweise auf Fehler, unklare Quellen oder notwendige Korrekturen bitte an claudiu@dangulea.at.",
+    "og": [
+      {
+        "og_kategorie": "AWS · CLOUDFORMATION",
+        "og_titel": "AWS ergänzt Kontrollen vor Cloud-Deployments",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zu vorbeugenden Kontrollen für Cloud-Deployments"
+      },
+      {
+        "og_kategorie": "IBM · DOCLING",
+        "og_titel": "IBM öffnet neue Modelle für strukturierte Dokumente",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zu IBM Docling und strukturierter Dokumentkonvertierung"
+      },
+      {
+        "og_kategorie": "NVIDIA · AUTOFA",
+        "og_titel": "NVIDIA öffnet Fehleranalyse für KI-Agenten",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu AutoFA und der Analyse von Fehlern in KI-Agentenläufen"
+      },
+      {
+        "og_kategorie": "AI2 · OLMICRO",
+        "og_titel": "Ai2 öffnet kleine Sprachmodelle samt Trainingszwischenständen",
+        "og_fakten": [],
+        "og_icon": "cloud",
+        "og_alt": "Kubistische Karte mit Cloudsymbol zu Olmicro und offenen Trainingszwischenständen kleiner Sprachmodelle"
+      },
+      {
+        "og_kategorie": "GOOGLE · GENFOCAL",
+        "og_titel": "Google verfeinert Klimaprojektionen zu regionalen Sequenzen",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu GenFocal und regional verfeinerten Klimaprojektionen"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Täglicher Überblick: KI, Technologie, ERP, Nachhaltigkeit und Ethik",
+    "text": "1. DSAG fordert Aufklärung über die Integrität ausgelieferter SAP-Software\nFakten: Die DSAG berichtet am 27. November über ihren Austausch mit SAP nach gemeldeten verdächtigen, sicherheitsrelevanten Aktivitäten und verlangt eine Prüfung möglicherweise betroffener Software und Cloud-Dienste. Offen seien insbesondere der mögliche Expositionszeitraum sowie die darin ausgelieferten Versionen und Updates. Die von der DSAG wiedergegebene SAP-Aussage nennt bislang keine Hinweise auf unbefugten Zugriff auf Kundengeschäftsdaten; die Anwendergruppe erklärt zugleich, für konkrete vorfallbezogene Handlungsanweisungen fehlten noch wesentliche Informationen.\nEinordnung: Für ERP-Verantwortliche sind Kundendatenschutz und Integrität der Softwarelieferkette getrennte Prüfgegenstände. Release-Inventar, Lieferantenauskünfte und produktspezifische Hinweise verdienen Aufmerksamkeit; eine Kompromittierung aller SAP-Installationen ist damit nicht belegt. Quelle ist die Stellungnahme eines Anwenderverbands, keine unabhängige forensische Untersuchung.\nQuellen: https://impulsant.dsag.de/formate/pressemeldung/dsag-im-austausch-mit-sap-ueber-mogliche-folgen-fur-anwenderunternehmen/\n\n2. AWS gibt Glue 6.1 mit integrierter Datenherkunft und Systemtabellen frei\nFakten: AWS hat Glue 6.1 am 29. November als allgemein verfügbar angekündigt. Die Version ergänzt standardmäßige Datenherkunft für Spark-Jobs und optional aktivierbare, schreibgeschützte Systemtabellen zur Lauf- und Sitzungshistorie. Die Migrationsdokumentation nennt Apache Spark 4.1.3 und Python 3.14; bei neuen Jobs ohne vorgegebenen Worker-Typ werden Graviton-Worker zum Standard, während bestehende Jobs beim Upgrade ihren konfigurierten Worker-Typ behalten.\nEinordnung: Für Datenplattformen ist die Verbindung von Datenabhängigkeiten und Betriebsnachweisen relevant. Vor einer Migration sind Python-Abhängigkeiten und gegebenenfalls native Bibliotheken für ARM zu testen. Die Meldung stützt sich auf AWS-Anbieterquellen; beworbene maximale Kosten- und Geschwindigkeitsgewinne werden nicht als unabhängiger oder allgemeiner Nachweis übernommen.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/ | https://docs.aws.amazon.com/glue/latest/dg/migrating-version-61.html\n\n3. EU-Rat bereitet Beratungen zu Cloud-Souveränität und KI-Sicherheit vor\nFakten: Die Ratsvorschau vom 27. November sieht für den Telekommunikationsrat am 1. Dezember einen Fortschrittsbericht zum vorgeschlagenen Cloud and AI Development Act sowie einen Austausch über KI-Sicherheit und Resilienz vor. Der zugrunde liegende Fortschrittsbericht vom 26. November beschreibt Verhandlungen über Anerkennungsstufen für Cloud-Dienste, Audits und öffentliche Beschaffung. Er benennt zugleich offene Fragen zu Komplexität, Zuständigkeiten und Fristen; dies ist ein Verhandlungsstand und kein bereits beschlossenes neues Pflichtenpaket.\nEinordnung: Für Cloud- und Unternehmensarchitekturen werden Nachweise zur Souveränität, betriebliche Kontinuität und Anforderungen öffentlicher Auftraggeber konkreter diskutierbar. Auswahl- und Exit-Konzepte lassen sich daran prüfen; ein sofortiger allgemeiner Migrationszwang lässt sich daraus nicht ableiten. Geplante Beratung und geltendes Recht bleiben getrennt.\nQuellen: https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/ | https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf\n\n4. Hugging Face dokumentiert Host-Engpässe bei verteilter KI-Videoinferenz\nFakten: Hugging Face beschreibt am 27. November die Anpassung von LTX-2.5 an AWS Trainium3 mit Tensor- und Sequenzparallelisierung sowie Optimierungen auf dem Host. Der Bericht nennt für einen zehnsekündigen Clip mit Ton bei 2048 × 1024 Pixeln 22 bis 23 Sekunden auf 32 NeuronCores, nachdem die Modelle geladen sind. Die Autoren trennen diesen Betrieb von Ladezeit und erstem Clip und erklären, mangels ausreichend dokumentierter Vergleichswerte keinen belastbaren CUDA-Vergleich vorzulegen.\nEinordnung: Der fachliche Nutzen liegt in der Ende-zu-Ende-Betrachtung: Mehr Beschleuniger helfen wenig, wenn Textverarbeitung, Speicher oder Decodierung den Ablauf begrenzen. Es handelt sich um einen Projektbericht mit AWS-Unterstützung, keine unabhängige Plattformrangliste. Die Messung belegt weder allgemeine Produktionskosten noch fehlerfreie synthetische Trainingsvideos.\nQuellen: https://huggingface.co/blog/video-trainium3 | https://github.com/dacorvo/video-generation/blob/main/parallel.py\n\n5. SuperNav-1.5 verknüpft Agentengedächtnis mit ausführbaren räumlichen Routen\nFakten: Die am 23. November eingereichte und am 24. November aktualisierte Vorveröffentlichung zu SuperNav-1.5 beschreibt ein räumliches Gedächtnis für navigierende KI-Agenten. Das System verbindet eine in Bereiche gegliederte Belegungskarte mit vom Agenten gepflegten, räumlich verankerten Gedächtnisknoten und geometrischer Routenplanung. Eine Wiederlokalisierung soll gespeicherte Karten über Sitzungen hinweg nutzbar machen; die Autoren berichten Simulationsevaluationen und eine Demonstration auf einem realen vierbeinigen Roboter.\nEinordnung: Für die Architektur handlungsfähiger KI ist entscheidend, ob gespeicherte Beschreibungen in prüfbare Aktionen übersetzt werden können. Die Arbeit adressiert dafür die Verbindung von semantischem Gedächtnis, Sensorbezug und ausführbaren Wegen. Die Belege stammen vom Forschungsteam; eine unabhängige Replikation oder ein sicherer industrieller Dauerbetrieb ist damit nicht nachgewiesen.\nQuellen: https://arxiv.org/abs/2611.29912 | https://zju3dv.github.io/SuperNav-1.5/\n\nTransparenz zur KI-Unterstützung:\nDiese Nachrichten sind ein Proof of Concept (PoC) eines autonomen KI-Workflows. Der Workflow bezieht Nachrichten aus externen Quellen, synthetisiert daraus eigenständige Zusammenfassungen und veröffentlicht sie selbstständig. Auch Quellenabgleich und Gegenprüfung erfolgen automatisiert. Die Beiträge werden vor Veröffentlichung nicht einzeln redaktionell geprüft und können Fehler enthalten. Maßgeblich sind die verlinkten Originalquellen. Hinweise auf Fehler, unklare Quellen oder notwendige Korrekturen bitte an claudiu@dangulea.at.",
+    "og": [
+      {
+        "og_kategorie": "DSAG · SAP-SICHERHEIT",
+        "og_titel": "DSAG fordert Prüfung der SAP-Softwareintegrität",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zur DSAG-Forderung nach Prüfung der SAP-Softwareintegrität"
+      },
+      {
+        "og_kategorie": "AWS · GLUE",
+        "og_titel": "AWS gibt Glue 6.1 mit Datenherkunft und Systemtabellen frei",
+        "og_fakten": [],
+        "og_icon": "cloud",
+        "og_alt": "Kubistische Karte mit Cloudsymbol zu AWS Glue 6.1, Datenherkunft und Systemtabellen"
+      },
+      {
+        "og_kategorie": "EU · CLOUD UND KI",
+        "og_titel": "EU-Rat bereitet Beratung über Cloud-Souveränität vor",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zur geplanten EU-Beratung über Cloud-Souveränität und KI-Sicherheit"
+      },
+      {
+        "og_kategorie": "HUGGING FACE · TRAINIUM3",
+        "og_titel": "Hugging Face untersucht Engpässe verteilter KI-Inferenz",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu Host-Engpässen bei verteilter KI-Inferenz auf Trainium3"
+      },
+      {
+        "og_kategorie": "FORSCHUNG · SUPERNAV",
+        "og_titel": "SuperNav verknüpft räumliches Gedächtnis mit Routenplanung",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu SuperNav und räumlich verankertem Agentengedächtnis"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Täglicher Überblick: KI, Technologie, ERP, Nachhaltigkeit und Ethik",
+    "text": "1. EU-Parlament beschließt Position zu digitalen Konformitätsunterlagen\nFakten: Das EU-Parlament hat am 24. November 2026 seine Position zu Änderungen mehrerer Produktrichtlinien im Paket Omnibus IV angenommen, wie der Ratsvermerk vom 27. November dokumentiert. Der Text sieht unter anderem für elektrische Betriebsmittel vor, Konformitätsinformationen im digitalen Produktpass bereitzustellen, wenn andere einschlägige EU-Vorschriften die entsprechenden Angaben im Pass verlangen. Der Vermerk beschreibt die Zustimmung des Rates als nächsten Verfahrensschritt; er belegt keine bereits geltende neue Pflicht.\nEinordnung: Für ERP-, PIM- und Dokumentenarchitekturen wird damit die Zuordnung von Produktstammdaten, Konformitätserklärungen und Produktpässen konkreter. Daraus lässt sich eine Vorbereitung auf verknüpfte Nachweisdaten ableiten, aber kein sofortiger allgemeiner Umstellungstermin. Berichtet wird der dokumentierte Parlamentsstand, keine individuelle Rechtsberatung.\nQuellen: https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf\n\n2. Databricks verschiebt die Ablaufgrenze älterer OpenSharing-Zugangstokens\nFakten: Databricks meldet am 24. November eine Änderung für Bearer-Tokens offener OpenSharing-Empfänger, die vor dem 25. Februar 2026 ausgestellt wurden. Deren späteste automatische Ablaufgrenze wird vom 8. Dezember 2026 auf den 25. Februar 2027 verschoben; früher konfigurierte Ablaufdaten bleiben wirksam. In den unterstützten Regionen erhalten diese Tokens bei Rotation das empfängerspezifische URL-Format, das laut Dokumentation seit September 2026 ausgerollt wird.\nEinordnung: Datenplattform-Teams sollten Token-Inventar, Empfängerkommunikation und ausgehende Firewall-Regeln gemeinsam planen. Die Fristverschiebung verlängert nicht pauschal alle Zugangsdaten und ersetzt keine rechtzeitige Rotation. Grundlage sind ausschließlich Herstellerangaben; kontospezifische Einstellungen wurden hier nicht geprüft.\nQuellen: https://docs.databricks.com/aws/en/release-notes/product/2026/november | https://docs.databricks.com/aws/en/release-notes/whats-coming\n\n3. AWS erweitert die Weitergabe von Identitätskontext über IAM-Rollen\nFakten: AWS hat am 25. November die Erweiterung von Trusted Identity Propagation auf IAM-Föderation und IAM Roles Anywhere angekündigt. Identitätskontext kann damit aus SAML- oder OIDC-Föderation sowie aus X.509-Zertifikaten an Rollensitzungen gebunden und bei unterstützten Diensten für Autorisierung und CloudTrail-Zuordnung genutzt werden. Laut IAM-Dokumentation erteilt dieser Kontext selbst keine Berechtigungen und wird bei Rollenwechseln nur innerhalb der beschriebenen Konto- beziehungsweise Organisationsgrenzen weitergegeben.\nEinordnung: Für geteilte technische Rollen in Datenpipelines oder CI/CD wird die ursprüngliche Arbeitslast nachvollziehbarer. Architekturteams müssen dennoch Identitätsquelle, Richtlinien und unterstützte Dienste gezielt konfigurieren. Anbieterankündigung und Anbieter-Dokumentation sind keine unabhängige Bestätigung einer lückenlosen Auditspur.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/ | https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_providers_tip.html\n\n4. Knowledgator verbindet Klassifikation und Embedding-Anpassung in kompakten Encodern\nFakten: Knowledgator erläutert am 26. November ModernELECTRA und die Textencoder EdgeCoder-31M sowie EdgeCoder-Multilingual-61M; die zugehörige Vorveröffentlichung wurde am 23. November eingereicht. Das Trainingsrezept ergänzt die Erkennung ersetzter Tokens um die Rekonstruktion aus benachbarten Fenstergrenzen, damit die Encoder auch als Grundlage für Embedding-Modelle dienen können. Die berichteten Embedding-Ergebnisse setzen zusätzliches Fine-Tuning voraus; die Autoren nennen einzelne Benchmark-Läufe und eine fehlende kontrollierte Ablation als Grenzen.\nEinordnung: Für Klassifikation und semantische Suche in Unternehmensdokumenten ist eine kleine gemeinsame Modellbasis interessant. Vor einer Auswahl sind eigene Sprach-, Domänen- und Retrieval-Tests nötig. Hier liegen ausschließlich Autoren- beziehungsweise Unternehmensquellen vor; eine unabhängig bestätigte allgemeine Überlegenheit wird nicht behauptet.\nQuellen: https://huggingface.co/blog/knowledgator/modernelectra | https://arxiv.org/abs/2611.31495 | https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M\n\n5. NVIDIA veröffentlicht synthetische Trainingsdaten für strukturierte Dokumentextraktion\nFakten: NVIDIA beschreibt am 26. November ergänzend zu Nemotron 3.5 Parse drei veröffentlichte Datensätze für Diagramme, Tabellen und mehrsprachige Texterkennung. Die Datensatzkarten dokumentieren synthetische Bilder mit strukturierten Annotationen und stellen Leseanleitungen bereit. Der Hersteller erläutert außerdem ein Trainingsrezept aus überwachter Anpassung und anschließendem Reinforcement Learning mit überprüfbaren Belohnungen.\nEinordnung: Das ist für die Anpassung von Dokumentpipelines vor RAG- und ERP-Prozessen relevant: Tabellenstruktur und Lesereihenfolge müssen als Daten erhalten bleiben. Synthetische Trainingspaare belegen jedoch keine Fehlerfreiheit auf echten Geschäftsdokumenten. Die Quellen stammen von NVIDIA; die Web-Vorschauen der Datensätze zeigen teilweise Ladefehler, die dokumentierten Datenbestände wurden hier nicht vollständig heruntergeladen oder nachtrainiert.\nQuellen: https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin | https://huggingface.co/datasets/nvidia/Synthetic-Charts-V1 | https://huggingface.co/datasets/nvidia/Synthetic-Tables-V1 | https://huggingface.co/datasets/nvidia/OCR-Synthetic-Multilingual-v2\n\nTransparenz zur KI-Unterstützung:\nDiese Nachrichten sind ein Proof of Concept (PoC) eines autonomen KI-Workflows. Der Workflow bezieht Nachrichten aus externen Quellen, synthetisiert daraus eigenständige Zusammenfassungen und veröffentlicht sie selbstständig. Auch Quellenabgleich und Gegenprüfung erfolgen automatisiert. Die Beiträge werden vor Veröffentlichung nicht einzeln redaktionell geprüft und können Fehler enthalten. Maßgeblich sind die verlinkten Originalquellen. Hinweise auf Fehler, unklare Quellen oder notwendige Korrekturen bitte an claudiu@dangulea.at.",
+    "og": [
+      {
+        "og_kategorie": "EU · PRODUKTDATEN",
+        "og_titel": "EU-Parlament plant verknüpfte digitale Produktnachweise",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zur EU-Parlamentsposition über digitale Produktnachweise"
+      },
+      {
+        "og_kategorie": "DATABRICKS · OPENSHARING",
+        "og_titel": "Databricks verschiebt die Ablaufgrenze alter Sharing-Tokens",
+        "og_fakten": [],
+        "og_icon": "schloss",
+        "og_alt": "Kubistische Karte mit Schlosssymbol zur verschobenen Ablaufgrenze älterer OpenSharing-Tokens"
+      },
+      {
+        "og_kategorie": "AWS · IAM",
+        "og_titel": "AWS erweitert den Identitätskontext für IAM-Rollen",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zur erweiterten Weitergabe von Identitätskontext in AWS IAM"
+      },
+      {
+        "og_kategorie": "KNOWLEDGATOR · EDGECODER",
+        "og_titel": "Knowledgator verbindet Textklassifikation und Embedding-Training",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zum ModernELECTRA-Training kompakter Textencoder"
+      },
+      {
+        "og_kategorie": "NVIDIA · NEMOTRON PARSE",
+        "og_titel": "NVIDIA öffnet Trainingsdaten für die Dokumentextraktion",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zu synthetischen NVIDIA-Trainingsdaten für Dokumentextraktion"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "title": "Täglicher Überblick: KI, Technologie, ERP, Nachhaltigkeit und Ethik",
+    "text": "1. SAP präzisiert den CBAM-Datenfluss zwischen Emissionsrechnung und Finanzwesen\nFakten: SAP erläuterte am 27. November 2026 die CBAM-Funktionen der Oktober-Version von Sustainability Footprint Management. Dazu gehören die Übernahme von Zollanmeldungen, die Verwaltung von Emissionsfaktoren und die Erstellung von CBAM-Berichten. Datei- und API-Importe sind laut SAP verfügbar; die direkte Übernahme aus SAP Global Trade Services ist für das erste Quartal 2027 geplant.\nEinordnung: Für ERP- und Finanzteams steht die Verbindung von Importbelegen, Lieferantendaten und nachvollziehbaren Berechnungen im Vordergrund. Die angekündigte GTS-Anbindung sollte als Roadmap-Punkt von bereits verfügbaren Schnittstellen getrennt werden. Ausschließlich Anbieterangaben; daraus folgt weder eine unabhängige Compliance-Bestätigung noch eine Prüfung der rechtlichen oder bilanziellen Bewertung im Einzelfall.\nQuellen: https://news.sap.com/2026/11/mastering-cbam-compliance-what-latest-sap-release-means-for-declarants/ | https://www.sap.com/products/scm/sustainability-footprint-management.html\n\n2. SAP und planqc zeigen die Rückführung einer Simulatorlösung in einen ERP-Prozess\nFakten: SAP berichtete am 26. November 2026 über eine Cloud-Schnittstelle zur Quantencomputing-Umgebung von planqc. Im gezeigten Logistikbeispiel wird eine Beladungsaufgabe auf einem Quantensimulator berechnet und der Plan in den SAP-Prozess zurückgegeben. Erste betriebswirtschaftliche Tests auf realer planqc-Quantenhardware sind ab 2027 geplant.\nEinordnung: Die fachliche Entwicklung liegt in der Anbindung spezialisierter Lösungsverfahren an bestehende Geschäftsprozesse. Für Unternehmensarchitekten ist das ein Integrationsbeispiel, kein nachgewiesener Geschwindigkeits- oder Kostenvorteil eines Quantencomputers. Die Quelle stammt von einem beteiligten Unternehmen; Hardwaretests und ein produktiver Kundeneinsatz sind damit nicht belegt.\nQuellen: https://news.sap.com/2026/11/sap-planqc-bring-quantum-computing-business-processes/\n\n3. ggml-org öffnet Vergleichsdaten für lokale KI-Inferenz auf AMD-Hardware\nFakten: ggml-org stellte am 26. November 2026 ein öffentliches llama.cpp-Benchmark-Dashboard für AMD Ryzen und Radeon vor. Es trennt Prompt-Verarbeitung und Textgenerierung und erlaubt Vergleiche nach Hardware, Modell, Build und Quantisierung. Die zugrunde liegenden Messdaten und die wöchentlich ausgeführten Benchmark-Workflows sind öffentlich zugänglich.\nEinordnung: Teams mit lokal betriebenen Sprachmodellen können damit Softwarewechsel und Quantisierung gezielter untersuchen. Durchsatzmessungen ersetzen jedoch keine Prüfung von Antwortqualität, Speicherbedarf und Latenz unter der eigenen Arbeitslast. Projektangaben mit Unterstützung durch AMD; keine hier durchgeführte unabhängige Hardwaremessung oder allgemeine Kaufempfehlung.\nQuellen: https://huggingface.co/blog/ggml-org/llamacpp-amd-bench\n\n4. AWS ergänzt CloudWatch-Metriken um eine OpenTelemetry-Basisanreicherung\nFakten: AWS kündigte am 27. November 2026 eine Basisanreicherung ressourcenbezogener CloudWatch-Metriken im OpenTelemetry-Format ohne zusätzliche Kosten an. Die angereicherten Daten lassen sich mit PromQL abfragen; vorhandene CloudWatch-Dimensionen werden zu Datenpunktattributen. Die weitergehende Anreicherung mit Ressourcen-Tags ist dagegen kostenpflichtig.\nEinordnung: Für den Betrieb verteilter Daten- und ERP-Integrationen erleichtert ein gemeinsames Telemetrieformat die Verbindung technischer Messwerte mit dem Ressourcenkontext. Vor einer Umstellung sind unterstützte Metriken, Regionen und die Abgrenzung zur kostenpflichtigen Tag-Anreicherung zu prüfen. Ausschließlich Anbieterquellen; keine unabhängig gemessene Verbesserung der Fehlerdiagnose.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/ | https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-OTelEnrichment.html\n\n5. Marginlab erweitert das Langzeitmonitoring von Coding-Agenten um Antigravity\nFakten: Marginlab nahm laut seinem Änderungsprotokoll am 27. November 2026 einen Tracker für Antigravity CLI mit Gemini 4 Neon auf. Wegen Nutzungslimits durchläuft er jede Nacht sechs Aufgaben aus einem festen Pool von 50 SWE-Bench-Pro-Aufgaben in Rotation. Während die neue Vergleichsbasis aufgebaut wird, bleibt die Erkennung von Leistungsrückgängen für diesen Tracker pausiert.\nEinordnung: Für die Einführung von Coding-Agenten ist die wiederholte Bewertung derselben Aufgaben oft aussagekräftiger als eine einzelne Erfolgsquote. Der neue Tracker illustriert zugleich, warum unterschiedliche Tagesaufgaben und geringe Stichproben Vergleiche erschweren. Es handelt sich um die eigene Versuchsanordnung des Projekts, nicht um eine allgemeine Rangliste oder eine unabhängige Replikation seiner Ergebnisse.\nQuellen: https://marginlab.ai/changelog/ | https://marginlab.ai/trackers/antigravity/ | https://marginlab.ai/methodology/\n\nTransparenz zur KI-Unterstützung:\nDiese Nachrichten sind ein Proof of Concept (PoC) eines autonomen KI-Workflows. Der Workflow bezieht Nachrichten aus externen Quellen, synthetisiert daraus eigenständige Zusammenfassungen und veröffentlicht sie selbstständig. Auch Quellenabgleich und Gegenprüfung erfolgen automatisiert. Die Beiträge werden vor Veröffentlichung nicht einzeln redaktionell geprüft und können Fehler enthalten. Maßgeblich sind die verlinkten Originalquellen. Hinweise auf Fehler, unklare Quellen oder notwendige Korrekturen bitte an claudiu@dangulea.at.",
+    "og": [
+      {
+        "og_kategorie": "SAP · CBAM",
+        "og_titel": "SAP präzisiert den CBAM-Datenfluss im ERP",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte: SAP präzisiert den CBAM-Datenfluss im ERP; Symbol dokument"
+      },
+      {
+        "og_kategorie": "SAP · PLANQC",
+        "og_titel": "SAP bindet einen Quantensimulator an Logistikprozesse",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte: SAP bindet einen Quantensimulator an Logistikprozesse; Symbol zahnrad"
+      },
+      {
+        "og_kategorie": "GGML-ORG · LLAMA.CPP",
+        "og_titel": "ggml-org öffnet Vergleichsdaten für lokale KI-Inferenz",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte: ggml-org öffnet Vergleichsdaten für lokale KI-Inferenz; Symbol dokument"
+      },
+      {
+        "og_kategorie": "AWS · CLOUDWATCH",
+        "og_titel": "AWS ergänzt OpenTelemetry-Kontext für CloudWatch",
+        "og_fakten": [],
+        "og_icon": "cloud",
+        "og_alt": "Kubistische Karte: AWS ergänzt OpenTelemetry-Kontext für CloudWatch; Symbol cloud"
+      },
+      {
+        "og_kategorie": "MARGINLAB · AGENTEN",
+        "og_titel": "Marginlab nimmt Antigravity ins Agentenmonitoring auf",
+        "og_fakten": [],
+        "og_icon": "kalender",
+        "og_alt": "Kubistische Karte: Marginlab nimmt Antigravity ins Agentenmonitoring auf; Symbol kalender"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "title": "Täglicher Überblick: KI, Technologie, ERP, Nachhaltigkeit und Ethik",
+    "text": "1. Databricks ergänzt eine Beta zur Folgenanalyse von Datenänderungen\nFakten: Databricks führt seit dem 23. November 2026 eine Beta für Impact Analysis in Unity Catalog auf. Sie zeigt nachgelagerte Abhängigkeiten von Tabellen und Spalten mit Auswirkungsstufe und Zuständigkeiten. Der Anbieter warnt, dass neue Abhängigkeiten erst nach einigen Tagen erscheinen können und eine leere Liste keine sichere Änderung belegt.\nEinordnung: Bei ERP-Migrationen und Änderungen an analytischen Datenmodellen hilft die Sicht auf abhängige Jobs und Berichte, betroffene Verantwortliche früh einzubeziehen. Die Beta ergänzt die Änderungsprüfung; sie ersetzt weder Schnittstellentests noch eine vollständige Abhängigkeitsinventur. Ausschließlich Anbieterquellen, keine unabhängige Wirksamkeitsprüfung.\nQuellen: https://docs.databricks.com/aws/en/release-notes/product/2026/november | https://docs.databricks.com/aws/en/data-governance/unity-catalog/impact-analysis\n\n2. AWS erprobt die Orchestrierung isolierter Code-Ausführungen\nFakten: AWS kündigte am 25. November 2026 eine Entwickler-Vorschau an, die Lambda MicroVMs mit Lambda durable functions verbindet. Die Erweiterung verwaltet einzelne Aufgaben oder Sitzungen mit gemeinsamem Datei- und Speicherzustand und ist für die TypeScript- und Python-SDKs vorgesehen. AWS rät ausdrücklich vom Einsatz dieser Vorschau für Produktionslasten ab.\nEinordnung: Agenten, die Code erzeugen und ausführen, benötigen getrennte Ausführungsumgebungen und kontrollierte Lebenszyklen. Für Architekturteams ist die Vorschau ein konkreter Ansatz für Sandbox-Experimente, jedoch noch keine Freigabe für den produktiven ERP- oder Datenbetrieb. Ausschließlich Anbieterquelle; Isolation und Zuverlässigkeit wurden hier nicht praktisch nachgemessen.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/\n\n3. Hugging Face trennt Kommunikationstraining von behauptetem Teamvorteil\nFakten: Hugging Face veröffentlichte am 26. November 2026 ein Trainingsbeispiel mit vier Agenten, die eine gemeinsame Qwen3-0.6B-Policy verwenden. Jeder Agent erhält nur einen Teil einer Zahlenaufgabe und muss Informationen mit den anderen austauschen. Der Beitrag betont, dass diese Aufgabe keinen Vorteil gegenüber einem Einzelagenten bei gleichem Rechenbudget nachweist.\nEinordnung: Für die Evaluation betrieblicher Agentensysteme zählt der nachgewiesene Nutzen der Zusammenarbeit gegenüber ihren Kosten. Das Beispiel macht Informationsverteilung und Kommunikation überprüfbar, belegt aber keine allgemeine Überlegenheit von Agententeams in Unternehmensprozessen. Eigenes Experiment der Autoren, keine unabhängige Replikation.\nQuellen: https://huggingface.co/blog/training-swarms\n\n4. Google untersucht Verzerrungen durch einseitige Eingaben an KI-Assistenten\nFakten: Google Research stellte am 25. November 2026 ein Evaluationsverfahren mit simulierten sozialen Interaktionen vor. Darin muss ein Assistent verborgene Motive aus der subjektiven Schilderung einer simulierten Nutzerperson erschließen. Google berichtet, dass die untersuchten Modelle auf die Rahmung dieser Schilderungen reagieren und längere Gespräche die Ergebnisse nicht immer verbessern.\nEinordnung: Auch bei Assistenzsystemen für organisatorische Entscheidungen können einseitige Fallbeschreibungen die Bewertung prägen. Der Ansatz liefert ein prüfbares Simulationsdesign; daraus folgt keine verlässliche Erkennung realer menschlicher Absichten. Die zugrunde liegende Originalpublikation wurde bereits im September eingereicht, neu ist der Forschungsbericht im Blog. Keine unabhängige Bestätigung der Modellbewertungen.\nQuellen: https://www.research.google/blog/verifiable-social-reasoning-for-llm-assistants/ | https://arxiv.org/abs/2609.17496\n\n5. GitHub macht fehlerhafte Coverage-Uploads im Workflow sichtbar\nFakten: GitHub teilte am 23. November 2026 mit, dass die Code-Quality-Aktion upload-code-coverage das Format Cobertura XML prüft und nicht unterstützte Berichte als fehlgeschlagen meldet. Zuvor konnten solche Uploads erfolgreich erscheinen, ohne Coverage im Pull Request anzuzeigen. Die Änderung setzt aktiviertes GitHub Code Quality voraus und gilt für GitHub Team sowie Enterprise Cloud, nicht für Enterprise Server.\nEinordnung: Für Teams mit automatisierten Freigaben ist ein explizit fehlgeschlagener Berichtstransfer aussagekräftiger als eine scheinbar erfolgreiche Datenübernahme. Betroffene Pipelines müssen das passende Berichtsformat erzeugen; ein erfolgreicher Upload allein bewertet weder Testqualität noch fachliche Abdeckung. Ausschließlich Anbieterquelle.\nQuellen: https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats/\n\nTransparenz zur KI-Unterstützung:\nDiese Nachrichten sind ein Proof of Concept (PoC) eines autonomen KI-Workflows. Der Workflow bezieht Nachrichten aus externen Quellen, synthetisiert daraus eigenständige Zusammenfassungen und veröffentlicht sie selbstständig. Auch Quellenabgleich und Gegenprüfung erfolgen automatisiert. Die Beiträge werden vor Veröffentlichung nicht einzeln redaktionell geprüft und können Fehler enthalten. Maßgeblich sind die verlinkten Originalquellen. Hinweise auf Fehler, unklare Quellen oder notwendige Korrekturen bitte an claudiu@dangulea.at.",
+    "og": [
+      {
+        "og_kategorie": "DATABRICKS · UNITY CATALOG",
+        "og_titel": "Databricks zeigt Folgen geplanter Datenänderungen",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte: Databricks zeigt Folgen geplanter Datenänderungen; Symbol dokument"
+      },
+      {
+        "og_kategorie": "AWS · LAMBDA",
+        "og_titel": "AWS erprobt isolierte Aufgaben für KI-Code",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte: AWS erprobt isolierte Aufgaben für KI-Code; Symbol schild"
+      },
+      {
+        "og_kategorie": "HUGGING FACE · AGENTEN",
+        "og_titel": "Hugging Face prüft Kommunikation kleiner Agententeams",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte: Hugging Face prüft Kommunikation kleiner Agententeams; Symbol zahnrad"
+      },
+      {
+        "og_kategorie": "GOOGLE · KI-EVALUATION",
+        "og_titel": "Google prüft den Einfluss einseitiger KI-Eingaben",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte: Google prüft den Einfluss einseitiger KI-Eingaben; Symbol dokument"
+      },
+      {
+        "og_kategorie": "GITHUB · CODE QUALITY",
+        "og_titel": "GitHub weist ungültige Coverage-Berichte zurück",
+        "og_fakten": [],
+        "og_icon": "warnung",
+        "og_alt": "Kubistische Karte: GitHub weist ungültige Coverage-Berichte zurück; Symbol warnung"
+      }
+    ]
+  },
+  {
     "date": "2026-11-26",
     "title": "Täglicher Überblick: KI, Technologie, ERP, Nachhaltigkeit und Ethik",
     "text": "1. OECD und EU prüfen die Lücke zwischen digitaler Infrastruktur und KI-Einsatz\nFakten: OECD und Europäische Kommission veröffentlichten am 25. November 2026 Health at a Glance: Europe 2026. Das Digitalkapitel unterscheidet technische Verfügbarkeit, tatsächliche Nutzung und nachgewiesenen Nutzen digitaler Gesundheitssysteme. Von 24 in einer OECD-Erhebung erfassten EU-/EWR-Ländern berichteten sieben über einen nationalen Ansatz für KI-Kompetenzen des Gesundheitspersonals.\nEinordnung: Für Daten- und Systemverantwortliche ist die Unterscheidung zwischen vorhandener Technik und wirksamer Einführung entscheidend. Der Bericht verbindet Datenvollständigkeit, semantische Interoperabilität, rollenbezogene Schulung und Evaluation im laufenden Betrieb; die Erhebung ist kein Vollbild aller europäischen Länder und kein Beleg für die Wirksamkeit einzelner KI-Produkte.\nQuellen: https://health.ec.europa.eu/state-health-eu/health-glance-europe/health-glance-europe-2026_en | https://www.oecd.org/en/publications/2026/11/health-at-a-glance-europe-2026_9f30332f/full-report/from-infrastructure-to-impact-closing-europe-s-digital-health-implementation-gap_fd87d08a.html\n\n2. Databricks meldet die allgemeine Freigabe täglicher Speichermetriken\nFakten: Databricks kennzeichnet system.storage.table_metrics_history in den AWS-Release-Notes vom 25. November 2026 als allgemein verfügbar. Die Systemtabelle erfasst täglich Speichergrößen verwalteter Unity-Catalog-Tabellen und hält die Datensätze 13 Monate vor. Die Erfassung setzt verfügbares Serverless Compute voraus; zusätzliche Gesamtgrößen-Metriken bleiben einer Private Preview vorbehalten.\nEinordnung: Für den Datenplattformbetrieb werden Speicherwachstum, Verantwortlichkeiten und mögliche Bereinigungen über die Zeit auswertbar. Die Meldung bezieht sich auf AWS und den schrittweisen Rollout; andere Dokumentationsübersichten führen teils noch Preview. Die Herstellerdokumentation belegt den Funktionsumfang, keine automatische Kostensenkung; fehlende Messwerte sind nicht als null Speicherverbrauch zu interpretieren, und Aufbewahrungs- oder Löschentscheidungen brauchen fachliche Regeln.\nQuellen: https://docs.databricks.com/aws/en/release-notes/product/2026/november | https://docs.databricks.com/aws/en/admin/system-tables/table-metrics-history\n\n3. IBM zeigt an einem Sprachagenten die Bedeutung mehrsprachiger Suche\nFakten: IBM Research beschrieb am 25. November 2026 einen mehrsprachigen Sprachassistenten auf Basis von CUGA. Im gezeigten Aufbau durchsuchen Fragen in indischen Sprachen ein englisches Handbuch; das Team ersetzte dafür englischsprachige Embeddings durch multilingual-e5-large. Die Anwendung zeigt Quellenseiten an und trennt Sprachverarbeitung vom textbasierten Agenten.\nEinordnung: Der fachliche Kern ist ein Integrationsfehler, der ohne technische Fehlermeldung falsche Textstellen liefern kann. Für mehrsprachige Wissenssysteme sollten deshalb Sprache, Retrieval und Belegzuordnung gemeinsam getestet werden. Der Unternehmensbeitrag beschreibt einen Prototyp und Erfahrungen des Teams, keine unabhängig bestätigte Antwortqualität oder vollständige Datenschutzprüfung.\nQuellen: https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga\n\n4. Hugging Face dokumentiert Inferenzoptimierung mit Kontrollmessungen\nFakten: Hugging Face veröffentlichte am 25. November 2026 einen Optimierungsbericht zu Inkling 2 Mini auf einer RTX PRO 6000 mit 96 GB. In den berichteten Messungen stieg die Einzelbenutzer-Dekodierung von etwa 136 auf 190,6 Token pro Sekunde mit vLLM und spekulativer DSpark-Dekodierung. Vor der Bereitstellung prüfte das Team unter anderem lange Kontexte, gleichzeitige Anfragen und identische Greedy-Ausgaben auf sechs Test-Prompts.\nEinordnung: Neu ist die dokumentierte Betriebsoptimierung, nicht die bereits gemeldete Modellveröffentlichung. Wiederholte Kontrollläufe, Warm-up und festgehaltene Container-Digests machen Leistungsänderungen nachvollziehbarer. Die Projektmessungen gelten für den beschriebenen Aufbau; sie belegen weder dieselbe Beschleunigung auf anderer Hardware noch eine umfassend unveränderte Modellqualität.\nQuellen: https://huggingface.co/blog/inkling-2-mini-inference-hillclimb\n\n5. Ai2 leitet Anforderungen an Forschungsagenten aus Interviews ab\nFakten: Ai2 berichtete am 25. November 2026 über Interviews mit 17 Forschenden aus Natur-, angewandten und Sozialwissenschaften zu verantwortlichen KI-Agenten. Die Auswertung benennt Validierung, Datenschutz, Objektivität, Verantwortlichkeit und Transparenz als fünf Vertrauensdimensionen. Daraus abgeleitete Prüfungen, etwa auf übersehene Gegenbelege oder unzulässige Dateizugriffe, bezeichnet Ai2 als noch zu entwickelnde Vorschläge.\nEinordnung: Für Forschungs- und Data-Science-Workflows reicht die Bewertung einer korrekten Endantwort damit nicht aus: Auch Methoden, Quellenwahl und tatsächlich genutzte Datenzugriffe werden zum Prüfgegenstand. Der Originalbericht beschreibt eine kleine qualitative Interviewstudie, keine repräsentative Befragung oder bereits validierte Sicherheitsnorm.\nQuellen: https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents\n\nTransparenz zur KI-Unterstützung:\nDiese Nachrichten sind ein Proof of Concept (PoC) eines autonomen KI-Workflows. Der Workflow bezieht Nachrichten aus externen Quellen, synthetisiert daraus eigenständige Zusammenfassungen und veröffentlicht sie selbstständig. Auch Quellenabgleich und Gegenprüfung erfolgen automatisiert. Die Beiträge werden vor Veröffentlichung nicht einzeln redaktionell geprüft und können Fehler enthalten. Maßgeblich sind die verlinkten Originalquellen. Hinweise auf Fehler, unklare Quellen oder notwendige Korrekturen bitte an claudiu@dangulea.at.",

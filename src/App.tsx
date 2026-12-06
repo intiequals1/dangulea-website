@@ -7,6 +7,8 @@ import News from './pages/News'
 import NewsArticle from './pages/NewsArticle'
 import AktuelleThemen from './pages/AktuelleThemen'
 import Ressourcen from './pages/Ressourcen'
+import Wissensinfrastruktur from './pages/Wissensinfrastruktur'
+import VomDialogZurWerkzeugarbeit from './pages/VomDialogZurWerkzeugarbeit'
 import Impressum from './pages/Impressum'
 import Intern from './pages/Intern'
 import './styles/global.css'
@@ -22,6 +24,8 @@ export default function App() {
         <Route path="/news/:date/:number/" element={<NewsArticle />} />
         <Route path="/aktuelle-themen" element={<AktuelleThemen />} />
         <Route path="/ressourcen" element={<Ressourcen />} />
+        <Route path="/ressourcen/wissensinfrastruktur" element={<Wissensinfrastruktur />} />
+        <Route path="/ressourcen/vom-dialog-zur-werkzeugarbeit" element={<VomDialogZurWerkzeugarbeit />} />
         <Route path="/impressum" element={<Impressum />} />
         <Route path="/intern" element={<Intern />} />
       </Routes>
