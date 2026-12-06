@@ -25,6 +25,8 @@ export default function Layout({ children }: LayoutProps) {
   const [scrolled, setScrolled] = useState(false)
   const location = useLocation()
   const dialogRef = useRef<HTMLDialogElement>(null)
+  const menuTriggerRef = useRef<HTMLButtonElement>(null)
+  const menuOriginRef = useRef(location.pathname)
   const lastLocation = useRef(location)
   const title = pageTitle(location.pathname, titles, articles)
   const isNews = location.pathname === '/news' || location.pathname.startsWith('/news/')
@@ -122,10 +124,11 @@ export default function Layout({ children }: LayoutProps) {
           <button
             className={`nav__burger${menuOpen ? ' nav__burger--open' : ''}`}
             type="button"
+            ref={menuTriggerRef}
             aria-label="Menü öffnen"
             aria-controls="navigation-dialog"
             aria-expanded={menuOpen}
-            onClick={() => setMenuOpen(!menuOpen)}
+            onClick={() => { menuOriginRef.current = location.pathname; setMenuOpen(!menuOpen) }}
           >
             <span />
             <span />
@@ -135,7 +138,12 @@ export default function Layout({ children }: LayoutProps) {
       </header>
 
       {/* Mobile menu overlay */}
-        <dialog ref={dialogRef} id="navigation-dialog" className="nav__overlay" aria-label="Navigation" onClose={() => setMenuOpen(false)} onCancel={() => setMenuOpen(false)} onKeyDown={event => {
+        <dialog ref={dialogRef} id="navigation-dialog" className="nav__overlay" aria-label="Navigation" onClose={() => {
+          setMenuOpen(false)
+          if (menuOriginRef.current === location.pathname) {
+            requestAnimationFrame(() => menuTriggerRef.current?.focus())
+          }
+        }} onCancel={() => setMenuOpen(false)} onKeyDown={event => {
           if (event.key !== 'Tab') return
           const controls = event.currentTarget.querySelectorAll<HTMLElement>('button, a[href]')
           const first = controls[0]

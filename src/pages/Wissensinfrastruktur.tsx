@@ -47,7 +47,7 @@ export default function Wissensinfrastruktur() {
 
       <div className="research-report__actions">
         <a className="research-report__button" href={pdf}>PDF öffnen</a>
-        <a className="research-report__button research-report__button--secondary" href={pdf} download>PDF herunterladen</a>
+        <a className="research-report__button research-report__button--secondary" href={pdf} download="wissensinfrastruktur-2026-11-27.pdf">PDF herunterladen</a>
         <button className="research-report__button research-report__button--secondary" type="button" onClick={copyLink}>Link kopieren</button>
       </div>
       <p className="research-report__status" role="status">{copyMessage}</p>

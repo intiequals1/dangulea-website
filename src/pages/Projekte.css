@@ -247,3 +247,6 @@
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
+
+/* Preserve long project names when text is enlarged. */
+.projekte-layout > *, .focus-grid > * { min-width: 0; overflow-wrap: anywhere; }

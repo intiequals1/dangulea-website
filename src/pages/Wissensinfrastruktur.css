@@ -24,3 +24,7 @@
 .research-report__figure figcaption { font-size: .9rem; line-height: 1.6; margin-top: var(--space-3); color: var(--color-text-secondary); }
 .research-report__notes { border-top: 1px solid var(--color-border); padding-top: var(--space-6); margin-top: var(--space-8); }
 @media (max-width: 560px) { .research-report__actions { flex-direction: column; } .research-report__button { width: 100%; } .research-report__disclosure { padding: var(--space-4); } }
+
+/* Long report titles and download labels must fit narrow viewports. */
+.research-report { overflow-wrap: anywhere; }
+.research-report__actions > * { min-width: 0; }

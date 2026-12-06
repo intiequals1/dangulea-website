@@ -341,3 +341,9 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Grid children must shrink with larger type and long resource titles. */
+.ressourcen-layout > *, .resource-group__header > *, .resource-page-list > * { min-width: 0; overflow-wrap: anywhere; }
+.ressourcen-feature { grid-template-columns: minmax(0, 1fr) auto; }
+.ressourcen-feature__link { white-space: normal; overflow-wrap: anywhere; }
+@media (max-width: 700px) { .ressourcen-feature { grid-template-columns: 1fr; } }
