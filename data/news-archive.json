@@ -2,6 +2,76 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-12-07-1",
+      "date": "2026-12-07",
+      "number": 1,
+      "title": "EU stärkt offenen KI-Softwarestack im Digital-Europe-Arbeitsprogramm",
+      "text": "Fakten: Die EU-Kommission hat am 4. Dezember das DIGITAL-Arbeitsprogramm 2025–2027 geändert. Es unterstützt unter anderem einen vollständig quelloffenen europäischen KI-Softwarestack und ergänzt Maßnahmen zu Cybersicherheit und digitaler Identität.\nEinordnung: Für europäische KI- und Unternehmensarchitekturen sind wiederverwendbare Softwarebausteine und kontrollierbare Abhängigkeiten fachlich relevant. Die Änderung beschreibt Förderprioritäten; sie belegt weder einen bereits fertigen Softwarestack noch eine konkrete Förderzusage an einzelne Unternehmen. Ausschreibungen und Teilnahmebedingungen müssen gesondert geprüft werden.\nQuellen: https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
+      "og": {
+        "og_kategorie": "EU · DIGITAL EUROPE",
+        "og_titel": "EU stärkt offenen KI-Softwarestack im Arbeitsprogramm",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zum europäischen KI-Softwarestack im DIGITAL-Arbeitsprogramm"
+      }
+    },
+    {
+      "id": "2026-12-07-2",
+      "date": "2026-12-07",
+      "number": 2,
+      "title": "Databricks verbindet Dokumente und Tabellen in Genie Agents",
+      "text": "Fakten: Die Azure-Databricks-Release-Notes vom 4. Dezember melden die allgemeine Verfügbarkeit der Dateianalyse aus Unity-Catalog-Volumes mit Genie Agents. Der Dienst indexiert Dokumente und hält den Index bei Dateiänderungen aktuell; Antworten verbinden Dateien mit strukturierten Daten und berücksichtigen die Zugriffsrechte der fragenden Person.\nEinordnung: Damit können Fachbereiche etwa Richtlinien und Tabellen im selben Analyseprozess abfragen. Die Dokumentation begrenzt die Funktion auf Agent mode und verwaltete Volumes; regionale Voraussetzungen und gestaffelte Freigaben bleiben zu beachten. Grundlage sind Anbieterquellen, kein unabhängiger Nachweis fehlerfreier Antworten oder automatisch passender Datenberechtigungen.\nQuellen: https://learn.microsoft.com/en-us/azure/databricks/ai-bi/release-notes/2026 | https://learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes",
+      "og": {
+        "og_kategorie": "DATABRICKS · GENIE",
+        "og_titel": "Genie Agents verbinden Dokumente und strukturierte Daten",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zur gemeinsamen Analyse von Dateien und Tabellen mit Genie Agents"
+      }
+    },
+    {
+      "id": "2026-12-07-3",
+      "date": "2026-12-07",
+      "number": 3,
+      "title": "AWS erprobt geschützte Zugangsdaten für lokale KI-Agenten",
+      "text": "Fakten: AWS hat am 4. Dezember den quelloffenen Credential Daemon und dessen Vorschauintegration in die AWS CLI für macOS und Linux vorgestellt. Der Dienst verwahrt langlebige Zugangsdaten geschützt und gibt temporäre Sitzungszugangsdaten aus; ohne zusätzliche Isolation kann ein Agent unter demselben Betriebssystemkonto weiterhin Entwicklerberechtigungen nutzen.\nEinordnung: Für lokale Coding-Agenten sind Geheimnisaufbewahrung, Isolation und Handlungsrechte getrennt zu prüfen. Das Repository kennzeichnet den Daemon als Vorabversion und kündigt Berechtigungsobergrenzen noch an. Ein geschützter Schlüsselspeicher allein begrenzt keine Cloud-Aktionen; dedizierte Rollen bleiben wichtig. Grundlage sind ausschließlich Anbieterquellen mit abweichenden Angaben zum Funktionsstand, keine unabhängig bestätigte Sicherheitsgarantie.\nQuellen: https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/ | https://github.com/aws/credential-daemon",
+      "og": {
+        "og_kategorie": "AWS · ZUGANGSDATEN",
+        "og_titel": "AWS erprobt geschützte Zugangsdaten für lokale KI-Agenten",
+        "og_fakten": [],
+        "og_icon": "schloss",
+        "og_alt": "Kubistische Karte mit Schlosssymbol zur geschützten Aufbewahrung von Zugangsdaten für lokale KI-Agenten"
+      }
+    },
+    {
+      "id": "2026-12-07-4",
+      "date": "2026-12-07",
+      "number": 4,
+      "title": "IBM kombiniert grobe Suche und feinen Abgleich visueller Dokumente",
+      "text": "Fakten: IBM hat am 30. November Granite Embedding Vision R2 für die Suche in Dokumentseiten beschrieben. Das Modell verarbeitet Seitenbilder ohne vorgeschaltete OCR und erzeugt in einem Durchlauf sowohl einen einzelnen Suchvektor als auch mehrere Vektoren für einen feineren Abgleich.\nEinordnung: Für Berichte, Tabellen und Scans eröffnet der Ansatz eine Suche, die das Seitenlayout direkt einbezieht. Ein kompakter Vorfilter kann Kandidaten auswählen, bevor ein genauerer Abgleich folgt. Die Modellbeschreibung stammt vom Entwickler; sie belegt keine allgemeine Überlegenheit und ersetzt keine Prüfung an eigenen Dokumenten, Sprachen und Scanqualitäten.\nQuellen: https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2 | https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2",
+      "og": {
+        "og_kategorie": "IBM · DOKUMENTSUCHE",
+        "og_titel": "IBM verbindet zwei Suchstufen für visuelle Dokumente",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zur zweistufigen Suche in Seitenbildern mit Granite Embedding Vision R2"
+      }
+    },
+    {
+      "id": "2026-12-07-5",
+      "date": "2026-12-07",
+      "number": 5,
+      "title": "MiniMax trennt Agentenausführung und Training in Forge V2",
+      "text": "Fakten: MiniMax hat am 4. Dezember die Architektur seines Agenten-RL-Systems Forge V2 beschrieben. Das Unternehmen lagert Agentenausführung und Umgebungsverwaltung in das Framework AFlow aus; ein Gateway verbindet unterschiedliche Agentenprogramme mit dem Trainingssystem.\nEinordnung: Fachlich relevant ist die Entkopplung von Aufgabenbeschreibung, Ausführungsumgebung und Lernverfahren. Sie erleichtert als Architekturprinzip, Änderungen und Evaluationen getrennt zu behandeln. Der Beitrag beschreibt MiniMax-interne Systeme aus Herstellersicht; daraus folgt weder die öffentliche Verfügbarkeit sämtlicher Komponenten noch ein unabhängig bestätigter Leistungsgewinn für andere Organisationen.\nQuellen: https://huggingface.co/blog/MiniMaxAI/forge-v2",
+      "og": {
+        "og_kategorie": "MINIMAX · AGENTEN-RL",
+        "og_titel": "MiniMax trennt Agentenausführung vom Trainingssystem",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zur Trennung von Agentenausführung und Training in Forge V2"
+      }
+    },
+    {
       "id": "2026-12-06-1",
       "date": "2026-12-06",
       "number": 1,
