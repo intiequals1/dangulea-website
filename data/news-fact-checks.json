@@ -27678,6 +27678,838 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-07-1",
+      "contentHash": "244abdf493a98518429819a87b90ef26d8e310486778cd0ad35e815a7e3af6ca",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-07T09:10:22Z",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Förderprioritäten, kein fertiger Stack und keine individuelle Förderzusage; der verlinkte Beschluss war nicht zugänglich und wird nicht als geprüft ausgegeben."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU stärkt offenen KI-Softwarestack im Digital-Europe-Arbeitsprogramm",
+              "verdict": "supported",
+              "reason": "Kommissionsmitteilung: Änderung fördert offenen KI-Stack; Titel sagt nicht, dass er fertig ist.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission hat am 4. Dezember das DIGITAL-Arbeitsprogramm 2025–2027 geändert.",
+              "verdict": "supported",
+              "reason": "Mitteilung vom04.12. nennt ausdrücklich DIGITAL2025–2027 und Änderung am Veröffentlichungstag.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Es unterstützt unter anderem einen vollständig quelloffenen europäischen KI-Softwarestack und ergänzt Maßnahmen zu Cybersicherheit und digitaler Identität.",
+              "verdict": "supported",
+              "reason": "Absatz nach Bild nennt fully open-source AI software stack, cybersecurity und Digital Identity.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · DIGITAL EUROPE",
+              "verdict": "supported",
+              "reason": "Kategorie ordnet dem belegten Urheber und Fachgebiet zu, ohne neue Sachbehauptung.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU stärkt offenen KI-Softwarestack im Arbeitsprogramm",
+              "verdict": "supported",
+              "reason": "Kommissionsmitteilung: Änderung fördert offenen KI-Stack; Titel sagt nicht, dass er fertig ist. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zum europäischen KI-Softwarestack im DIGITAL-Arbeitsprogramm",
+              "verdict": "supported",
+              "reason": "Beschreibt das deterministische kubistische dokument-Motiv und das belegte Thema, ohne neue Zahl oder Frist.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-07T09:11:41+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Förderprioritäten, kein fertiger Stack und keine individuelle Förderzusage; der verlinkte Beschluss war nicht zugänglich und wird nicht als geprüft ausgegeben."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU stärkt offenen KI-Softwarestack im Digital-Europe-Arbeitsprogramm",
+              "verdict": "supported",
+              "reason": "Förderpriorität, keine einsatzfertige Plattform oder unmittelbare Zusage.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission hat am 4. Dezember das DIGITAL-Arbeitsprogramm 2025–2027 geändert.",
+              "verdict": "supported",
+              "reason": "Änderung vom04.12. von Märzänderung getrennt; Zeitraum2025–2027 erhalten.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Es unterstützt unter anderem einen vollständig quelloffenen europäischen KI-Softwarestack und ergänzt Maßnahmen zu Cybersicherheit und digitaler Identität.",
+              "verdict": "supported",
+              "reason": "Original nennt Förderung; keine Budgethöhe, neue Pflicht oder universelle Ausschreibung abgeleitet.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · DIGITAL EUROPE",
+              "verdict": "supported",
+              "reason": "Kategorie ordnet dem belegten Urheber und Fachgebiet zu, ohne neue Sachbehauptung.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU stärkt offenen KI-Softwarestack im Arbeitsprogramm",
+              "verdict": "supported",
+              "reason": "Förderpriorität, keine einsatzfertige Plattform oder unmittelbare Zusage. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zum europäischen KI-Softwarestack im DIGITAL-Arbeitsprogramm",
+              "verdict": "supported",
+              "reason": "Beschreibt das deterministische kubistische dokument-Motiv und das belegte Thema, ohne neue Zahl oder Frist.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"DIGITAL\" \"C(2026) 8665\" \"open-source\"",
+              "finding": "Originalmitteilung tatsächlich erneut geöffnet: Förderprogrammänderung und quelloffener Stack; verlinkter Beschluss war nicht zugänglich und wird nicht als gelesen verwendet.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu"
+              ]
+            },
+            {
+              "query": "\"Digital Europe\" \"4 December 2026\" \"work programme\" funding calls",
+              "finding": "Suchtreffer zu nationalen Calls und Wiederholungen liefern keine individuelle Förderzusage; Kommissionsmitteilung erneut gelesen, keine Summen/Fristen ergänzt.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "04.12.2026 und2025–2027 bestätigt; keine Finanzsummen im Artikel.",
+            "scopeAndQualifications": "Förderpriorität statt fertigem Produkt oder Verpflichtung.",
+            "sourceIndependence": "Kommissionsquelle, keine unabhängige Wirkungsstudie.",
+            "contradictions": "Märzänderung nicht mit Dezember verwechselt; unzugängliches PDF nicht als Beleg verwendet."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-2",
+      "contentHash": "74a7d2a2dda5fee42cf365301599d0e15e05292cc5daa352391fba25b0da387a",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-07T09:10:22Z",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Anbieterquellen; gestaffelter Rollout, Agentmode, verwaltete Volumes und regionale Voraussetzungen. Keine Garantie fehlerfreier Antworten."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Databricks verbindet Dokumente und Tabellen in Genie Agents",
+              "verdict": "supported",
+              "reason": "Release-Notes und Funktionsbeschreibung verbinden Dateien und strukturierte Daten.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/azure/databricks/ai-bi/release-notes/2026",
+                "https://learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die Azure-Databricks-Release-Notes vom 4. Dezember melden die allgemeine Verfügbarkeit der Dateianalyse aus Unity-Catalog-Volumes mit Genie Agents.",
+              "verdict": "supported",
+              "reason": "Release-Notes Dezember: GA am04.12.; Hinweis zu gestaffelter Bereitstellung erhalten.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/azure/databricks/ai-bi/release-notes/2026",
+                "https://learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Dienst indexiert Dokumente und hält den Index bei Dateiänderungen aktuell; Antworten verbinden Dateien mit strukturierten Daten und berücksichtigen die Zugriffsrechte der fragenden Person.",
+              "verdict": "supported",
+              "reason": "Funktionsdoku Abschnitte49–79: Benutzerrechte, automatischer Index und Aktualisierung; keine garantierte Antwortqualität.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/azure/databricks/ai-bi/release-notes/2026",
+                "https://learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "DATABRICKS · GENIE",
+              "verdict": "supported",
+              "reason": "Kategorie ordnet dem belegten Urheber und Fachgebiet zu, ohne neue Sachbehauptung.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/azure/databricks/ai-bi/release-notes/2026",
+                "https://learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Genie Agents verbinden Dokumente und strukturierte Daten",
+              "verdict": "supported",
+              "reason": "Release-Notes und Funktionsbeschreibung verbinden Dateien und strukturierte Daten. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/azure/databricks/ai-bi/release-notes/2026",
+                "https://learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur gemeinsamen Analyse von Dateien und Tabellen mit Genie Agents",
+              "verdict": "supported",
+              "reason": "Beschreibt das deterministische kubistische dokument-Motiv und das belegte Thema, ohne neue Zahl oder Frist.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/azure/databricks/ai-bi/release-notes/2026",
+                "https://learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-07T09:11:41+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Anbieterquellen; gestaffelter Rollout, Agentmode, verwaltete Volumes und regionale Voraussetzungen. Keine Garantie fehlerfreier Antworten."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Databricks verbindet Dokumente und Tabellen in Genie Agents",
+              "verdict": "supported",
+              "reason": "Datei-/Tabellenkombination belegt; GA nicht als weltweite Kontofreigabe ausgegeben.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/azure/databricks/ai-bi/release-notes/2026",
+                "https://learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die Azure-Databricks-Release-Notes vom 4. Dezember melden die allgemeine Verfügbarkeit der Dateianalyse aus Unity-Catalog-Volumes mit Genie Agents.",
+              "verdict": "supported",
+              "reason": "Aktuelle Release-Notes nennen GA; ältere Suchfassung der Detaildoku enthält noch Preview-Hinweis.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/azure/databricks/ai-bi/release-notes/2026",
+                "https://learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Dienst indexiert Dokumente und hält den Index bei Dateiänderungen aktuell; Antworten verbinden Dateien mit strukturierten Daten und berücksichtigen die Zugriffsrechte der fragenden Person.",
+              "verdict": "supported",
+              "reason": "READ VOLUME und managed volumes begrenzen Funktion; automatische Indexpflege ist keine Vollständigkeitsgarantie.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/azure/databricks/ai-bi/release-notes/2026",
+                "https://learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "DATABRICKS · GENIE",
+              "verdict": "supported",
+              "reason": "Kategorie ordnet dem belegten Urheber und Fachgebiet zu, ohne neue Sachbehauptung.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/azure/databricks/ai-bi/release-notes/2026",
+                "https://learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Genie Agents verbinden Dokumente und strukturierte Daten",
+              "verdict": "supported",
+              "reason": "Datei-/Tabellenkombination belegt; GA nicht als weltweite Kontofreigabe ausgegeben. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/azure/databricks/ai-bi/release-notes/2026",
+                "https://learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur gemeinsamen Analyse von Dateien und Tabellen mit Genie Agents",
+              "verdict": "supported",
+              "reason": "Beschreibt das deterministische kubistische dokument-Motiv und das belegte Thema, ohne neue Zahl oder Frist.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/azure/databricks/ai-bi/release-notes/2026",
+                "https://learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Genie Agents\" \"December 4, 2026\" \"generally available\"",
+              "finding": "GA im Original erneut gelesen. Älteres Suchsnippet sagt noch Preview; aktuelle Release-Notes maßgeblich für zeitlichen Status.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/azure/databricks/ai-bi/release-notes/2026",
+                "https://learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes"
+              ]
+            },
+            {
+              "query": "site:learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes \"External volumes\" \"cross-Geo\"",
+              "finding": "Detaildoku erneut gelesen: nur verwaltete Volumes, Agentmode und regionale Bedingungen. Keine Freigabe externer Volumes oder globale Verfügbarkeit behauptet.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/azure/databricks/ai-bi/release-notes/2026",
+                "https://learn.microsoft.com/en-us/azure/databricks/genie-agents/volumes"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "GA04.12.2026 laut Release-Notes; gestaffelter Rollout bleibt sichtbar.",
+            "scopeAndQualifications": "Agentmode, managed volumes und Benutzerrechte; regionale Voraussetzungen.",
+            "sourceIndependence": "Microsoft/Databricks-Dokumentation, keine unabhängige Zuverlässigkeitsmessung.",
+            "contradictions": "Altes Preview-Snippet nicht übernommen; heutige GA aus aktueller Release-Seite."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-3",
+      "contentHash": "00d04320f3ac4dab43fb32570a7044d52f1700c759aa84617f946594a58560bf",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-07T09:10:22Z",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Anbieterquellen zu einer Vorabversion. README kündigt Berechtigungsobergrenzen noch an, während der Blog sie schon beschreibt; der Beitrag behauptet deren Verfügbarkeit nicht. Kein unabhängiger Sicherheitsnachweis."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS erprobt geschützte Zugangsdaten für lokale KI-Agenten",
+              "verdict": "supported",
+              "reason": "Titel erprobt bewahrt Vorabstatus; kein vollständiger Schutz behauptet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+                "https://github.com/aws/credential-daemon"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 4. Dezember den quelloffenen Credential Daemon und dessen Vorschauintegration in die AWS CLI für macOS und Linux vorgestellt.",
+              "verdict": "supported",
+              "reason": "AWS-Blog04.12., Abschnitte215/309: OpenSource, CLI-Vorschau macOS/Linux; Repository kennzeichnet auch Daemon als Vorabversion.",
+              "sourceUrls": [
+                "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+                "https://github.com/aws/credential-daemon"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Dienst verwahrt langlebige Zugangsdaten geschützt und gibt temporäre Sitzungszugangsdaten aus; ohne zusätzliche Isolation kann ein Agent unter demselben Betriebssystemkonto weiterhin Entwicklerberechtigungen nutzen.",
+              "verdict": "supported",
+              "reason": "Blog229/265 und README221–228: temporäre Sessions; gleicher OS-Nutzer kann ohne Isolation weiterhin Vollrechte nutzen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+                "https://github.com/aws/credential-daemon"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · ZUGANGSDATEN",
+              "verdict": "supported",
+              "reason": "Kategorie ordnet dem belegten Urheber und Fachgebiet zu, ohne neue Sachbehauptung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+                "https://github.com/aws/credential-daemon"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS erprobt geschützte Zugangsdaten für lokale KI-Agenten",
+              "verdict": "supported",
+              "reason": "Titel erprobt bewahrt Vorabstatus; kein vollständiger Schutz behauptet. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+                "https://github.com/aws/credential-daemon"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schlosssymbol zur geschützten Aufbewahrung von Zugangsdaten für lokale KI-Agenten",
+              "verdict": "supported",
+              "reason": "Beschreibt das deterministische kubistische schloss-Motiv und das belegte Thema, ohne neue Zahl oder Frist.",
+              "sourceUrls": [
+                "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+                "https://github.com/aws/credential-daemon"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-07T09:11:41+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Anbieterquellen zu einer Vorabversion. README kündigt Berechtigungsobergrenzen noch an, während der Blog sie schon beschreibt; der Beitrag behauptet deren Verfügbarkeit nicht. Kein unabhängiger Sicherheitsnachweis."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS erprobt geschützte Zugangsdaten für lokale KI-Agenten",
+              "verdict": "supported",
+              "reason": "Sicherheitsfunktion bleibt Erprobung; Geheimnisschutz nicht mit Handlungsbegrenzung gleichgesetzt.",
+              "sourceUrls": [
+                "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+                "https://github.com/aws/credential-daemon"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 4. Dezember den quelloffenen Credential Daemon und dessen Vorschauintegration in die AWS CLI für macOS und Linux vorgestellt.",
+              "verdict": "supported",
+              "reason": "README Vorabversion und CLI-Vorschau stimmen im begrenzten Kern überein; kein vollständiger Produktiv-Rollout behauptet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+                "https://github.com/aws/credential-daemon"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Dienst verwahrt langlebige Zugangsdaten geschützt und gibt temporäre Sitzungszugangsdaten aus; ohne zusätzliche Isolation kann ein Agent unter demselben Betriebssystemkonto weiterhin Entwicklerberechtigungen nutzen.",
+              "verdict": "supported",
+              "reason": "Unbegrenzte Aktionen unter gleichem OS-Konto bleiben möglich; Artikel übernimmt keine strittige fertige Permission-Ceiling-Funktion.",
+              "sourceUrls": [
+                "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+                "https://github.com/aws/credential-daemon"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · ZUGANGSDATEN",
+              "verdict": "supported",
+              "reason": "Kategorie ordnet dem belegten Urheber und Fachgebiet zu, ohne neue Sachbehauptung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+                "https://github.com/aws/credential-daemon"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS erprobt geschützte Zugangsdaten für lokale KI-Agenten",
+              "verdict": "supported",
+              "reason": "Sicherheitsfunktion bleibt Erprobung; Geheimnisschutz nicht mit Handlungsbegrenzung gleichgesetzt. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+                "https://github.com/aws/credential-daemon"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schlosssymbol zur geschützten Aufbewahrung von Zugangsdaten für lokale KI-Agenten",
+              "verdict": "supported",
+              "reason": "Beschreibt das deterministische kubistische schloss-Motiv und das belegte Thema, ohne neue Zahl oder Frist.",
+              "sourceUrls": [
+                "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+                "https://github.com/aws/credential-daemon"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"AWS Credential Daemon\" \"preview\" \"limitations\" SDK",
+              "finding": "Blog und README tatsächlich gelesen: Vorabversion und SDK-Umwege; CLI-Dokumentationslink leitete auf leere Übersicht und gilt nicht als gelesen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+                "https://github.com/aws/credential-daemon"
+              ]
+            },
+            {
+              "query": "\"credsd\" \"permission ceilings\" \"planned\"",
+              "finding": "README kündigt ceilings noch an, Blog beschreibt sie bereits. Endtext entfernt Verfügbarkeitsbehauptung und nennt diesen Unterschied sichtbar. Kein unabhängiger Sicherheitstest.",
+              "sourceUrls": [
+                "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+                "https://github.com/aws/credential-daemon"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Ankündigung04.12.2026, CLI und Daemon Vorabstatus; keine GA.",
+            "scopeAndQualifications": "Geschützte Aufbewahrung ist keine Begrenzung sämtlicher Cloud-Aktionen.",
+            "sourceIndependence": "Blog und Repository beide AWS; kein unabhängiger Audit.",
+            "contradictions": "Abweichung bei ceilings sichtbar benannt; keine Aussage über deren fertige Verfügbarkeit freigegeben."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-4",
+      "contentHash": "0f567c2f761b798b738b92486dc0ef97512003be2962d5f6d4f53e4bc4857bb1",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-07T09:10:22Z",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Entwicklerquellen; keine allgemeine Überlegenheit. Lesbarkeit, Sprache und Scanqualität begrenzen die Übertragbarkeit; keine Durchsatzangabe übernommen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "IBM kombiniert grobe Suche und feinen Abgleich visueller Dokumente",
+              "verdict": "supported",
+              "reason": "IBM beschreibt einzelne und mehrere Vektoren für gestuften Dokumentabgleich.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+                "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "IBM hat am 30. November Granite Embedding Vision R2 für die Suche in Dokumentseiten beschrieben.",
+              "verdict": "supported",
+              "reason": "Blogdatum30.11.2026; beschrieben statt neue Veröffentlichung am07.12. behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+                "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Modell verarbeitet Seitenbilder ohne vorgeschaltete OCR und erzeugt in einem Durchlauf sowohl einen einzelnen Suchvektor als auch mehrere Vektoren für einen feineren Abgleich.",
+              "verdict": "supported",
+              "reason": "Blog89–105 und Modellkarte125–126: Seitenbilder ohne OCR, beide Darstellungen aus einem Durchlauf.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+                "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "IBM · DOKUMENTSUCHE",
+              "verdict": "supported",
+              "reason": "Kategorie ordnet dem belegten Urheber und Fachgebiet zu, ohne neue Sachbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+                "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "IBM verbindet zwei Suchstufen für visuelle Dokumente",
+              "verdict": "supported",
+              "reason": "IBM beschreibt einzelne und mehrere Vektoren für gestuften Dokumentabgleich. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+                "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur zweistufigen Suche in Seitenbildern mit Granite Embedding Vision R2",
+              "verdict": "supported",
+              "reason": "Beschreibt das deterministische kubistische dokument-Motiv und das belegte Thema, ohne neue Zahl oder Frist.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+                "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-07T09:11:41+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Entwicklerquellen; keine allgemeine Überlegenheit. Lesbarkeit, Sprache und Scanqualität begrenzen die Übertragbarkeit; keine Durchsatzangabe übernommen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "IBM kombiniert grobe Suche und feinen Abgleich visueller Dokumente",
+              "verdict": "supported",
+              "reason": "Zweistufige Suche beschreibt Konfiguration, keine allgemeine Ranglistenüberlegenheit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+                "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "IBM hat am 30. November Granite Embedding Vision R2 für die Suche in Dokumentseiten beschrieben.",
+              "verdict": "supported",
+              "reason": "30.11. ist Blogdatum; nicht Publikationsdatum eines unabhängigen Tests.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+                "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Modell verarbeitet Seitenbilder ohne vorgeschaltete OCR und erzeugt in einem Durchlauf sowohl einen einzelnen Suchvektor als auch mehrere Vektoren für einen feineren Abgleich.",
+              "verdict": "supported",
+              "reason": "Modellkarte bestätigt Architektur, begrenzt Ergebnisse nach Lesbarkeit/Sprache; Retrieval nicht mit OCR-Extraktion verwechselt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+                "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "IBM · DOKUMENTSUCHE",
+              "verdict": "supported",
+              "reason": "Kategorie ordnet dem belegten Urheber und Fachgebiet zu, ohne neue Sachbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+                "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "IBM verbindet zwei Suchstufen für visuelle Dokumente",
+              "verdict": "supported",
+              "reason": "Zweistufige Suche beschreibt Konfiguration, keine allgemeine Ranglistenüberlegenheit. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+                "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur zweistufigen Suche in Seitenbildern mit Granite Embedding Vision R2",
+              "verdict": "supported",
+              "reason": "Beschreibt das deterministische kubistische dokument-Motiv und das belegte Thema, ohne neue Zahl oder Frist.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+                "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Granite Embedding Vision R2\" \"OCR\" \"single\" limitations",
+              "finding": "Modellkarte tatsächlich gelesen: Seiten-Retrieval ohne OCR, Qualität bei kleinen/dichten/undeutlichen Seiten begrenzt; Architektur belegt, keine generelle Überlegenheit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+                "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
+              ]
+            },
+            {
+              "query": "\"granite-embedding-748m-vision-r2\" \"H100\" \"H200\"",
+              "finding": "Blog enthält unpassenden H100-Satz in H200-Durchsatzdarstellung. Keine Durchsatz- oder Kostenzahl übernommen; Modellkarte trennt Hardware und Messung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+                "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Blog30.11.2026; keinerlei Durchsatz- oder Hardwarezahl veröffentlicht.",
+            "scopeAndQualifications": "Seiten-Retrieval, keine Texttranskription oder universelle Qualitätszusage.",
+            "sourceIndependence": "IBM-Blog und IBM-Modellkarte, keine unabhängige Evaluation.",
+            "contradictions": "H100/H200-Unstimmigkeit betrifft ausgelassene Leistungszahlen; Architektur stimmt zwischen Blog und Karte überein."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-5",
+      "contentHash": "a28514caf5ee73ea4d3cc25d3858cbcd7bbc542fb7ad76ae6a048f287d5d60c9",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-07T09:10:22Z",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Herstellerbeschreibung interner Systeme. Keine vollständige öffentliche Frameworkverfügbarkeit oder unabhängige Leistungsbestätigung belegt."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "MiniMax trennt Agentenausführung und Training in Forge V2",
+              "verdict": "supported",
+              "reason": "AFlow-Abschnitt trennt Agentenausführung von Forge-Training; kein öffentlicher Code-Release behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "MiniMax hat am 4. Dezember die Architektur seines Agenten-RL-Systems Forge V2 beschrieben.",
+              "verdict": "supported",
+              "reason": "Originaldatum04.12.2026; Beitrag beschreibt interne Architektur hinterM4.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Unternehmen lagert Agentenausführung und Umgebungsverwaltung in das Framework AFlow aus; ein Gateway verbindet unterschiedliche Agentenprogramme mit dem Trainingssystem.",
+              "verdict": "supported",
+              "reason": "Abschnitt191–200: Ausführung/Umgebungen in AFlow, InferenceGateway verbindet Agentenprogramme und Forge.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "MINIMAX · AGENTEN-RL",
+              "verdict": "supported",
+              "reason": "Kategorie ordnet dem belegten Urheber und Fachgebiet zu, ohne neue Sachbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "MiniMax trennt Agentenausführung vom Trainingssystem",
+              "verdict": "supported",
+              "reason": "AFlow-Abschnitt trennt Agentenausführung von Forge-Training; kein öffentlicher Code-Release behauptet. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zur Trennung von Agentenausführung und Training in Forge V2",
+              "verdict": "supported",
+              "reason": "Beschreibt das deterministische kubistische zahnrad-Motiv und das belegte Thema, ohne neue Zahl oder Frist.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-07T09:11:41+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Herstellerbeschreibung interner Systeme. Keine vollständige öffentliche Frameworkverfügbarkeit oder unabhängige Leistungsbestätigung belegt."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "MiniMax trennt Agentenausführung und Training in Forge V2",
+              "verdict": "supported",
+              "reason": "Trennung betrifft interne Subsysteme, keine nachgewiesene Governance- oder Sicherheitswirkung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "MiniMax hat am 4. Dezember die Architektur seines Agenten-RL-Systems Forge V2 beschrieben.",
+              "verdict": "supported",
+              "reason": "Original04.12. von späteren Zusammenfassungen getrennt; V2 nicht als frischerM4-Release umgedeutet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Unternehmen lagert Agentenausführung und Umgebungsverwaltung in das Framework AFlow aus; ein Gateway verbindet unterschiedliche Agentenprogramme mit dem Trainingssystem.",
+              "verdict": "supported",
+              "reason": "Gateway und AFlow belegt; Open-weight Modell bedeutet nicht quelloffenes oder öffentlich verfügbares Trainingssystem.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "MINIMAX · AGENTEN-RL",
+              "verdict": "supported",
+              "reason": "Kategorie ordnet dem belegten Urheber und Fachgebiet zu, ohne neue Sachbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "MiniMax trennt Agentenausführung vom Trainingssystem",
+              "verdict": "supported",
+              "reason": "Trennung betrifft interne Subsysteme, keine nachgewiesene Governance- oder Sicherheitswirkung. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zur Trennung von Agentenausführung und Training in Forge V2",
+              "verdict": "supported",
+              "reason": "Beschreibt das deterministische kubistische zahnrad-Motiv und das belegte Thema, ohne neue Zahl oder Frist.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"MiniMax\" \"Forge V2\" \"AFlow\" \"open source\"",
+              "finding": "Suche liefert vielfach Kopien und Zusammenfassungen; Original-AFlow-Abschnitt erneut gelesen. Kein Nachweis vollständiger öffentlicher Frameworkfreigabe, deshalb keine solche Behauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+              ]
+            },
+            {
+              "query": "\"Forge V2.0\" \"December 4\" \"architecture\" limitations",
+              "finding": "Original beschreibt interne M4-Entwicklung, spätere Editorials sind keine Replikation. Nur Architektur berichtet, Skalierungs-/Effizienzwerte nicht übernommen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Original04.12.2026, kein Datum späterer Zusammenfassungen verwendet.",
+            "scopeAndQualifications": "Internes RL-System mit getrenntem AFlow; kein fertiges öffentliches Framework behauptet.",
+            "sourceIndependence": "Herstellerbericht, Kopien nicht als unabhängige Validierung gezählt.",
+            "contradictions": "Offene Modellgewichte nicht als öffentlicher Infrastrukturcode missverstanden; keine Leistungswerte übernommen."
+          }
+        }
+      ]
     }
   ]
 }
