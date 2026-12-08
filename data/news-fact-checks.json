@@ -28510,6 +28510,888 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-08-1",
+      "contentHash": "3f2eda8f9a02fcd5f31628c42b09008533f3c43cc93c733205af1e4155709c44",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-08T10:19:53Z",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "SAP-Herstellerhinweis zur Codegenerierung; kein unabhängiger Nachweis aktiver Ausnutzung. Patchversionsangaben aus Sekundärtexten nicht übernommen; NVD und Release-Link nicht zugänglich."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "SAP warnt vor Code-Injection im OpenAPI-Generator des Cloud SDK",
+              "verdict": "supported",
+              "reason": "SAPs Advisory nennt Code-Injection im OpenAPI-Generator; Titel beschränkt sich auf diese Warnung.",
+              "sourceUrls": [
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "SAP hat am 8. Dezember einen kritischen Sicherheitshinweis zum OpenAPI-Generator des Cloud SDK für JavaScript veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Advisory: veröffentlicht08.12.2026, Critical, Produkt JavaScript Cloud SDK.",
+              "sourceUrls": [
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Präparierte OpenAPI-Spezifikationen können laut SAP JavaScript in den erzeugten Clientcode einschleusen und dadurch unter anderem Befehlsausführung oder Zugriff auf Zugangsdaten ermöglichen.",
+              "verdict": "supported",
+              "reason": "Beschreibung130–134: unescaped operation.pathPattern schreibt JavaScript in erzeugten Client; mögliche OS-Befehle und Credentials ausdrücklich genannt.",
+              "sourceUrls": [
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Hersteller fordert ein Upgrade auf die korrigierte Version und nennt keinen Workaround.",
+              "verdict": "supported",
+              "reason": "Workaround136–138: keiner verfügbar; Upgrade auf korrigierte Version gefordert.",
+              "sourceUrls": [
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SAP · CLOUD SDK",
+              "verdict": "supported",
+              "reason": "Kategorie benennt belegten Urheber und Fachgebiet: SAP · CLOUD SDK. Keine neue Leistungszusage.",
+              "sourceUrls": [
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "SAP warnt vor Code-Injection im OpenAPI-Generator",
+              "verdict": "supported",
+              "reason": "SAPs Advisory nennt Code-Injection im OpenAPI-Generator; Titel beschränkt sich auf diese Warnung. Verkürzte Vorschau erhält diesen Kern.",
+              "sourceUrls": [
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Warnsymbol zur Code-Injection im OpenAPI-Generator des SAP Cloud SDK",
+              "verdict": "supported",
+              "reason": "Bildbeschreibung nennt das kubistische warnung-Motiv und das belegte Thema ohne zusätzliche Zahl/Frist.",
+              "sourceUrls": [
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-08T10:21:32+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "SAP-Herstellerhinweis zur Codegenerierung; kein unabhängiger Nachweis aktiver Ausnutzung. Patchversionsangaben aus Sekundärtexten nicht übernommen; NVD und Release-Link nicht zugänglich."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "SAP warnt vor Code-Injection im OpenAPI-Generator des Cloud SDK",
+              "verdict": "supported",
+              "reason": "Angriff setzt verarbeitete präparierte Spezifikation voraus; Warnung nicht als universeller Angriff auf SAP-Betrieb dargestellt.",
+              "sourceUrls": [
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "SAP hat am 8. Dezember einen kritischen Sicherheitshinweis zum OpenAPI-Generator des Cloud SDK für JavaScript veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Original erneut gelesen: Critical und08.12.; keine ungeprüfte Monatszahl anderer Patchmeldungen übernommen.",
+              "sourceUrls": [
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Präparierte OpenAPI-Spezifikationen können laut SAP JavaScript in den erzeugten Clientcode einschleusen und dadurch unter anderem Befehlsausführung oder Zugriff auf Zugangsdaten ermöglichen.",
+              "verdict": "supported",
+              "reason": "Erneut Advisory130 und CVSS UI:R gelesen: generierter Code, Benutzerinteraktion; keine aktive Ausnutzung behauptet.",
+              "sourceUrls": [
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Hersteller fordert ein Upgrade auf die korrigierte Version und nennt keinen Workaround.",
+              "verdict": "supported",
+              "reason": "Advisory bleibt ohne Workaround. Abweichende Versionsangaben in Aggregatoren nicht übernommen; unzugängliche Release-/NVD-Seiten nicht als Beleg verwendet.",
+              "sourceUrls": [
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SAP · CLOUD SDK",
+              "verdict": "supported",
+              "reason": "Kategorie benennt belegten Urheber und Fachgebiet: SAP · CLOUD SDK. Keine neue Leistungszusage.",
+              "sourceUrls": [
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "SAP warnt vor Code-Injection im OpenAPI-Generator",
+              "verdict": "supported",
+              "reason": "Angriff setzt verarbeitete präparierte Spezifikation voraus; Warnung nicht als universeller Angriff auf SAP-Betrieb dargestellt. Verkürzte Vorschau erhält diesen Kern.",
+              "sourceUrls": [
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Warnsymbol zur Code-Injection im OpenAPI-Generator des SAP Cloud SDK",
+              "verdict": "supported",
+              "reason": "Bildbeschreibung nennt das kubistische warnung-Motiv und das belegte Thema ohne zusätzliche Zahl/Frist.",
+              "sourceUrls": [
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"CVE-2026-120166\" \"4.9.2\" \"4.10.0\"",
+              "finding": "Aggregatoren unterscheiden4.9.2/4.10.0. SAP-Advisory tatsächlich erneut gelesen, bestätigt Kernmechanismus; Versionsnummer bewusst nicht veröffentlicht. NVD und Release-Link nicht zugänglich, deshalb kein Beleg daraus.",
+              "sourceUrls": [
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+              ]
+            },
+            {
+              "query": "\"GHSA-8h93-fq5g-cghx\" exploitation workaround",
+              "finding": "Suchtreffer sind überwiegend CVE-Wiedergaben, keine unabhängigen Exploitnachweise. Original erneut geprüft: Verarbeitung präparierter Spezifikation und UI:R; kein Workaround. Artikel behauptet keine aktive Ausnutzung.",
+              "sourceUrls": [
+                "https://github.com/SAP/cloud-sdk-js/security/advisories/GHSA-8h93-fq5g-cghx"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "08.12.2026 bestätigt; keine CVSS- oder Patchversionszahl im veröffentlichten Text.",
+            "scopeAndQualifications": "Codegenerierung aus präparierten Spezifikationen, keine pauschale Betroffenheit aller SAP-Anwendungen.",
+            "sourceIndependence": "SAP-Herstelleradvisory; Aggregatoren nicht als unabhängige Bestätigung gezählt.",
+            "contradictions": "Versionabweichungen sekundärer Texte betreffen ausgelassene Nummern; Originalmechanismus und kein Workaround eindeutig. Keine Behauptung über Exploitstatus."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-2",
+      "contentHash": "e6f08070f114f770fff6692acb0e4430d766a8b2031c291d22582e0bcdda48d1",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-08T10:19:53Z",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "AWS-Herstellerangaben zur regionalen Freigabe; asynchron bis10Sekunden Verlust möglich. Keine Compliance-Zusage oder unabhängig gemessene Zuverlässigkeit; Bestandscluster/Migration gesondert prüfen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS erweitert dauerhafte Valkey-Speicherung in der europäischen Sovereign Cloud",
+              "verdict": "supported",
+              "reason": "AWS-Ankündigung nennt regionale Erweiterung der Valkey-Dauerhaftigkeit.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 7. Dezember die Durability-Funktion für ElastiCache in der European-Sovereign-Cloud-Region Deutschland angekündigt; unterstützt wird Valkey ab Version 9.0.",
+              "verdict": "supported",
+              "reason": "Original205–210: Datum07.12., Region European Sovereign Cloud Germany, Valkey9.0+.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Synchrone Schreibvorgänge speichern laut Anbieter vor der Bestätigung in mindestens zwei Availability Zones.",
+              "verdict": "supported",
+              "reason": "Original208: Persistenz in mindestens zwei AZ vor Clientantwort im synchronen Modus.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Bei asynchronen Schreibvorgängen können im seltenen Fehlerfall bis zu zehn Sekunden noch nicht festgeschriebener Daten verloren gehen.",
+              "verdict": "supported",
+              "reason": "Original209: asynchron bis10Sekunden uncommitted data loss in rare failure.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · ELASTICACHE",
+              "verdict": "supported",
+              "reason": "Kategorie benennt belegten Urheber und Fachgebiet: AWS · ELASTICACHE. Keine neue Leistungszusage.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS erweitert dauerhafte Valkey-Speicherung in Deutschland",
+              "verdict": "supported",
+              "reason": "AWS-Ankündigung nennt regionale Erweiterung der Valkey-Dauerhaftigkeit. Verkürzte Vorschau erhält diesen Kern.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zur dauerhaften Valkey-Speicherung in der AWS European Sovereign Cloud",
+              "verdict": "supported",
+              "reason": "Bildbeschreibung nennt das kubistische cloud-Motiv und das belegte Thema ohne zusätzliche Zahl/Frist.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-08T10:21:32+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "AWS-Herstellerangaben zur regionalen Freigabe; asynchron bis10Sekunden Verlust möglich. Keine Compliance-Zusage oder unabhängig gemessene Zuverlässigkeit; Bestandscluster/Migration gesondert prüfen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS erweitert dauerhafte Valkey-Speicherung in der europäischen Sovereign Cloud",
+              "verdict": "supported",
+              "reason": "Regionale Verfügbarkeit ist Neuigkeit; Durability selbst gab es zuvor. Keine weltweite Neueinführung behauptet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 7. Dezember die Durability-Funktion für ElastiCache in der European-Sovereign-Cloud-Region Deutschland angekündigt; unterstützt wird Valkey ab Version 9.0.",
+              "verdict": "supported",
+              "reason": "07.12. und9.0+ im regionalen Original bestätigt. Ältere Oktoberänderung betrifft Bestandscluster, keine neue Datumsaussage.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Synchrone Schreibvorgänge speichern laut Anbieter vor der Bestätigung in mindestens zwei Availability Zones.",
+              "verdict": "supported",
+              "reason": "Synchron/asynchron getrennt; mindestens2AZ vor Bestätigung erneut geprüft.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Bei asynchronen Schreibvorgängen können im seltenen Fehlerfall bis zu zehn Sekunden noch nicht festgeschriebener Daten verloren gehen.",
+              "verdict": "supported",
+              "reason": "10Sekunden Verlustspanne gilt für asynchronen Fehlerfall; keine pauschale Verlustfreiheit freigegeben.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · ELASTICACHE",
+              "verdict": "supported",
+              "reason": "Kategorie benennt belegten Urheber und Fachgebiet: AWS · ELASTICACHE. Keine neue Leistungszusage.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS erweitert dauerhafte Valkey-Speicherung in Deutschland",
+              "verdict": "supported",
+              "reason": "Regionale Verfügbarkeit ist Neuigkeit; Durability selbst gab es zuvor. Keine weltweite Neueinführung behauptet. Verkürzte Vorschau erhält diesen Kern.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zur dauerhaften Valkey-Speicherung in der AWS European Sovereign Cloud",
+              "verdict": "supported",
+              "reason": "Bildbeschreibung nennt das kubistische cloud-Motiv und das belegte Thema ohne zusätzliche Zahl/Frist.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"ElastiCache\" \"durability\" \"European Sovereign\" \"10 seconds\"",
+              "finding": "Regionale Originalmeldung erneut gelesen: Datum, Region und Verlustspanne passen. Herstellertext ist kein unabhängiger Zuverlässigkeitstest.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+                "https://aws.amazon.com/about-aws/whats-new/2026/10/elasticache-changing-durability/"
+              ]
+            },
+            {
+              "query": "\"ElastiCache\" \"durability\" \"new cluster\" \"9.0\" synchronous asynchronous",
+              "finding": "Original vom27.10. tatsächlich geöffnet/gelesen: bestehende node-based Cluster können Durability ändern, während ein Doku-Suchsnippet noch Gegenteiliges sagt. Regionales Original sagt Erstellung möglich, nicht ausschließlich. Endtext lässt Migration ausdrücklich gesondert prüfen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
+                "https://aws.amazon.com/about-aws/whats-new/2026/10/elasticache-changing-durability/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Regionaldatum07.12., Valkey9.0+, mindestens2AZ, bis10Sekunden bestätigt.",
+            "scopeAndQualifications": "Synchroner und asynchroner Modus getrennt. Regionale Freigabe keine Compliancegarantie; Bestandscluster gesondert prüfen.",
+            "sourceIndependence": "Alle technischen Zusagen AWS; keine unabhängige Leistungs-/Zuverlässigkeitsmessung.",
+            "contradictions": "Altes Doku-Snippet und Oktoberänderung bei Bestandsclustern widersprechen sich; im Artikel keine Einschränkung ausschließlich neuer Cluster und keine pauschale Migrationzusage."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-3",
+      "contentHash": "1222e74fadec1f5a2e516c783d6600af7b5c4b453ea35ef138b316cb9d58a3d0",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-08T10:19:53Z",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Eigene Projektteam-Evaluation unter bestimmten Laufzeitbudgets, keine unabhängige Reproduktion oder belegte ERP-Wirkung. Einzelne Adapterkarten existierten vor dem zusammenfassenden Blog."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Hugging Face zeigt den Einfluss von Zeitlimits auf Agentenvergleiche",
+              "verdict": "supported",
+              "reason": "Blogabschnitt93–97 zeigt Abhängigkeit der Pi-Ergebnisse vom Zeitlimit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/harness-adapters-for-all"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face hat am 7. Dezember neue Inkling-2-Mini-Adapter für sechs Agentenumgebungen und deren Auswertung beschrieben.",
+              "verdict": "supported",
+              "reason": "Original43/76/92: Datum07.12., Inkling2Mini und sechs Harnesses.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/harness-adapters-for-all"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Im Pi-Vergleich auf Terminal-Bench 2.1 lag der Adapter bei einer Stunde Zeitlimit vorn; bei vier Stunden erreichte das Basismodell eine ähnliche Erfolgsquote.",
+              "verdict": "supported",
+              "reason": "Original78/94: einstündiger Pi-Test mit Vorsprung, bei vier Stunden ähnlicher pass rate des Basismodells.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/harness-adapters-for-all"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der berichtete Ein-Stunden-Vergleich umfasst 89 Aufgaben und drei Versuche je Aufgabe.",
+              "verdict": "supported",
+              "reason": "Original78/97: 89Aufgaben, drei Versuche je Aufgabe, einstündiges Limit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/harness-adapters-for-all"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "HUGGING FACE · AGENTENTESTS",
+              "verdict": "supported",
+              "reason": "Kategorie benennt belegten Urheber und Fachgebiet: HUGGING FACE · AGENTENTESTS. Keine neue Leistungszusage.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/harness-adapters-for-all"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Hugging Face zeigt den Einfluss von Zeitlimits auf Agententests",
+              "verdict": "supported",
+              "reason": "Blogabschnitt93–97 zeigt Abhängigkeit der Pi-Ergebnisse vom Zeitlimit. Verkürzte Vorschau erhält diesen Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/harness-adapters-for-all"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zum Einfluss von Zeitlimits auf Vergleiche zwischen KI-Agenten",
+              "verdict": "supported",
+              "reason": "Bildbeschreibung nennt das kubistische zahnrad-Motiv und das belegte Thema ohne zusätzliche Zahl/Frist.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/harness-adapters-for-all"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-08T10:21:32+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Eigene Projektteam-Evaluation unter bestimmten Laufzeitbudgets, keine unabhängige Reproduktion oder belegte ERP-Wirkung. Einzelne Adapterkarten existierten vor dem zusammenfassenden Blog."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Hugging Face zeigt den Einfluss von Zeitlimits auf Agentenvergleiche",
+              "verdict": "supported",
+              "reason": "Zeitbudgeteffekt bleibt Kern, keine universelle Modellüberlegenheit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/harness-adapters-for-all"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face hat am 7. Dezember neue Inkling-2-Mini-Adapter für sechs Agentenumgebungen und deren Auswertung beschrieben.",
+              "verdict": "supported",
+              "reason": "Neuer Blog07.12. fasst sechs Harnesses zusammen; einzelne Modellkarten existierten vorher, kein erstmaliger Release sämtlicher Adapter behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/harness-adapters-for-all"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Im Pi-Vergleich auf Terminal-Bench 2.1 lag der Adapter bei einer Stunde Zeitlimit vorn; bei vier Stunden erreichte das Basismodell eine ähnliche Erfolgsquote.",
+              "verdict": "supported",
+              "reason": "Pi-Modellkarte bestätigt Aufholen im4h-Test; avg@3/pass@3 unterscheiden sich. Artikel übernimmt keine strittigen Prozentwerte.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/harness-adapters-for-all"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der berichtete Ein-Stunden-Vergleich umfasst 89 Aufgaben und drei Versuche je Aufgabe.",
+              "verdict": "supported",
+              "reason": "89Aufgaben und3Versuche bestätigt; kleinere SWE/TerminalBench4.1-Teilmengen nicht damit verwechselt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/harness-adapters-for-all"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "HUGGING FACE · AGENTENTESTS",
+              "verdict": "supported",
+              "reason": "Kategorie benennt belegten Urheber und Fachgebiet: HUGGING FACE · AGENTENTESTS. Keine neue Leistungszusage.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/harness-adapters-for-all"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Hugging Face zeigt den Einfluss von Zeitlimits auf Agententests",
+              "verdict": "supported",
+              "reason": "Zeitbudgeteffekt bleibt Kern, keine universelle Modellüberlegenheit. Verkürzte Vorschau erhält diesen Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/harness-adapters-for-all"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zum Einfluss von Zeitlimits auf Vergleiche zwischen KI-Agenten",
+              "verdict": "supported",
+              "reason": "Bildbeschreibung nennt das kubistische zahnrad-Motiv und das belegte Thema ohne zusätzliche Zahl/Frist.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/harness-adapters-for-all"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Inkling 2 Mini\" \"Pi\" \"four-hour\" \"89\"",
+              "finding": "Verlinkte Pi-Modellkarte tatsächlich geöffnet: 89Aufgaben/drei Versuche; zeitlich längere Tests haben keinen belastbaren allgemeinen Genauigkeitsvorsprung. Prozentwerte nicht zwischen avg@3 und pass@3 vermischt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/harness-adapters-for-all",
+                "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted"
+              ]
+            },
+            {
+              "query": "\"harness-adapters-for-all\" \"three attempts\" limitations",
+              "finding": "Originalblog93–99 und Modellkarte gelesen: zwei Zeitbudgets, eigene Evaluation. Drittberichte behandeln frühere Karten und unterschiedliche Metriken; keine unabhängige Replikation angenommen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/harness-adapters-for-all",
+                "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Blog07.12.; 89Aufgaben,3Versuche,1h/4h bestätigt. Kein Releasezeitpunkt aller Karten behauptet.",
+            "scopeAndQualifications": "Nur Pi/TerminalBench-Zeitbudgetvergleich, kein ERP- oder universeller Fähigkeitsnachweis.",
+            "sourceIndependence": "Projektteam veröffentlicht eigene Tests; Medienkopien keine Replikation.",
+            "contradictions": "avg@3 und pass@3 nicht gleichgesetzt. Blog und Karte in Zeiteffekt konsistent; unsichere Prozentwerte nicht veröffentlicht."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-4",
+      "contentHash": "8933eabef12ab23a01ad92eb880997973e38b3ee0b75f6b1bbd2ff1ffd9eb4f2",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-08T10:19:53Z",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Begrenzte Microsoft-Herstellervorschau für Frontier, kein Sicherheitsnachweis. Aktuelle Originaltabelle nennt07.12.; ältere Suchindexfassung nennt01.12., deshalb Herstellertermin ausdrücklich attribuiert."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Microsoft erprobt eigene Arbeitsressourcen für weitere KI-Agenten",
+              "verdict": "supported",
+              "reason": "Dienstbeschreibung31–51 beschreibt begrenzte Vorschau eigener Agentenressourcen.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-resources-for-agents"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Microsoft nennt den 7. Dezember als Start der öffentlichen Vorschau von Microsoft 365 Resources for Agents für Copilot Studio sowie Sales Development Agent und Service Agent.",
+              "verdict": "supported",
+              "reason": "Tabelle46: für Copilot Studio und Sales Development/Service Agent07.12.; nicht mit Autopilot30.11. gleichgesetzt.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-resources-for-agents"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Unterstützte Agenten erhalten ein eigenes Konto sowie Postfach, Kalender und OneDrive-Arbeitsbereich; die Vorschau ist auf Frontier-Kunden begrenzt.",
+              "verdict": "supported",
+              "reason": "Tabelle41–43 und Fußnote51: eigenes Konto/Postfach/Kalender/OneDrive nur für Frontier-Vorschau.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-resources-for-agents"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "MICROSOFT · AGENTEN",
+              "verdict": "supported",
+              "reason": "Kategorie benennt belegten Urheber und Fachgebiet: MICROSOFT · AGENTEN. Keine neue Leistungszusage.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-resources-for-agents"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Microsoft erprobt eigene Arbeitsressourcen für KI-Agenten",
+              "verdict": "supported",
+              "reason": "Dienstbeschreibung31–51 beschreibt begrenzte Vorschau eigener Agentenressourcen. Verkürzte Vorschau erhält diesen Kern.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-resources-for-agents"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zu eigenen Konten und Arbeitsressourcen für KI-Agenten bei Microsoft",
+              "verdict": "supported",
+              "reason": "Bildbeschreibung nennt das kubistische schild-Motiv und das belegte Thema ohne zusätzliche Zahl/Frist.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-resources-for-agents"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-08T10:21:32+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Begrenzte Microsoft-Herstellervorschau für Frontier, kein Sicherheitsnachweis. Aktuelle Originaltabelle nennt07.12.; ältere Suchindexfassung nennt01.12., deshalb Herstellertermin ausdrücklich attribuiert."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Microsoft erprobt eigene Arbeitsressourcen für weitere KI-Agenten",
+              "verdict": "supported",
+              "reason": "Eigene Ressourcen als Erprobung, nicht GA oder unbegrenzte Autonomie.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-resources-for-agents"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Microsoft nennt den 7. Dezember als Start der öffentlichen Vorschau von Microsoft 365 Resources for Agents für Copilot Studio sowie Sales Development Agent und Service Agent.",
+              "verdict": "supported",
+              "reason": "Aktuelle Originalseite beider URL-Schreibweisen nennt07.12.; Suchindex enthält frühere01.12.-Fassung. Artikel sagt ausdrücklich Microsoft nennt, nicht unabhängig bestätigter Rollout.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-resources-for-agents"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Unterstützte Agenten erhalten ein eigenes Konto sowie Postfach, Kalender und OneDrive-Arbeitsbereich; die Vorschau ist auf Frontier-Kunden begrenzt.",
+              "verdict": "supported",
+              "reason": "Frontier und unterstützte Agenten bleiben begrenzt; US-Einschränkung nur Autopilot, nicht pauschal übertragen.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-resources-for-agents"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "MICROSOFT · AGENTEN",
+              "verdict": "supported",
+              "reason": "Kategorie benennt belegten Urheber und Fachgebiet: MICROSOFT · AGENTEN. Keine neue Leistungszusage.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-resources-for-agents"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Microsoft erprobt eigene Arbeitsressourcen für KI-Agenten",
+              "verdict": "supported",
+              "reason": "Eigene Ressourcen als Erprobung, nicht GA oder unbegrenzte Autonomie. Verkürzte Vorschau erhält diesen Kern.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-resources-for-agents"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zu eigenen Konten und Arbeitsressourcen für KI-Agenten bei Microsoft",
+              "verdict": "supported",
+              "reason": "Bildbeschreibung nennt das kubistische schild-Motiv und das belegte Thema ohne zusätzliche Zahl/Frist.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-resources-for-agents"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Microsoft 365 Resources for Agents\" \"December 7\" \"Frontier\"",
+              "finding": "Suchindex einer älteren Microsoft-Fassung nennt01.12.; beide Original-URL-Schreibweisen tatsächlich geöffnet nennen aktuell07.12. in derselben Tabelle. Artikel attribuiert den aktuellen Herstellertermin ausdrücklich.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-resources-for-agents"
+              ]
+            },
+            {
+              "query": "\"Microsoft 365 Resources for Agents\" preview requirements audit MXC",
+              "finding": "Dienstbeschreibung65–81 tatsächlich gelesen: EntraAgentID, isolierte Ausführung und Auditlogs erforderlich; Purview/Governance teilweise nur empfohlen. Keine allgemeine GA oder Sicherheitsgarantie.",
+              "sourceUrls": [
+                "https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-resources-for-agents"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Aktuelle Tabelle07.12.; Seite aktualisiert04.12., nicht als Artikelpublikation07.12. ausgegeben.",
+            "scopeAndQualifications": "PublicPreview für Frontier und unterstützte Produkte, nicht allgemeine Kontofreigabe.",
+            "sourceIndependence": "Microsoft-Original und Suchfassungen desselben Dokuments, keine unabhängige Sicherheitsvalidierung.",
+            "contradictions": "Ältere Suchindexdaten nennen01.12.; tatsächlich geöffnete aktuelle Seiten07.12. Artikel nennt ausdrücklich Herstellerangabe."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-5",
+      "contentHash": "ea48acb6f3cb9f24879e0ad58f0fe97ce7f54b1c0c88b1c0a6230e18808f784c",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-08T10:19:53Z",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Mistral-Anbieterquellen und statistische Erkennung mit möglichen Fehlalarmen/übersehenen Markierungen. Geeignete Ausgaben, keine generelle Konformitäts- oder Richtigkeitsgarantie."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Mistral verbindet Wasserzeichen und Metadaten zur KI-Kennzeichnung",
+              "verdict": "supported",
+              "reason": "Mistral stellt komplementäre Wasserzeichen und Dateimetadaten vor.",
+              "sourceUrls": [
+                "https://mistral.ai/news/content-authenticity/",
+                "https://docs.mistral.ai/resources/ai-act-output-marking"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Mistral hat am 2. Dezember Ausgabekennzeichnung und Erkennungswerkzeuge vorgestellt, die statistische Wasserzeichen mit C2PA-Metadaten für geeignete Dateien verbinden.",
+              "verdict": "supported",
+              "reason": "Original21/32–35: Datum02.12., zwei Verfahren, C2PA für geeignete Dateien; Doku84–88 bestätigt Zuordnung.",
+              "sourceUrls": [
+                "https://mistral.ai/news/content-authenticity/",
+                "https://docs.mistral.ai/resources/ai-act-output-marking"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "In Vibe ist die Kennzeichnung eingebaut; in API und Studio ist sie standardmäßig ausgeschaltet und muss aktiviert werden.",
+              "verdict": "supported",
+              "reason": "Original44–46: Vibe eingebaut, API und Studio default off; Doku118–120 bestätigt.",
+              "sourceUrls": [
+                "https://mistral.ai/news/content-authenticity/",
+                "https://docs.mistral.ai/resources/ai-act-output-marking"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Mistral weist ausdrücklich auf mögliche falsch positive und falsch negative Erkennung hin.",
+              "verdict": "supported",
+              "reason": "Original54 und Doku149: explizite falsch positive und falsch negative Ergebnisse.",
+              "sourceUrls": [
+                "https://mistral.ai/news/content-authenticity/",
+                "https://docs.mistral.ai/resources/ai-act-output-marking"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "MISTRAL · KENNZEICHNUNG",
+              "verdict": "supported",
+              "reason": "Kategorie benennt belegten Urheber und Fachgebiet: MISTRAL · KENNZEICHNUNG. Keine neue Leistungszusage.",
+              "sourceUrls": [
+                "https://mistral.ai/news/content-authenticity/",
+                "https://docs.mistral.ai/resources/ai-act-output-marking"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Mistral verbindet Wasserzeichen und Herkunftsmetadaten",
+              "verdict": "supported",
+              "reason": "Mistral stellt komplementäre Wasserzeichen und Dateimetadaten vor. Verkürzte Vorschau erhält diesen Kern.",
+              "sourceUrls": [
+                "https://mistral.ai/news/content-authenticity/",
+                "https://docs.mistral.ai/resources/ai-act-output-marking"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu Wasserzeichen und Herkunftsmetadaten für KI-Ausgaben von Mistral",
+              "verdict": "supported",
+              "reason": "Bildbeschreibung nennt das kubistische dokument-Motiv und das belegte Thema ohne zusätzliche Zahl/Frist.",
+              "sourceUrls": [
+                "https://mistral.ai/news/content-authenticity/",
+                "https://docs.mistral.ai/resources/ai-act-output-marking"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-08T10:21:32+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Mistral-Anbieterquellen und statistische Erkennung mit möglichen Fehlalarmen/übersehenen Markierungen. Geeignete Ausgaben, keine generelle Konformitäts- oder Richtigkeitsgarantie."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Mistral verbindet Wasserzeichen und Metadaten zur KI-Kennzeichnung",
+              "verdict": "supported",
+              "reason": "Kennzeichnung beschreibt Herkunftssignale, keine Richtigkeitsgarantie.",
+              "sourceUrls": [
+                "https://mistral.ai/news/content-authenticity/",
+                "https://docs.mistral.ai/resources/ai-act-output-marking"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Mistral hat am 2. Dezember Ausgabekennzeichnung und Erkennungswerkzeuge vorgestellt, die statistische Wasserzeichen mit C2PA-Metadaten für geeignete Dateien verbinden.",
+              "verdict": "supported",
+              "reason": "02.12. Serverless-Start bestätigt; nicht jede Bereitstellungsart und jeder Dateityp trägt beide Signale.",
+              "sourceUrls": [
+                "https://mistral.ai/news/content-authenticity/",
+                "https://docs.mistral.ai/resources/ai-act-output-marking"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "In Vibe ist die Kennzeichnung eingebaut; in API und Studio ist sie standardmäßig ausgeschaltet und muss aktiviert werden.",
+              "verdict": "supported",
+              "reason": "Vibe hat eingebaute Kennzeichnung für geeignete Ausgaben; API/Studio erfordern Opt-in. Kein Schutz sämtlicher Code/OCR/CLI-Ausgaben behauptet.",
+              "sourceUrls": [
+                "https://mistral.ai/news/content-authenticity/",
+                "https://docs.mistral.ai/resources/ai-act-output-marking"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Mistral weist ausdrücklich auf mögliche falsch positive und falsch negative Erkennung hin.",
+              "verdict": "supported",
+              "reason": "Technische Doku benennt statistische Fehlerraten sowie schwache Signale bei kurzen Texten und Bearbeitung. Keine sichere Autorschaftserkennung freigegeben.",
+              "sourceUrls": [
+                "https://mistral.ai/news/content-authenticity/",
+                "https://docs.mistral.ai/resources/ai-act-output-marking"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "MISTRAL · KENNZEICHNUNG",
+              "verdict": "supported",
+              "reason": "Kategorie benennt belegten Urheber und Fachgebiet: MISTRAL · KENNZEICHNUNG. Keine neue Leistungszusage.",
+              "sourceUrls": [
+                "https://mistral.ai/news/content-authenticity/",
+                "https://docs.mistral.ai/resources/ai-act-output-marking"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Mistral verbindet Wasserzeichen und Herkunftsmetadaten",
+              "verdict": "supported",
+              "reason": "Kennzeichnung beschreibt Herkunftssignale, keine Richtigkeitsgarantie. Verkürzte Vorschau erhält diesen Kern.",
+              "sourceUrls": [
+                "https://mistral.ai/news/content-authenticity/",
+                "https://docs.mistral.ai/resources/ai-act-output-marking"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu Wasserzeichen und Herkunftsmetadaten für KI-Ausgaben von Mistral",
+              "verdict": "supported",
+              "reason": "Bildbeschreibung nennt das kubistische dokument-Motiv und das belegte Thema ohne zusätzliche Zahl/Frist.",
+              "sourceUrls": [
+                "https://mistral.ai/news/content-authenticity/",
+                "https://docs.mistral.ai/resources/ai-act-output-marking"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "site:mistral.ai \"content authenticity\" \"off by default\" limitations",
+              "finding": "Ankündigung44–63 erneut gelesen: API/Studio Opt-in, Vibe eingebaut; nicht alle Ausgaben markiert, PrivateCloud-Rollout und Selfhost-Konfiguration getrennt.",
+              "sourceUrls": [
+                "https://mistral.ai/news/content-authenticity/",
+                "https://docs.mistral.ai/resources/ai-act-output-marking"
+              ]
+            },
+            {
+              "query": "site:docs.mistral.ai \"output marking\" \"false positive\" \"200\"",
+              "finding": "Technische Doku92–160 tatsächlich gelesen: falsch positiv/negativ, kurze Texte, Code/OCR-Ausnahmen, Bearbeitung entfernt Metadaten; kein Nachweis menschlicher Urheberschaft bei fehlendem Signal.",
+              "sourceUrls": [
+                "https://mistral.ai/news/content-authenticity/",
+                "https://docs.mistral.ai/resources/ai-act-output-marking"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "02.12.2026 bestätigt; keine quantifizierte Erkennungsqualität veröffentlicht.",
+            "scopeAndQualifications": "Geeignete Dateien/Ausgaben, default-off API/Studio; keine universelle Abdeckung oder Konformitätszusage.",
+            "sourceIndependence": "Mistral-Blog und Mistral-Doku gehören demselben Anbieter; kein unabhängiger Wirksamkeitstest.",
+            "contradictions": "Allgemeiner SaaS-Satz nicht als aktivierte API interpretiert; spezielle default-off-Angabe maßgeblich. Fehlererkennung und begrenzte Abdeckung sichtbar."
+          }
+        }
+      ]
     }
   ]
 }
