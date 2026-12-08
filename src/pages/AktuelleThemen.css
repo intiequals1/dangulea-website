@@ -13,3 +13,6 @@
 .topic-update p { white-space: pre-line; margin-bottom: var(--space-4); }
 .topic-update a { overflow-wrap: anywhere; }
 .topic:not([open]) > .topic-header { margin-bottom: 0; padding-bottom: 0; border-bottom: 0; }
+
+/* Project names and technical terms must reflow inside disclosures. */
+.topic { min-width: 0; overflow-wrap: anywhere; }
