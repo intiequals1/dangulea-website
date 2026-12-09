@@ -29392,6 +29392,924 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-09-1",
+      "contentHash": "dae67a791c7eea09c69ac2159d356eb8e94933161722c9afc052868026652e4c",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-09T08:42:28Z",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Ausschließlich SAP-Herstellerdarstellung. Angekündigte Portfolioänderung, keine pauschale Beendigung bestehender Kundenverträge und kein unabhängiger Nachweis besserer Projektergebnisse."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "SAP ordnet Beratungsleistungen für ERP-Transformationen neu",
+              "verdict": "supported",
+              "reason": "Originalabschnitt Professional services ordnet das Portfolio neu.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "SAP beschreibt am 9. Dezember eine Neuordnung seiner Professional Services entlang von sechs Transformationspfaden, darunter Implementierung, Migration und Datenmanagement.",
+              "verdict": "supported",
+              "reason": "Originaldatum09.12.; Abschnitt nennt sechs Pfade einschließlich Migration/Datenmanagement.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Laut Anbieter sind 28 neue, abgegrenzte Leistungen verfügbar.",
+              "verdict": "supported",
+              "reason": "Original: twenty-eight new, clearly scoped engagements are available.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Mehr als 50 bisherige Angebote sollen im Januar 2027 aus dem Portfolio genommen werden.",
+              "verdict": "supported",
+              "reason": "Original: more than50 offerings will be retired in January2027.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SAP · PROFESSIONAL SERVICES",
+              "verdict": "supported",
+              "reason": "Kategorie benennt den belegten Urheber und Themenbereich: SAP · PROFESSIONAL SERVICES.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "SAP ordnet Beratungsleistungen für ERP-Transformationen neu",
+              "verdict": "supported",
+              "reason": "Originalabschnitt Professional services ordnet das Portfolio neu. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zur Neuordnung von SAP-Beratungsleistungen für ERP-Transformationen",
+              "verdict": "supported",
+              "reason": "Beschreibt das kubistische zahnrad-Motiv und das belegte Thema ohne zusätzliche Sachbehauptung.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-09T08:44:04+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Ausschließlich SAP-Herstellerdarstellung. Angekündigte Portfolioänderung, keine pauschale Beendigung bestehender Kundenverträge und kein unabhängiger Nachweis besserer Projektergebnisse."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "SAP ordnet Beratungsleistungen für ERP-Transformationen neu",
+              "verdict": "supported",
+              "reason": "Portfolioänderung, kein Beleg besserer Projektergebnisse.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "SAP beschreibt am 9. Dezember eine Neuordnung seiner Professional Services entlang von sechs Transformationspfaden, darunter Implementierung, Migration und Datenmanagement.",
+              "verdict": "supported",
+              "reason": "Direkt abgerufene Originalseite erneut geprüft: Portfolio, nicht Vertragskündigung.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Laut Anbieter sind 28 neue, abgegrenzte Leistungen verfügbar.",
+              "verdict": "supported",
+              "reason": "Verfügbarkeit als Anbieterangabe belassen, keine Bestellung oder Nutzung behauptet.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Mehr als 50 bisherige Angebote sollen im Januar 2027 aus dem Portfolio genommen werden.",
+              "verdict": "supported",
+              "reason": "Januar2027 bleibt geplant, kein pauschales Vertragsende abgeleitet.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SAP · PROFESSIONAL SERVICES",
+              "verdict": "supported",
+              "reason": "Kategorie benennt den belegten Urheber und Themenbereich: SAP · PROFESSIONAL SERVICES.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "SAP ordnet Beratungsleistungen für ERP-Transformationen neu",
+              "verdict": "supported",
+              "reason": "Portfolioänderung, kein Beleg besserer Projektergebnisse. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zur Neuordnung von SAP-Beratungsleistungen für ERP-Transformationen",
+              "verdict": "supported",
+              "reason": "Beschreibt das kubistische zahnrad-Motiv und das belegte Thema ohne zusätzliche Sachbehauptung.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"SAP\" \"professional services\" \"28\" \"January 2027\" retirement",
+              "finding": "Suche nach Mengen/Termin liefert Anbieterbeitrag, keine unabhängige Wirkungsmessung. Original per Direktabruf tatsächlich gelesen: Portfolioumstellung, nicht Kundenvertragskündigung.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+              ]
+            },
+            {
+              "query": "\"SAP\" \"whats-new-in-sap-services-and-support-ai\" \"contracts\"",
+              "finding": "Kein belastbarer gesonderter Vertragsnachweis gefunden. Original begrenzt Aussage auf Angebote; Text vermeidet Vertragsfolgen und Effizienzversprechen.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "09.12.;28 und mehr als50; Januar2027 im Original.",
+            "scopeAndQualifications": "Portfolio und Leistungswahl; bestehende Verträge nicht pauschal beendet.",
+            "sourceIndependence": "SAP-Herstellerbeitrag, keine unabhängige Evaluation.",
+            "contradictions": "Keine konkrete Vertragsliste belegt; keine solche Behauptung veröffentlicht."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-2",
+      "contentHash": "87f4db0ea162da1dd14954671f3dfd9e22c65e38986f02ba3f46443d375ce0a0",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-09T08:42:28Z",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Hugging-Face-Anbieterankündigung; kein bereits abgeschlossener Wechsel sämtlicher Server bestätigt. Persönliche Post-Quanten-Schlüssel optional; strenge Hostprüfung erhalten."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Hugging Face kündigt SSH-Schlüsselwechsel für den Hub an",
+              "verdict": "supported",
+              "reason": "Original65 kündigt den Wechsel an, kein Vollzug behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ssh-post-quantum"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face hat für den 9. Dezember um 09:00 UTC, also 10:00 Uhr in Wien, einen Wechsel der SSH-Hostschlüssel für Git, Spaces und Jobs angekündigt.",
+              "verdict": "supported",
+              "reason": "Original65/78:09.12.09UTC; Europe/Vienna rechnerisch10CET.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ssh-post-quantum"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "HTTPS-Zugriffe und Token sind davon nicht betroffen.",
+              "verdict": "supported",
+              "reason": "Original73: Tokens and HTTPS access are not affected.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ssh-post-quantum"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut Anbieter bleibt die Nutzung persönlicher Ed25519-, ECDSA- und RSA-Schlüssel möglich; abgewiesen werden insbesondere RSA-Signaturen mit SHA-1.",
+              "verdict": "supported",
+              "reason": "Original79–88 trennt SHA1-Signaturen von weiter nutzbaren RSA-Kontenschlüsseln.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ssh-post-quantum"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "HUGGING FACE · SSH",
+              "verdict": "supported",
+              "reason": "Kategorie benennt den belegten Urheber und Themenbereich: HUGGING FACE · SSH.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ssh-post-quantum"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Hugging Face kündigt SSH-Schlüsselwechsel am Hub an",
+              "verdict": "supported",
+              "reason": "Original65 kündigt den Wechsel an, kein Vollzug behauptet. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ssh-post-quantum"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schlosssymbol zum angekündigten SSH-Hostschlüsselwechsel bei Hugging Face",
+              "verdict": "supported",
+              "reason": "Beschreibt das kubistische schloss-Motiv und das belegte Thema ohne zusätzliche Sachbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ssh-post-quantum"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-09T08:44:04+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Hugging-Face-Anbieterankündigung; kein bereits abgeschlossener Wechsel sämtlicher Server bestätigt. Persönliche Post-Quanten-Schlüssel optional; strenge Hostprüfung erhalten."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Hugging Face kündigt SSH-Schlüsselwechsel für den Hub an",
+              "verdict": "supported",
+              "reason": "Hostschlüsselankündigung von sicherem Vollzug getrennt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ssh-post-quantum"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face hat für den 9. Dezember um 09:00 UTC, also 10:00 Uhr in Wien, einen Wechsel der SSH-Hostschlüssel für Git, Spaces und Jobs angekündigt.",
+              "verdict": "supported",
+              "reason": "Datum/UTC im Original erneut gelesen; Wiener Winterzeit per zoneinfo bestätigt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ssh-post-quantum"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "HTTPS-Zugriffe und Token sind davon nicht betroffen.",
+              "verdict": "supported",
+              "reason": "SSH/HTTPS getrennt; keine Tokenrotation behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ssh-post-quantum"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut Anbieter bleibt die Nutzung persönlicher Ed25519-, ECDSA- und RSA-Schlüssel möglich; abgewiesen werden insbesondere RSA-Signaturen mit SHA-1.",
+              "verdict": "supported",
+              "reason": "RSA-Schlüsseltyp ist nicht RSA/SHA1-Signatur; FAQ und Liste konsistent.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ssh-post-quantum"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "HUGGING FACE · SSH",
+              "verdict": "supported",
+              "reason": "Kategorie benennt den belegten Urheber und Themenbereich: HUGGING FACE · SSH.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ssh-post-quantum"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Hugging Face kündigt SSH-Schlüsselwechsel am Hub an",
+              "verdict": "supported",
+              "reason": "Hostschlüsselankündigung von sicherem Vollzug getrennt. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ssh-post-quantum"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schlosssymbol zum angekündigten SSH-Hostschlüsselwechsel bei Hugging Face",
+              "verdict": "supported",
+              "reason": "Beschreibt das kubistische schloss-Motiv und das belegte Thema ohne zusätzliche Sachbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ssh-post-quantum"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"ssh-post-quantum\" \"RSA\" \"SHA-1\" \"optional\"",
+              "finding": "Original tatsächlich erneut gelesen: RSA mit SHA2 bleibt, SHA1-Signaturen abgewiesen. Sekundärtexte sind Wiedergaben, keine separate technische Bestätigung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ssh-post-quantum"
+              ]
+            },
+            {
+              "query": "\"Hugging Face\" \"December 9\" \"09:00\" \"known_hosts\"",
+              "finding": "CI-Abschnitt tatsächlich gelesen: Pins ändern, strenge Prüfung behalten. Mehrere Meldungen wiederholen denselben Zeitplan; kein flächendeckender Vollzug belegt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ssh-post-quantum"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "09.12.09UTC=10CET; Ankündigung statt Vollzug.",
+            "scopeAndQualifications": "Nur SSH, HTTPS/Token ausgenommen; eigene PQ-Schlüssel optional.",
+            "sourceIndependence": "Originalanbieter, keine unabhängige Prüfung sämtlicher Server.",
+            "contradictions": "SHA1-Signaturen nicht mit RSA-Schlüsseltypen verwechselt."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-3",
+      "contentHash": "a4b62d220754c12593eb2473b59d0e9f163009e2c53cd2e9d52aa202fb3b3566",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-09T08:42:28Z",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Ai2-Projektevaluation mit teilweise KI-gestützten Relevanzlabels, keine unabhängige Reproduktion oder allgemeine Überlegenheit. Eigene Dokumente und Suchaufgaben gesondert testen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Ai2 veröffentlicht SPECTER3 für Literatur- und Patentsuche",
+              "verdict": "supported",
+              "reason": "Ai2 stellt Modelle für wissenschaftliche und Patentsuche vor.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/specter3",
+                "https://allenai.org/papers/specter3"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Ai2 hat am 8. Dezember SPECTER3 und SPECTER-Bench vorgestellt: vier Embedding-Modelle sowie Daten und Evaluationscode für wissenschaftliche Suche und Patentrecherche.",
+              "verdict": "supported",
+              "reason": "Blog45/60/65 und Collection:08.12., vier Modelle, Daten/Evaluationscode.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/specter3",
+                "https://allenai.org/papers/specter3"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Modellfamilie reicht von 270 Millionen bis vier Milliarden Parametern; der Ansatz verarbeitet wissenschaftliche Volltexte bis 32.000 Token.",
+              "verdict": "supported",
+              "reason": "Blog65/70:270M bis4B und32.000Token; Reportabstract bestätigt Größen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/specter3",
+                "https://allenai.org/papers/specter3"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Benchmark umfasst auch Aufgaben, die nicht Teil des Trainings waren.",
+              "verdict": "supported",
+              "reason": "Blog95: explizite held-out tasks; kein allgemeiner Leistungsvorsprung behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/specter3",
+                "https://allenai.org/papers/specter3"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AI2 · SPECTER3",
+              "verdict": "supported",
+              "reason": "Kategorie benennt den belegten Urheber und Themenbereich: AI2 · SPECTER3.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/specter3",
+                "https://allenai.org/papers/specter3"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Ai2 veröffentlicht SPECTER3 für Literatur- und Patentsuche",
+              "verdict": "supported",
+              "reason": "Ai2 stellt Modelle für wissenschaftliche und Patentsuche vor. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/specter3",
+                "https://allenai.org/papers/specter3"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur Literatur- und Patentsuche mit den SPECTER3-Modellen von Ai2",
+              "verdict": "supported",
+              "reason": "Beschreibt das kubistische dokument-Motiv und das belegte Thema ohne zusätzliche Sachbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/specter3",
+                "https://allenai.org/papers/specter3"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-09T08:44:04+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Ai2-Projektevaluation mit teilweise KI-gestützten Relevanzlabels, keine unabhängige Reproduktion oder allgemeine Überlegenheit. Eigene Dokumente und Suchaufgaben gesondert testen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Ai2 veröffentlicht SPECTER3 für Literatur- und Patentsuche",
+              "verdict": "supported",
+              "reason": "Veröffentlichte Ressourcen, kein unabhängiger Qualitätssieg.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/specter3",
+                "https://allenai.org/papers/specter3"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Ai2 hat am 8. Dezember SPECTER3 und SPECTER-Bench vorgestellt: vier Embedding-Modelle sowie Daten und Evaluationscode für wissenschaftliche Suche und Patentrecherche.",
+              "verdict": "supported",
+              "reason": "Collection tatsächlich geöffnet: vier Karten; Report bestätigt Aufgaben und Größen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/specter3",
+                "https://allenai.org/papers/specter3"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Modellfamilie reicht von 270 Millionen bis vier Milliarden Parametern; der Ansatz verarbeitet wissenschaftliche Volltexte bis 32.000 Token.",
+              "verdict": "supported",
+              "reason": "Familienangabe, nicht jeder Variante identische Qualität oder Kontextausnutzung zugesagt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/specter3",
+                "https://allenai.org/papers/specter3"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Benchmark umfasst auch Aufgaben, die nicht Teil des Trainings waren.",
+              "verdict": "supported",
+              "reason": "Held-out-Evaluation nicht als unabhängige Replikation behandelt; KI-Labels begrenzen Aussagekraft.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/specter3",
+                "https://allenai.org/papers/specter3"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AI2 · SPECTER3",
+              "verdict": "supported",
+              "reason": "Kategorie benennt den belegten Urheber und Themenbereich: AI2 · SPECTER3.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/specter3",
+                "https://allenai.org/papers/specter3"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Ai2 veröffentlicht SPECTER3 für Literatur- und Patentsuche",
+              "verdict": "supported",
+              "reason": "Veröffentlichte Ressourcen, kein unabhängiger Qualitätssieg. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/specter3",
+                "https://allenai.org/papers/specter3"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur Literatur- und Patentsuche mit den SPECTER3-Modellen von Ai2",
+              "verdict": "supported",
+              "reason": "Beschreibt das kubistische dokument-Motiv und das belegte Thema ohne zusätzliche Sachbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/specter3",
+                "https://allenai.org/papers/specter3"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"SPECTER3\" \"held-out\" \"limitations\" model card",
+              "finding": "Original und Report tatsächlich gelesen: aufgabenabhängige Ergebnisse, KI-Relevanzlabels und Rückstand zum Reranker auf held-out Aufgaben; keine universelle Überlegenheit freigegeben.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/specter3",
+                "https://allenai.org/papers/specter3",
+                "https://huggingface.co/collections/allenai/specter3"
+              ]
+            },
+            {
+              "query": "\"SPECTER3\" \"32,000\" \"four\" models",
+              "finding": "Collection und Blog tatsächlich geöffnet: Modellfamilie bestätigt. Keine Erfolgsprozente übernommen; Kontextfenster nicht mit zuverlässiger Evidenzwiedergewinnung gleichgesetzt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/specter3",
+                "https://allenai.org/papers/specter3",
+                "https://huggingface.co/collections/allenai/specter3"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "08.12.;4Modelle;270M–4B;32.000Token bestätigt.",
+            "scopeAndQualifications": "Aufgabenbezogene Projektevaluation, keine allgemeine Qualitätsgarantie.",
+            "sourceIndependence": "Blog, Report und Karten desselben Ai2-Projekts.",
+            "contradictions": "Kein Prozentwert zwischen verschiedenen Testmengen vermischt; KI-Labels offengelegt."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-4",
+      "contentHash": "5ff78eddff2edff67325c0b2829388ce3fe9e78f47ac8fb0a60caab16db0ec84",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-09T08:42:28Z",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "Microsoft-Anbieterreferenz eines Labormusters. Kein geprüfter flächendeckender Rollout; Produktionsanpassungen erforderlich. Blogdaten08./03.12. abweichend, daher keine Tagesbehauptung. Repository nicht als gelesen/getestet verwendet."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Microsoft beschreibt Quellenkontrollen vor der Websuche von Agenten",
+              "verdict": "supported",
+              "reason": "Fachbeitrag beschreibt ein Labormuster, keine fertige Sicherheitszusage.",
+              "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442",
+                "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Ein Microsoft-Fachbeitrag beschreibt ein Labormuster, das Azure API Management vor Microsoft Web IQ schaltet.",
+              "verdict": "supported",
+              "reason": "Original29/160: APIM vor WebIQ, deployable lab.",
+              "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442",
+                "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Gateway kann Werkzeugaufrufe und Quellenauswahl für REST- und MCP-Zugriffe kontrollieren; Web-IQ-Scopes definieren erlaubte und ausgeschlossene Quellen.",
+              "verdict": "supported",
+              "reason": "Original43/71/91–105: REST/MCP-Policies und getrennte Quellenscopes.",
+              "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442",
+                "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Dokumentation begrenzt diese Quellenfilter auf Web- und News-Ergebnisse; sie gelten nicht automatisch für Browse, Bilder oder Videos.",
+              "verdict": "supported",
+              "reason": "Original106 und Scopes-Doku37: Filter nur Web/News, keine allgemeine Browse-/Bild-/Videogrenze.",
+              "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442",
+                "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "MICROSOFT · WEB IQ",
+              "verdict": "supported",
+              "reason": "Kategorie benennt den belegten Urheber und Themenbereich: MICROSOFT · WEB IQ.",
+              "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442",
+                "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Microsoft zeigt Quellenkontrollen für die Agenten-Websuche",
+              "verdict": "supported",
+              "reason": "Fachbeitrag beschreibt ein Labormuster, keine fertige Sicherheitszusage. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442",
+                "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zu Quellen- und Werkzeugkontrollen vor der Websuche von KI-Agenten",
+              "verdict": "supported",
+              "reason": "Beschreibt das kubistische schild-Motiv und das belegte Thema ohne zusätzliche Sachbehauptung.",
+              "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442",
+                "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-09T08:44:04+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "Microsoft-Anbieterreferenz eines Labormusters. Kein geprüfter flächendeckender Rollout; Produktionsanpassungen erforderlich. Blogdaten08./03.12. abweichend, daher keine Tagesbehauptung. Repository nicht als gelesen/getestet verwendet."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Microsoft beschreibt Quellenkontrollen vor der Websuche von Agenten",
+              "verdict": "supported",
+              "reason": "Labordarstellung ist keine globale Produktfreigabe.",
+              "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442",
+                "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Ein Microsoft-Fachbeitrag beschreibt ein Labormuster, das Azure API Management vor Microsoft Web IQ schaltet.",
+              "verdict": "supported",
+              "reason": "Original erneut gelesen: Produktionsanpassungen nötig, Repository nicht als getestet ausgegeben.",
+              "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442",
+                "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Gateway kann Werkzeugaufrufe und Quellenauswahl für REST- und MCP-Zugriffe kontrollieren; Web-IQ-Scopes definieren erlaubte und ausgeschlossene Quellen.",
+              "verdict": "supported",
+              "reason": "Scopes gelten pro Anfrage; Policy und Dienst müssen zusammenwirken.",
+              "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442",
+                "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Dokumentation begrenzt diese Quellenfilter auf Web- und News-Ergebnisse; sie gelten nicht automatisch für Browse, Bilder oder Videos.",
+              "verdict": "supported",
+              "reason": "Auto kann andere Antworttypen enthalten; Filter nicht auf alle Werkzeuge ausgeweitet.",
+              "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442",
+                "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "MICROSOFT · WEB IQ",
+              "verdict": "supported",
+              "reason": "Kategorie benennt den belegten Urheber und Themenbereich: MICROSOFT · WEB IQ.",
+              "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442",
+                "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Microsoft zeigt Quellenkontrollen für die Agenten-Websuche",
+              "verdict": "supported",
+              "reason": "Labordarstellung ist keine globale Produktfreigabe. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442",
+                "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zu Quellen- und Werkzeugkontrollen vor der Websuche von KI-Agenten",
+              "verdict": "supported",
+              "reason": "Beschreibt das kubistische schild-Motiv und das belegte Thema ohne zusätzliche Sachbehauptung.",
+              "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442",
+                "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Web Grounding for Enterprises\" \"Scopes\" \"Browse\" limitations",
+              "finding": "Original und Scopes-Doku erneut gelesen: Web/News-Beschränkung, MCP-Verbindung allein setzt keine Regeln; keine Sicherheit aller Webwerkzeuge behauptet.",
+              "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442",
+                "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes"
+              ]
+            },
+            {
+              "query": "\"Microsoft Web IQ\" \"scopeApplied\" \"production\" gateway",
+              "finding": "Original Produktionshinweis und Dokumentation geprüft: scopeApplied bestätigt keine globale Aktualität einer Definition. Artikel beschreibt Muster, nicht zertifizierte Gesamtarchitektur.",
+              "sourceUrls": [
+                "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442",
+                "https://learn.microsoft.com/en-us/web-iq/guides/create-scopes"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Beitragskopf08.12., Fußzeile03.12.; Text behauptet keinen exakten Veröffentlichungstag.",
+            "scopeAndQualifications": "Web/News-Filter; Produktionsdesign muss ergänzt werden.",
+            "sourceIndependence": "Microsoft-Blog/Doku, kein unabhängiger Labortest.",
+            "contradictions": "Repositorylink nicht lesbar, daher kein Test behauptet; Datumsabweichung ohne neue Rolloutbehauptung."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-5",
+      "contentHash": "2a345f1051b0c65dc511baa2d15e2438c0ba0e202372dcbdd0cf207ca0c977f2",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-09T08:42:28Z",
+          "reviewer": "Codex – tatsächlicher Quellenabgleich",
+          "limitations": [
+            "AWS-Angaben, kein unabhängiger Sicherheitsnachweis. Claims optional, keine automatische Härtung vorhandener Token; IdP und IAM-Vertrauen müssen zusammenpassen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS erweitert OIDC-Kontrollen für föderierte Rollen",
+              "verdict": "supported",
+              "reason": "AWS-Ankündigung betrifft zusätzliche OIDC-Kontrollen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 8. Dezember zusätzliche OIDC-Kontrollen für den Security Token Service angekündigt.",
+              "verdict": "supported",
+              "reason": "Original205–208:08.12.2026 und STS.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Über AWS-spezifische Claims in ausgestellten Token kann der Identitätsanbieter erlaubte IAM-Rollen sowie Namen und maximale Dauer der Rollensitzung vorgeben; STS wertet sie beim Aufruf von AssumeRoleWithWebIdentity aus.",
+              "verdict": "supported",
+              "reason": "Original207–208: roles/name/max duration aus namespaced claims bei AssumeRoleWithWebIdentity.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Claims sind optional, bestehende Integrationen funktionieren laut AWS ohne Änderungen weiter.",
+              "verdict": "supported",
+              "reason": "Original208 nennt Claims optional und bestehende Integrationen unverändert.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · STS",
+              "verdict": "supported",
+              "reason": "Kategorie benennt den belegten Urheber und Themenbereich: AWS · STS.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS erweitert OIDC-Kontrollen für föderierte Rollen",
+              "verdict": "supported",
+              "reason": "AWS-Ankündigung betrifft zusätzliche OIDC-Kontrollen. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zu OIDC-Token, Rollen und Sitzungskontrollen im AWS Security Token Service",
+              "verdict": "supported",
+              "reason": "Beschreibt das kubistische schild-Motiv und das belegte Thema ohne zusätzliche Sachbehauptung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-09T08:44:04+00:00",
+          "reviewer": "Codex – gesonderte kritische Gegenprüfung desselben Workflows",
+          "limitations": [
+            "AWS-Angaben, kein unabhängiger Sicherheitsnachweis. Claims optional, keine automatische Härtung vorhandener Token; IdP und IAM-Vertrauen müssen zusammenpassen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS erweitert OIDC-Kontrollen für föderierte Rollen",
+              "verdict": "supported",
+              "reason": "Ankündigung zusätzlicher Kontrollen, kein erstmaliges OIDC erfunden.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 8. Dezember zusätzliche OIDC-Kontrollen für den Security Token Service angekündigt.",
+              "verdict": "supported",
+              "reason": "08.12. bestätigt; ältere Rollenbindung bereits beschrieben, nicht deren erstmaliger Start behauptet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Über AWS-spezifische Claims in ausgestellten Token kann der Identitätsanbieter erlaubte IAM-Rollen sowie Namen und maximale Dauer der Rollensitzung vorgeben; STS wertet sie beim Aufruf von AssumeRoleWithWebIdentity aus.",
+              "verdict": "supported",
+              "reason": "API-Doku bestätigt Rollen/Name und Rollenvertrauen; optionale Kontrollen ersetzen keine IAM-Policies.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Claims sind optional, bestehende Integrationen funktionieren laut AWS ohne Änderungen weiter.",
+              "verdict": "supported",
+              "reason": "Optional bleibt optional; keine automatische Härtung ohne IdP-Konfiguration behauptet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · STS",
+              "verdict": "supported",
+              "reason": "Kategorie benennt den belegten Urheber und Themenbereich: AWS · STS.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS erweitert OIDC-Kontrollen für föderierte Rollen",
+              "verdict": "supported",
+              "reason": "Ankündigung zusätzlicher Kontrollen, kein erstmaliges OIDC erfunden. Verkürzte Vorschau erhält diesen begrenzten Kern.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zu OIDC-Token, Rollen und Sitzungskontrollen im AWS Security Token Service",
+              "verdict": "supported",
+              "reason": "Beschreibt das kubistische schild-Motiv und das belegte Thema ohne zusätzliche Sachbehauptung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"STS\" \"OIDC\" \"December 8, 2026\" \"claims\"",
+              "finding": "Original und API-Referenz tatsächlich gelesen: konkrete zusätzliche Claims; überwiegend Kopien der Ankündigung. Älterer Fachbeitrag zeigt Rollenclaim schon im Juli, daher kein erstmaliger Beginn dieses Teilmechanismus behauptet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+                "https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRoleWithWebIdentity.html",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_iam-condition-keys.html"
+              ]
+            },
+            {
+              "query": "\"AssumeRoleWithWebIdentity\" \"maximum duration\" \"optional\" claims",
+              "finding": "API-Referenz und IAM-Schlüssel-Doku gelesen: Rollenvertrauen weiterhin nötig, Claim kann Rolle begrenzen. Keine pauschale Berechtigungsreduzierung aller bestehenden Token.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+                "https://docs.aws.amazon.com/STS/latest/APIReference/API_AssumeRoleWithWebIdentity.html",
+                "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_iam-condition-keys.html"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "08.12.-Ankündigung bestätigt; keine freie Dauerzahl erfunden.",
+            "scopeAndQualifications": "Optional und konfigurationsabhängig, nicht automatisch LeastPrivilege.",
+            "sourceIndependence": "AWS-Original und AWS-Doku; Kopien keine unabhängige Bestätigung.",
+            "contradictions": "Älterer Rollenclaim-Bericht von zusätzlicher heutiger Ankündigung getrennt."
+          }
+        }
+      ]
     }
   ]
 }
