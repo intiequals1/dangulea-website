@@ -2,6 +2,76 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-12-09-1",
+      "date": "2026-12-09",
+      "number": 1,
+      "title": "SAP ordnet Beratungsleistungen für ERP-Transformationen neu",
+      "text": "Fakten: SAP beschreibt am 9. Dezember eine Neuordnung seiner Professional Services entlang von sechs Transformationspfaden, darunter Implementierung, Migration und Datenmanagement. Laut Anbieter sind 28 neue, abgegrenzte Leistungen verfügbar. Mehr als 50 bisherige Angebote sollen im Januar 2027 aus dem Portfolio genommen werden.\nEinordnung: Für ERP- und Architekturverantwortliche betrifft die Änderung Auswahl und Beauftragung von Transformationsunterstützung. Laufende Vorhaben sollten die passenden Leistungen und Übergänge mit SAP klären; aus einer Portfolioankündigung folgt keine pauschale Beendigung bestehender Kundenverträge. Grundlage ist ausschließlich die Herstellerdarstellung, kein unabhängiger Nachweis besserer Projektergebnisse.\nQuellen: https://news.sap.com/2026/12/whats-new-in-sap-services-and-support-ai/",
+      "og": {
+        "og_kategorie": "SAP · PROFESSIONAL SERVICES",
+        "og_titel": "SAP ordnet Beratungsleistungen für ERP-Transformationen neu",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zur Neuordnung von SAP-Beratungsleistungen für ERP-Transformationen"
+      }
+    },
+    {
+      "id": "2026-12-09-2",
+      "date": "2026-12-09",
+      "number": 2,
+      "title": "Hugging Face kündigt SSH-Schlüsselwechsel für den Hub an",
+      "text": "Fakten: Hugging Face hat für den 9. Dezember um 09:00 UTC, also 10:00 Uhr in Wien, einen Wechsel der SSH-Hostschlüssel für Git, Spaces und Jobs angekündigt. HTTPS-Zugriffe und Token sind davon nicht betroffen. Laut Anbieter bleibt die Nutzung persönlicher Ed25519-, ECDSA- und RSA-Schlüssel möglich; abgewiesen werden insbesondere RSA-Signaturen mit SHA-1.\nEinordnung: Für Modell- und Datenpipelines mit fest hinterlegten Hostschlüsseln kann der Wechsel CI-Aufträge unterbrechen. Neue Fingerabdrücke sind anhand der offiziellen Veröffentlichung zu prüfen; die strenge Hostprüfung sollte aktiv bleiben. Der Beitrag berichtet die Anbieterankündigung und bestätigt keinen bereits abgeschlossenen Wechsel sämtlicher Server. Post-Quanten-Schlüssel für das eigene Konto sind optional.\nQuellen: https://huggingface.co/blog/ssh-post-quantum",
+      "og": {
+        "og_kategorie": "HUGGING FACE · SSH",
+        "og_titel": "Hugging Face kündigt SSH-Schlüsselwechsel am Hub an",
+        "og_fakten": [],
+        "og_icon": "schloss",
+        "og_alt": "Kubistische Karte mit Schlosssymbol zum angekündigten SSH-Hostschlüsselwechsel bei Hugging Face"
+      }
+    },
+    {
+      "id": "2026-12-09-3",
+      "date": "2026-12-09",
+      "number": 3,
+      "title": "Ai2 veröffentlicht SPECTER3 für Literatur- und Patentsuche",
+      "text": "Fakten: Ai2 hat am 8. Dezember SPECTER3 und SPECTER-Bench vorgestellt: vier Embedding-Modelle sowie Daten und Evaluationscode für wissenschaftliche Suche und Patentrecherche. Die Modellfamilie reicht von 270 Millionen bis vier Milliarden Parametern; der Ansatz verarbeitet wissenschaftliche Volltexte bis 32.000 Token. Der Benchmark umfasst auch Aufgaben, die nicht Teil des Trainings waren.\nEinordnung: Für Forschungsagenten und wissensgestützte Anwendungen ist die Qualität der Belegsuche vor der Antworterzeugung entscheidend. Längere Dokumente und getrennte Testaufgaben schaffen konkrete Prüfpunkte, garantieren aber keine vollständige oder fachlich richtige Antwort. Ergebnisse und Relevanzlabels stammen aus der Projektevaluation, teilweise mit KI-Unterstützung; eine unabhängige Reproduktion oder allgemeine Überlegenheit wird nicht behauptet.\nQuellen: https://huggingface.co/blog/allenai/specter3 | https://allenai.org/papers/specter3",
+      "og": {
+        "og_kategorie": "AI2 · SPECTER3",
+        "og_titel": "Ai2 veröffentlicht SPECTER3 für Literatur- und Patentsuche",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zur Literatur- und Patentsuche mit den SPECTER3-Modellen von Ai2"
+      }
+    },
+    {
+      "id": "2026-12-09-4",
+      "date": "2026-12-09",
+      "number": 4,
+      "title": "Microsoft beschreibt Quellenkontrollen vor der Websuche von Agenten",
+      "text": "Fakten: Ein Microsoft-Fachbeitrag beschreibt ein Labormuster, das Azure API Management vor Microsoft Web IQ schaltet. Das Gateway kann Werkzeugaufrufe und Quellenauswahl für REST- und MCP-Zugriffe kontrollieren; Web-IQ-Scopes definieren erlaubte und ausgeschlossene Quellen. Die Dokumentation begrenzt diese Quellenfilter auf Web- und News-Ergebnisse; sie gelten nicht automatisch für Browse, Bilder oder Videos.\nEinordnung: Für Unternehmensagenten gehören Quellenregeln in durchsetzbare Schnittstellenkontrollen statt allein in den Prompt. Der Beitrag beschreibt eine Anbieterreferenz, keinen neu belegten flächendeckenden Produktrollout. Das Beispiel muss für produktive Identitäten, Netzwerke und Überwachung angepasst werden; eine erlaubte Quelle garantiert weder deren Auffindbarkeit noch die sachliche Richtigkeit ihrer Inhalte.\nQuellen: https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/web-grounding-for-enterprises/4578442 | https://learn.microsoft.com/en-us/web-iq/guides/create-scopes",
+      "og": {
+        "og_kategorie": "MICROSOFT · WEB IQ",
+        "og_titel": "Microsoft zeigt Quellenkontrollen für die Agenten-Websuche",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zu Quellen- und Werkzeugkontrollen vor der Websuche von KI-Agenten"
+      }
+    },
+    {
+      "id": "2026-12-09-5",
+      "date": "2026-12-09",
+      "number": 5,
+      "title": "AWS erweitert OIDC-Kontrollen für föderierte Rollen",
+      "text": "Fakten: AWS hat am 8. Dezember zusätzliche OIDC-Kontrollen für den Security Token Service angekündigt. Über AWS-spezifische Claims in ausgestellten Token kann der Identitätsanbieter erlaubte IAM-Rollen sowie Namen und maximale Dauer der Rollensitzung vorgeben; STS wertet sie beim Aufruf von AssumeRoleWithWebIdentity aus. Die Claims sind optional, bestehende Integrationen funktionieren laut AWS ohne Änderungen weiter.\nEinordnung: Für föderierte Entwicklungs- und Automatisierungszugänge wird damit die Bindung eines Token an vorgesehene Rollen und Sitzungseigenschaften fachlich relevant. Die Herstellerankündigung bedeutet keine automatische Härtung aller vorhandenen Token: Identitätsanbieter, Rollenvertrauen und Durchsetzung müssen zusammenpassen. Es handelt sich um AWS-Angaben, keinen unabhängigen Sicherheitsnachweis und keinen Ersatz für die Prüfung eigener Berechtigungen.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+      "og": {
+        "og_kategorie": "AWS · STS",
+        "og_titel": "AWS erweitert OIDC-Kontrollen für föderierte Rollen",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zu OIDC-Token, Rollen und Sitzungskontrollen im AWS Security Token Service"
+      }
+    },
+    {
       "id": "2026-12-08-1",
       "date": "2026-12-08",
       "number": 1,
