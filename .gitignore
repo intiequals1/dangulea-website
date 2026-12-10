@@ -46,3 +46,6 @@ __pycache__/
 *.secret
 secrets/
 credentials/
+
+# Reproducible news image cache (never a deployment artifact)
+.cache/news-images/
