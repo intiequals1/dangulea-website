@@ -207,6 +207,23 @@
             "url": "https://www.defensie.nl/nieuws/20261022-defensie-zet-volgende-stap-in-cloudstrategie"
           }
         ]
+      },
+      {
+        "id": "power-platform-developer-umgebungen",
+        "date": "2026-12-10",
+        "title": "Power Platform: Ende der kostenlosen Developer-Umgebungen",
+        "summary": "Microsoft stellt den kostenlosen Power Apps Developer Plan und die nicht verwalteten (unmanaged) Developer-Umgebungen ein. Seit 15. November 2026 lassen sich keine neuen nicht verwalteten Developer-Umgebungen mehr anlegen. Ab 15. Dezember 2026 werden bestehende nicht verwaltete Developer-Umgebungen ausgesetzt, ab 15. Jänner 2027 gelöscht; Apps, Flows und Daten darin gehen dann verloren, wenn sie nicht vorher gesichert wurden. Verwaltete Developer-Umgebungen (Managed Environments mit passender Lizenz) sowie Produktions- und Sandbox-Umgebungen sind nicht betroffen. Microsoft nennt als Wege, die Umgebung in eine Managed Environment umzuwandeln, eine Testumgebung zu nutzen oder Lösungen zu exportieren und in eine andere Umgebung zu importieren. Für Schulungen und Prototypen mit Power Apps oder Power Automate heißt das: Übungsumgebungen müssen künftig lizenziert oder bewusst als Testumgebung geplant werden; dies ist eine fachliche Ableitung.",
+        "relevance": "Fassung vom 2026-12-10 (Europe/Vienna); ergänzt aus dem Skill-Radar anhand der Microsoft-Dokumentation zum Entwicklerplan.",
+        "sources": [
+          {
+            "title": "Microsoft Learn – Power Apps-Entwicklerplanhandbuch (Hinweis zur Abkündigung, Stichtage)",
+            "url": "https://learn.microsoft.com/de-de/power-platform/developer/plan"
+          },
+          {
+            "title": "Ergänzend: Spiegel der Message-Center-Meldung MC1515303 (Zeitplan und empfohlene Schritte)",
+            "url": "https://mc.merill.net/message/MC1515303"
+          }
+        ]
       }
     ]
   },
