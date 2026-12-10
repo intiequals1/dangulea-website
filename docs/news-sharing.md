@@ -46,6 +46,22 @@ Für neue oder inhaltlich geänderte Meldungen gilt vor der Archiv-Synchronisier
 
 Der tägliche Codex-Auftrag recherchiert die News und erstellt den PR mit der vorhandenen GitHub-Anmeldung. GitHub Pages verwendet die Quelle **GitHub Actions**. Der Checkname bleibt mit dem Ruleset `Protect main` kompatibel. GitHubs Option **Allow auto-merge** und zusätzliche Actions-Schreibrechte sind für diesen Ablauf nicht erforderlich.
 
+## Wiederverwendung unveränderter Bilder
+
+Der Bildgenerator speichert fertig erzeugte PNGs in `.cache/news-images/` außerhalb von `dist`. Ein weiterer Build übernimmt ausschließlich Einträge mit identischem Artikelinhalt, Bildformat, PoC-Hinweis, Renderer, Schriften, Hintergrund und Rendering-Umgebung (Python/Pillow und Bildbibliotheken). Prüfsumme, PNG-Decodierung, Maße und PoC-Metadaten werden vor der Wiederverwendung geprüft. Fehlende oder beschädigte Einträge werden regulär neu erzeugt. Ein nicht beschreibbarer Cache verhindert die normale Bilderzeugung nicht; Fehler beim eigentlichen Rendern stoppen weiterhin den Build.
+
+Die vollständige Artefaktprüfung, alle negativen Tests, beide Faktencheck-Stufen, der PR-Check und die vollständige Live-Prüfung bleiben verpflichtend. Der Cache ist kein Freigabenachweis. Artikel-URLs, Bildadressen, PNG-Kompression und Layout bleiben gleich. `python3 scripts/render-news-images.py --no-cache` erzwingt eine vollständige Neuberechnung zum Vergleich.
+
+GitHub Actions stellt den Bildcache vor dem Build wieder her. Nur ein erfolgreich validierter Build auf `main` speichert neue Einträge; PRs lesen lediglich den bisherigen Cache. Cache-Ausfälle führen zur normalen Neuberechnung. Der Cache-Schlüssel wechselt bei Änderungen der Zeichenlogik und Bildressourcen. PR und Merge bauen und prüfen weiterhin ihren eigenen Stand, sodass keine ungeprüften PR-Artefakte veröffentlicht werden.
+
+Für mehrere lokale Tages-Worktrees kann vor dem Build mit `NEWS_IMAGE_CACHE_DIR` ein gemeinsamer, ausschließlich für News-Bilder verwendeter Ordner gesetzt werden. Er gehört nicht in Git und enthält nur die ohnehin öffentlichen Bilddaten. Ein leerer Cache ist jederzeit zulässig; der erste Lauf erzeugt das vollständige Archiv neu. Ein kalter und ein warmer Build müssen unter derselben Rendering-Umgebung bytegleiche Ausgabedateien erzeugen.
+
+### Vergleich am 10.12.2026
+
+Auf derselben lokalen Umgebung (Python 3.14, Pillow 13.0.0) wurden ein leerer und ein gefüllter Cache gegen den unveränderten Build des Merge-Commits `3315029a513669d65d51e0a33493f4e3221edad1` geprüft. Alle 1.107 Dateien in `dist` waren in beiden Durchgängen nach Dateipfad und SHA-256 bytegleich, darunter sämtliche 710 News-PNGs. Die Laufzeit von `pnpm build` betrug 221,78 Sekunden ohne vorhandene Cache-Einträge und 14,03 Sekunden mit 710 wiederverwendeten News-Bildern. Das entspricht rund 94 % weniger lokaler Buildzeit; es ist keine Messung der gesamten Recherche oder eine zugesicherte GitHub-Laufzeit.
+
+42 Node-Tests, 10 Python-Tests, der vollständige Build, alle neun absichtlich beschädigten Artefaktfälle, ESLint und `git diff --check` waren erfolgreich. Zur Wiederholung vor der Änderung die SHA-256-Werte aller `dist`-Dateien nach relativem Pfad sichern; danach zuerst mit leerem `.cache/news-images` bauen, erneut unverändert bauen und beide vollständigen Dateilisten und Prüfsummen mit der Ausgangsfassung vergleichen. Laufzeiten nur in derselben Umgebung vergleichen.
+
 ## Kubistische Vorschaugrafiken
 
 Für neue Ausgaben erzeugt die News-Redaktion zusätzlich zum Meldungstext je Meldung ein JSON-Objekt aus den Quellenaussagen. In `public/news-updates.json` steht dafür neben `date`, `title` und `text` das Array `og` in der Reihenfolge der nummerierten Meldungen. Die Meldungstexte bleiben im bisherigen Format. Ein Eintrag sieht beispielsweise so aus:

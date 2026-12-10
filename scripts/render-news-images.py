@@ -1,9 +1,14 @@
 """Deterministic, local typography; no external images, fonts or API keys."""
+import argparse
+import hashlib
+import io
 import json
+import os
+import platform
 from functools import lru_cache
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageOps
+from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageOps, __version__ as pillow_version, features
 from PIL.PngImagePlugin import PngInfo
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -214,17 +219,91 @@ def render(article, story=False):
     return image
 
 
+def renderer_fingerprint(root=ROOT):
+    """Invalidate reuse when drawing code, assets or rendering libraries change."""
+    dependencies = [root / 'scripts/render-news-images.py',
+                    root / 'scripts/requirements-news.txt',
+                    root / 'scripts/assets/news-cubist.jpg',
+                    root / 'src/content/news-disclosure.json',
+                    *sorted((root / 'scripts/fonts').glob('*'))]
+    digest = hashlib.sha256()
+    runtime = [platform.python_version(), platform.system(), platform.machine(),
+               pillow_version, {name: features.version(name) for name in sorted(features.get_supported())}]
+    digest.update(json.dumps(runtime, sort_keys=True).encode())
+    for path in dependencies:
+        if path.is_file():
+            digest.update(str(path.relative_to(root)).encode())
+            digest.update(hashlib.sha256(path.read_bytes()).digest())
+    return digest.hexdigest()
+
+
+def image_cache_key(article, story, fingerprint):
+    payload = json.dumps([fingerprint, article, story, DISCLOSURE],
+                         ensure_ascii=False, sort_keys=True, separators=(',', ':'))
+    return hashlib.sha256(payload.encode()).hexdigest()
+
+
+def cached_image(cache_dir, key, story):
+    """A cache entry is a hint, never a replacement for the release validator."""
+    try:
+        metadata = json.loads((cache_dir / f'{key}.json').read_text())
+        data = (cache_dir / f'{key}.png').read_bytes()
+        if metadata != {'key': key, 'sha256': hashlib.sha256(data).hexdigest()}:
+            return None
+        with Image.open(io.BytesIO(data)) as image:
+            if (image.format != 'PNG' or image.size != ((1080, 1920) if story else (1200, 630))
+                    or image.info.get('news_poc') != DISCLOSURE['label']
+                    or image.info.get('news_workflow') != DISCLOSURE['summary']):
+                return None
+            image.verify()
+        with Image.open(io.BytesIO(data)) as image:
+            image.load()
+        return data
+    except (OSError, ValueError, SyntaxError):
+        return None
+
+
+def render_png(article, story):
+    info = PngInfo()
+    info.add_text('news_poc', DISCLOSURE['label'])
+    info.add_text('news_workflow', DISCLOSURE['summary'])
+    output = io.BytesIO()
+    render(article, story).save(output, 'PNG', optimize=True, pnginfo=info)
+    return output.getvalue()
+
+
+def write_image(article, story, path, cache_dir, fingerprint):
+    key = image_cache_key(article, story, fingerprint)
+    data = cached_image(cache_dir, key, story) if cache_dir is not None else None
+    reused = data is not None
+    if data is None:
+        data = render_png(article, story)
+        if cache_dir is not None:
+            try:
+                cache_dir.mkdir(parents=True, exist_ok=True)
+                (cache_dir / f'{key}.png').write_bytes(data)
+                (cache_dir / f'{key}.json').write_text(json.dumps({
+                    'key': key, 'sha256': hashlib.sha256(data).hexdigest()}))
+            except OSError as error:
+                print(f'Bildcache nicht beschreibbar; regulär erzeugtes Bild wird geprüft: {error}')
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(data)
+    return reused
+
+
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--no-cache', action='store_true', help='Render every image from scratch')
+    args = parser.parse_args()
+    cache_dir = None if args.no_cache else Path(os.environ.get('NEWS_IMAGE_CACHE_DIR', ROOT / '.cache/news-images'))
+    fingerprint = renderer_fingerprint()
     articles = json.loads((ROOT / 'src/generated/news-articles.json').read_text())
+    reused = 0
     for article in articles:
         for key, story in [('ogImage', False), ('storyImage', True)]:
-            path = ROOT / 'dist' / article[key].lstrip('/')
-            path.parent.mkdir(parents=True, exist_ok=True)
-            info = PngInfo()
-            info.add_text('news_poc', DISCLOSURE['label'])
-            info.add_text('news_workflow', DISCLOSURE['summary'])
-            render(article, story).save(path, 'PNG', optimize=True, pnginfo=info)
-    print(f'News-Bilder erzeugt: {len(articles)} × (1200×630 und 1080×1920)')
+            reused += write_image(article, story, ROOT / 'dist' / article[key].lstrip('/'), cache_dir, fingerprint)
+    print(f'News-Bilder: {len(articles) * 2 - reused} neu erzeugt, {reused} unverändert wiederverwendet; '
+          f'{len(articles)} × (1200×630 und 1080×1920), vollständige Validierung folgt')
 
 
 if __name__ == '__main__':
