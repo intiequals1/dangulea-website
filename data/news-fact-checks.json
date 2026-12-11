@@ -31265,6 +31265,1012 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-11-1",
+      "contentHash": "50e182093ac6b2b98d639285f9f8cb33958c8b40786e652cc116218c9e1d8cab",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-11T10:21:20Z",
+          "reviewer": "Codex-Rechercheagent: Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Arbeit stammt von SAP-Autoren.",
+            "Ihre Konsistenzgarantie gilt nur, soweit die APIs alle relevanten Regeln vollständig durchsetzen; realistische Datenverteilungen sind damit nicht automatisch gesichert."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "SAP untersucht API-Simulationen für synthetische Unternehmensdaten",
+              "verdict": "supported",
+              "reason": "SAPs am 10. Dezember veröffentlichte NeurIPS-Übersicht erläutert ausdrücklich Synthesis Through Simulation. Überschrift beschreibt den Forschungsansatz und behauptet keine ausgelieferte Produktfunktion.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+                "https://arxiv.org/pdf/2610.10549"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "SAP hat am 10. Dezember im Rahmen seiner NeurIPS-Forschungsübersicht Synthesis Through Simulation erläutert.",
+              "verdict": "supported",
+              "reason": "Der gelesene SAP-Beitrag ist auf 10. Dezember 2026 datiert und enthält einen eigenen Abschnitt zur genannten Originalarbeit; die Konferenzdarstellung ist der aktuelle Anlass.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+                "https://arxiv.org/pdf/2610.10549"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Dabei erzeugt ein KI-Agent Daten über Operationen in simulierten Unternehmenssystemen; die APIs prüfen hinterlegte Geschäftsregeln vor Datenänderungen.",
+              "verdict": "supported",
+              "reason": "Originalarbeit, Abstract und Einleitung: Der Agent führt Operationen gegen policy-enforcing APIs simulierter Unternehmensumgebungen aus. Die Schnittstellen prüfen Regeln vor dem Commit; kein direktes Schreiben beliebiger Tabellenzeilen behauptet.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+                "https://arxiv.org/pdf/2610.10549"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut Originalarbeit benötigt der Ansatz keinen Zugriff auf das Datenbankschema.",
+              "verdict": "supported",
+              "reason": "Im Abstract und in der Einleitung steht ausdrücklich schema-free und kein Zugriff auf zugrunde liegende Datenbankschemas. Die Aussage bleibt auf den Forschungsansatz begrenzt.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+                "https://arxiv.org/pdf/2610.10549"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SAP · SYNTHETISCHE DATEN",
+              "verdict": "supported",
+              "reason": "SAP ist die ausgewiesene Autorenorganisation des Papers; die Kategorie bezeichnet synthetische Daten als Forschungsthema, kein neues Produkt.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+                "https://arxiv.org/pdf/2610.10549"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "SAP erforscht Testdaten aus API-Simulationen",
+              "verdict": "supported",
+              "reason": "Der Grafiktitel bleibt bei Forschung über Testdaten aus API-Simulationen. Er ergänzt weder Leistungszahlen noch eine allgemeine Produktionsfreigabe.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+                "https://arxiv.org/pdf/2610.10549"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu SAP-Forschung über synthetische Daten aus API-Simulationen",
+              "verdict": "supported",
+              "reason": "Alternativtext beschreibt Zahnradsymbol und das belegte Simulationsthema; keine realen Kundendaten oder Personen werden dargestellt.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+                "https://arxiv.org/pdf/2610.10549"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-11T10:25:03Z",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Arbeit stammt von SAP-Autoren.",
+            "Ihre Konsistenzgarantie gilt nur, soweit die APIs alle relevanten Regeln vollständig durchsetzen; realistische Datenverteilungen sind damit nicht automatisch gesichert."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "SAP untersucht API-Simulationen für synthetische Unternehmensdaten",
+              "verdict": "supported",
+              "reason": "Gegenprüfung gegen Paperfassung und Projekt-README: Der Ansatz ist bereits im Oktober dokumentiert. Die endgültige Meldung kennzeichnet die NeurIPS-Darstellung als aktuellen Anlass und macht keine neue Produktfreigabe daraus.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+                "https://arxiv.org/pdf/2610.10549",
+                "https://github.com/SAP/synthesis-through-simulation"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "SAP hat am 10. Dezember im Rahmen seiner NeurIPS-Forschungsübersicht Synthesis Through Simulation erläutert.",
+              "verdict": "supported",
+              "reason": "Konferenzübersicht vom 10. Dezember und Paper vom 17. Oktober sind unterschiedliche Datierungen. Beide werden im Artikel ausdrücklich auseinandergehalten.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+                "https://arxiv.org/pdf/2610.10549",
+                "https://github.com/SAP/synthesis-through-simulation"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Dabei erzeugt ein KI-Agent Daten über Operationen in simulierten Unternehmenssystemen; die APIs prüfen hinterlegte Geschäftsregeln vor Datenänderungen.",
+              "verdict": "supported",
+              "reason": "README bestätigt Policy-Gate vor jedem Write. Paper Abschnitt Limitations begrenzt Gültigkeit auf vollständig implementierte Geschäftsregeln; diese Einschränkung steht im Artikel, kein allumfassender Validitätsbeweis für reale ERP-Systeme.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+                "https://arxiv.org/pdf/2610.10549",
+                "https://github.com/SAP/synthesis-through-simulation"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut Originalarbeit benötigt der Ansatz keinen Zugriff auf das Datenbankschema.",
+              "verdict": "supported",
+              "reason": "Schemafreiheit betrifft das Datenbankschema, nicht fehlende APIs oder fehlende Validierungslogik. Der Artikel behauptet keinen Betrieb ohne vorbereitete Umgebung.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+                "https://arxiv.org/pdf/2610.10549",
+                "https://github.com/SAP/synthesis-through-simulation"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SAP · SYNTHETISCHE DATEN",
+              "verdict": "supported",
+              "reason": "SAP-Autorschaft und synthetische Daten bleiben belegt. Ein Forschungsrepository wird nicht als unabhängige Bestätigung oder zertifiziertes SAP-Angebot behandelt.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+                "https://arxiv.org/pdf/2610.10549",
+                "https://github.com/SAP/synthesis-through-simulation"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "SAP erforscht Testdaten aus API-Simulationen",
+              "verdict": "supported",
+              "reason": "Kurzfassung behauptet Forschung statt Versand einer Kundenfunktion und vermeidet die ungeprüfte Übertragung von Benchmarkzahlen in reale Kundenprojekte.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+                "https://arxiv.org/pdf/2610.10549",
+                "https://github.com/SAP/synthesis-through-simulation"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu SAP-Forschung über synthetische Daten aus API-Simulationen",
+              "verdict": "supported",
+              "reason": "Die Illustration benennt nur das geprüfte Thema und ein Symbol. Kein Messresultat und keine garantierte Realitätsnähe werden in den Alt-Text eingeführt.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+                "https://arxiv.org/pdf/2610.10549",
+                "https://github.com/SAP/synthesis-through-simulation"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Synthesis Through Simulation\" limitations \"API\" \"October\"",
+              "finding": "Gezielte Suche nach Datierung und Grenzen lieferte keinen zusätzlichen unabhängigen Gegenbeleg. Original-PDF tatsächlich gelesen: Fassung vom 17. Oktober; Abschnitt 6 nennt ausdrücklich vollständige API-Regelabdeckung als Voraussetzung und Bias bei Verteilungen.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+                "https://arxiv.org/pdf/2610.10549",
+                "https://github.com/SAP/synthesis-through-simulation"
+              ]
+            },
+            {
+              "query": "\"SAP\" \"Synthesis Through Simulation\" \"production\" privacy",
+              "finding": "Suche nach produktivem Einsatz und Datenschutz ergab keinen hier überprüften unabhängigen Produktivnachweis. Das SAP-Repository wurde tatsächlich gelesen: simulierte Systeme, Policy-Gate, kein Datenbankschema für den Agenten. Forschung wird nicht zu einer produktiven Datenschutzgarantie aufgewertet.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/",
+                "https://arxiv.org/pdf/2610.10549",
+                "https://github.com/SAP/synthesis-through-simulation"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "SAP-Beitrag vom 10. Dezember und Paperfassung vom 17. Oktober 2026 unterschieden. Keine Prozentwerte oder aktuelle Zahl ausgelieferter Simulationen übernommen.",
+            "scopeAndQualifications": "Konsistenz setzt vollständige Regeln in der API voraus. Reale Datenverteilung und universelle Produktionstauglichkeit werden nicht garantiert.",
+            "sourceIndependence": "SAP-Beitrag, SAP-Autorenpaper und SAP-Repository gehören zum selben Forschungsprojekt. Keine unabhängige Replikation oder Kundenabnahme belegt.",
+            "contradictions": "Repository nennt aktuell elf Umgebungen, Paper zehn; keine dieser versionsabhängigen Zahlen wird übernommen. Die Aussagen zu API-Gate und Schemafreiheit sind konsistent, die Altersgrenze des Papers ist sichtbar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-2",
+      "contentHash": "9501a0e7ceca1106b36962842c63a224e605a342f9c18c89a60e2caa49a9e196",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-11T10:21:20Z",
+          "reviewer": "Codex-Rechercheagent: Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Frist beginnt nicht mit dieser politischen Einigung.",
+            "Ein konkreter Ausgabetermin steht damit noch nicht fest; die Meldung beschreibt keine bereits gestartete allgemeine Nutzung und keine heute geltende neue Annahmepflicht."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU-Rat meldet politische Einigung zum digitalen Euro",
+              "verdict": "supported",
+              "reason": "Die gelesene Ratsmitteilung meldet eine politische Einigung von Rat und Parlament. Die Überschrift schreibt die Meldung ausdrücklich dem EU-Rat zu und behauptet kein bereits geltendes neues Zahlungsmittel.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Der EU-Rat hat am 10. Dezember eine politische Einigung mit dem Europäischen Parlament zum Rechtsrahmen des digitalen Euro gemeldet.",
+              "verdict": "supported",
+              "reason": "Die Ratsmitteilung ist auf 10. Dezember 2026, 02:30 datiert und meldet das Ergebnis der Verhandlungen. Der Fakt betrifft das Datum der Mitteilung.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Texte müssen noch formal bestätigt werden; über die Erstausgabe entscheidet die Europäische Zentralbank.",
+              "verdict": "supported",
+              "reason": "Abschnitt Next steps verlangt formale Bestätigung der Texte durch beide Institutionen und überlässt die Erstausgabe der EZB. Die tatsächlich gelesene EZB-FAQ Q15/Q18 bestätigt diese Abfolge.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Vereinbarung sieht für Unternehmen eine Frist von 18 Monaten ab der ersten öffentlichen Einführung vor, um die Annahme an physischen Verkaufsstellen umzusetzen.",
+              "verdict": "supported",
+              "reason": "Die Ratsmitteilung nennt ausdrücklich 18 Monate ab erster Einführung für öffentliche Nutzung zur Annahme an physischen Verkaufsstellen. Die Meldung formuliert dies als Inhalt der Vereinbarung, nicht als heute laufende Frist.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · ZAHLUNGSINFRASTRUKTUR",
+              "verdict": "supported",
+              "reason": "Die Kategorie ordnet den EU-Rechtsrahmen der Zahlungsinfrastruktur zu. Die EZB-FAQ erläutert Standards, Zahlungsdienstleister und Abwicklung; der Fachbezug ist konkret.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU-Rat meldet politische Einigung zum digitalen Euro",
+              "verdict": "supported",
+              "reason": "Der Grafiktitel bleibt bei der politischen Meldung des EU-Rats und behauptet weder finale Verabschiedung noch einen festen Ausgabetermin.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur politischen Einigung über die Infrastruktur des digitalen Euro",
+              "verdict": "supported",
+              "reason": "Dokumentsymbol illustriert die politische Infrastrukturvereinbarung. Der Alt-Text zeigt keine Währung als schon verfügbar und nennt keinen fiktiven Einführungstermin.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-11T10:25:03Z",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Frist beginnt nicht mit dieser politischen Einigung.",
+            "Ein konkreter Ausgabetermin steht damit noch nicht fest; die Meldung beschreibt keine bereits gestartete allgemeine Nutzung und keine heute geltende neue Annahmepflicht."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU-Rat meldet politische Einigung zum digitalen Euro",
+              "verdict": "supported",
+              "reason": "Kritisch zwischen politischer Verständigung, formaler Annahme und Ausgabe unterschieden. EZB-FAQ bestätigt eine Dezember-Einigung und weiterhin ausstehende Rechtsannahme; der Titel berichtet nur die Ratsmeldung.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html",
+                "https://www.consilium.europa.eu/en/policies/digital-euro/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Der EU-Rat hat am 10. Dezember eine politische Einigung mit dem Europäischen Parlament zum Rechtsrahmen des digitalen Euro gemeldet.",
+              "verdict": "supported",
+              "reason": "Datum des tatsächlich gelesenen Ratsdokuments ist 10. Dezember. Eine begleitende Ratsübersicht nennt abweichend November, während ihre Zeitleiste Dezember nennt. Der endgültige Fakt begrenzt sich deshalb auf die datierte Mitteilung; EZB Q15 und Q18 nennen Dezember.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html",
+                "https://www.consilium.europa.eu/en/policies/digital-euro/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Texte müssen noch formal bestätigt werden; über die Erstausgabe entscheidet die Europäische Zentralbank.",
+              "verdict": "supported",
+              "reason": "EZB Q15 und Q18 setzen erst formale Abstimmungen und Inkrafttreten, dann einen EZB-Beschluss zum Ausgabetermin voraus. Ein Pilot ist keine allgemeine Erstausgabe.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html",
+                "https://www.consilium.europa.eu/en/policies/digital-euro/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Vereinbarung sieht für Unternehmen eine Frist von 18 Monaten ab der ersten öffentlichen Einführung vor, um die Annahme an physischen Verkaufsstellen umzusetzen.",
+              "verdict": "supported",
+              "reason": "18 Monate stehen in der gelesenen Ratsmitteilung, mit explizitem Auslöser erste öffentliche Einführung und physische Verkaufsstellen. Weder Fristbeginn im Dezember 2026 noch eine pauschale heutige Annahmepflicht werden abgeleitet.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html",
+                "https://www.consilium.europa.eu/en/policies/digital-euro/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · ZAHLUNGSINFRASTRUKTUR",
+              "verdict": "supported",
+              "reason": "Zahlungsinfrastruktur ist durch EZB-Architektur und einheitliches Regelwerk fachlich belegt. Kategorie vermeidet eine Anlage- oder Verbraucherempfehlung.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html",
+                "https://www.consilium.europa.eu/en/policies/digital-euro/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU-Rat meldet politische Einigung zum digitalen Euro",
+              "verdict": "supported",
+              "reason": "Die kurze Überschrift bewahrt die Zuschreibung an den Rat und den vorläufigen politischen Stand, keine endgültig eingeführte Infrastruktur.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html",
+                "https://www.consilium.europa.eu/en/policies/digital-euro/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur politischen Einigung über die Infrastruktur des digitalen Euro",
+              "verdict": "supported",
+              "reason": "Alt-Text enthält weder einen ungesicherten Ausgabetermin noch heute geltende Unternehmerpflichten, sondern beschreibt den geprüften Vereinbarungsgegenstand.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html",
+                "https://www.consilium.europa.eu/en/policies/digital-euro/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"digital euro\" \"10 December 2026\" \"18 months\"",
+              "finding": "Original-Ratsmitteilung gelesen: 18 Monate erst ab erster öffentlicher Einführung an physischen Verkaufsstellen; Next steps verlangt formale Annahme. Sekundärberichte ohne Zugriff auf den Rat konnten diese Zahl nicht selbst bestätigen; hier ist die Originalstelle tatsächlich zugänglich.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html",
+                "https://www.consilium.europa.eu/en/policies/digital-euro/"
+              ]
+            },
+            {
+              "query": "\"digital euro\" \"December 2026\" \"November\" \"issuance\"",
+              "finding": "EZB-FAQ Q15/Q18 tatsächlich gelesen: politische Einigung im Dezember, weitere Abstimmungen und Inkrafttreten ausstehend, danach EZB-Ausgabebeschluss. Ratsübersicht nennt einmal November und widerspricht der eigenen Dezember-Zeitleiste; diese Übersicht wird nicht als Artikelbeleg verwendet. Datumsbehauptung im endgültigen Text betrifft nur die Ratsmitteilung vom 10. Dezember.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html",
+                "https://www.consilium.europa.eu/en/policies/digital-euro/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Datum ist das der Veröffentlichung; 18 Monate beziehen sich auf öffentliche Einführung, nicht politische Einigung. Kein fester Starttermin aus früheren Planungen abgeleitet.",
+            "scopeAndQualifications": "Vorläufige Einigung, formale Annahme und EZB-Ausgabe bleiben getrennt. Fristinhalt wird als Vereinbarungsplanung für physische Verkaufsstellen beschrieben.",
+            "sourceIndependence": "Rat ist Primärquelle für den Verhandlungsstand, EZB für Projekt- und Ausgabeprozess. Beide sind beteiligte Institutionen, keine unabhängige technische Abnahme.",
+            "contradictions": "Die widersprüchliche November-Angabe der Ratsübersicht wird nicht übernommen. Die endgültige Datumsangabe als Mitteilungsdatum ist direkt belegt; EZB bestätigt Dezember. Ältere Berichte mit Stand 9. Dezember über fehlende Einigung sind kein aktueller Gegenbeleg."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-3",
+      "contentHash": "aac96208e8da7d635ec8d307530b7a7757998e48e8cf70a4ad7109792f7ea55f",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-11T10:21:20Z",
+          "reviewer": "Codex-Rechercheagent: Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Grundlage sind Projekt- und Partnerangaben, keine unabhängig bestätigte Produktivleistung.",
+            "Das neue Modell ist noch nicht allgemein veröffentlicht."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Ai2 trainiert den nächsten Olmo auf Google-Cloud-TPUs",
+              "verdict": "supported",
+              "reason": "Ai2s Originalbeitrag vom 10. Dezember beschreibt den Trainingsstand der nächsten Olmo-Version auf Cloud TPUs. Überschrift meldet Training und keine allgemeine Freigabe.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/google-cloud-neurips"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Ai2 hat am 10. Dezember den Trainingsstand seines nächsten Olmo-Modells auf Google-Cloud-TPUs vorgestellt.",
+              "verdict": "supported",
+              "reason": "Der im Namensraum allenai veröffentlichte Beitrag trägt Published December 10, 2026 und erläutert TPU-Training gemeinsam mit Google Cloud.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/google-cloud-neurips"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das vorgestellte Mixture-of-Experts-Modell umfasst nach Projektangaben 72,6 Milliarden Parameter, von denen 4,1 Milliarden pro Token aktiv sind.",
+              "verdict": "supported",
+              "reason": "Abschnitte zur Vorschau und Architektur nennen 72,6 Milliarden Parameter insgesamt und 4,1 Milliarden aktiv pro Token. Die Meldung schreibt die Größen ausdrücklich dem Projekt zu.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/google-cloud-neurips"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Das Nachtraining läuft noch; die öffentliche Veröffentlichung wird für Anfang 2027 angestrebt.",
+              "verdict": "supported",
+              "reason": "Looking ahead berichtet laufendes Reinforcement Learning und ein angestrebtes Release Anfang 2027. Die Aussage enthält einen Plan, keinen zugesicherten Liefertermin.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/google-cloud-neurips"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AI2 · OLMO",
+              "verdict": "supported",
+              "reason": "Ai2 ist Projektorganisation, Olmo die Modellfamilie. Die Kategorie behauptet keine Partnerschaft außerhalb der gelesenen Mitteilung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/google-cloud-neurips"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Ai2 trainiert den nächsten Olmo auf Cloud-TPUs",
+              "verdict": "supported",
+              "reason": "Der Grafiktitel beschreibt den belegten Trainingslauf auf TPUs und vermeidet eine neue Modellfreigabe oder allgemeine Rechenkostensenkung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/google-cloud-neurips"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zum TPU-Training der nächsten, noch unveröffentlichten Olmo-Version",
+              "verdict": "supported",
+              "reason": "Cloudsymbol und noch unveröffentlichte Olmo-Version sind im Alt-Text korrekt bezeichnet; keine nicht gemessene Betriebsleistung illustriert.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/google-cloud-neurips"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-11T10:25:03Z",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Grundlage sind Projekt- und Partnerangaben, keine unabhängig bestätigte Produktivleistung.",
+            "Das neue Modell ist noch nicht allgemein veröffentlicht."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Ai2 trainiert den nächsten Olmo auf Google-Cloud-TPUs",
+              "verdict": "supported",
+              "reason": "Gegenrecherche bestätigt einen technischen Vorabbericht. Der gelesene Beitrag auf Ai2s eigener Website ist identisch mit der Projektpublikation; keine unabhängige Leistungsevaluation daraus gemacht.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/google-cloud-neurips",
+                "https://allenai.org/blog/google-cloud-neurips"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Ai2 hat am 10. Dezember den Trainingsstand seines nächsten Olmo-Modells auf Google-Cloud-TPUs vorgestellt.",
+              "verdict": "supported",
+              "reason": "Projektseite bestätigt Veröffentlichungsdatum 10. Dezember. Die ältere September-Reproduktion von Olmo 3 7B ist nur Vorgeschichte und wird nicht als dieser neue Trainingslauf ausgegeben.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/google-cloud-neurips",
+                "https://allenai.org/blog/google-cloud-neurips"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das vorgestellte Mixture-of-Experts-Modell umfasst nach Projektangaben 72,6 Milliarden Parameter, von denen 4,1 Milliarden pro Token aktiv sind.",
+              "verdict": "supported",
+              "reason": "Gegengeprüft, dass 72,6 Milliarden die Gesamtgröße und 4,1 Milliarden die aktive Größe je Token sind. Nicht als Gesamtmodellgröße 4,1 Milliarden oder Inferenzspeicherbedarf dargestellt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/google-cloud-neurips",
+                "https://allenai.org/blog/google-cloud-neurips"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Das Nachtraining läuft noch; die öffentliche Veröffentlichung wird für Anfang 2027 angestrebt.",
+              "verdict": "supported",
+              "reason": "Ai2 nennt Early Access für nichtkommerzielle Forschung und ein geplantes öffentliches Release Anfang 2027. Das ist keine allgemeine Verfügbarkeit; laufendes Nachtraining bleibt sichtbar.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/google-cloud-neurips",
+                "https://allenai.org/blog/google-cloud-neurips"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AI2 · OLMO",
+              "verdict": "supported",
+              "reason": "Zuschreibung Ai2/Olmo stimmt; Hugging Face ist hier Publikationsplattform, kein zweiter unabhängiger Forschungsnachweis.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/google-cloud-neurips",
+                "https://allenai.org/blog/google-cloud-neurips"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Ai2 trainiert den nächsten Olmo auf Cloud-TPUs",
+              "verdict": "supported",
+              "reason": "Grafik bleibt beim Training und sagt keine 70-prozentige Effizienzsteigerung für alle Einsätze voraus. Die im Original vorläufigen Leistungswerte werden nicht übernommen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/google-cloud-neurips",
+                "https://allenai.org/blog/google-cloud-neurips"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zum TPU-Training der nächsten, noch unveröffentlichten Olmo-Version",
+              "verdict": "supported",
+              "reason": "Alt-Text benennt explizit den vorläufigen Veröffentlichungsstatus und vermeidet eine fertig verfügbare Modellbehauptung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/google-cloud-neurips",
+                "https://allenai.org/blog/google-cloud-neurips"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Olmo\" \"72.6\" \"4.1\" \"2027\" \"TPU\"",
+              "finding": "Ai2s eigene Originalseite tatsächlich gelesen: Gesamtparameter und aktive Parameter je Token sowie TPU-Training stimmen mit dem Projektbeitrag überein. Sekundärberichte und soziale Weitergaben sind keine unabhängigen Benchmarkreplikationen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/google-cloud-neurips",
+                "https://allenai.org/blog/google-cloud-neurips"
+              ]
+            },
+            {
+              "query": "\"Training the next Olmo\" \"preliminary\" \"release\"",
+              "finding": "Looking ahead und Early-Access-Hinweis gelesen: Nachtraining läuft, Veröffentlichung erst Anfang 2027 angestrebt. Vorläufige Vergleiche zu Olmo 3 und geringerer Trainingsaufwand wurden nicht in allgemein gültige Leistungsversprechen übersetzt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/allenai/google-cloud-neurips",
+                "https://allenai.org/blog/google-cloud-neurips"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Veröffentlichung 10. Dezember; 72,6 Milliarden gesamt versus 4,1 Milliarden aktiv pro Token. Anfang 2027 ist Zielzeitraum, kein zugesicherter Termin.",
+            "scopeAndQualifications": "Neues Modell noch nicht allgemein veröffentlicht; Trainingsportabilität ist keine belegte Garantie für günstigen Produktivbetrieb.",
+            "sourceIndependence": "Ai2-Website und deren HF-Spiegel sind eine Projektquelle. Google ist Hardwarepartner und Unterstützer, keine unabhängige Leistungskontrolle.",
+            "contradictions": "Keine abweichenden Werte zu den publizierten Größen gefunden. Frühere September-Arbeit und Dezember-Vorschau unterscheiden sich; Early Access ersetzt kein allgemeines Release."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-4",
+      "contentHash": "10c4e1cea21f1dc56537d48257ba4622e7588eb21a2e7069c91abca50d8fae81",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-11T10:21:20Z",
+          "reviewer": "Codex-Rechercheagent: Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Es handelt sich um NVIDIA-Anbieterangaben.",
+            "Öffentliche Teilmengen und synthetisch erzeugte Beispiele machen die gesamte Trainingsherkunft nicht automatisch vollständig nachvollziehbar."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "NVIDIA ordnet offene Trainingsdaten den Nemotron-Modellen zu",
+              "verdict": "supported",
+              "reason": "Der NVIDIA-Beitrag verknüpft freigegebene Datensätze mit Nemotron-Modellen. Titel meldet diese Übersicht, keinen vollständigen Zugang zur gesamten Trainingshistorie.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+                "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "NVIDIA hat am 10. Dezember eine Übersicht über veröffentlichte Trainingsdaten von Nemotron 3 und 3.5 vorgelegt.",
+              "verdict": "supported",
+              "reason": "Der gelesene Anbieterbeitrag trägt Published December 10, 2026 und behandelt Trainingsdaten von Nemotron 3 und 3.5. Er bündelt ausdrücklich bereits freigegebene Daten.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+                "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Nach Unternehmensangaben sind für die sieben darin betrachteten Modelle 72 Trainingsdatensätze öffentlich zugänglich.",
+              "verdict": "supported",
+              "reason": "Die konkrete Originalstelle nennt sieben betrachtete Modelle und 72 öffentlich verfügbare Trainingsdatensätze. Der Fakt ist ausdrücklich eine Unternehmensangabe, keine eigene vollständige Inventurzählung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+                "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Beitrag betont, dass dies nur ein Teil der verwendeten Trainingsdaten ist; bei Bilddaten werden Annotationen und Verweise auf die Ausgangsbilder veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Der Absatz über Open data benennt ausdrücklich subset und bei Bildern Annotationen sowie Quellbild-Verweise. Die Meldung erhält beide wichtigen Einschränkungen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+                "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "NVIDIA · TRAININGSDATEN",
+              "verdict": "supported",
+              "reason": "NVIDIA-Autoren berichten über Trainingsdaten; Kategorie stellt keinen unabhängigen Offenheits- oder Qualitätsnachweis dar.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+                "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "NVIDIA ordnet offene Daten den Nemotron-Modellen zu",
+              "verdict": "supported",
+              "reason": "Grafiktitel bezeichnet Modell-Daten-Zuordnung und fügt keine Vollständigkeit oder neue Modellverfügbarkeit hinzu.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+                "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur Zuordnung offener Trainingsdatensätze zu Nemotron-Modellen",
+              "verdict": "supported",
+              "reason": "Dokumentsymbol und Datensatzzuordnung passen zum Artikel; kein Zugriff auf personenbezogene Trainingsbeispiele wird dargestellt oder veröffentlicht.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+                "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-11T10:25:03Z",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Es handelt sich um NVIDIA-Anbieterangaben.",
+            "Öffentliche Teilmengen und synthetisch erzeugte Beispiele machen die gesamte Trainingsherkunft nicht automatisch vollständig nachvollziehbar."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "NVIDIA ordnet offene Trainingsdaten den Nemotron-Modellen zu",
+              "verdict": "supported",
+              "reason": "Kritische Suche zur Datenherkunft bestätigt im Original die Teilmengen-Grenze. Eine öffentlich dokumentierte Zuordnung ist kein vollständiger Provenienznachweis; der Artikel macht das sichtbar.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+                "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "NVIDIA hat am 10. Dezember eine Übersicht über veröffentlichte Trainingsdaten von Nemotron 3 und 3.5 vorgelegt.",
+              "verdict": "supported",
+              "reason": "Die Originalübersicht erscheint am 10. Dezember, während die Sammlung ältere und jüngst aktualisierte Datensätze enthält. Der Artikel behauptet keine erstmalige Veröffentlichung aller Daten an diesem Tag.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+                "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Nach Unternehmensangaben sind für die sieben darin betrachteten Modelle 72 Trainingsdatensätze öffentlich zugänglich.",
+              "verdict": "supported",
+              "reason": "72 für sieben Modelle ist eine im Original nachlesbare Anbieterinventur. Die Post-Training-Sammlung enthält zusätzliche Teilmengen und Versionen; ihre Einträge werden nicht ungeprüft addiert oder als unabhängige Nachzählung ausgegeben.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+                "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Beitrag betont, dass dies nur ein Teil der verwendeten Trainingsdaten ist; bei Bilddaten werden Annotationen und Verweise auf die Ausgangsbilder veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Die Gegenprüfung trennt öffentliche Annotationen/Quellverweise von vollständig veröffentlichten Bilddateien und unterscheidet synthetische Beispiele von lückenlos bekannter Ausgangsherkunft.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+                "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "NVIDIA · TRAININGSDATEN",
+              "verdict": "supported",
+              "reason": "NVIDIA bleibt die Anbieterorganisation. Weder HF-Hosting noch weitergebende Berichte werden als unabhängiges Qualitätsurteil bezeichnet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+                "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "NVIDIA ordnet offene Daten den Nemotron-Modellen zu",
+              "verdict": "supported",
+              "reason": "Der kurze Titel erhält die Begrenzung auf offene Daten und Modellzuordnung; kein Claim, alle Trainingsquellen seien offengelegt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+                "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur Zuordnung offener Trainingsdatensätze zu Nemotron-Modellen",
+              "verdict": "supported",
+              "reason": "Bildbeschreibung bleibt beim geprüften Metadatenthema ohne erfundene Datensätze oder fiktives Datenschutzsiegel.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+                "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"The Open Data Behind Nemotron Models\" \"72\" \"subset\"",
+              "finding": "Originalbeitrag und NVIDIA-Sammlung tatsächlich gelesen: Beitrag nennt 72 Datensätze für sieben betrachtete Modelle, betont aber zugleich, dass nur eine Teilmenge freigegeben wird. Keine eigene vollständige Rekonstruktion sämtlicher Trainingsmischungen belegt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+                "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets"
+              ]
+            },
+            {
+              "query": "\"Nemotron\" \"training data\" \"subset\" \"synthetic\" provenance",
+              "finding": "Gegenrecherche zur synthetischen Herkunft zeigt beschriebene Teacher-Modelle und ältere Datenressourcen. Der Originalbeitrag nennt mehrere Generierungsmodelle; aus diesen Angaben lässt sich keine lückenlose Herkunft aller zugrunde liegenden Daten oder pauschale Rechtsfreigabe ableiten.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+                "https://huggingface.co/collections/nvidia/nemotron-post-training-datasets"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "10. Dezember ist Datum der Übersicht. 72 und sieben sind explizite NVIDIA-Angaben, keine Verwechslung mit der Anzahl aller Sammlungseinträge oder heutiger Neufreigaben.",
+            "scopeAndQualifications": "Nur Teilmengen sind offen. Bei Bildern Annotationen und Verweise; kein Anspruch auf die gesamte vollständige Trainingsdatenbasis.",
+            "sourceIndependence": "Beitrag und Sammlung sind NVIDIA-Quellen; andere Suchtreffer geben diesen Beitrag weiter und werden nicht als unabhängige Vollständigkeitsprüfung gewertet.",
+            "contradictions": "Kein Widerspruch zur attribuierten Inventur gefunden. Unterschiedliche Sammlungslängen sind kein Beleg für eine andere Zahl der in sieben Modellen eingesetzten Datensätze; deshalb keine eigene Summenbehauptung."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-5",
+      "contentHash": "38f38f287907c533b64555b73a64e7f15360f5106fb8f4d0296b5cd8cd4a17b3",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-11T10:21:20Z",
+          "reviewer": "Codex-Rechercheagent: Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Quellen stammen ausschließlich vom Projekt.",
+            "Leistungsangaben wurden nicht unabhängig nachgeprüft, ein vollständiger technischer Bericht steht noch aus."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Tether veröffentlicht neue Modelle für lokale Spracherkennung",
+              "verdict": "supported",
+              "reason": "QVACs am 10. Dezember veröffentlichter Projektbeitrag und die zugänglichen Modellkarten stellen TranscribePsy2 als zweite Generation vor; lokale GGUF- und GPU-Nutzung sind beschrieben.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qvac/transcribepsy2",
+                "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+                "https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Tether AI Research hat am 10. Dezember TranscribePsy2 als zweite Generation seiner offenen Spracherkennungsfamilie vorgestellt.",
+              "verdict": "supported",
+              "reason": "Originalbeitrag trägt Published December 10, 2026 und nennt Tether AI Research als Herausgeber der zweiten TranscribePsy-Generation.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qvac/transcribepsy2",
+                "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+                "https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Laut Projektdokumentation unterstützt TranscribePsy2-0.6B 25 europäische Sprachen und TranscribePsy2-250M-EU-sub acht, jeweils einschließlich Deutsch.",
+              "verdict": "supported",
+              "reason": "Die gelesenen Modellkarten listen 25 beziehungsweise acht Sprachen; Deutsch steht in beiden Listen. Die Aussage bleibt bei deklarierter Sprachabdeckung, nicht gemessener gleicher Genauigkeit in allen Sprachen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qvac/transcribepsy2",
+                "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+                "https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die aktuelle Freigabe verarbeitet vollständige Äußerungen im Batch und bietet kein Streaming.",
+              "verdict": "supported",
+              "reason": "Abschnitt Intended use and limitations erklärt ausdrücklich vollständige Äußerungen als Batch und kein Streaming. Die kleinere Modellkarte bestätigt dieselbe Einschränkung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qvac/transcribepsy2",
+                "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+                "https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "QVAC · SPRACHERKENNUNG",
+              "verdict": "supported",
+              "reason": "QVAC ist der Modellnamensraum, Spracherkennung der erklärte Zweck. Kategorie behauptet keinen unabhängig geprüften Produktivstatus.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qvac/transcribepsy2",
+                "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+                "https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Tether veröffentlicht Modelle für lokale Spracherkennung",
+              "verdict": "supported",
+              "reason": "Der Grafiktitel meldet die tatsächlich veröffentlichte Modellfamilie für lokale Transkription und enthält keinen Leistungsvergleich.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qvac/transcribepsy2",
+                "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+                "https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu den lokalen Batch-Spracherkennungsmodellen TranscribePsy2",
+              "verdict": "supported",
+              "reason": "Der Alternativtext bezeichnet die Modelle ausdrücklich als Batch-Spracherkennung und bewahrt damit die wesentliche Einschränkung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qvac/transcribepsy2",
+                "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+                "https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-11T10:25:03Z",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Quellen stammen ausschließlich vom Projekt.",
+            "Leistungsangaben wurden nicht unabhängig nachgeprüft, ein vollständiger technischer Bericht steht noch aus."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Tether veröffentlicht neue Modelle für lokale Spracherkennung",
+              "verdict": "supported",
+              "reason": "Gegenrecherche findet QVACs eigene Veröffentlichung und Modellkarten, keine unabhängige allgemeine Genauigkeitsprüfung. Die Überschrift behauptet nur Veröffentlichung und lokalen Einsatzzweck.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qvac/transcribepsy2",
+                "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+                "https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub",
+                "https://qvac.tether.io/blog/on-device-speech-recognition-transcribepsy2"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Tether AI Research hat am 10. Dezember TranscribePsy2 als zweite Generation seiner offenen Spracherkennungsfamilie vorgestellt.",
+              "verdict": "supported",
+              "reason": "QVACs eigene Website bestätigt die Veröffentlichung am 10. Dezember. Die erste Generation und der angekündigte spätere technische Bericht werden nicht mit diesem Release verwechselt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qvac/transcribepsy2",
+                "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+                "https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub",
+                "https://qvac.tether.io/blog/on-device-speech-recognition-transcribepsy2"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Laut Projektdokumentation unterstützt TranscribePsy2-0.6B 25 europäische Sprachen und TranscribePsy2-250M-EU-sub acht, jeweils einschließlich Deutsch.",
+              "verdict": "supported",
+              "reason": "Sprachlisten in beiden Karten gegengelesen: 25 beim größeren und acht beim kleineren Modell, Deutsch jeweils enthalten. Keine Übertragung der Abdeckung auf weitere Sprachen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qvac/transcribepsy2",
+                "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+                "https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub",
+                "https://qvac.tether.io/blog/on-device-speech-recognition-transcribepsy2"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die aktuelle Freigabe verarbeitet vollständige Äußerungen im Batch und bietet kein Streaming.",
+              "verdict": "supported",
+              "reason": "Batch-only ist in Projektwebsite, HF-Beitrag und kleiner Modellkarte konsistent. Lokaler Betrieb wird nicht mit Echtzeit-Streaming gleichgesetzt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qvac/transcribepsy2",
+                "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+                "https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub",
+                "https://qvac.tether.io/blog/on-device-speech-recognition-transcribepsy2"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "QVAC · SPRACHERKENNUNG",
+              "verdict": "supported",
+              "reason": "QVAC/Tether ist Herausgeber; Hosting auf HF liefert keine zusätzliche unabhängige Messung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qvac/transcribepsy2",
+                "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+                "https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub",
+                "https://qvac.tether.io/blog/on-device-speech-recognition-transcribepsy2"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Tether veröffentlicht Modelle für lokale Spracherkennung",
+              "verdict": "supported",
+              "reason": "Grafiktitel übernimmt weder behauptete Fehlerreduktionen noch einen offiziellen Leaderboard-Sieg. Einreichung ist laut Original noch in Arbeit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qvac/transcribepsy2",
+                "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+                "https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub",
+                "https://qvac.tether.io/blog/on-device-speech-recognition-transcribepsy2"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu den lokalen Batch-Spracherkennungsmodellen TranscribePsy2",
+              "verdict": "supported",
+              "reason": "Alt-Text erhält das Wort Batch und vermeidet behauptete Echtzeitfähigkeit oder fehlerfreie Transkription.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qvac/transcribepsy2",
+                "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+                "https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub",
+                "https://qvac.tether.io/blog/on-device-speech-recognition-transcribepsy2"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"TranscribePsy2\" \"streaming\" \"limitations\"",
+              "finding": "Projektwebsite, HF-Beitrag und Modellkarten tatsächlich gelesen: aktuelle Freigabe transkribiert vollständige Äußerungen, kein Streaming; Sprachumfang begrenzt. Clean-Modus des größeren Modells verändert Text und ist für genaue Protokolle nicht gleichbedeutend mit wortgetreuer Ausgabe.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qvac/transcribepsy2",
+                "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+                "https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub",
+                "https://qvac.tether.io/blog/on-device-speech-recognition-transcribepsy2"
+              ]
+            },
+            {
+              "query": "\"TranscribePsy2\" \"leaderboard submission\" \"2 December\"",
+              "finding": "Originalquellen datieren die intern vorbereiteten Vergleiche auf 2. Dezember; Leaderboard-Einreichung noch in Arbeit und vollständiger technischer Bericht angekündigt. Keine behauptete unabhängige Spitzenplatzierung oder pauschal garantierte Genauigkeit in die Meldung übernommen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/qvac/transcribepsy2",
+                "https://huggingface.co/qvac/TranscribePsy2-0.6B",
+                "https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub",
+                "https://qvac.tether.io/blog/on-device-speech-recognition-transcribepsy2"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Veröffentlichung 10. Dezember; 25 und acht sind Sprachumfänge, nicht die Zahl separat geprüfter Produktionsumgebungen. Benchmarks vom 2. Dezember werden nicht als aktuelle unabhängige Messung ausgegeben.",
+            "scopeAndQualifications": "Batch-only und deklarierter Forschungs-/Bildungszweck sichtbar. Keine Echtzeit-, Streaming- oder fehlerfreie Protokollierung versprochen.",
+            "sourceIndependence": "Alle Artikelbelege stammen vom QVAC/Tether-Projekt; eigene Website bestätigt denselben Projekttext, keine unabhängige Messung.",
+            "contradictions": "Keine widersprüchliche Sprachliste oder Batch-Einschränkung gefunden. Kurze Marketing-Überschriften zur Leaderboardleistung werden durch den noch laufenden Einreichungsprozess begrenzt und deshalb nicht als Resultat übernommen."
+          }
+        }
+      ]
     }
   ]
 }

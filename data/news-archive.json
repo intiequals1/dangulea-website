@@ -2,6 +2,76 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-12-11-1",
+      "date": "2026-12-11",
+      "number": 1,
+      "title": "SAP untersucht API-Simulationen für synthetische Unternehmensdaten",
+      "text": "Fakten: SAP hat am 10. Dezember im Rahmen seiner NeurIPS-Forschungsübersicht Synthesis Through Simulation erläutert. Dabei erzeugt ein KI-Agent Daten über Operationen in simulierten Unternehmenssystemen; die APIs prüfen hinterlegte Geschäftsregeln vor Datenänderungen. Laut Originalarbeit benötigt der Ansatz keinen Zugriff auf das Datenbankschema.\nEinordnung: Für ERP- und Agententests können so zusammenhängende Geschäftsvorgänge statt isolierter Tabellenzeilen entstehen. Die zugrunde liegende Paperfassung stammt vom 17. Oktober 2026; aktuell ist die Konferenzdarstellung, nicht eine neue SAP-Produktfreigabe. Die Arbeit stammt von SAP-Autoren. Ihre Konsistenzgarantie gilt nur, soweit die APIs alle relevanten Regeln vollständig durchsetzen; realistische Datenverteilungen sind damit nicht automatisch gesichert.\nQuellen: https://news.sap.com/2026/12/enabling-enterprise-ai-at-scale-saps-research-at-neurips-2026/ | https://arxiv.org/pdf/2610.10549",
+      "og": {
+        "og_kategorie": "SAP · SYNTHETISCHE DATEN",
+        "og_titel": "SAP erforscht Testdaten aus API-Simulationen",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu SAP-Forschung über synthetische Daten aus API-Simulationen"
+      }
+    },
+    {
+      "id": "2026-12-11-2",
+      "date": "2026-12-11",
+      "number": 2,
+      "title": "EU-Rat meldet politische Einigung zum digitalen Euro",
+      "text": "Fakten: Der EU-Rat hat am 10. Dezember eine politische Einigung mit dem Europäischen Parlament zum Rechtsrahmen des digitalen Euro gemeldet. Die Texte müssen noch formal bestätigt werden; über die Erstausgabe entscheidet die Europäische Zentralbank. Die Vereinbarung sieht für Unternehmen eine Frist von 18 Monaten ab der ersten öffentlichen Einführung vor, um die Annahme an physischen Verkaufsstellen umzusetzen.\nEinordnung: Für Unternehmensarchitektur und ERP ist dies eine Entwicklung der Zahlungsinfrastruktur: Kassen, Zahlungsdienstleister und nachgelagerte Buchungs- und Abstimmungsprozesse müssten technisch zusammenarbeiten. Die Frist beginnt nicht mit dieser politischen Einigung. Ein konkreter Ausgabetermin steht damit noch nicht fest; die Meldung beschreibt keine bereits gestartete allgemeine Nutzung und keine heute geltende neue Annahmepflicht.\nQuellen: https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/ | https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html",
+      "og": {
+        "og_kategorie": "EU · ZAHLUNGSINFRASTRUKTUR",
+        "og_titel": "EU-Rat meldet politische Einigung zum digitalen Euro",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zur politischen Einigung über die Infrastruktur des digitalen Euro"
+      }
+    },
+    {
+      "id": "2026-12-11-3",
+      "date": "2026-12-11",
+      "number": 3,
+      "title": "Ai2 trainiert den nächsten Olmo auf Google-Cloud-TPUs",
+      "text": "Fakten: Ai2 hat am 10. Dezember den Trainingsstand seines nächsten Olmo-Modells auf Google-Cloud-TPUs vorgestellt. Das vorgestellte Mixture-of-Experts-Modell umfasst nach Projektangaben 72,6 Milliarden Parameter, von denen 4,1 Milliarden pro Token aktiv sind. Das Nachtraining läuft noch; die öffentliche Veröffentlichung wird für Anfang 2027 angestrebt.\nEinordnung: Der Bericht zeigt einen konkreten Übergang eines offenen Trainingsrezepts auf einen anderen Hardware- und Softwarestack mit JAX und MaxText. Für Architekturentscheidungen ist diese Übertragbarkeit von Datenpipeline und Training relevant; sie ersetzt keine Prüfung des späteren Betriebsaufwands. Grundlage sind Projekt- und Partnerangaben, keine unabhängig bestätigte Produktivleistung. Das neue Modell ist noch nicht allgemein veröffentlicht.\nQuellen: https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "og": {
+        "og_kategorie": "AI2 · OLMO",
+        "og_titel": "Ai2 trainiert den nächsten Olmo auf Cloud-TPUs",
+        "og_fakten": [],
+        "og_icon": "cloud",
+        "og_alt": "Kubistische Karte mit Cloudsymbol zum TPU-Training der nächsten, noch unveröffentlichten Olmo-Version"
+      }
+    },
+    {
+      "id": "2026-12-11-4",
+      "date": "2026-12-11",
+      "number": 4,
+      "title": "NVIDIA ordnet offene Trainingsdaten den Nemotron-Modellen zu",
+      "text": "Fakten: NVIDIA hat am 10. Dezember eine Übersicht über veröffentlichte Trainingsdaten von Nemotron 3 und 3.5 vorgelegt. Nach Unternehmensangaben sind für die sieben darin betrachteten Modelle 72 Trainingsdatensätze öffentlich zugänglich. Der Beitrag betont, dass dies nur ein Teil der verwendeten Trainingsdaten ist; bei Bilddaten werden Annotationen und Verweise auf die Ausgangsbilder veröffentlicht.\nEinordnung: Für Data Science und KI-Governance ist die Zuordnung von Datensätzen zu Modellen ein praktischer Einstieg in die Prüfung von Datenherkunft, Aufbereitung und Lizenzen. Der Beitrag bündelt bestehende Ressourcen; er meldet nicht die erstmalige Veröffentlichung aller Datensätze an diesem Tag. Es handelt sich um NVIDIA-Anbieterangaben. Öffentliche Teilmengen und synthetisch erzeugte Beispiele machen die gesamte Trainingsherkunft nicht automatisch vollständig nachvollziehbar.\nQuellen: https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models | https://huggingface.co/collections/nvidia/nemotron-post-training-datasets",
+      "og": {
+        "og_kategorie": "NVIDIA · TRAININGSDATEN",
+        "og_titel": "NVIDIA ordnet offene Daten den Nemotron-Modellen zu",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zur Zuordnung offener Trainingsdatensätze zu Nemotron-Modellen"
+      }
+    },
+    {
+      "id": "2026-12-11-5",
+      "date": "2026-12-11",
+      "number": 5,
+      "title": "Tether veröffentlicht neue Modelle für lokale Spracherkennung",
+      "text": "Fakten: Tether AI Research hat am 10. Dezember TranscribePsy2 als zweite Generation seiner offenen Spracherkennungsfamilie vorgestellt. Laut Projektdokumentation unterstützt TranscribePsy2-0.6B 25 europäische Sprachen und TranscribePsy2-250M-EU-sub acht, jeweils einschließlich Deutsch. Die aktuelle Freigabe verarbeitet vollständige Äußerungen im Batch und bietet kein Streaming.\nEinordnung: Die bereitgestellten NeMo- und GGUF-Varianten sind für lokal betriebene Transkription und mehrsprachige Datenverarbeitung relevant. Das Projekt nennt Forschung und Bildung als Einsatzzweck; ein redigierender Clean-Modus ist von wortgetreuen Protokollen zu unterscheiden. Die Quellen stammen ausschließlich vom Projekt. Leistungsangaben wurden nicht unabhängig nachgeprüft, ein vollständiger technischer Bericht steht noch aus.\nQuellen: https://huggingface.co/blog/qvac/transcribepsy2 | https://huggingface.co/qvac/TranscribePsy2-0.6B | https://huggingface.co/qvac/TranscribePsy2-250M-EU-sub",
+      "og": {
+        "og_kategorie": "QVAC · SPRACHERKENNUNG",
+        "og_titel": "Tether veröffentlicht Modelle für lokale Spracherkennung",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zu den lokalen Batch-Spracherkennungsmodellen TranscribePsy2"
+      }
+    },
+    {
       "id": "2026-12-10-1",
       "date": "2026-12-10",
       "number": 1,
