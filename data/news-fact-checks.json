@@ -32271,6 +32271,953 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-12-1",
+      "contentHash": "249d1f4f5d4577e8839052ade2559779aecc1aef7f60f166130ee56ad61b1e7a",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-12T10:09:36Z",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Angaben stammen vom Projekt; Geschwindigkeit und Jobkosten sind keine unabhängigen Garantien.",
+            "Der Dienst ersetzt keine vollständige S3-Replikation: Versionen, Metadaten, Tags und ursprüngliche Zeitstempel werden nicht übertragen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Hugging Face verteilt große S3-Datenmigrationen auf parallele Jobs",
+              "verdict": "supported",
+              "reason": "Der gelesene Projektbeitrag beschreibt hf-s3ream als Verteilung großer S3-Kopien auf parallele HF Jobs; die Überschrift behauptet keine vollständige S3-Replikation.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/hf-s3ream"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face hat am 11. Dezember das offene Kopierwerkzeug hf-s3ream vorgestellt.",
+              "verdict": "supported",
+              "reason": "Original trägt Published December 11, 2026 und führt hf-s3ream ausdrücklich als offenes Kopierwerkzeug ein.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/hf-s3ream"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Es überträgt Daten von AWS S3 in Hugging Face Buckets über parallele HF Jobs, ohne sie über den lokalen Rechner zu leiten.",
+              "verdict": "supported",
+              "reason": "Einleitung und Architekturabschnitt beschreiben direkte Cloud-zu-Cloud-Übertragung durch mehrere Jobs; der lokale Rechner startet und verfolgt nur die Kopie.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/hf-s3ream"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut Projektbericht werden am Ziel Dateinamen und Größen abgeglichen, jedoch keine Inhaltsprüfsummen verglichen.",
+              "verdict": "supported",
+              "reason": "Abschnitt The check erklärt den Abgleich von Dateinamen und Größen und ausdrücklich den fehlenden Inhaltsvergleich ohne Prüfsumme.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/hf-s3ream"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "HF · DATENMIGRATION",
+              "verdict": "supported",
+              "reason": "HF ist Herausgeber; Datenmigration beschreibt den dokumentierten Einsatzzweck großer Trainingsdaten und Checkpoints.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/hf-s3ream"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Hugging Face verteilt große S3-Datenmigrationen",
+              "verdict": "supported",
+              "reason": "Grafiktitel komprimiert den belegten S3-Transfer auf parallele Jobs ohne eine Durchsatzgarantie hinzuzufügen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/hf-s3ream"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zur parallelen Übertragung großer S3-Datenbestände mit hf-s3ream",
+              "verdict": "supported",
+              "reason": "Cloudsymbol und Beschreibung bilden die Cloud-zu-Cloud-Übertragung ab; keine fiktiven Daten oder verifizierte Vollreplikation dargestellt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/hf-s3ream"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-12T10:11:55.200990Z",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Angaben stammen vom Projekt; Geschwindigkeit und Jobkosten sind keine unabhängigen Garantien.",
+            "Der Dienst ersetzt keine vollständige S3-Replikation: Versionen, Metadaten, Tags und ursprüngliche Zeitstempel werden nicht übertragen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Hugging Face verteilt große S3-Datenmigrationen auf parallele Jobs",
+              "verdict": "supported",
+              "reason": "Suche nach Prüfsummen und Metadaten zeigt klare Grenzen. Titel bleibt bei Verteilung einer Migration, nicht vollständiger oder beweissicherer Replikation.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/hf-s3ream"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face hat am 11. Dezember das offene Kopierwerkzeug hf-s3ream vorgestellt.",
+              "verdict": "supported",
+              "reason": "Ankündigung vom 11. Dezember von Testkopie am 10. Dezember getrennt. Es wird keine heutige unabhängige Messung behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/hf-s3ream"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Es überträgt Daten von AWS S3 in Hugging Face Buckets über parallele HF Jobs, ohne sie über den lokalen Rechner zu leiten.",
+              "verdict": "supported",
+              "reason": "Original unterscheidet den parallelen HF-Jobs-Modus vom optionalen lokalen Einzelprogramm. Der Text beschreibt ausdrücklich den Job-Modus.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/hf-s3ream"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut Projektbericht werden am Ziel Dateinamen und Größen abgeglichen, jedoch keine Inhaltsprüfsummen verglichen.",
+              "verdict": "supported",
+              "reason": "Kritischer Abgleich: Dateianzahl und Bytes sind keine Inhaltsidentität. Fehlende Prüfsummen stehen im Faktenabschnitt; Metadaten- und Änderungsgrenzen in der Einordnung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/hf-s3ream"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "HF · DATENMIGRATION",
+              "verdict": "supported",
+              "reason": "HF-Anbieterquelle bleibt als solche sichtbar; Hosting und weitergebende Berichte werden nicht als unabhängige Prüfung ausgegeben.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/hf-s3ream"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Hugging Face verteilt große S3-Datenmigrationen",
+              "verdict": "supported",
+              "reason": "Der kurze Bildtitel übernimmt keine Petabyte-Geschwindigkeit oder angeblichen Gesamtkosten unter einem Dollar.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/hf-s3ream"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zur parallelen Übertragung großer S3-Datenbestände mit hf-s3ream",
+              "verdict": "supported",
+              "reason": "Cloud-Alttext behauptet keine sichere Übertragung vertraulicher Daten und keine automatische Vollständigkeitsgarantie.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/hf-s3ream"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"hf-s3ream\" \"checksum\" \"metadata\"",
+              "finding": "Original vollständig zu Prüfschritten und Grenzen gelesen: names/sizes statt content checksum; S3-Versionen, Tags und ursprüngliche Metadaten fehlen. Quelländerungen nach einmaligem Listing werden nicht vollständig nachgeführt. Keine Vollreplikation in der Meldung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/hf-s3ream"
+              ]
+            },
+            {
+              "query": "\"hf-s3ream\" \"cost\" \"AWS\" \"December\"",
+              "finding": "Originalabschnitt What it costs gegengelesen: HF Jobs plus AWS-Transfer und Requests plus Zielspeicher. Anbieterinterner 1.017-TiB-Test ist keine unabhängige Garantie und seine Jobkosten sind nicht die gesamten Migrationskosten. Solche Leistungszahlen wurden weggelassen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/hf-s3ream"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "11. Dezember Ankündigung, 10. Dezember interner Test; keine Testzahlen in die Fakten übernommen.",
+            "scopeAndQualifications": "Job-Modus, fehlender Inhaltsvergleich, keine Metadaten-/Versionsreplikation und zusätzliche Kosten explizit begrenzt.",
+            "sourceIndependence": "Nur Projektbericht als Beleg; Suchtreffer geben diesen weiter und gelten nicht als unabhängiger Benchmark.",
+            "contradictions": "Keine Widerlegung der eng formulierten Transferfunktion gefunden. Marketingwort verified ist durch reinen Namen-/Größenvergleich eingeschränkt und wird nicht als Inhaltsidentität übernommen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-2",
+      "contentHash": "b11db6a29e4097a7160fd0a27fb0fae497de3f61924361e4a764b83975c04e05",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-12T10:09:36Z",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Das kleine Experiment ist kein allgemeiner Nachweis für die Überlegenheit von Agentenschwärmen; Modell, Aufgaben und Kommunikationsregeln begrenzen die Übertragbarkeit.",
+            "Es handelt sich um den eigenen Versuch der Autoren, nicht um eine unabhängige Replikation."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Hugging Face vergleicht Agententeams bei gleichem Tokenbudget",
+              "verdict": "supported",
+              "reason": "Der gelesene Versuch vergleicht Serial solo, maj@4 und Team@4 unter denselben Generierungslimits; keine allgemeine Schwarmüberlegenheit in der Überschrift.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/training-swarms-part-2"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face hat am 11. Dezember einen reproduzierbaren Versuch zu Agentenkommunikation veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Beitrag ist vom 11. Dezember; öffentliche Skripte und gespeicherte Ergebnisse dienen der Reproduktion, die hier nicht selbst durchgeführt wurde.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/training-swarms-part-2"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Vier Agenten mit demselben lokalen Modell vergleichen auf 60 zurückgehaltenen HiddenBench-Aufgaben ein Faktenbrett mit unabhängiger Abstimmung und einem Einzelagenten.",
+              "verdict": "supported",
+              "reason": "Methodenteil nennt ein gemeinsames vierbitquantisiertes Qwen3-4B-Modell, getrennte Kontexte und 60 held-out HiddenBench-Fragen; Solo und Vierer-Abstimmung sind Baselines.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/training-swarms-part-2"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Im Versuch half das Faktenbrett gegenüber unabhängiger Abstimmung auch dann, wenn alle Agenten dieselben Hinweise erhielten.",
+              "verdict": "supported",
+              "reason": "Original meldet bei gemeinsamen Hinweisen 29 gelöste Aufgaben durch das Brett gegenüber elf weniger beim unabhängigen Votum. Die Fakten nennen nur diesen begrenzten Vergleich.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/training-swarms-part-2"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "HF · AGENTENEVALUATION",
+              "verdict": "supported",
+              "reason": "Hugging Face betreibt den Versuch; die Kategorie bezeichnet Agentenevaluation und behauptet kein neues Modelltraining.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/training-swarms-part-2"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Hugging Face prüft den Nutzen von Agententeams",
+              "verdict": "supported",
+              "reason": "Grafiktitel bleibt bei Prüfen des Nutzens und erklärt keinen universellen Sieg von Agentenschwärmen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/training-swarms-part-2"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zum Vergleich kommunizierender Agenten bei gleichem Tokenbudget",
+              "verdict": "supported",
+              "reason": "Dokumentsymbol beschreibt einen Vergleich bei gleichem Tokenbudget, ohne Geschwindigkeit oder Produktivqualität zu versprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/training-swarms-part-2"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-12T10:11:55.200990Z",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Das kleine Experiment ist kein allgemeiner Nachweis für die Überlegenheit von Agentenschwärmen; Modell, Aufgaben und Kommunikationsregeln begrenzen die Übertragbarkeit.",
+            "Es handelt sich um den eigenen Versuch der Autoren, nicht um eine unabhängige Replikation."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Hugging Face vergleicht Agententeams bei gleichem Tokenbudget",
+              "verdict": "supported",
+              "reason": "Gezielte Gegenrecherche findet auch anders ausfallende Langzeitversuche. Daher bleibt die Überschrift beim Vergleich und nicht einem allgemeinen Leistungsversprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/training-swarms-part-2",
+                "https://www.paradigm3.org/research/swarms/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face hat am 11. Dezember einen reproduzierbaren Versuch zu Agentenkommunikation veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Veröffentlichungsdatum und Reproduktionsmaterial sind belegt. Reproduzierbar bedeutet hier verfügbare Versuchsanordnung, nicht eine von uns ausgeführte unabhängige Replikation.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/training-swarms-part-2",
+                "https://www.paradigm3.org/research/swarms/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Vier Agenten mit demselben lokalen Modell vergleichen auf 60 zurückgehaltenen HiddenBench-Aufgaben ein Faktenbrett mit unabhängiger Abstimmung und einem Einzelagenten.",
+              "verdict": "supported",
+              "reason": "Methodik erneut gelesen: 60 Testfragen nach fünf Entwicklungsfragen, gleiches Modell, 64/128-Token-Limits. 4.096 Tokens sind eine frühere Illustration, nicht der Laptop-Versuch; diese Verwechslung wird vermieden.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/training-swarms-part-2",
+                "https://www.paradigm3.org/research/swarms/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Im Versuch half das Faktenbrett gegenüber unabhängiger Abstimmung auch dann, wenn alle Agenten dieselben Hinweise erhielten.",
+              "verdict": "supported",
+              "reason": "Bei gleichen Hinweisen Originalergebnis 29 vs 18 und hidden-board 17 gegengeprüft. Daraus folgt nur der berichtete Vorteil gegenüber unabhängiger Abstimmung im konkreten Setting.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/training-swarms-part-2",
+                "https://www.paradigm3.org/research/swarms/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "HF · AGENTENEVALUATION",
+              "verdict": "supported",
+              "reason": "Autorenversuch bleibt ausdrücklich eigenständig berichtet; kein unabhängiger wissenschaftlicher Konsens aus dem Plattformnamen abgeleitet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/training-swarms-part-2",
+                "https://www.paradigm3.org/research/swarms/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Hugging Face prüft den Nutzen von Agententeams",
+              "verdict": "supported",
+              "reason": "Grafiktitel vermeidet eine Leistungszahl und hält die offene Frage nach Nutzwert fest.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/training-swarms-part-2",
+                "https://www.paradigm3.org/research/swarms/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zum Vergleich kommunizierender Agenten bei gleichem Tokenbudget",
+              "verdict": "supported",
+              "reason": "Alttext korrekt auf Vergleich und Budget begrenzt; kein erfundenes Sicherheits- oder Qualitätsprädikat.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/training-swarms-part-2",
+                "https://www.paradigm3.org/research/swarms/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"training-swarms-part-2\" \"hidden\" \"60\"",
+              "finding": "Originalmethodik und Ergebnisabschnitt gelesen: 60 held-out Fragen, 64/128-Token-Caps, gleiches Modell. Faktenbrett bei gemeinsamen Hinweisen 29 statt 18 beim Votum. Weitergebende Artikel verwechseln teils die illustrative 4.096-Token-Leiter mit dem realen kleinen Versuch; solche Angaben nicht übernommen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/training-swarms-part-2",
+                "https://www.paradigm3.org/research/swarms/"
+              ]
+            },
+            {
+              "query": "\"Hugging Face\" \"Swarms\" \"same\" \"token\" limitations December 2026",
+              "finding": "Paradigm 3 als Original eines anderen Versuchs tatsächlich gelesen: Langzeitaufgaben und mehrere Teamgrößen mit gleichem Budget zeigen häufig Qualitätsnachteile. Das ist keine direkte Replikation von HiddenBench und widerlegt dessen begrenzte Beobachtung nicht; es verhindert aber eine Verallgemeinerung. Sichtbare Modell-/Aufgaben-/Protokollgrenzen bleiben erhalten.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/training-swarms-part-2",
+                "https://www.paradigm3.org/research/swarms/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "11. Dezember ist Beitrag; 60 Testfragen sind von fünf Entwicklungsfragen getrennt. Keine Verwechslung mit 4.096-Token-Illustration.",
+            "scopeAndQualifications": "Nur eigener kleiner HiddenBench-Versuch; nicht alle Agentensysteme oder allgemeine Rechen-/Laufzeiteffizienz.",
+            "sourceIndependence": "HF-Ergebnis nicht unabhängig repliziert; Paradigm untersucht andere Aufgaben und wird nicht als Bestätigung des HF-Ergebnisses bezeichnet.",
+            "contradictions": "Andere Schwarmbefunde sprechen gegen Universalbehauptungen. Der endgültige Text behauptet nur einen Vorteil im beschriebenen Versuch und bewahrt die Einschränkung."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-3",
+      "contentHash": "1b8d031a92850e69c5dfa714eeb077761861c1a74f856ffab6eb88596b5ef0fb",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-12T10:09:36Z",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Laut Sicherheitsdokument hat die Server-API derzeit keine Authentifizierung oder Autorisierung und darf nur vertrauenswürdigen Clients zugänglich sein.",
+            "Die Quellen stammen von Google; das Beispiel ist kein unabhängiger Sicherheitsnachweis."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Google zeigt portable Agentenaufgaben mit AX für Kubernetes",
+              "verdict": "supported",
+              "reason": "Google-Beitrag beschreibt dieselben AX-Manifeste auf lokalem Cluster und GKE; Überschrift nennt eine Demonstration, keine garantierte Produktionsreife.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+                "https://github.com/google/ax",
+                "https://github.com/google/ax/blob/main/SECURITY.md"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google hat am 10. Dezember anhand der AX-Entwicklervorschau gezeigt, wie dieselben Task-, Workspace- und Gateway-Manifeste lokal und auf Google Kubernetes Engine laufen.",
+              "verdict": "supported",
+              "reason": "Datum 10. Dezember und drei Manifeste Task, Workspace, Gateway sind im Original. Version v0.4.0 ausdrücklich Developer Preview.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+                "https://github.com/google/ax",
+                "https://github.com/google/ax/blob/main/SECURITY.md"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Im Beispiel injiziert ein Gateway den echten API-Schlüssel außerhalb der Agenten-Sandbox in freigegebene Anfragen.",
+              "verdict": "supported",
+              "reason": "Gateway-Abschnitt zeigt Platzhalterschlüssel in der Sandbox und Header-Injektion aus einem Kubernetes Secret im Egress-Proxy.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+                "https://github.com/google/ax",
+                "https://github.com/google/ax/blob/main/SECURITY.md"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Separate Tests entscheiden über das Aufgabenergebnis, nicht die Erfolgsmeldung des Agenten.",
+              "verdict": "supported",
+              "reason": "Beispielscript führt nach dem Agenten separate Tests aus und speichert deren Exitstatus. Der Agentenbericht selbst entscheidet damit nicht den Erfolg.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+                "https://github.com/google/ax",
+                "https://github.com/google/ax/blob/main/SECURITY.md"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "GOOGLE · AX",
+              "verdict": "supported",
+              "reason": "Google ist Repositoryeigner und Blogherausgeber; AX ist Name des Laufzeitsystems.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+                "https://github.com/google/ax",
+                "https://github.com/google/ax/blob/main/SECURITY.md"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Google zeigt portable Agentenaufgaben mit AX",
+              "verdict": "supported",
+              "reason": "Grafiktitel berichtet portable Aufgaben, ohne sichere Mehrmandantenfähigkeit oder allgemeine Clusterfreigabe zu behaupten.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+                "https://github.com/google/ax",
+                "https://github.com/google/ax/blob/main/SECURITY.md"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zu portablen Agentenaufgaben in der AX-Entwicklervorschau",
+              "verdict": "supported",
+              "reason": "Cloudsymbol passt zum lokalen/Cluster-Übergang; Alttext erhält die Bezeichnung Entwicklervorschau.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+                "https://github.com/google/ax",
+                "https://github.com/google/ax/blob/main/SECURITY.md"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-12T10:11:55.200990Z",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Laut Sicherheitsdokument hat die Server-API derzeit keine Authentifizierung oder Autorisierung und darf nur vertrauenswürdigen Clients zugänglich sein.",
+            "Die Quellen stammen von Google; das Beispiel ist kein unabhängiger Sicherheitsnachweis."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Google zeigt portable Agentenaufgaben mit AX für Kubernetes",
+              "verdict": "supported",
+              "reason": "Gegenrecherche plus SECURITY.md begrenzen die Architekturdemonstration: Server-API ohne Authentifizierung, keine garantierte Sicherheitsgrenze für beliebige Nutzer.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+                "https://github.com/google/ax",
+                "https://github.com/google/ax/blob/main/SECURITY.md"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google hat am 10. Dezember anhand der AX-Entwicklervorschau gezeigt, wie dieselben Task-, Workspace- und Gateway-Manifeste lokal und auf Google Kubernetes Engine laufen.",
+              "verdict": "supported",
+              "reason": "Blogdatum 10. Dezember betrifft die Anleitung zu v0.4.0; frühere RC-Release-Tracker sind keine stabile v1-Freigabe. Preview bleibt sichtbar.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+                "https://github.com/google/ax",
+                "https://github.com/google/ax/blob/main/SECURITY.md"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Im Beispiel injiziert ein Gateway den echten API-Schlüssel außerhalb der Agenten-Sandbox in freigegebene Anfragen.",
+              "verdict": "supported",
+              "reason": "Egress-Injektion schützt vor einem im Sandbox-Env liegenden echten Schlüssel, beseitigt aber weder Quotanutzung noch den ungeschützten Serverzugriff. Text behauptet nur die konkrete Schlüsselübergabe.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+                "https://github.com/google/ax",
+                "https://github.com/google/ax/blob/main/SECURITY.md"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Separate Tests entscheiden über das Aufgabenergebnis, nicht die Erfolgsmeldung des Agenten.",
+              "verdict": "supported",
+              "reason": "Tests entscheiden im Beispiel das funktionale Ergebnis. SECURITY.md sagt gleichzeitig, Sandboxwerte nicht für Sicherheitsentscheidungen zu vertrauen; funktionaler Test wird nicht zum Sicherheitsbeweis aufgewertet.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+                "https://github.com/google/ax",
+                "https://github.com/google/ax/blob/main/SECURITY.md"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "GOOGLE · AX",
+              "verdict": "supported",
+              "reason": "Blog, Code und Security Policy stammen alle von Google; keine Unabhängigkeit behauptet.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+                "https://github.com/google/ax",
+                "https://github.com/google/ax/blob/main/SECURITY.md"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Google zeigt portable Agentenaufgaben mit AX",
+              "verdict": "supported",
+              "reason": "Bildtitel bleibt bei technischer Portabilität und enthält keine Aussage zu vollständiger Governance oder sicheren Produktionsworkloads.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+                "https://github.com/google/ax",
+                "https://github.com/google/ax/blob/main/SECURITY.md"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zu portablen Agentenaufgaben in der AX-Entwicklervorschau",
+              "verdict": "supported",
+              "reason": "Alttext sagt Preview und erfindet keine Zertifizierung; Cloudsymbol ist Illustration, kein Betriebsnachweis.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+                "https://github.com/google/ax",
+                "https://github.com/google/ax/blob/main/SECURITY.md"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"AX\" \"v0.4.0\" \"security\" Google December 2026",
+              "finding": "Google-Original und tatsächliche SECURITY.md gelesen. ax-server API currently no authentication/authorization; atespaces no tenant isolation; debug erlaubt Befehle und Dateizugriff. Deshalb konkrete API-Sicherheitsgrenze in die endgültige Einordnung aufgenommen, keine Produktionsreife behauptet.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+                "https://github.com/google/ax",
+                "https://github.com/google/ax/blob/main/SECURITY.md"
+              ]
+            },
+            {
+              "query": "\"run-ai-agents-on-kubernetes-with-ax\" \"roadmap\"",
+              "finding": "Google-Anleitung und Topologiebeitrag unterscheiden bereits gezeigte Manifeste von Roadmap-Funktionen wie plattformdurchgesetzten Budgets. Keine Behauptung, diese Budgets seien schon eingeführt; bestehende Tests sind explizite Scripts, kein vollständiges natives Verifikationssystem.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/",
+                "https://github.com/google/ax",
+                "https://github.com/google/ax/blob/main/SECURITY.md"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "10. Dezember Anleitung, v0.4.0 Preview; keine Verwechslung mit früheren RCs oder einem stabilen Release.",
+            "scopeAndQualifications": "Auf Beispiel beschränkt. Keine API-Authentifizierung und nur vertrauenswürdige Clients ausdrücklich genannt; Roadmap nicht zu verfügbaren Funktionen erhoben.",
+            "sourceIndependence": "Drei Originalquellen gehören Google. Abgeleitete Blogbeiträge liefern keine unabhängige Sicherheitsbestätigung.",
+            "contradictions": "Sicherheitsdokument widerspricht pauschaler Produktionssicherheit, nicht der demonstrierten Gateway-Injektion. Endgültiger Text trennt dies; Tests dienen Funktion, nicht Sicherheitsfreigabe."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-4",
+      "contentHash": "c61f7efab745a3b08e1aecef53ed49bbf09eed8102e9b11ecd9c6b2433db85d6",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-12T10:09:36Z",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Quellen sind die beteiligten Entwickler und Hersteller, keine unabhängige Leistungsmessung.",
+            "Laut Benchmark-PR trainiert das erzwungen ausbalancierte Routing kein nutzbares Modell."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Meta und NVIDIA erproben TorchTitan auf Vera Rubin",
+              "verdict": "supported",
+              "reason": "PyTorch-Beitrag von Meta-/NVIDIA-Autoren beschreibt begrenzte TorchTitan-Benchmarkläufe auf Vera Rubin, keine vollständige Neutrainierung.",
+              "sourceUrls": [
+                "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+                "https://github.com/pytorch/torchtitan/pull/6346"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Meta und NVIDIA haben am 10. Dezember einen TorchTitan-Trainingsbenchmark auf frühen Vera-Rubin-NVL72-Systemen beschrieben.",
+              "verdict": "supported",
+              "reason": "Datum 10. Dezember und Early-Access-Systeme ausdrücklich in Einleitung genannt.",
+              "sourceUrls": [
+                "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+                "https://github.com/pytorch/torchtitan/pull/6346"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Für einen an Muse Spark Open angelehnten Workload melden sie bis zu vierfachen Trainingsdurchsatz je GPU gegenüber einer anfänglichen GB300-NVL72-Basis.",
+              "verdict": "supported",
+              "reason": "Original nennt bis 4x per-GPU-Durchsatz in MXFP8 gegen initiale GB300-Basis. Fakten attribuieren das Ergebnis und nennen den workload modeled on Muse Spark Open.",
+              "sourceUrls": [
+                "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+                "https://github.com/pytorch/torchtitan/pull/6346"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Gemessen wurden kurze stationäre Läufe mit 64 GPUs und 32K Sequenzlänge.",
+              "verdict": "supported",
+              "reason": "Benchmark-Setup nennt kurze steady-state Läufe, 64 GPUs, 32K Sequenzlänge; diese Grenzen stehen im Faktenabschnitt.",
+              "sourceUrls": [
+                "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+                "https://github.com/pytorch/torchtitan/pull/6346"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "PYTORCH · TORCHTITAN",
+              "verdict": "supported",
+              "reason": "PyTorch ist Plattform und TorchTitan Trainingsstack; keine neue Modellversion als Kategorie ausgegeben.",
+              "sourceUrls": [
+                "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+                "https://github.com/pytorch/torchtitan/pull/6346"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Meta und NVIDIA erproben TorchTitan auf Vera Rubin",
+              "verdict": "supported",
+              "reason": "Kurzer Grafiktitel bleibt bei Erprobung und vermeidet die irreführende Verkürzung vierfach schnelleres Modelltraining.",
+              "sourceUrls": [
+                "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+                "https://github.com/pytorch/torchtitan/pull/6346"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zum begrenzten TorchTitan-Trainingsbenchmark auf Vera Rubin",
+              "verdict": "supported",
+              "reason": "Alttext bezeichnet begrenzten Benchmark, nicht gemessene Endmodellqualität.",
+              "sourceUrls": [
+                "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+                "https://github.com/pytorch/torchtitan/pull/6346"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-12T10:11:55.200990Z",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Quellen sind die beteiligten Entwickler und Hersteller, keine unabhängige Leistungsmessung.",
+            "Laut Benchmark-PR trainiert das erzwungen ausbalancierte Routing kein nutzbares Modell."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Meta und NVIDIA erproben TorchTitan auf Vera Rubin",
+              "verdict": "supported",
+              "reason": "PR-Gegenprüfung zeigt erzwungen balanciertes Routing und Draftstatus. Überschrift ist nur Erprobung, nicht Training eines nutzbaren Modells.",
+              "sourceUrls": [
+                "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+                "https://github.com/pytorch/torchtitan/pull/6346"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Meta und NVIDIA haben am 10. Dezember einen TorchTitan-Trainingsbenchmark auf frühen Vera-Rubin-NVL72-Systemen beschrieben.",
+              "verdict": "supported",
+              "reason": "Veröffentlichung am 10. Dezember von früher angelegtem Benchmark-PR getrennt. Early Access ist keine allgemeine Hardwareverfügbarkeit.",
+              "sourceUrls": [
+                "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+                "https://github.com/pytorch/torchtitan/pull/6346"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Für einen an Muse Spark Open angelehnten Workload melden sie bis zu vierfachen Trainingsdurchsatz je GPU gegenüber einer anfänglichen GB300-NVL72-Basis.",
+              "verdict": "supported",
+              "reason": "4x ist kombinierter Software-/Hardwarevergleich; schon GB300-Softwareoptimierung bringt laut Beitrag 2x. Zusätzlich Routing geändert. Die Aussage bleibt attribuierter Durchsatz und wird in Einordnung begrenzt.",
+              "sourceUrls": [
+                "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+                "https://github.com/pytorch/torchtitan/pull/6346"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Gemessen wurden kurze stationäre Läufe mit 64 GPUs und 32K Sequenzlänge.",
+              "verdict": "supported",
+              "reason": "64 GPUs und 32K gelten für den kurzen Rack-Test. Kein Multi-Rack- oder gesamter Trainingszeitnachweis daraus abgeleitet.",
+              "sourceUrls": [
+                "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+                "https://github.com/pytorch/torchtitan/pull/6346"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "PYTORCH · TORCHTITAN",
+              "verdict": "supported",
+              "reason": "Meta und NVIDIA bleiben Interessenquellen trotz Veröffentlichung im PyTorch-Blog.",
+              "sourceUrls": [
+                "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+                "https://github.com/pytorch/torchtitan/pull/6346"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Meta und NVIDIA erproben TorchTitan auf Vera Rubin",
+              "verdict": "supported",
+              "reason": "Grafiktitel enthält bewusst keine 4x-Garantie und ist auch ohne Kontext sachlich begrenzt.",
+              "sourceUrls": [
+                "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+                "https://github.com/pytorch/torchtitan/pull/6346"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zum begrenzten TorchTitan-Trainingsbenchmark auf Vera Rubin",
+              "verdict": "supported",
+              "reason": "Alttext trägt die Begrenzung auf Benchmark und enthält weder Nutzmodell noch Qualitätsgarantie.",
+              "sourceUrls": [
+                "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+                "https://github.com/pytorch/torchtitan/pull/6346"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"TorchTitan\" \"Vera Rubin\" \"routing\" \"4x\"",
+              "finding": "Originalmessmethodik gegengelesen: frühe Systeme, kurze steady-state Runs, geänderter Softwarestand und learned vs force-balanced routing. 4x ist kein isolierter Hardwarevergleich; weitergebender StorageReview-Treffer wiederholt diese Anbietergrenze, kein eigener Benchmark.",
+              "sourceUrls": [
+                "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+                "https://github.com/pytorch/torchtitan/pull/6346"
+              ]
+            },
+            {
+              "query": "\"Muse Spark Open\" \"TorchTitan\" \"6346\" benchmark",
+              "finding": "Tatsächlicher Draft-PR #6346 gelesen: Known issues sagt benchmark only; forced balanced routing does not train a usable model. Runs werden nicht als vollständiges Modelltraining berichtet, Baseline-Loss wegen anderem Tokenizer nicht vergleichbar. Die endgültige Einordnung nennt die Nutzmodell-Grenze ausdrücklich.",
+              "sourceUrls": [
+                "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+                "https://github.com/pytorch/torchtitan/pull/6346"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "10. Dezember Blog; bis 4x MXFP8 pro GPU, nicht allgemeine Trainingszeit. 64 GPUs/32K und kurze Läufe erhalten.",
+            "scopeAndQualifications": "Routing- und Softwareänderung, kein nutzbares Modell durch forced balancing, Draftrezepte und keine Endqualitätsgarantie sichtbar.",
+            "sourceIndependence": "Autoren sind beteiligte Hersteller/Entwickler. PyTorch-Hosting und Medienweitergabe sind keine unabhängige Leistungsmessung.",
+            "contradictions": "Der PR widerspricht einer pauschalen vierfachen Beschleunigung nutzbaren Trainings. Finale Meldung beschränkt Zahl auf Anbieterbenchmark und stellt die ausdrückliche Einschränkung daneben."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-5",
+      "contentHash": "9c76441ad1076e2554e95fd3e099278f15c4efd57f916501d2a0d25a179cf5f7",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-12T10:09:36Z",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Meldung beschreibt eine vorläufige Einigung und keine bereits wirksame neue Umsetzungsverpflichtung für Unternehmen.",
+            "Der Entwurf erhält Möglichkeiten zur Lizenzierung, Kostendeckung und begründeten Zugangsbeschränkung; er macht nicht sämtliche Daten frei verfügbar."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU erzielt vorläufige Einigung zur Modernisierung von Umwelt-Geodaten",
+              "verdict": "supported",
+              "reason": "Ratsmitteilung berichtet explizit eine vorläufige Einigung zur INSPIRE-Modernisierung; Überschrift erhält diesen Gesetzgebungsstatus.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Rat und Europäisches Parlament haben sich laut Ratsmitteilung vom 7. Dezember vorläufig auf eine Modernisierung der INSPIRE-Richtlinie geeinigt.",
+              "verdict": "supported",
+              "reason": "Original vom 7. Dezember benennt Rat und Parlament und die vorläufige Einigung. Nicht mit Inkrafttreten verwechselt.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Detaillierte EU-Interoperabilitätsregeln sollen durch einfachere Mindestanforderungen und ergänzende bewährte Verfahren ersetzt werden; der Datenzugang soll auch maschinenlesbar erfolgen.",
+              "verdict": "supported",
+              "reason": "Abschnitt Main elements beschreibt Mindestanforderungen plus künftig entwickelte Best Practices sowie maschinenlesbaren Zugang; alle Verben stehen als geplante Änderung.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die formale Annahme durch beide Gesetzgeber steht noch aus.",
+              "verdict": "supported",
+              "reason": "Next steps erklärt erforderliche Billigung und formale Annahme durch beide Gesetzgeber; keine heute geltende Unternehmenspflicht formuliert.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · UMWELTDATEN",
+              "verdict": "supported",
+              "reason": "EU/Umweltdaten ist korrekte Zuständigkeit; INSPIRE behandelt räumliche Daten für Umweltpolitik.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU erzielt vorläufige Einigung zu Umwelt-Geodaten",
+              "verdict": "supported",
+              "reason": "Grafiktitel erhält vorläufige Einigung und lässt weder Inkrafttreten noch vollständige Öffnung vermuten.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur vorläufigen EU-Einigung über interoperable Umwelt-Geodaten",
+              "verdict": "supported",
+              "reason": "Dokumentsymbol stellt Gesetzgebungsabstimmung zu Geodaten dar und erhält deren vorläufigen Charakter.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-12T10:11:55.200990Z",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Meldung beschreibt eine vorläufige Einigung und keine bereits wirksame neue Umsetzungsverpflichtung für Unternehmen.",
+            "Der Entwurf erhält Möglichkeiten zur Lizenzierung, Kostendeckung und begründeten Zugangsbeschränkung; er macht nicht sämtliche Daten frei verfügbar."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU erzielt vorläufige Einigung zur Modernisierung von Umwelt-Geodaten",
+              "verdict": "supported",
+              "reason": "Gezielte Statussuche findet keine spätere formale Annahme; Primärmitteilung bleibt bei provisional agreement. Kein fertiges Gesetz als Schlagzeile.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Rat und Europäisches Parlament haben sich laut Ratsmitteilung vom 7. Dezember vorläufig auf eine Modernisierung der INSPIRE-Richtlinie geeinigt.",
+              "verdict": "supported",
+              "reason": "7. Dezember Datum der vorläufigen Einigung, nicht Abschluss der nationalen Umsetzung. Ältere Positionen und allgemeine Omnibus-Ziele sind andere Verfahrensschritte.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Detaillierte EU-Interoperabilitätsregeln sollen durch einfachere Mindestanforderungen und ergänzende bewährte Verfahren ersetzt werden; der Datenzugang soll auch maschinenlesbar erfolgen.",
+              "verdict": "supported",
+              "reason": "Mindestregeln ersetzen Details, nicht sämtliche Standards. Freiwillige Drittbeteiligung, Lizenzierung und Zugangsbeschränkungen bleiben im Original und in der Einordnung erhalten.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die formale Annahme durch beide Gesetzgeber steht noch aus.",
+              "verdict": "supported",
+              "reason": "Original verlangt Billigung und Annahme. Der EU-Law-Tracker lieferte keinen lesbaren Inhalt und wird deshalb nicht als abgeschlossener zusätzlicher Statusbeleg ausgegeben.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · UMWELTDATEN",
+              "verdict": "supported",
+              "reason": "Ratsmitteilung ist offizielle Prozessquelle; Sprachfassungen und Medienzusammenfassungen sind keine mehrfach unabhängige rechtliche Prüfung.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU erzielt vorläufige Einigung zu Umwelt-Geodaten",
+              "verdict": "supported",
+              "reason": "Kurzer Bildtitel behält vorläufig und behauptet keine sofortige Wirkung für Unternehmen.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur vorläufigen EU-Einigung über interoperable Umwelt-Geodaten",
+              "verdict": "supported",
+              "reason": "Alttext beschreibt vorläufige Einigung, keine Garantie über kostenlos verfügbare Klimadaten oder alle Datenportale.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"INSPIRE\" \"7 December 2026\" \"adopted\"",
+              "finding": "Original Next steps tatsächlich gelesen und gezielt nach späterer Annahme gesucht. Gefundene Berichte vom 8./9. Dezember bezeichnen weiterhin vorläufige Einigung und ausstehende Bestätigung; keine belastbare spätere Annahme gefunden. Der verlinkte Law Tracker war leer und wird nicht als gelesen gewertet.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+              ]
+            },
+            {
+              "query": "\"INSPIRE\" \"2026\" \"provisional agreement\" \"third\" licensing",
+              "finding": "Originalbegrenzungen gegengelesen: freiwillige Drittbeteiligung, Lizenzierung/Kostendeckung und gesetzliche Zugangsausnahmen bleiben erhalten. Daraus folgt keine generelle kostenlose Datenfreigabe und keine heutige neue Umsetzungsverpflichtung für alle Unternehmen.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/simplification-council-and-parliament-strike-deal-to-streamline-environmental-rules-on-spatial-data/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "7. Dezember vorläufige Einigung. Keine Umsetzungsfrist auf diesen Tag gerechnet und kein Inkrafttreten erfunden.",
+            "scopeAndQualifications": "Mindestregeln und Best Practices statt vollständiger Regellosigkeit; maschinenlesbar bedeutet nicht sämtliche Daten frei.",
+            "sourceIndependence": "Offizielle Ratsquelle für Prozessstatus; nachrichtliche Wiederholungen und Sprachfassungen nicht als unabhängige Rechtsprüfung gezählt.",
+            "contradictions": "Keine spätere formale Annahme belegt. Ältere Parlamentsänderungen sind kein Widerspruch zum noch zu bestätigenden gemeinsamen Kompromiss. Leerer Tracker nicht als Bestätigung verwertet."
+          }
+        }
+      ]
     }
   ]
 }
