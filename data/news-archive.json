@@ -2,6 +2,76 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-12-13-1",
+      "date": "2026-12-13",
+      "number": 1,
+      "title": "Aleph Alpha veröffentlicht Bienenelfe-Mini für deutsch-englische Modellforschung",
+      "text": "Fakten: Aleph Alpha hat am 12. Dezember die nachtrainierte Fassung von Bienenelfe-Mini vorgestellt. Das deutsch-englische Mixture-of-Experts-Modell umfasst laut Modellkarte 11,9 Milliarden Parameter, davon rund 0,65 Milliarden aktiv pro Token. Der Anbieter stellt Checkpoints verschiedener Trainingsstufen bereit und bezeichnet das Modell ausdrücklich als Forschungswerkzeug ohne vorgesehenen Produktionseinsatz.\nEinordnung: Für Data Science ist relevant, dass Forschende Veränderungen zwischen Vortraining, überwachtem Feintuning und Reinforcement Learning untersuchen können. Die Dokumentation unterscheidet die Basisfreigabe vom 8. Dezember vom Post-Training-Release am 12. Dezember. Die Quellen stammen ausschließlich von Aleph Alpha; Anbieterbenchmarks sind keine unabhängige Bestätigung allgemeiner Überlegenheit. Die Empfehlung gegen produktiven Einsatz ist vom Umfang der Apache-2.0-Lizenz für die veröffentlichten Gewichte zu unterscheiden.\nQuellen: https://aleph-alpha.com/en/blog/bienenelfe-mini/ | https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini | https://aleph-alpha.com/model-documentation/",
+      "og": {
+        "og_kategorie": "ALEPH ALPHA · FORSCHUNG",
+        "og_titel": "Aleph Alpha öffnet Bienenelfe-Mini für die Forschung",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zum Forschungsmodell Bienenelfe-Mini von Aleph Alpha"
+      }
+    },
+    {
+      "id": "2026-12-13-2",
+      "date": "2026-12-13",
+      "number": 2,
+      "title": "EU erzielt vorläufige Einigung zu Unternehmens-Wallets",
+      "text": "Fakten: Rat und Europäisches Parlament haben sich laut Ratsmitteilung vom 11. Dezember vorläufig auf European Business Wallets geeinigt. Der Rahmen baut auf der europäischen digitalen Identität auf und sieht unter anderem geprüfte Unternehmensnachweise, elektronische Signaturen sowie verwaltbare Vertretungsrechte vor. Die Vereinbarung muss noch bestätigt und nach rechtlich-sprachlicher Prüfung formal angenommen werden.\nEinordnung: Für ERP und Unternehmensarchitektur liegt der fachliche Kern in überprüfbaren Organisationsdaten und Rollen: Wer darf Dokumente für eine Firma einreichen oder signieren, welche Attribute werden offengelegt und wie lassen sich Daten übertragen? Der Entwurf sieht selektive Offenlegung und maschinenlesbaren Export beziehungsweise Import vor. Es handelt sich um eine vorläufige Einigung, nicht um eine bereits allgemein verfügbare Wallet oder eine heute neu geltende Pflicht für Unternehmen.\nQuellen: https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/ | https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets",
+      "og": {
+        "og_kategorie": "EU · UNTERNEHMENSIDENTITÄT",
+        "og_titel": "EU erzielt vorläufige Einigung zu Business Wallets",
+        "og_fakten": [],
+        "og_icon": "schloss",
+        "og_alt": "Kubistische Karte mit Schlosssymbol zur vorläufigen EU-Einigung über digitale Unternehmensidentitäten"
+      }
+    },
+    {
+      "id": "2026-12-13-3",
+      "date": "2026-12-13",
+      "number": 3,
+      "title": "AWS ergänzt Zugriffsprotokolle für S3-Vektordatenbanken",
+      "text": "Fakten: AWS hat am 11. Dezember Server Access Logging für Amazon S3 Vectors angekündigt. Nach Aktivierung auf einem Vektor-Bucket werden Anfragen zu dessen Indizes in einen allgemeinen S3-Bucket desselben Kontos und derselben Region protokolliert. Die Dokumentation begrenzt die Zustellung ausdrücklich auf Best Effort; Einträge können verspätet, doppelt oder gar nicht eintreffen.\nEinordnung: Für KI-Suche und RAG-Systeme erweitert das die Betriebsbeobachtung um Anfragen, Operationen, Status und Zeitangaben. Diese Protokolle sind keine lückenlose Abrechnung sämtlicher Zugriffe; AWS verweist für API-Aufzeichnungen auf CloudTrail. Ziel-Buckets mit KMS-Standardverschlüsselung oder Object Lock werden nicht unterstützt. Die Quellen stammen vom Anbieter; eine automatische Sicherheitskonformität oder ein vollständiger Auditnachweis folgt daraus nicht.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/ | https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html",
+      "og": {
+        "og_kategorie": "AWS · S3 VECTORS",
+        "og_titel": "AWS ergänzt Zugriffsprotokolle für S3 Vectors",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zu den begrenzten Zugriffsprotokollen für Amazon S3 Vectors"
+      }
+    },
+    {
+      "id": "2026-12-13-4",
+      "date": "2026-12-13",
+      "number": 4,
+      "title": "Cloudflare stellt Clef 2 für typisierte KI-Entscheidungen bereit",
+      "text": "Fakten: Cloudflare hat am 11. Dezember Clef 2 auf Workers AI freigegeben und offene Gewichte verlinkt. Das Modell verarbeitet Text, JSON und Bilder und liefert für vorgegebene Fragetypen Wahrscheinlichkeiten beziehungsweise strukturierte Antworten statt frei formulierter Texte. Der Workers-AI-Endpunkt akzeptiert bis zu 32 Bilder pro Anfrage; für getrennte Antworten je Bild nennt die Anleitung höchstens zwölf Bilder.\nEinordnung: Für Unternehmensworkflows ist das bei Klassifikation, Werkzeugauswahl und Dokumentenprüfung relevant: Ein festes Antwortschema kann die nachgelagerte Verarbeitung vereinfachen. Wahrscheinlichkeiten sind aber kein Nachweis richtiger Entscheidungen. Die Geschwindigkeits- und Qualitätsvergleiche stammen von Cloudflare und gelten für dessen Testauswahl, nicht als unabhängige Garantie. Audio und Video sind laut Workers-AI-Ankündigung an diesem Endpunkt nicht unterstützt; die offene Modellkarte beschreibt davon abweichende lokale Videoverarbeitung.\nQuellen: https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/ | https://huggingface.co/Cloudflare/clef-2",
+      "og": {
+        "og_kategorie": "CLOUDFLARE · CLEF 2",
+        "og_titel": "Cloudflare stellt Clef 2 für strukturierte Entscheidungen bereit",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu Clef 2 und vorgegebenen Antwortschemata für KI-Workflows"
+      }
+    },
+    {
+      "id": "2026-12-13-5",
+      "date": "2026-12-13",
+      "number": 5,
+      "title": "DeepMind untersucht KI-gestützte Steuerung gegen Stromnetzengpässe",
+      "text": "Fakten: Google DeepMind hat am 11. Dezember Forschung zu CANOS-PST und CANOS-Switch vorgestellt. Die Modelle kombinieren ein Graphen-Neuronales-Netz mit einem differenzierbaren Lastflusslöser, um Einstellungen für Phasenschiebertransformatoren beziehungsweise Schalter vorzuschlagen. Die berichteten Ergebnisse beruhen auf Simulationen mit synthetischen, an realistischen US-Übertragungsnetzen orientierten Daten sowie Daten eines ARPA-E-Wettbewerbs.\nEinordnung: Fachlich geht es um physikalisch beschränkte Optimierung kritischer Energiesysteme und die Bewertung von Netzszenarien. Der aktuelle Beitrag fasst Forschungsarbeiten zusammen; er belegt keine Inbetriebnahme in einer Leitstelle. Beide Ansätze steuern jeweils eine Geräteart, während reale Leitstellen mehrere gemeinsam koordinieren. Die Ergebnisse stammen vom Forschungsteam; vor einem Einsatz fordert es strenge Offline-Prüfungen durch Fachleute und Vergleiche mit dem tatsächlichen Netzbetrieb.\nQuellen: https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "og": {
+        "og_kategorie": "DEEPMIND · NETZOPTIMIERUNG",
+        "og_titel": "DeepMind untersucht KI gegen Stromnetzengpässe",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zur simulierten Stromnetzoptimierung mit CANOS-PST und CANOS-Switch"
+      }
+    },
+    {
       "id": "2026-12-12-1",
       "date": "2026-12-12",
       "number": 1,
