@@ -33218,6 +33218,992 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-13-1",
+      "contentHash": "5e7df4501f110a01179ac99b9b44e8643ca4929cd8ec204846b0c9abf826cf60",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-13T10:09:40Z",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Quellen stammen ausschließlich von Aleph Alpha; Anbieterbenchmarks sind keine unabhängige Bestätigung allgemeiner Überlegenheit.",
+            "Die Empfehlung gegen produktiven Einsatz ist vom Umfang der Apache-2.0-Lizenz für die veröffentlichten Gewichte zu unterscheiden."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Aleph Alpha veröffentlicht Bienenelfe-Mini für deutsch-englische Modellforschung",
+              "verdict": "supported",
+              "reason": "Gelesene Modellkarte und Aleph-Alpha-Beitrag beschreiben das deutsch-englische Forschungsmodell. Überschrift verspricht keine Produktionsreife.",
+              "sourceUrls": [
+                "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+                "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+                "https://aleph-alpha.com/model-documentation/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Aleph Alpha hat am 12. Dezember die nachtrainierte Fassung von Bienenelfe-Mini vorgestellt.",
+              "verdict": "supported",
+              "reason": "Blog datiert 12/12/2026; Modelldokumentation nennt explizit Post-Training-Veröffentlichungsdatum 12. Dezember, getrennt vom Basismodell am 8. Dezember.",
+              "sourceUrls": [
+                "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+                "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+                "https://aleph-alpha.com/model-documentation/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das deutsch-englische Mixture-of-Experts-Modell umfasst laut Modellkarte 11,9 Milliarden Parameter, davon rund 0,65 Milliarden aktiv pro Token.",
+              "verdict": "supported",
+              "reason": "Modellkarte nennt German/English, 11.924.513.024 Gesamtparameter und 645.767.424 aktive Parameter je Token. Gerundete 11,9/0,65 Milliarden sind korrekt zugeordnet.",
+              "sourceUrls": [
+                "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+                "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+                "https://aleph-alpha.com/model-documentation/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Anbieter stellt Checkpoints verschiedener Trainingsstufen bereit und bezeichnet das Modell ausdrücklich als Forschungswerkzeug ohne vorgesehenen Produktionseinsatz.",
+              "verdict": "supported",
+              "reason": "Checkpoints-Tabelle und Intended use belegen Base/SFT/RL-Versionen und ausdrücklich keinen vorgesehenen Produktionseinsatz.",
+              "sourceUrls": [
+                "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+                "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+                "https://aleph-alpha.com/model-documentation/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "ALEPH ALPHA · FORSCHUNG",
+              "verdict": "supported",
+              "reason": "Aleph Alpha ist Modellanbieter; Forschung ist der dokumentierte Einsatzzweck, keine unabhängige Zertifizierung.",
+              "sourceUrls": [
+                "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+                "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+                "https://aleph-alpha.com/model-documentation/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Aleph Alpha öffnet Bienenelfe-Mini für die Forschung",
+              "verdict": "supported",
+              "reason": "Grafiktitel öffnet das Modell für Forschung und behauptet weder den ersten Bienenelfe-Release noch ein neues Produktionsangebot.",
+              "sourceUrls": [
+                "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+                "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+                "https://aleph-alpha.com/model-documentation/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zum Forschungsmodell Bienenelfe-Mini von Aleph Alpha",
+              "verdict": "supported",
+              "reason": "Dokumentsymbol bildet den Zugang zu dokumentiertem Forschungsmodell ab, ohne Benchmark- oder Sicherheitsgarantie.",
+              "sourceUrls": [
+                "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+                "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+                "https://aleph-alpha.com/model-documentation/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-13T10:12:04.632953Z",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Quellen stammen ausschließlich von Aleph Alpha; Anbieterbenchmarks sind keine unabhängige Bestätigung allgemeiner Überlegenheit.",
+            "Die Empfehlung gegen produktiven Einsatz ist vom Umfang der Apache-2.0-Lizenz für die veröffentlichten Gewichte zu unterscheiden."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Aleph Alpha veröffentlicht Bienenelfe-Mini für deutsch-englische Modellforschung",
+              "verdict": "supported",
+              "reason": "Gegenrecherche findet abweichende automatisch erfasste Repositorydaten. Offizielle Release- und Intended-use-Angaben tragen die eng begrenzte Forschungsüberschrift.",
+              "sourceUrls": [
+                "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+                "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+                "https://aleph-alpha.com/model-documentation/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Aleph Alpha hat am 12. Dezember die nachtrainierte Fassung von Bienenelfe-Mini vorgestellt.",
+              "verdict": "supported",
+              "reason": "12. Dezember gilt für Post-Training; 8. Dezember ist Basisfreigabe. Frühere Repository-Erstellung wird nicht zum Release umgedeutet.",
+              "sourceUrls": [
+                "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+                "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+                "https://aleph-alpha.com/model-documentation/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das deutsch-englische Mixture-of-Experts-Modell umfasst laut Modellkarte 11,9 Milliarden Parameter, davon rund 0,65 Milliarden aktiv pro Token.",
+              "verdict": "supported",
+              "reason": "Aktiv zählt nicht alle geladenen Gewichte. Zahlen im Original erneut abgeglichen; keine VRAM- oder Geschwindigkeitsschlüsse aus 0,65 Milliarden übernommen.",
+              "sourceUrls": [
+                "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+                "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+                "https://aleph-alpha.com/model-documentation/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Anbieter stellt Checkpoints verschiedener Trainingsstufen bereit und bezeichnet das Modell ausdrücklich als Forschungswerkzeug ohne vorgesehenen Produktionseinsatz.",
+              "verdict": "supported",
+              "reason": "Modellkarte trennt permissive Apache-Lizenz für Gewichte von Forschungsempfehlung. Keine erfundene zusätzliche rechtliche Produktionssperre formuliert.",
+              "sourceUrls": [
+                "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+                "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+                "https://aleph-alpha.com/model-documentation/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "ALEPH ALPHA · FORSCHUNG",
+              "verdict": "supported",
+              "reason": "Alle Quellen sind Anbieterquellen; Plattformhosting auf Hugging Face ist keine unabhängige Evaluationsorganisation.",
+              "sourceUrls": [
+                "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+                "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+                "https://aleph-alpha.com/model-documentation/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Aleph Alpha öffnet Bienenelfe-Mini für die Forschung",
+              "verdict": "supported",
+              "reason": "Grafiktitel hält Forschung fest und übernimmt keine Behauptung bester allgemeiner Modellleistung.",
+              "sourceUrls": [
+                "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+                "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+                "https://aleph-alpha.com/model-documentation/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zum Forschungsmodell Bienenelfe-Mini von Aleph Alpha",
+              "verdict": "supported",
+              "reason": "Alttext bleibt eine Illustration des Forschungsmodells, ohne behauptete Eignung für produktive Entscheidungsunterstützung.",
+              "sourceUrls": [
+                "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+                "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+                "https://aleph-alpha.com/model-documentation/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Bienenelfe-Mini\" \"release\" \"December\" \"November\"",
+              "finding": "Offizielle Modelldokumentation tatsächlich gelesen: Basis 8. Dezember, Post-Training 12. Dezember. Automatische Modellverzeichnisse führen teils November anhand Repository-Erstellung; diese Einträge sind kein Gegenbeleg zur ausdrücklich datierten nachtrainierten Freigabe.",
+              "sourceUrls": [
+                "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+                "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+                "https://aleph-alpha.com/model-documentation/"
+              ]
+            },
+            {
+              "query": "\"Bienenelfe-Mini\" \"research\" \"license\" \"active\"",
+              "finding": "Modellkarte, Responsible use sowie Licence and terms gelesen: 11,9B gesamt/0,65B aktiv; research only als vorgesehener Zweck. Zugleich ausdrücklich keine zusätzlichen Lizenzbedingungen durch AUP. Artikel trennt Empfehlung von Apache-2.0-Rechten und behauptet keine allgemeine Überlegenheit.",
+              "sourceUrls": [
+                "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+                "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+                "https://aleph-alpha.com/model-documentation/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "12. Dezember Post-Training von 8. Dezember Base getrennt. 11,9B gesamt und rund 0,65B aktiv je Token korrekt.",
+            "scopeAndQualifications": "Forschungseinsatz und veröffentlichte Checkpoints; keine Produktionsfreigabe oder allgemeine Qualitätsgarantie.",
+            "sourceIndependence": "Blog, Modellkarte und Dokumentationsübersicht sind alle Aleph-Alpha-Quellen; keine unabhängige Bestätigung behauptet.",
+            "contradictions": "Abweichende Verzeichnisdaten betreffen Repositoryalter. Lizenz ist permissiv, Nutzungsempfehlung bleibt Forschung; endgültiger Text behandelt beides getrennt."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-2",
+      "contentHash": "2484a665c86acb6968aea42f6f34f445d76bb78cf0dbb207a5e1f7f6a15c1a18",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-13T10:09:40Z",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Es handelt sich um eine vorläufige Einigung, nicht um eine bereits allgemein verfügbare Wallet oder eine heute neu geltende Pflicht für Unternehmen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU erzielt vorläufige Einigung zu Unternehmens-Wallets",
+              "verdict": "supported",
+              "reason": "Ratsmitteilung berichtet explizit vorläufige Einigung zu Business Wallets. Überschrift bewahrt den offenen Gesetzgebungsstatus.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+                "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Rat und Europäisches Parlament haben sich laut Ratsmitteilung vom 11. Dezember vorläufig auf European Business Wallets geeinigt.",
+              "verdict": "supported",
+              "reason": "Mitteilung vom 11. Dezember nennt Council and Parliament und provisional agreement; Kommission begrüßt am selben Datum political agreement.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+                "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Rahmen baut auf der europäischen digitalen Identität auf und sieht unter anderem geprüfte Unternehmensnachweise, elektronische Signaturen sowie verwaltbare Vertretungsrechte vor.",
+              "verdict": "supported",
+              "reason": "Ratsquelle erklärt EUDI-Basis, verified business information, electronic signatures und delegierbare/revozierbare Rollen und Berechtigungen.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+                "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Vereinbarung muss noch bestätigt und nach rechtlich-sprachlicher Prüfung formal angenommen werden.",
+              "verdict": "supported",
+              "reason": "Next steps verlangt Billigung durch beide Institutionen, rechtlich-sprachliche Überarbeitung und formale Annahme. Keine heutige Geltung behauptet.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+                "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · UNTERNEHMENSIDENTITÄT",
+              "verdict": "supported",
+              "reason": "EU/Unternehmensidentität bezeichnet den fachlichen Kern aus Organisationsnachweisen und Vertretungsrechten.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+                "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU erzielt vorläufige Einigung zu Business Wallets",
+              "verdict": "supported",
+              "reason": "Grafiktitel erhält vorläufige Einigung; kein bereits allgemein verfügbares Walletprodukt zugesagt.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+                "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schlosssymbol zur vorläufigen EU-Einigung über digitale Unternehmensidentitäten",
+              "verdict": "supported",
+              "reason": "Schlosssymbol illustriert digitale Identität. Alttext bewahrt vorläufig und behauptet keine technische Sicherheitsprüfung.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+                "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-13T10:12:04.632953Z",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Es handelt sich um eine vorläufige Einigung, nicht um eine bereits allgemein verfügbare Wallet oder eine heute neu geltende Pflicht für Unternehmen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU erzielt vorläufige Einigung zu Unternehmens-Wallets",
+              "verdict": "supported",
+              "reason": "Statussuche führt zu vorläufiger Einigung, nicht einem bereits geltenden Pflichtenrahmen. Die Überschrift behauptet keinen abgeschlossenen Rollout.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+                "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Rat und Europäisches Parlament haben sich laut Ratsmitteilung vom 11. Dezember vorläufig auf European Business Wallets geeinigt.",
+              "verdict": "supported",
+              "reason": "11. Dezember ist Datum des gemeinsamen politischen Schritts. Ältere Ratsposition vom Juni und technische Umsetzung sind andere Phasen.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+                "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Rahmen baut auf der europäischen digitalen Identität auf und sieht unter anderem geprüfte Unternehmensnachweise, elektronische Signaturen sowie verwaltbare Vertretungsrechte vor.",
+              "verdict": "supported",
+              "reason": "Ratsquelle im Detail gegengelesen: selektive Attribute, Vertretungsrechte widerrufbar, maschinenlesbarer Import/Export. Kein bloßer neuer Onlinekanal ohne Architekturänderung.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+                "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Vereinbarung muss noch bestätigt und nach rechtlich-sprachlicher Prüfung formal angenommen werden.",
+              "verdict": "supported",
+              "reason": "Formale Annahme steht nach Original Next steps aus. Suchtreffer zu anderen am 11. Dezember angenommenen Digitalrechtsakten werden nicht mit Wallet-Verfahren verwechselt.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+                "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · UNTERNEHMENSIDENTITÄT",
+              "verdict": "supported",
+              "reason": "Rats- und Kommissionsmitteilung gehören zum selben Gesetzgebungsverfahren; zwei institutionelle Mitteilungen sind kein unabhängiger Nachweis späterer Nutzbarkeit.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+                "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU erzielt vorläufige Einigung zu Business Wallets",
+              "verdict": "supported",
+              "reason": "Kurztitel enthält vorläufig und erfindet keine Pflicht oder Umsetzungsfrist für heute.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+                "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schlosssymbol zur vorläufigen EU-Einigung über digitale Unternehmensidentitäten",
+              "verdict": "supported",
+              "reason": "Identitätssymbol bleibt Illustration; weder fertiges Sicherheitszertifikat noch Beweis tatsächlicher Systeme.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+                "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"European Business Wallets\" \"11 December 2026\" \"adopted\"",
+              "finding": "Gezielte Statusrecherche und gelesene Rats-/Kommissionsoriginale zeigen provisional/political agreement, noch endorsement und formal adoption erforderlich. Treffer zu anderen am 11. Dezember angenommenen Omnibus-Rechtsakten sind keine Wallet-Annahme. Keine belastbare spätere formale Annahme gefunden.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+                "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+              ]
+            },
+            {
+              "query": "\"European Business Wallets\" \"provisional\" \"delegating\" \"2026\"",
+              "finding": "Originalfunktionen erneut geprüft: EUDI-Grundlage, selektive Offenlegung, verwaltbare/revozierbare Vertretungsrechte und portable maschinenlesbare Daten. Nicht zur bereits verfügbaren allgemeinen Unternehmens-Wallet oder neuen heutigen Firmenpflicht aufgewertet; Einsparschätzungen nicht übernommen.",
+              "sourceUrls": [
+                "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+                "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "11. Dezember Einigung, keine angenommene Anwendungsfrist oder sofortiges Inkrafttreten.",
+            "scopeAndQualifications": "EUDI, Nachweise, Signaturen, Rollen und Portabilität sind geplante Funktionen; zukünftige Bereitstellung nicht als heute eingeführt dargestellt.",
+            "sourceIndependence": "Zwei EU-Originalquellen belegen den politischen Prozess; keine unabhängige Betriebs- oder Sicherheitsbewertung.",
+            "contradictions": "Kein Widerspruch zum eng berichteten Prozess. Andere Digitalrechtsakte und ältere Verhandlungsmandate sind getrennte Verfahren; sie ändern den Wallet-Status nicht."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-3",
+      "contentHash": "ab0007b1aeeb8da1f327fddbf1f8a0f81febd073bddf2bbc8bafa133292a800b",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-13T10:09:40Z",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Dokumentation begrenzt die Zustellung ausdrücklich auf Best Effort; Einträge können verspätet, doppelt oder gar nicht eintreffen.",
+            "Die Quellen stammen vom Anbieter; eine automatische Sicherheitskonformität oder ein vollständiger Auditnachweis folgt daraus nicht."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS ergänzt Zugriffsprotokolle für S3-Vektordatenbanken",
+              "verdict": "supported",
+              "reason": "AWS-Ankündigung und aktuelle Betriebsdokumentation beschreiben neu konfigurierbares Server Access Logging für S3 Vectors.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+                "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 11. Dezember Server Access Logging für Amazon S3 Vectors angekündigt.",
+              "verdict": "supported",
+              "reason": "Original trägt Posted on Dec 11, 2026 und nennt die Funktion für vector buckets/indexes.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+                "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Nach Aktivierung auf einem Vektor-Bucket werden Anfragen zu dessen Indizes in einen allgemeinen S3-Bucket desselben Kontos und derselben Region protokolliert.",
+              "verdict": "supported",
+              "reason": "Dokumentation: pro Vector Bucket aktivieren, gilt für alle Indizes; Ziel ist general purpose S3 Bucket in gleichem Konto und gleicher Region.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+                "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Dokumentation begrenzt die Zustellung ausdrücklich auf Best Effort; Einträge können verspätet, doppelt oder gar nicht eintreffen.",
+              "verdict": "supported",
+              "reason": "Dokumentation ausdrücklich best-effort: verspätete, doppelte oder fehlende Einträge möglich, nicht vollständige Zugriffsabrechnung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+                "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · S3 VECTORS",
+              "verdict": "supported",
+              "reason": "AWS/S3 Vectors ist der dokumentierte Dienst; kein allgemeiner Loggingstandard für alle Datenbanken behauptet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+                "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS ergänzt Zugriffsprotokolle für S3 Vectors",
+              "verdict": "supported",
+              "reason": "Grafiktitel bezeichnet Zugriffsprotokolle, keine Auditvollständigkeit oder automatisch sichere Datenhaltung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+                "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zu den begrenzten Zugriffsprotokollen für Amazon S3 Vectors",
+              "verdict": "supported",
+              "reason": "Schildsymbol illustriert Beobachtung; Alttext nennt begrenzte Protokolle statt garantierter Sicherheitskonformität.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+                "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-13T10:12:04.632953Z",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Dokumentation begrenzt die Zustellung ausdrücklich auf Best Effort; Einträge können verspätet, doppelt oder gar nicht eintreffen.",
+            "Die Quellen stammen vom Anbieter; eine automatische Sicherheitskonformität oder ein vollständiger Auditnachweis folgt daraus nicht."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS ergänzt Zugriffsprotokolle für S3-Vektordatenbanken",
+              "verdict": "supported",
+              "reason": "Kritischer Dokumentationsabgleich zeigt bewusst begrenzte Zustellung. Titel meldet Protokolle, keinen lückenlosen Audit-Trail.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+                "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 11. Dezember Server Access Logging für Amazon S3 Vectors angekündigt.",
+              "verdict": "supported",
+              "reason": "11. Dezember Veröffentlichung von Dienstankündigung; keine Verwechslung mit schon länger bestehenden CloudTrail-Events oder gewöhnlichen S3-Logs.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+                "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Nach Aktivierung auf einem Vektor-Bucket werden Anfragen zu dessen Indizes in einen allgemeinen S3-Bucket desselben Kontos und derselben Region protokolliert.",
+              "verdict": "supported",
+              "reason": "Kein Cross-Account-/Cross-Region-Logging: beide Grenzen in Original belegt; Quelle und Ziel nicht vertauscht.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+                "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Dokumentation begrenzt die Zustellung ausdrücklich auf Best Effort; Einträge können verspätet, doppelt oder gar nicht eintreffen.",
+              "verdict": "supported",
+              "reason": "Best-effort im englischen Original erneut gelesen. Eine fehlende Zeile beweist keinen ausgebliebenen Zugriff; Artikel bewahrt alle drei Zustellgrenzen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+                "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · S3 VECTORS",
+              "verdict": "supported",
+              "reason": "Anbieterquellen werden als solche kenntlich gemacht; übersetzte AWS-Dokumente liefern keine unabhängige Messung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+                "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS ergänzt Zugriffsprotokolle für S3 Vectors",
+              "verdict": "supported",
+              "reason": "Bildtitel behauptet nicht, alle API-Anfragen seien erfasst. Kein Gesamtkostenvorteil aus kostenloser Logzustellung abgeleitet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+                "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zu den begrenzten Zugriffsprotokollen für Amazon S3 Vectors",
+              "verdict": "supported",
+              "reason": "Alttext sagt begrenzt und passt damit zu Best Effort; kein erfundenes Konformitätssiegel.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+                "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"S3 Vectors\" \"server access logging\" \"not\" \"logged\"",
+              "finding": "Englische Originaldokumentation zu Zustellung und Logformat tatsächlich gelesen. Logs können fehlen, dupliziert oder verspätet sein; AWS verweist für API-Aufzeichnungen auf CloudTrail. Suchtreffer zur Filterpräsenz sind keine Belege für Speicherung der eigentlichen Filterwerte. Artikel verspricht keine Inhaltsrekonstruktion.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+                "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html"
+              ]
+            },
+            {
+              "query": "\"S3 Vectors\" \"server access logging\" \"KMS\" \"best-effort\"",
+              "finding": "Zielanforderungen im Original geprüft: gleiches Konto/Region, SSE-S3 erforderlich; SSE-KMS/DSSE-KMS, Object Lock nicht unterstützt. Best-effort und Konfigurationsgrenzen sind im Artikel sichtbar; keine automatische Sicherheitskonformität abgeleitet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+                "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "11. Dezember Ankündigung; keine garantierte Zustellzeit oder erfundene Menge protokollierter Anfragen.",
+            "scopeAndQualifications": "Bucketweite Aktivierung, gleicher Account/Region, Best Effort sowie KMS-/Object-Lock-Grenze sichtbar.",
+            "sourceIndependence": "Ankündigung und User Guide gehören AWS; andere Berichte oder Übersetzungen gelten nicht als unabhängige Auditprüfung.",
+            "contradictions": "Die Kurzankündigung nennt Auditzweck, der User Guide beschränkt Vollständigkeit. Endgültiger Text führt diese Grenze ausdrücklich mit und verwechselt Zweck nicht mit Vollständigkeitsgarantie."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-4",
+      "contentHash": "022d7b52b4cc35e9542734fdac6b3df76840afd9e784903fdc1cb169745f2997",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-13T10:09:40Z",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Geschwindigkeits- und Qualitätsvergleiche stammen von Cloudflare und gelten für dessen Testauswahl, nicht als unabhängige Garantie.",
+            "Audio und Video sind laut Workers-AI-Ankündigung an diesem Endpunkt nicht unterstützt; die offene Modellkarte beschreibt davon abweichende lokale Videoverarbeitung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Cloudflare stellt Clef 2 für typisierte KI-Entscheidungen bereit",
+              "verdict": "supported",
+              "reason": "Cloudflare-Changelog meldet Clef 2 auf Workers AI und beschreibt typisierte Entscheidungen. Kein allgemeiner Chatbot als Kernfunktion.",
+              "sourceUrls": [
+                "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                "https://huggingface.co/Cloudflare/clef-2"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Cloudflare hat am 11. Dezember Clef 2 auf Workers AI freigegeben und offene Gewichte verlinkt.",
+              "verdict": "supported",
+              "reason": "Ankündigung datiert 11. Dezember, nennt Release auf Workers AI und verlinkt offene Modellgewichte auf Hugging Face.",
+              "sourceUrls": [
+                "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                "https://huggingface.co/Cloudflare/clef-2"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Modell verarbeitet Text, JSON und Bilder und liefert für vorgegebene Fragetypen Wahrscheinlichkeiten beziehungsweise strukturierte Antworten statt frei formulierter Texte.",
+              "verdict": "supported",
+              "reason": "Offene Modellkarte erklärt Zustand plus Fragenschema, Logits/Wahrscheinlichkeiten je Option statt free-form generation. Workers API führt strukturierte noul/choice/score-Antworten aus.",
+              "sourceUrls": [
+                "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                "https://huggingface.co/Cloudflare/clef-2"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Workers-AI-Endpunkt akzeptiert bis zu 32 Bilder pro Anfrage; für getrennte Antworten je Bild nennt die Anleitung höchstens zwölf Bilder.",
+              "verdict": "supported",
+              "reason": "Workers-Anleitung nennt bis 32 Bilder je Anfrage; separate Antwort pro Bild auf bis zwölf begrenzt. Beide Zahlen korrekt zugeordnet.",
+              "sourceUrls": [
+                "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                "https://huggingface.co/Cloudflare/clef-2"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "CLOUDFLARE · CLEF 2",
+              "verdict": "supported",
+              "reason": "Cloudflare ist Anbieter und Clef 2 der genaue Modellname; Kategorie behauptet keine unabhängige Leistungsposition.",
+              "sourceUrls": [
+                "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                "https://huggingface.co/Cloudflare/clef-2"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Cloudflare stellt Clef 2 für strukturierte Entscheidungen bereit",
+              "verdict": "supported",
+              "reason": "Grafiktitel konzentriert sich auf strukturierte Entscheidungen ohne Genauigkeits- oder Tempozusage.",
+              "sourceUrls": [
+                "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                "https://huggingface.co/Cloudflare/clef-2"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu Clef 2 und vorgegebenen Antwortschemata für KI-Workflows",
+              "verdict": "supported",
+              "reason": "Zahnradsymbol illustriert feste Antwortschemata in Workflows und fügt keine automatisierte Fehlerfreiheit hinzu.",
+              "sourceUrls": [
+                "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                "https://huggingface.co/Cloudflare/clef-2"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-13T10:12:04.632953Z",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Geschwindigkeits- und Qualitätsvergleiche stammen von Cloudflare und gelten für dessen Testauswahl, nicht als unabhängige Garantie.",
+            "Audio und Video sind laut Workers-AI-Ankündigung an diesem Endpunkt nicht unterstützt; die offene Modellkarte beschreibt davon abweichende lokale Videoverarbeitung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Cloudflare stellt Clef 2 für typisierte KI-Entscheidungen bereit",
+              "verdict": "supported",
+              "reason": "Gegenprüfung von Modellkarte und Hosted-Ankündigung zeigt unterschiedliche Medienunterstützung. Titel bleibt bei typisierten Entscheidungen, die beide beschreiben.",
+              "sourceUrls": [
+                "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                "https://huggingface.co/Cloudflare/clef-2"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Cloudflare hat am 11. Dezember Clef 2 auf Workers AI freigegeben und offene Gewichte verlinkt.",
+              "verdict": "supported",
+              "reason": "11. Dezember ist Workers-Release, nicht erster Clef-Release im Oktober. Offene Gewichte sind tatsächlich verlinkt; kein vollständig offengelegtes Training behauptet.",
+              "sourceUrls": [
+                "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                "https://huggingface.co/Cloudflare/clef-2"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Modell verarbeitet Text, JSON und Bilder und liefert für vorgegebene Fragetypen Wahrscheinlichkeiten beziehungsweise strukturierte Antworten statt frei formulierter Texte.",
+              "verdict": "supported",
+              "reason": "Wahrscheinlichkeiten sind modellierte Scores, nicht Wahrheitsnachweise. Ergebnisse verschiedener Benchmarks schwanken; keine Überlegenheit in den Fakten.",
+              "sourceUrls": [
+                "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                "https://huggingface.co/Cloudflare/clef-2"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Workers-AI-Endpunkt akzeptiert bis zu 32 Bilder pro Anfrage; für getrennte Antworten je Bild nennt die Anleitung höchstens zwölf Bilder.",
+              "verdict": "supported",
+              "reason": "32 gemeinsame Bilder und zwölf für einzelne Bildantworten sind getrennte Betriebsgrenzen. Nicht als zwölf Fragearten oder 32 getrennte Einzelantworten ausgegeben.",
+              "sourceUrls": [
+                "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                "https://huggingface.co/Cloudflare/clef-2"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "CLOUDFLARE · CLEF 2",
+              "verdict": "supported",
+              "reason": "Herstellerquelle bleibt Herstellerquelle, auch auf HF. Keine externe Replikation der Benchmarks behauptet.",
+              "sourceUrls": [
+                "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                "https://huggingface.co/Cloudflare/clef-2"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Cloudflare stellt Clef 2 für strukturierte Entscheidungen bereit",
+              "verdict": "supported",
+              "reason": "Grafiktitel führt keine Anbieter-Ranglisten- oder Latenzbehauptung ein. Strukturierte Ausgabe ist kein Beweis korrekter Entscheidungen.",
+              "sourceUrls": [
+                "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                "https://huggingface.co/Cloudflare/clef-2"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu Clef 2 und vorgegebenen Antwortschemata für KI-Workflows",
+              "verdict": "supported",
+              "reason": "Alttext beschreibt Workflow-Schema; kein Produktions- oder Compliance-Gütesiegel.",
+              "sourceUrls": [
+                "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                "https://huggingface.co/Cloudflare/clef-2"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Clef 2\" \"32\" \"12\" \"video\"",
+              "finding": "Hosted-Changelog und offene Modellkarte tatsächlich gelesen: Workers-Endpunkt nennt 32 Bilder, zwölf für separate Antworten und kein Audio/Video; lokale Modellkarte bietet Videos/Framearrays. Endgültiger Text trennt Hosted-Grenze von lokaler Dokumentation explizit, statt eine allgemeine Medienfähigkeit zu erfinden.",
+              "sourceUrls": [
+                "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                "https://huggingface.co/Cloudflare/clef-2"
+              ]
+            },
+            {
+              "query": "\"Clef 2\" benchmark \"ToolRet\" \"BRIGHT\"",
+              "finding": "Originaltabellen gelesen: Clef 2 bei ToolRet 65,3 unter Clef 69,1 und bei BRIGHT 47,2 unter 47,5; Kunde-service-Workflow ebenfalls kein durchgehender Sieg. Daher nur Anbieter-Testauswahl und keine unabhängige allgemeine Qualitätsgarantie formuliert. Kein Benchmarkwert als eigenes Messergebnis ausgegeben.",
+              "sourceUrls": [
+                "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                "https://huggingface.co/Cloudflare/clef-2"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "11. Dezember Workers-Veröffentlichung; 32 Bilder je gemeinsamer Anfrage, zwölf für separate Bildantworten.",
+            "scopeAndQualifications": "Typisierte Antworten/Wahrscheinlichkeiten, keine Fehlerfreiheitsgarantie; Hosted-Audio/Video ausgeschlossen und lokales Video getrennt beschrieben.",
+            "sourceIndependence": "Cloudflare führt Benchmarks selbst durch, Modellkarte ebenfalls Cloudflare. Sekundärberichte übernehmen Tabellen und sind keine unabhängige Wiederholung.",
+            "contradictions": "Dokumentationsunterschied bei Video sichtbar aufgelöst über Hosted vs lokale Modellkarte. Keine universelle Leistungsspitze: einzelne Benchmarks liegen unter Vorgängerwerten."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-5",
+      "contentHash": "dfd32218029b47b42e8bc0235739361790f3e885f01e6621bffe0759ad5597ad",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-13T10:09:40Z",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Der aktuelle Beitrag fasst Forschungsarbeiten zusammen; er belegt keine Inbetriebnahme in einer Leitstelle.",
+            "Die Ergebnisse stammen vom Forschungsteam; vor einem Einsatz fordert es strenge Offline-Prüfungen durch Fachleute und Vergleiche mit dem tatsächlichen Netzbetrieb."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "DeepMind untersucht KI-gestützte Steuerung gegen Stromnetzengpässe",
+              "verdict": "supported",
+              "reason": "Gelesener DeepMind-Forschungsbeitrag untersucht Netzengpasssteuerung; Überschrift behauptet keinen produktiven Einsatz.",
+              "sourceUrls": [
+                "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google DeepMind hat am 11. Dezember Forschung zu CANOS-PST und CANOS-Switch vorgestellt.",
+              "verdict": "supported",
+              "reason": "Beitrag trägt December 11, 2026 und stellt CANOS-PST/CANOS-Switch als Forschung vor; kein heutiger Leitstellen-Rollout gemeldet.",
+              "sourceUrls": [
+                "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Modelle kombinieren ein Graphen-Neuronales-Netz mit einem differenzierbaren Lastflusslöser, um Einstellungen für Phasenschiebertransformatoren beziehungsweise Schalter vorzuschlagen.",
+              "verdict": "supported",
+              "reason": "Abschnitt Tackling energy grid congestion beschreibt GNN plus eingebetteten differenzierbaren power flow solver, PST- beziehungsweise Schalter-Einstellungen.",
+              "sourceUrls": [
+                "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die berichteten Ergebnisse beruhen auf Simulationen mit synthetischen, an realistischen US-Übertragungsnetzen orientierten Daten sowie Daten eines ARPA-E-Wettbewerbs.",
+              "verdict": "supported",
+              "reason": "Original nennt synthetische, realistischen US-Netzen nachempfundene Daten und ARPA-E Grid Optimization Competition. Aussage bleibt bei simulierten Untersuchungen.",
+              "sourceUrls": [
+                "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "DEEPMIND · NETZOPTIMIERUNG",
+              "verdict": "supported",
+              "reason": "DeepMind ist Forschungsteam, Netzoptimierung ist erklärter Gegenstand. Kategorie kein Energieprodukt oder Realbetriebszertifikat.",
+              "sourceUrls": [
+                "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "DeepMind untersucht KI gegen Stromnetzengpässe",
+              "verdict": "supported",
+              "reason": "Grafiktitel bleibt bei Untersuchung und behauptet weder garantierte Einsparung noch vollautonome Netzsteuerung.",
+              "sourceUrls": [
+                "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zur simulierten Stromnetzoptimierung mit CANOS-PST und CANOS-Switch",
+              "verdict": "supported",
+              "reason": "Alttext nennt ausdrücklich simulierte Optimierung und die zwei korrekten Modellnamen.",
+              "sourceUrls": [
+                "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-13T10:12:04.632953Z",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Der aktuelle Beitrag fasst Forschungsarbeiten zusammen; er belegt keine Inbetriebnahme in einer Leitstelle.",
+            "Die Ergebnisse stammen vom Forschungsteam; vor einem Einsatz fordert es strenge Offline-Prüfungen durch Fachleute und Vergleiche mit dem tatsächlichen Netzbetrieb."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "DeepMind untersucht KI-gestützte Steuerung gegen Stromnetzengpässe",
+              "verdict": "supported",
+              "reason": "Gegenrecherche zu Einsatzreife bestätigt Forschung und notwendige Expertenprüfung. Endgültige Überschrift ist bewusst untersuchend statt operativer Erfolgsmeldung.",
+              "sourceUrls": [
+                "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+                "https://arxiv.org/pdf/2612.08029",
+                "https://arxiv.org/abs/2612.11860"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google DeepMind hat am 11. Dezember Forschung zu CANOS-PST und CANOS-Switch vorgestellt.",
+              "verdict": "supported",
+              "reason": "11. Dezember ist Forschungskommunikation; CANOS-Switch-Preprint bereits 7. Dezember. Artikel behauptet keinen erstmals an diesem Tag veröffentlichten wissenschaftlichen Beweis.",
+              "sourceUrls": [
+                "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+                "https://arxiv.org/pdf/2612.08029",
+                "https://arxiv.org/abs/2612.11860"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Modelle kombinieren ein Graphen-Neuronales-Netz mit einem differenzierbaren Lastflusslöser, um Einstellungen für Phasenschiebertransformatoren beziehungsweise Schalter vorzuschlagen.",
+              "verdict": "supported",
+              "reason": "GNN und physikalischer Solver im Original; daraus keine vollständige Einhaltung sämtlicher Netzgrenzen oder Bewältigung von Ausfällen abgeleitet.",
+              "sourceUrls": [
+                "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+                "https://arxiv.org/pdf/2612.08029",
+                "https://arxiv.org/abs/2612.11860"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die berichteten Ergebnisse beruhen auf Simulationen mit synthetischen, an realistischen US-Übertragungsnetzen orientierten Daten sowie Daten eines ARPA-E-Wettbewerbs.",
+              "verdict": "supported",
+              "reason": "Switch-Abstract nennt synthetische Netze. PST-Paper begrenzt auf statische Ausgangsschnappschüsse; keine reale mehrperiodische Leitstellenmessung in die Meldung übernommen.",
+              "sourceUrls": [
+                "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+                "https://arxiv.org/pdf/2612.08029",
+                "https://arxiv.org/abs/2612.11860"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "DEEPMIND · NETZOPTIMIERUNG",
+              "verdict": "supported",
+              "reason": "Blog und Papers stammen vom beteiligten Forschungsteam; arXiv-Hosting ist keine unabhängige Praxisprüfung.",
+              "sourceUrls": [
+                "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+                "https://arxiv.org/pdf/2612.08029",
+                "https://arxiv.org/abs/2612.11860"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "DeepMind untersucht KI gegen Stromnetzengpässe",
+              "verdict": "supported",
+              "reason": "Grafiktitel enthält keine 31-/21-Prozent- oder Millisekunden-Garantie. Benchmarks verschiedener Baselines und Einzel-/Batchzeiten werden nicht zusammengezogen.",
+              "sourceUrls": [
+                "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+                "https://arxiv.org/pdf/2612.08029",
+                "https://arxiv.org/abs/2612.11860"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zur simulierten Stromnetzoptimierung mit CANOS-PST und CANOS-Switch",
+              "verdict": "supported",
+              "reason": "Simuliert bleibt im Alternativtext; Zahnradsymbol kein Beleg wirklicher eingesetzter Schalthardware.",
+              "sourceUrls": [
+                "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+                "https://arxiv.org/pdf/2612.08029",
+                "https://arxiv.org/abs/2612.11860"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"CANOS-PST\" \"CANOS-Switch\" \"deployment\" limitations",
+              "finding": "DeepMind Originalabschnitt Partnering for real-world impact tatsächlich gelesen: zwei getrennte Gerätegruppen, gemeinsame Koordination als weitere Arbeit, strenge Offline-/Livevergleiche vor Einsatz. PST-Paper Schluss/Limitations gegengelesen: statische snapshots, verbleibende Überlasten, weitere Maßnahmen erforderlich. Kein Leitstellenbetrieb oder pauschale Einsparung belegt.",
+              "sourceUrls": [
+                "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+                "https://arxiv.org/pdf/2612.08029",
+                "https://arxiv.org/abs/2612.11860"
+              ]
+            },
+            {
+              "query": "\"Neural Switch Optimization in Power Grids\" \"synthetic\" \"December\"",
+              "finding": "Original-arXiv-Abstract CANOS-Switch gelesen: eingereicht 7. Dezember, synthetische 37-/617-/2000-Bus-Netze und spezifische numerische Baselines. Der Blog vom 11. Dezember ist aktuelle Übersicht, keine unabhängige Replikation. Geschwindigkeitszahlen und reale Kosteneinsparungen nicht als gesicherte Ergebnisse übernommen.",
+              "sourceUrls": [
+                "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+                "https://arxiv.org/pdf/2612.08029",
+                "https://arxiv.org/abs/2612.11860"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "11. Dezember Blog, 7. Dezember Switch-Preprint getrennt. Keine Vergleichszahlen verschiedener Baselines oder Batch-/Einzelzeiten vermischt.",
+            "scopeAndQualifications": "Simulation, getrennte Gerätearten und nötige Offline-Prüfung sichtbar; keine bestehende Leitstellenfreigabe oder garantierte Kosten-/CO2-Wirkung.",
+            "sourceIndependence": "Blog und gelesene Originalarbeiten kommen vom Forschungsteam; mediale Weitergabe zählt nicht als unabhängige Realbetriebsbestätigung.",
+            "contradictions": "Paper nennt Restüberlasten und statische snapshots. Das widerlegt eine pauschale Betriebsgarantie, die der endgültige Text nicht behauptet; Forschungsaussage bleibt eng begrenzt."
+          }
+        }
+      ]
     }
   ]
 }
