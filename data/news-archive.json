@@ -2,6 +2,76 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-12-14-1",
+      "date": "2026-12-14",
+      "number": 1,
+      "title": "EU startet Wettbewerb für KI-gestützte Schwachstellenbehebung",
+      "text": "Fakten: Die EU-Kommission hat am 11. Dezember einen Grand-Challenge-Wettbewerb für KI-gestützte Analyse und Behebung von Sicherheitslücken gestartet. Das Digital-Europe-Cybersicherheitsprogramm sieht dafür 15 Millionen Euro vor. Ein europäisches Konsortium mit Mistral AI, dem österreichischen AIT und KTH soll den Wettbewerb mit anspruchsvollen technischen Übungen organisieren.\nEinordnung: Für Software- und ERP-Betrieb verschiebt sich der Fokus vom Finden einer Lücke zur überprüfbaren Reparatur: Lösungen sollen sich in realistischen Aufgaben und gemeinsamen Benchmarks bewähren. Die Initiative fördert Entwicklung und Erprobung; sie belegt noch keine einsatzreifen, fehlerfreien Reparatursysteme. Budget und Ziele stammen aus den offiziellen Programmmitteilungen, nicht aus einer unabhängigen Wirkungsprüfung.\nQuellen: https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity | https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en",
+      "og": {
+        "og_kategorie": "EU · KI-CYBERSICHERHEIT",
+        "og_titel": "EU startet Wettbewerb für KI-gestützte Sicherheitsreparaturen",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zum EU-Wettbewerb für KI-gestützte Schwachstellenbehebung"
+      }
+    },
+    {
+      "id": "2026-12-14-2",
+      "date": "2026-12-14",
+      "number": 2,
+      "title": "IBM und AWS verbinden Agenteneinführung mit Modernisierung der Kernsysteme",
+      "text": "Fakten: IBM und AWS haben am 9. Dezember die IBM AWS Transformation Group angekündigt. Die Zusammenarbeit soll branchenspezifische KI-Agenten, Modernisierung von Mainframe-, SAP- und Individualanwendungen sowie Post-Quanten-Kryptografie zusammenbringen. Vorgesehen sind gemeinsame Engineering-Teams in Kundenumgebungen; IBM-zertifizierte Agenten sollen über AWS Marketplace angeboten werden.\nEinordnung: Für Unternehmensarchitektur ist die Verbindung von Agenten mit bestehenden Daten, Berechtigungen und nachvollziehbaren Prozessaktionen relevant. Bei einer Bewertung wären Integrationsgrenzen, Auditspuren und die Bedeutung der herstellereigenen Zertifizierung zu klären. Die Meldung beruht auf einer gemeinsamen Unternehmensankündigung; geplante Angebote und angestrebte Compliance-Unterstützung sind keine unabhängige Zertifizierung oder nachgewiesene Produktivitätssteigerung.\nQuellen: https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks",
+      "og": {
+        "og_kategorie": "IBM · AWS",
+        "og_titel": "IBM und AWS verbinden KI-Agenten mit Kernsystem-Modernisierung",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zur angekündigten Zusammenarbeit von IBM und AWS für Unternehmenssysteme"
+      }
+    },
+    {
+      "id": "2026-12-14-3",
+      "date": "2026-12-14",
+      "number": 3,
+      "title": "AISI vergleicht offene und geschlossene Modelle in gehärteten Cyber-Testnetzen",
+      "text": "Fakten: Das britische AI Security Institute berichtet in seiner Veröffentlichung vom 8. Dezember über vergleichbare Ergebnisse von Kimi K3.1 Pro und Claude Mythos 5 in drei simulierten Cyber-Testnetzen. Keines der beiden Modelle schloss das schwierigste Szenario Zero Energy vollständig ab. Die Versuche liefen in isolierten Umgebungen ohne Internet; bei Claude waren systemseitige Schutzmaßnahmen für den Fähigkeitstest deaktiviert.\nEinordnung: Für KI-Evaluation und Sicherheitsplanung zählt die Versuchsanordnung: Die Testnetze hatten keine aktiven Verteidiger und bestraften ausgelöste Alarme nicht. Die beiden Doing-Life-Szenarien enthielten absichtliche Angriffspfade. AISI grenzt die Vergleichbarkeit auf diese Tests ein; sie belegt weder gleiche allgemeine Modellleistung noch erfolgreiche Angriffe auf gut verteidigte Produktivnetze. Es handelt sich um eine Originalevaluation der staatlichen Forschungseinrichtung, nicht um eine eigene Replikation.\nQuellen: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "og": {
+        "og_kategorie": "AISI · KI-EVALUATION",
+        "og_titel": "AISI vergleicht KI-Modelle in gehärteten Cyber-Testnetzen",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zum begrenzten Cyber-Testvergleich von Kimi K3.1 Pro und Claude Mythos 5"
+      }
+    },
+    {
+      "id": "2026-12-14-4",
+      "date": "2026-12-14",
+      "number": 4,
+      "title": "AWS macht Aurora-DSQL-Änderungsströme als Infrastrukturcode verwaltbar",
+      "text": "Fakten: AWS hat am 11. Dezember CloudFormation-Unterstützung für CDC-Streams von Amazon Aurora DSQL veröffentlicht. Die Ressource AWS::DSQL::Stream verbindet Änderungen festgeschriebener Datenbanktransaktionen mit einem Kinesis-Datenstrom. Laut Referenz können Datensätze mehrfach und außerhalb der Commit-Reihenfolge eintreffen; Änderungen an Eigenschaften außer Tags führen zum Austausch des Streams.\nEinordnung: Für Datenintegration und ereignisbasierte Unternehmensprozesse lassen sich Datenbank, Ziel und Berechtigungen damit gemeinsam versionieren. Empfänger benötigen trotzdem eine Behandlung von Duplikaten und Reihenfolge sowie Tests beim Austausch eines Streams. Die Neuigkeit betrifft die Verwaltung per CloudFormation, nicht die erstmalige Einführung von CDC. Die technischen Aussagen stammen ausschließlich von AWS; eine verlustfreie Ende-zu-Ende-Verarbeitung ist damit nicht unabhängig nachgewiesen.\nQuellen: https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/ | https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html | https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html",
+      "og": {
+        "og_kategorie": "AWS · AURORA DSQL",
+        "og_titel": "AWS verwaltet Aurora-DSQL-Änderungsströme per CloudFormation",
+        "og_fakten": [],
+        "og_icon": "cloud",
+        "og_alt": "Kubistische Karte mit Cloudsymbol zu CloudFormation für Aurora-DSQL-Datenänderungsströme"
+      }
+    },
+    {
+      "id": "2026-12-14-5",
+      "date": "2026-12-14",
+      "number": 5,
+      "title": "Google zeigt den Wert lokaler Daten für globale Hochwassermodelle",
+      "text": "Fakten: Google Research hat am 8. Dezember Ergebnisse eines Pilotprojekts mit der WMO und Fachbehörden in Tschechien, Nigeria, Uruguay und Vietnam erläutert. Zusätzliche historische Pegeldaten verbesserten die Vorhersagen des globalen maschinellen Lernmodells im untersuchten Vergleich. In Tschechien war das lokale operative Modell bei Vorlaufzeiten von null bis einem Tag besser als Googles Modell mit historischen lokalen Trainingsdaten.\nEinordnung: Für Data Science und belastbare Klimadaten zeigt der Bericht, warum Datenabgleich, lokale Expertise und Betriebsintegration gemeinsam bewertet werden müssen. Google berichtet, dass die Vereinheitlichung von Formaten, Metadaten und räumlichen Zuordnungen länger dauerte als die Modellierung. Die Ergebnisse stammen aus dem beteiligten Forschungsteam und sind keine unabhängige Bestätigung allgemeiner Überlegenheit; nationale Behörden bleiben für offizielle Warnungen maßgeblich. Der verlinkte WMO-Bericht war hier nicht vollständig lesbar und wurde nicht als zusätzlicher Nachweis verwendet.\nQuellen: https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+      "og": {
+        "og_kategorie": "GOOGLE · KLIMADATEN",
+        "og_titel": "Google prüft lokale Daten für globale Hochwassermodelle",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zum Zusammenspiel globaler Hochwassermodelle und lokaler Pegeldaten"
+      }
+    },
+    {
       "id": "2026-12-13-1",
       "date": "2026-12-13",
       "number": 1,
