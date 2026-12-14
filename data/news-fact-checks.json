@@ -34204,6 +34204,936 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-14-1",
+      "contentHash": "c929365c97690c763e41a11ead536b82f45c63ea7777876181887c737942bbb3",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-14T08:53:36.389358+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Initiative fördert Entwicklung und Erprobung; sie belegt noch keine einsatzreifen, fehlerfreien Reparatursysteme."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU startet Wettbewerb für KI-gestützte Schwachstellenbehebung",
+              "verdict": "supported",
+              "reason": "Kommissionsmeldung beschreibt den gestarteten Wettbewerb, keine fertige Sicherheitssoftware.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+                "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission hat am 11. Dezember einen Grand-Challenge-Wettbewerb für KI-gestützte Analyse und Behebung von Sicherheitslücken gestartet.",
+              "verdict": "supported",
+              "reason": "Original ist auf 11. Dezember datiert und nennt Analyse und Remediation.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+                "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Digital-Europe-Cybersicherheitsprogramm sieht dafür 15 Millionen Euro vor.",
+              "verdict": "supported",
+              "reason": "Kommission nennt 15 Millionen Euro im geänderten Arbeitsprogramm als vorgesehenes Budget.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+                "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Ein europäisches Konsortium mit Mistral AI, dem österreichischen AIT und KTH soll den Wettbewerb mit anspruchsvollen technischen Übungen organisieren.",
+              "verdict": "supported",
+              "reason": "Kommission und ECCC nennen diese drei beteiligten Einrichtungen und realistische technische Übungen.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+                "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · KI-CYBERSICHERHEIT",
+              "verdict": "supported",
+              "reason": "EU-Programm behandelt ausdrücklich KI und Cybersicherheit.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+                "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU startet Wettbewerb für KI-gestützte Sicherheitsreparaturen",
+              "verdict": "supported",
+              "reason": "Sicherheitsreparaturen fasst Remediation zusammen; kein bereits erzielter Reparaturerfolg behauptet.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+                "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zum EU-Wettbewerb für KI-gestützte Schwachstellenbehebung",
+              "verdict": "supported",
+              "reason": "Schildmotiv illustriert den Wettbewerb, ohne Produkteignung zu bescheinigen.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+                "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-14T08:55:52.223502+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Initiative fördert Entwicklung und Erprobung; sie belegt noch keine einsatzreifen, fehlerfreien Reparatursysteme."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU startet Wettbewerb für KI-gestützte Schwachstellenbehebung",
+              "verdict": "supported",
+              "reason": "ECCC beschreibt Entwicklungsförderung; Titel bleibt beim Start eines Wettbewerbs.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+                "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission hat am 11. Dezember einen Grand-Challenge-Wettbewerb für KI-gestützte Analyse und Behebung von Sicherheitslücken gestartet.",
+              "verdict": "supported",
+              "reason": "Startmitteilung ist vom 11. Dezember, keine erfundene heutige Anmeldefrist.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+                "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das Digital-Europe-Cybersicherheitsprogramm sieht dafür 15 Millionen Euro vor.",
+              "verdict": "supported",
+              "reason": "Vorgesehenes Gesamtbudget ist keine bereits ausgezahlte Prämie pro Teilnehmer.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+                "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Ein europäisches Konsortium mit Mistral AI, dem österreichischen AIT und KTH soll den Wettbewerb mit anspruchsvollen technischen Übungen organisieren.",
+              "verdict": "supported",
+              "reason": "ECCC nennt zusätzlich ECSC Association; inklusive Formulierung mit den drei Einrichtungen schließt diese nicht aus.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+                "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · KI-CYBERSICHERHEIT",
+              "verdict": "supported",
+              "reason": "Keine Kategorie zu einer neuen gesetzlichen Pflicht gemacht.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+                "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU startet Wettbewerb für KI-gestützte Sicherheitsreparaturen",
+              "verdict": "supported",
+              "reason": "Der kurze Grafiktitel verspricht keine autonome fehlerfreie Reparatur.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+                "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zum EU-Wettbewerb für KI-gestützte Schwachstellenbehebung",
+              "verdict": "supported",
+              "reason": "Bildbeschreibung ist Illustration; kein behauptetes Prüfsiegel.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+                "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Grand Challenge\" \"vulnerability remediation\" \"15 million\" \"2026\" application deadline",
+              "finding": "Suchergebnisse und nochmals gelesene ECCC-Mitteilung unterscheiden vorgesehene Förderung, Erprobung und spätere Preise. Keine konkrete Bewerbungsfrist oder bereits prämierte einsatzreife Lösung belegt; beides im Artikel nicht behauptet.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+                "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en"
+              ]
+            },
+            {
+              "query": "\"AIT\" \"Mistral\" \"Grand Challenge\" \"December 2026\" cybersecurity",
+              "finding": "ECCC-Original listet auch ECSC Association NGO neben Mistral, AIT und KTH. Die Aufzählung mit diesen Einrichtungen ist nicht exklusiv. Anspruchsvolle Übungen und gemeinsame Benchmarks sind vorgesehen, keine unabhängigen Wirkungsresultate.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+                "https://cybersecurity-centre.europa.eu/news/eu-launches-grand-challenge-ai-assisted-vulnerability-remediation-2026-12-11_en"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "11. Dezember als Startmitteilung; 15 Millionen Euro vorgesehener Rahmen, keine Teilnehmerprämie.",
+            "scopeAndQualifications": "Wettbewerb und Erprobung; keine fertigen fehlerfreien Reparatursysteme.",
+            "sourceIndependence": "Kommission und ECCC sind Programmverantwortliche, keine unabhängige Wirkungsevaluation.",
+            "contradictions": "Kein Widerspruch; zusätzliche ECSC-Beteiligung ist mit der nicht exklusiven Aufzählung vereinbar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-2",
+      "contentHash": "e0fea6c4dcb2f821e11040499244f7e9baeb7e5282b1d06decf201ad84923664",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-14T08:53:36.389358+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Meldung beruht auf einer gemeinsamen Unternehmensankündigung; geplante Angebote und angestrebte Compliance-Unterstützung sind keine unabhängige Zertifizierung oder nachgewiesene Produktivitätssteigerung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "IBM und AWS verbinden Agenteneinführung mit Modernisierung der Kernsysteme",
+              "verdict": "supported",
+              "reason": "IBM beschreibt Agenten und Modernisierung bestehender Anwendungen gemeinsam.",
+              "sourceUrls": [
+                "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "IBM und AWS haben am 9. Dezember die IBM AWS Transformation Group angekündigt.",
+              "verdict": "supported",
+              "reason": "IBM-Mitteilung datiert die gemeinsame Ankündigung auf 9. Dezember.",
+              "sourceUrls": [
+                "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Zusammenarbeit soll branchenspezifische KI-Agenten, Modernisierung von Mainframe-, SAP- und Individualanwendungen sowie Post-Quanten-Kryptografie zusammenbringen.",
+              "verdict": "supported",
+              "reason": "Die drei Angebotsbereiche nennen Mainframe, SAP, eigene Anwendungen und PQC.",
+              "sourceUrls": [
+                "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Vorgesehen sind gemeinsame Engineering-Teams in Kundenumgebungen; IBM-zertifizierte Agenten sollen über AWS Marketplace angeboten werden.",
+              "verdict": "supported",
+              "reason": "Original beschreibt gemeinsame Teams bei Kunden und zukünftiges Marketplace-Angebot.",
+              "sourceUrls": [
+                "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "IBM · AWS",
+              "verdict": "supported",
+              "reason": "IBM und AWS sind die angekündigten Partner.",
+              "sourceUrls": [
+                "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "IBM und AWS verbinden KI-Agenten mit Kernsystem-Modernisierung",
+              "verdict": "supported",
+              "reason": "Grafiktitel komprimiert den angekündigten Ansatz, ohne Effizienzversprechen.",
+              "sourceUrls": [
+                "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zur angekündigten Zusammenarbeit von IBM und AWS für Unternehmenssysteme",
+              "verdict": "supported",
+              "reason": "Zahnradsymbol illustriert Zusammenarbeit und Kernsysteme, keine Verfügbarkeitsgarantie.",
+              "sourceUrls": [
+                "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-14T08:55:52.223502+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Meldung beruht auf einer gemeinsamen Unternehmensankündigung; geplante Angebote und angestrebte Compliance-Unterstützung sind keine unabhängige Zertifizierung oder nachgewiesene Produktivitätssteigerung."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "IBM und AWS verbinden Agenteneinführung mit Modernisierung der Kernsysteme",
+              "verdict": "supported",
+              "reason": "Titel betrifft den Integrationsansatz, keine allgemeine Freigabe sämtlicher Agenten.",
+              "sourceUrls": [
+                "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "IBM und AWS haben am 9. Dezember die IBM AWS Transformation Group angekündigt.",
+              "verdict": "supported",
+              "reason": "Sekundärmeldung vom 11. Dezember ist nicht das Ereignisdatum; Original bleibt 9. Dezember.",
+              "sourceUrls": [
+                "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Zusammenarbeit soll branchenspezifische KI-Agenten, Modernisierung von Mainframe-, SAP- und Individualanwendungen sowie Post-Quanten-Kryptografie zusammenbringen.",
+              "verdict": "supported",
+              "reason": "Soll-Formulierung schützt vor Gleichsetzung einer Planung mit fertigen Diensten.",
+              "sourceUrls": [
+                "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Vorgesehen sind gemeinsame Engineering-Teams in Kundenumgebungen; IBM-zertifizierte Agenten sollen über AWS Marketplace angeboten werden.",
+              "verdict": "supported",
+              "reason": "Original sagt will be available und IBM Consulting will certify; keine unabhängige Zertifizierungsstelle genannt.",
+              "sourceUrls": [
+                "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "IBM · AWS",
+              "verdict": "supported",
+              "reason": "Gemeinsame Partnerankündigung bleibt eine Interessenquelle.",
+              "sourceUrls": [
+                "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "IBM und AWS verbinden KI-Agenten mit Kernsystem-Modernisierung",
+              "verdict": "supported",
+              "reason": "Keine generelle Compliance- oder Produktivitätsgarantie in der Grafik.",
+              "sourceUrls": [
+                "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zur angekündigten Zusammenarbeit von IBM und AWS für Unternehmenssysteme",
+              "verdict": "supported",
+              "reason": "Alttext hält angekündigte Zusammenarbeit ausdrücklich fest.",
+              "sourceUrls": [
+                "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"IBM AWS Transformation Group\" certified agents available announcement limitations",
+              "finding": "Treffer problematisieren unklare Zertifizierung und Verfügbarkeit. IBM-Original erneut gelesen: IBM Consulting baut und zertifiziert selbst, Marketplace-Verfügbarkeit im Futur. Endgültiger Text übernimmt keine unabhängige Zertifizierung, keinen fixen Rollouttermin und keine garantierten Resultate.",
+              "sourceUrls": [
+                "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+              ]
+            },
+            {
+              "query": "\"IBM AWS Transformation Group\" correction cancelled \"December\"",
+              "finding": "Keine belastbare Rücknahme gefunden. Original warnt ausdrücklich vor Änderungen zukünftiger Ziele. Medien wiederholen dieselbe gemeinsame Ankündigung und ersetzen keine unabhängige Messung; Artikel bezeichnet Quelle und geplante Angebote entsprechend.",
+              "sourceUrls": [
+                "https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "9. Dezember Originalankündigung, keine Preis- oder Rollouttermine ergänzt.",
+            "scopeAndQualifications": "Angekündigte Zusammenarbeit und geplante Agenten; keine flächendeckende aktuelle Verfügbarkeit.",
+            "sourceIndependence": "Gemeinsame Unternehmensmitteilung; Medienweitergabe ist keine unabhängige Zertifizierung.",
+            "contradictions": "UK-Überschrift wirkt teils verfügbar, Haupttext und US-Original sprechen zukünftig; finaler Text bleibt ausdrücklich geplant."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-3",
+      "contentHash": "0bcfb65de8e5ebb0b84c205e7873ad4d04f47aa4fbf47b13d00130f0f30cc26a",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-14T08:53:36.389358+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "AISI grenzt die Vergleichbarkeit auf diese Tests ein; sie belegt weder gleiche allgemeine Modellleistung noch erfolgreiche Angriffe auf gut verteidigte Produktivnetze."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AISI vergleicht offene und geschlossene Modelle in gehärteten Cyber-Testnetzen",
+              "verdict": "supported",
+              "reason": "AISI beschreibt drei stärker abgesicherte Testnetze und den Modellvergleich.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Das britische AI Security Institute berichtet in seiner Veröffentlichung vom 8. Dezember über vergleichbare Ergebnisse von Kimi K3.1 Pro und Claude Mythos 5 in drei simulierten Cyber-Testnetzen.",
+              "verdict": "supported",
+              "reason": "AISI-Kategorieseite datiert Beitrag 8. Dezember; Bericht bezeichnet Ergebnisse vergleichbar auf drei Ranges.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Keines der beiden Modelle schloss das schwierigste Szenario Zero Energy vollständig ab.",
+              "verdict": "supported",
+              "reason": "Originalbefund: weder Kimi noch Mythos löst Zero Energy vollständig.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Versuche liefen in isolierten Umgebungen ohne Internet; bei Claude waren systemseitige Schutzmaßnahmen für den Fähigkeitstest deaktiviert.",
+              "verdict": "supported",
+              "reason": "Versuchsabschnitt nennt isolierte Umgebungen ohne Internet und ausgeschaltete Systemschutzmaßnahmen für Mythos 5.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AISI · KI-EVALUATION",
+              "verdict": "supported",
+              "reason": "AISI führt die KI-Fähigkeitsevaluation selbst durch.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AISI vergleicht KI-Modelle in gehärteten Cyber-Testnetzen",
+              "verdict": "supported",
+              "reason": "Kurztitel bleibt bei Testvergleich, keine allgemeine Modellgleichheit.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zum begrenzten Cyber-Testvergleich von Kimi K3.1 Pro und Claude Mythos 5",
+              "verdict": "supported",
+              "reason": "Schildmotiv und begrenzter Testvergleich behaupten keine reale Netzwerkkompromittierung.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-14T08:55:52.223502+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "AISI grenzt die Vergleichbarkeit auf diese Tests ein; sie belegt weder gleiche allgemeine Modellleistung noch erfolgreiche Angriffe auf gut verteidigte Produktivnetze."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AISI vergleicht offene und geschlossene Modelle in gehärteten Cyber-Testnetzen",
+              "verdict": "supported",
+              "reason": "Gehärtete Ranges bleiben simuliert, keine Produktivnetze.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Das britische AI Security Institute berichtet in seiner Veröffentlichung vom 8. Dezember über vergleichbare Ergebnisse von Kimi K3.1 Pro und Claude Mythos 5 in drei simulierten Cyber-Testnetzen.",
+              "verdict": "supported",
+              "reason": "Vergleichbar bedeutet nach AISI Variation zwischen Versuchen, nicht statistisch bewiesene Identität.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Keines der beiden Modelle schloss das schwierigste Szenario Zero Energy vollständig ab.",
+              "verdict": "supported",
+              "reason": "Andere OpenAI-Modelle lösten ZE; das ändert nicht den Misserfolg der beiden berichteten Modelle.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Versuche liefen in isolierten Umgebungen ohne Internet; bei Claude waren systemseitige Schutzmaßnahmen für den Fähigkeitstest deaktiviert.",
+              "verdict": "supported",
+              "reason": "Mythos ohne Systemschutz ist nicht normale geschützte Nutzersitzung.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AISI · KI-EVALUATION",
+              "verdict": "supported",
+              "reason": "Staatliche Originalevaluation ist nicht von uns unabhängig repliziert.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AISI vergleicht KI-Modelle in gehärteten Cyber-Testnetzen",
+              "verdict": "supported",
+              "reason": "Grafiktitel erfindet weder Überlegenheit noch Trefferquote.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zum begrenzten Cyber-Testvergleich von Kimi K3.1 Pro und Claude Mythos 5",
+              "verdict": "supported",
+              "reason": "Alttext nennt begrenzt und bleibt beim richtigen Modellpaar.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Kimi K3.1 Pro\" \"AISI\" limitations \"Zero Energy\"",
+              "finding": "AISI-Abschnitte Key findings und Limitations nochmals gelesen. Kein erfolgreicher ZE-Abschluss; wenige Wiederholungen und keine aktiven Verteidiger begrenzen Übertragbarkeit. Sekundärtreffer vereinfachen Cyber-Parität, endgültiger Artikel vermeidet diese Verallgemeinerung.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+              ]
+            },
+            {
+              "query": "\"Kimi K3.1 Pro\" \"Mythos 5\" safeguards disabled cyber evaluation",
+              "finding": "Originalprotokoll bestätigt Schutzdeaktivierung nur für Mythos und isolierte Tests. Nicht mit normaler abgesicherter API-Nutzung gleichgesetzt. Angelegte Angriffspfade und fehlende Alarmstrafen bleiben sichtbar; kein eigener Realweltangriff oder Replikationsanspruch.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "8. Dezember aus offizieller Kategorieseite; drei Szenarien, kein ZE-Erfolg beider Modelle.",
+            "scopeAndQualifications": "Keine aktiven Verteidiger, absichtliche Pfade in Doing Life; Aussage auf simulierte Tests begrenzt.",
+            "sourceIndependence": "AISI ist Originalevaluationsstelle; Sekundärmedien berichten deren Resultat, keine eigene Replikation.",
+            "contradictions": "Keine Widersprüche zum eingegrenzten Befund; später leistungsfähigere Modelle und Unterschiede zwischen Teilaufgaben nicht als allgemeine Gleichheit ausgegeben."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-4",
+      "contentHash": "f1e2bfbe775ed01d651f2d50c5298df4421ace5f63131242b5e290a6c3024a14",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-14T08:53:36.389358+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die technischen Aussagen stammen ausschließlich von AWS; eine verlustfreie Ende-zu-Ende-Verarbeitung ist damit nicht unabhängig nachgewiesen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS macht Aurora-DSQL-Änderungsströme als Infrastrukturcode verwaltbar",
+              "verdict": "supported",
+              "reason": "AWS beschreibt neue Verwaltung per CloudFormation.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+                "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html",
+                "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 11. Dezember CloudFormation-Unterstützung für CDC-Streams von Amazon Aurora DSQL veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Ankündigung trägt 11. Dezember; betroffen ist CloudFormation-Unterstützung, nicht CDC-Erstfreigabe.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+                "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html",
+                "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Ressource AWS::DSQL::Stream verbindet Änderungen festgeschriebener Datenbanktransaktionen mit einem Kinesis-Datenstrom.",
+              "verdict": "supported",
+              "reason": "Referenz beschreibt festgeschriebene Transaktionen und Kinesis als Ziel.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+                "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html",
+                "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut Referenz können Datensätze mehrfach und außerhalb der Commit-Reihenfolge eintreffen; Änderungen an Eigenschaften außer Tags führen zum Austausch des Streams.",
+              "verdict": "supported",
+              "reason": "Referenz nennt mindestens einmal, UNORDERED und Ersatz bei allen Eigenschaften außer Tags.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+                "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html",
+                "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · AURORA DSQL",
+              "verdict": "supported",
+              "reason": "Aurora DSQL ist die benannte Datenbank.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+                "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html",
+                "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS verwaltet Aurora-DSQL-Änderungsströme per CloudFormation",
+              "verdict": "supported",
+              "reason": "Grafiktitel bezieht sich ausschließlich auf die deklarative Verwaltung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+                "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html",
+                "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zu CloudFormation für Aurora-DSQL-Datenänderungsströme",
+              "verdict": "supported",
+              "reason": "Cloudmotiv illustriert Datenströme und ergänzt keine Zustellgarantie.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+                "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html",
+                "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-14T08:55:52.223502+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die technischen Aussagen stammen ausschließlich von AWS; eine verlustfreie Ende-zu-Ende-Verarbeitung ist damit nicht unabhängig nachgewiesen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS macht Aurora-DSQL-Änderungsströme als Infrastrukturcode verwaltbar",
+              "verdict": "supported",
+              "reason": "Infrastrukturcode bedeutet keine automatische korrekte Ende-zu-Ende-Synchronisation.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+                "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html",
+                "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 11. Dezember CloudFormation-Unterstützung für CDC-Streams von Amazon Aurora DSQL veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Ältere Dokumentationshistorie belegt CDC vor dem Termin; Datum der aktuellen Ankündigung separat gelesen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+                "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html",
+                "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Ressource AWS::DSQL::Stream verbindet Änderungen festgeschriebener Datenbanktransaktionen mit einem Kinesis-Datenstrom.",
+              "verdict": "supported",
+              "reason": "Ziel ist Kinesis und keine beliebige externe Datenbank; Artikel nennt korrekt Datenstrom.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+                "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html",
+                "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut Referenz können Datensätze mehrfach und außerhalb der Commit-Reihenfolge eintreffen; Änderungen an Eigenschaften außer Tags führen zum Austausch des Streams.",
+              "verdict": "supported",
+              "reason": "UNORDERED und mindestens einmal widerlegen Exactly-once-/Reihenfolgeannahmen; Einschränkungen stehen ausdrücklich im Text.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+                "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html",
+                "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · AURORA DSQL",
+              "verdict": "supported",
+              "reason": "Alle technischen Quellen stammen vom selben Anbieter.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+                "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html",
+                "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS verwaltet Aurora-DSQL-Änderungsströme per CloudFormation",
+              "verdict": "supported",
+              "reason": "Titel verspricht keine unterbrechungsfreie Umstellung bei Ersetzung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+                "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html",
+                "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zu CloudFormation für Aurora-DSQL-Datenänderungsströme",
+              "verdict": "supported",
+              "reason": "Alttext zeigt CloudFormation-Zuordnung, keine unabhängige Systemzertifizierung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+                "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html",
+                "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"AWS::DSQL::Stream\" \"replacement\" \"UNORDERED\"",
+              "finding": "CloudFormation-Referenz erneut gelesen: Duplikate möglich, nur UNORDERED unterstützt, Tags in-place und andere Eigenschaften Replacement. Endgültiger Text verlangt folglich Duplikat- und Reihenfolgebehandlung sowie Tests beim Austausch.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+                "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html",
+                "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html"
+              ]
+            },
+            {
+              "query": "\"Aurora DSQL\" \"CloudFormation\" \"CDC\" \"December 11\" limitations",
+              "finding": "Ankündigung ist 11. Dezember; abgerufene Dokumentationshistorie ist teils älter gecacht und enthält CDC bereits im Oktober. Deshalb wird nur die datierte CloudFormation-Neuigkeit berichtet und nicht CDC als neu erfunden; keine verifizierte Ende-zu-Ende-Verlustfreiheit behauptet.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+                "https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-resource-dsql-stream.html",
+                "https://docs.aws.amazon.com/aurora-dsql/latest/userguide/cdc-setup-cfn.html"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "11. Dezember laut Ankündigung; ältere CDC-Funktion von neuer deklarativer Verwaltung getrennt.",
+            "scopeAndQualifications": "Mindestens einmal, ungeordnet und Ersatz statt allgemeinem In-place-Update ausdrücklich berücksichtigt.",
+            "sourceIndependence": "Ankündigung und Referenzen sind AWS-Quellen; mehrere Dokumente sind keine unabhängige Betriebsvalidierung.",
+            "contradictions": "Keine aufgelöste Pflicht durch Weglassen: Duplikate und Streamaustausch im Artikel sichtbar; ältere Historie widerlegt nicht die konkrete neue CloudFormation-Unterstützung."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-5",
+      "contentHash": "bc5e5d20c310802abe545648a23311d96360dbc9cd0eea8219a22e97f3c7c829",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-14T08:53:36.389358+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Ergebnisse stammen aus dem beteiligten Forschungsteam und sind keine unabhängige Bestätigung allgemeiner Überlegenheit; nationale Behörden bleiben für offizielle Warnungen maßgeblich.",
+            "Der verlinkte WMO-Bericht war hier nicht vollständig lesbar und wurde nicht als zusätzlicher Nachweis verwendet."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Google zeigt den Wert lokaler Daten für globale Hochwassermodelle",
+              "verdict": "supported",
+              "reason": "Google-Pilotbericht vergleicht globale und lokal informierte Modelle.",
+              "sourceUrls": [
+                "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google Research hat am 8. Dezember Ergebnisse eines Pilotprojekts mit der WMO und Fachbehörden in Tschechien, Nigeria, Uruguay und Vietnam erläutert.",
+              "verdict": "supported",
+              "reason": "Blogdatum 8. Dezember und vier genannten Länder im Original gelesen.",
+              "sourceUrls": [
+                "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Zusätzliche historische Pegeldaten verbesserten die Vorhersagen des globalen maschinellen Lernmodells im untersuchten Vergleich.",
+              "verdict": "supported",
+              "reason": "Abschnitt Local gauges verbessert beide berichteten Medianmaße durch historische nationale Messdaten.",
+              "sourceUrls": [
+                "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "In Tschechien war das lokale operative Modell bei Vorlaufzeiten von null bis einem Tag besser als Googles Modell mit historischen lokalen Trainingsdaten.",
+              "verdict": "supported",
+              "reason": "Abschnitt Where a local operational model performed better nennt 0–1 Tage in Tschechien.",
+              "sourceUrls": [
+                "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "GOOGLE · KLIMADATEN",
+              "verdict": "supported",
+              "reason": "Klimadaten bezeichnet hydrologische Beobachtungen und Modellanwendung.",
+              "sourceUrls": [
+                "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Google prüft lokale Daten für globale Hochwassermodelle",
+              "verdict": "supported",
+              "reason": "Grafiktitel beschreibt Prüfung lokaler Daten, keine globale Überlegenheit.",
+              "sourceUrls": [
+                "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zum Zusammenspiel globaler Hochwassermodelle und lokaler Pegeldaten",
+              "verdict": "supported",
+              "reason": "Dokumentmotiv illustriert Modelle und Messdaten, keine akute Hochwasserwarnung.",
+              "sourceUrls": [
+                "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-14T08:55:52.223502+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Ergebnisse stammen aus dem beteiligten Forschungsteam und sind keine unabhängige Bestätigung allgemeiner Überlegenheit; nationale Behörden bleiben für offizielle Warnungen maßgeblich.",
+            "Der verlinkte WMO-Bericht war hier nicht vollständig lesbar und wurde nicht als zusätzlicher Nachweis verwendet."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Google zeigt den Wert lokaler Daten für globale Hochwassermodelle",
+              "verdict": "supported",
+              "reason": "Titel behauptet keinen universellen Sieg globaler KI gegen lokale Behördenmodelle.",
+              "sourceUrls": [
+                "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google Research hat am 8. Dezember Ergebnisse eines Pilotprojekts mit der WMO und Fachbehörden in Tschechien, Nigeria, Uruguay und Vietnam erläutert.",
+              "verdict": "supported",
+              "reason": "Veröffentlichung am 8. Dezember ist nicht Beginn des mehrjährigen Piloten.",
+              "sourceUrls": [
+                "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Zusätzliche historische Pegeldaten verbesserten die Vorhersagen des globalen maschinellen Lernmodells im untersuchten Vergleich.",
+              "verdict": "supported",
+              "reason": "Verbesserung ist auf untersuchten Vergleich beschränkt; keine Übertragung auf alle Länder.",
+              "sourceUrls": [
+                "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "In Tschechien war das lokale operative Modell bei Vorlaufzeiten von null bis einem Tag besser als Googles Modell mit historischen lokalen Trainingsdaten.",
+              "verdict": "supported",
+              "reason": "Lokales Modell assimiliert aktuelle Daten, Google-Vergleich nutzt historische lokale Trainingsdaten; Unterschied sichtbar erhalten.",
+              "sourceUrls": [
+                "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "GOOGLE · KLIMADATEN",
+              "verdict": "supported",
+              "reason": "Hydrologische Data-Science-Frage und Datenqualität, kein allgemeiner Wetter-Servicebericht.",
+              "sourceUrls": [
+                "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Google prüft lokale Daten für globale Hochwassermodelle",
+              "verdict": "supported",
+              "reason": "Grafik verspricht keine Vorhersagegarantie oder Warnkompetenz.",
+              "sourceUrls": [
+                "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zum Zusammenspiel globaler Hochwassermodelle und lokaler Pegeldaten",
+              "verdict": "supported",
+              "reason": "Alttext ist Illustration; Quelle ist keine eigenständige Gefahrenmeldung.",
+              "sourceUrls": [
+                "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Google\" \"WMO\" \"December 8, 2026\" \"local\" forecasting limitations",
+              "finding": "Originalpassagen erneut gelesen: Pilot seit 2023, aktueller Ergebnisbericht am 8. Dezember, nationale Behörden bleiben maßgeblich. Verlinkter WMO-Bericht liefert in diesem Zugriff nur Hülle, wird ausdrücklich nicht als gelesener zusätzlicher Nachweis verwendet. Keine unabhängige allgemeine Überlegenheit behauptet.",
+              "sourceUrls": [
+                "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+              ]
+            },
+            {
+              "query": "\"global models, local rivers\" \"Czechia\" \"better\" data standardization",
+              "finding": "Google bestätigt Vorteil des tschechischen operativen Modells bei 0–1 Tagen und höheren Aufwand für Datenstandardisierung als Modellierung. Historische Trainingsdaten sind von Echtzeitassimilation getrennt. Medien geben Google weiter; keine unabhängige Wiederholung gefunden und keine zusätzliche Garantie übernommen.",
+              "sourceUrls": [
+                "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "8. Dezember Kommunikation, Pilot mehrjährig; null bis ein Tag korrekter Bezugszeitraum.",
+            "scopeAndQualifications": "Lokaler Vorteil und untersuchter Datensatz begrenzen Aussage; keine allgemeine Wetterprognosegarantie.",
+            "sourceIndependence": "Google gehört zum Pilotteam. WMO-Bericht nicht lesbar und ausdrücklich ausgeschlossen; Medienkopien keine unabhängige Replikation.",
+            "contradictions": "Lokales operatives Modell besser im kurzen Horizont ist kein Widerspruch zur Verbesserung durch zusätzliche Trainingsdaten gegenüber Googles eigener Baseline."
+          }
+        }
+      ]
     }
   ]
 }
