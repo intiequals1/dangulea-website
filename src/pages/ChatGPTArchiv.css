@@ -1,0 +1,6 @@
+.chatgpt-archiv pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--color-bg-alt); border: 1px solid var(--color-border); padding: var(--space-6); margin: var(--space-4) 0; font: var(--text-sm)/var(--leading-relaxed) var(--font-mono); }
+.chatgpt-archiv iframe { display: block; width: 100%; height: 75vh; border: 1px solid var(--color-border); background: white; margin-top: var(--space-6); color-scheme: light; }
+.chatgpt-archiv ol { padding-left: var(--space-6); margin-bottom: var(--space-6); color: var(--color-text-secondary); }
+.chatgpt-archiv li { margin-bottom: var(--space-3); }
+.chatgpt-archiv h3 { margin-top: var(--space-6); }
+@media (max-width: 560px) { .chatgpt-archiv pre { padding: var(--space-4); } }
