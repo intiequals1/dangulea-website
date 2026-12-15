@@ -1,6 +1,182 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Praxisdemo: ChatGPT-Gespräche mit Prompts, Tabellen und Grafiken als eigenständige HTML-Datei sichern."><title>ChatGPT-Gespräche als HTML sichern – Demo</title><style>
-*{box-sizing:border-box}body{margin:0;background:#fff;color:#20242a;font:16px/1.65 system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:2rem 1.25rem 4rem}h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2}h2{font-size:1.3rem;margin-top:2rem}a{color:#145c85;text-underline-offset:3px}a:focus-visible,summary:focus-visible{outline:3px solid #145c85;outline-offset:4px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f5f7;border:1px solid #ccd3da;padding:1rem;border-radius:.5rem}iframe{width:100%;height:75vh;border:1px solid #ccd3da;border-radius:.5rem;background:white}nav,.actions{display:flex;flex-wrap:wrap;gap:1rem} .action{display:inline-block;padding:.65rem 1rem;border:1px solid #145c85;border-radius:.4rem;font-weight:600}small{color:#46515c}li{margin:.5rem 0} </style></head>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Praxisdemo: ChatGPT-Gespräche mit Prompts, Tabellen und Grafiken als eigenständige HTML-Datei sichern."><title>ChatGPT-Gespräche als HTML sichern – Demo</title><style>/* ============================================================
+   DANGULEA.AT — Design System
+   Aesthetic: Industrial-warm · Balkan textile motifs · Nordic clarity
+   ============================================================ */
+
+:root {
+  /* --- Colour Palette --- */
+  /* Warm industrial base */
+  --color-bg:           #1a1714;   /* deep charcoal-brown — like aged brick in shadow */
+  --color-bg-alt:       #221e1a;   /* slightly lighter for card/section contrast */
+  --color-surface:      #2c2622;   /* warm dark surface */
+  --color-surface-alt:  #332e29;   /* hover / elevated surface */
+
+  /* Warm accent — amber/terracotta from Balkan kilim threads */
+  --color-accent:       #c8935a;   /* warm amber-terracotta */
+  --color-accent-light: #dba878;   /* lighter amber for hover */
+  --color-accent-muted: #8a6040;   /* muted for borders and dividers */
+
+  /* Text */
+  --color-text-primary:   #e8e0d5;  /* warm off-white — like aged paper */
+  --color-text-secondary: #a89880;  /* muted warm grey */
+  --color-text-tertiary:  #6e5f4e;  /* very muted — captions, metadata */
+
+  /* Structural */
+  --color-border:       #3d3530;   /* subtle warm border */
+  --color-border-light: #4a4038;   /* slightly lighter border */
+
+  /* --- Typography --- */
+  --font-serif:   'Playfair Display', 'Georgia', serif;
+  --font-sans:    'Inter', 'Helvetica Neue', sans-serif;
+  --font-mono:    'JetBrains Mono', 'Courier New', monospace;
+
+  /* Type scale */
+  --text-xs:   0.75rem;   /* 12px */
+  --text-sm:   0.875rem;  /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg:   1.125rem;  /* 18px */
+  --text-xl:   1.25rem;   /* 20px */
+  --text-2xl:  1.5rem;    /* 24px */
+  --text-3xl:  1.875rem;  /* 30px */
+  --text-4xl:  2.25rem;   /* 36px */
+  --text-5xl:  3rem;      /* 48px */
+
+  /* Line heights */
+  --leading-tight:  1.25;
+  --leading-snug:   1.375;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.75;
+
+  /* Letter spacing */
+  --tracking-tight:  -0.02em;
+  --tracking-normal:  0;
+  --tracking-wide:    0.05em;
+  --tracking-widest:  0.15em;
+
+  /* --- Spacing --- */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* --- Layout --- */
+  --max-width-text:    680px;
+  --max-width-content: 900px;
+  --max-width-wide:    1100px;
+
+  /* --- Borders & Radius --- */
+  --radius-sm:  2px;
+  --radius-md:  4px;
+  --radius-lg:  8px;
+  --radius-none: 0;
+
+  /* --- Transitions --- */
+  --transition-fast:   150ms ease;
+  --transition-base:   250ms ease;
+  --transition-slow:   400ms ease;
+
+  /* --- Shadows --- */
+  --shadow-sm:  0 1px 3px rgba(0,0,0,0.4);
+  --shadow-md:  0 4px 12px rgba(0,0,0,0.5);
+  --shadow-lg:  0 8px 32px rgba(0,0,0,0.6);
+
+  /* --- Balkan ornament pattern (SVG data-uri) --- */
+  /* A subtle geometric border motif inspired by Transylvanian kilim weaving */
+  --pattern-kilim: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Crect width='24' height='24' fill='none'/%3E%3Cpath d='M0 12 L6 6 L12 12 L18 6 L24 12 L18 18 L12 12 L6 18 Z' fill='none' stroke='%238a6040' stroke-width='0.5' opacity='0.4'/%3E%3C/svg%3E");
+}
+
+/* Inter and Playfair Display, served locally. Licenses: /fonts/*-OFL.txt */
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300 500;
+  font-display: swap;
+  src: url(/fonts/inter-normal-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300 500;
+  font-display: swap;
+  src: url(/fonts/inter-normal-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(/fonts/playfair-display-italic-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(/fonts/playfair-display-italic-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(/fonts/playfair-display-normal-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(/fonts/playfair-display-normal-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:16px;color-scheme:dark;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--color-bg);color:var(--color-text-primary);font:300 var(--text-base)/var(--leading-relaxed) var(--font-sans)}
+main{max-width:1040px;margin:auto;padding:var(--space-12) var(--space-6) var(--space-24)}
+nav,.actions{display:flex;flex-wrap:wrap;gap:var(--space-4)}
+nav{margin-bottom:var(--space-8)}
+header{margin-bottom:var(--space-12)}
+header p:first-child{color:var(--color-accent);font-size:var(--text-xs);font-weight:500;letter-spacing:var(--tracking-widest);text-transform:uppercase}
+h1,h2,h3{font-family:var(--font-serif);font-weight:400;line-height:var(--leading-tight);color:var(--color-text-primary)}
+h1{font-size:clamp(2.3rem,5vw,3.7rem);line-height:1.12;letter-spacing:var(--tracking-tight);margin:var(--space-4) 0 var(--space-6)}
+h2{font-size:clamp(1.3rem,2.6vw,1.65rem);margin:0 0 var(--space-4)}
+h3{font-size:var(--text-xl);margin:var(--space-6) 0 var(--space-3)}
+p,li{color:var(--color-text-secondary);margin:0 0 var(--space-4)}
+header p:last-child{font-size:var(--text-lg);max-width:850px}
+section{border-top:1px solid var(--color-border);padding-top:var(--space-6);margin-top:var(--space-8)}
+a{color:var(--color-accent);text-decoration:none}a:hover{color:var(--color-accent-light);text-decoration:underline}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--color-accent);outline-offset:4px}
+.actions{margin:var(--space-6) 0}
+.action{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75rem 1.2rem;font-weight:500;border:1px solid var(--color-accent-muted);color:var(--color-text-primary);background:var(--color-bg-alt)}
+.action:first-child{background:var(--color-text-primary);border-color:var(--color-text-primary);color:var(--color-bg)}
+.action:hover{background:var(--color-accent);border-color:var(--color-accent);color:var(--color-bg);text-decoration:none}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--color-bg-alt);border:1px solid var(--color-border);padding:var(--space-6);font:var(--text-sm)/var(--leading-relaxed) var(--font-mono);color:var(--color-text-primary)}
+iframe{display:block;width:100%;height:75vh;border:1px solid var(--color-border);background:#fff;margin-top:var(--space-6);color-scheme:light}
+small{font-size:var(--text-sm)}header small{font-size:inherit}ol{padding-left:var(--space-6)}
+@media(max-width:560px){main{padding:var(--space-8) var(--space-4) var(--space-16)}.actions{flex-direction:column}.action{width:100%}pre{padding:var(--space-4)}}
+</style></head>
 <body><main><nav aria-label="Navigation"><a href="/">Startseite</a><a href="/ressourcen">Ressourcen</a></nav><header><p><small>Praxisdemo · 15. Dezember 2026 · KI-unterstützt erstellt</small></p><h1>ChatGPT-Gespräche als HTML sichern</h1><p>Ein Beispiel für die Dokumentation eines KI-Dialogs: von der Frage nach Dokumentvorlagen über Context Engineering bis zur Archivierung von Prompts, Antworten und Visualisierungen.</p></header>
 <section aria-labelledby="demo"><h2 id="demo">Demo-Artefakt</h2><p>Das englischsprachige Gespräch wurde als eigenständige HTML-Datei mit eingebettetem CSS, SVG-Grafiken, Screenshots und einem Prompt-Register aufbereitet. Es lässt sich im Browser lesen und nach dem Download auch offline öffnen.</p><div class="actions"><a class="action" href="./document-templates-context-engineering.html">HTML im Browser öffnen</a><a class="action" href="./document-templates-context-engineering.html" download="document-templates-context-engineering.html">HTML herunterladen</a></div><p><small>Rekonstruktion, kein nativer oder bitgenauer ChatGPT-Export: externe Suchbilder waren nicht im Original verfügbar und wurden durch gekennzeichnete Illustrationen ersetzt; Diagramme wurden rekonstruiert. Die Demo dokumentiert den damaligen Gesprächsstand; spätere Nachrichten sind nicht enthalten. Die darin genannten Lizenzen und Quellen sind vor einer Weiterverwendung separat zu prüfen.</small></p><iframe title="Vorschau des Gesprächsarchivs: Document Templates and Context Engineering" src="./document-templates-context-engineering.html" loading="lazy" sandbox></iframe></section>
 <section><h2>1. Einen einzelnen Dialog als HTML aufbereiten</h2><ol><li>Den gewünschten Chat öffnen und den zu sichernden Gesprächsstand bestimmen.</li><li>ChatGPT bitten, sämtliche sichtbaren Nachrichten chronologisch und ohne Zusammenfassung als eigenständige HTML-Datei aufzubereiten.</li><li>Die erzeugte Datei herunterladen und lokal im Browser öffnen. Inhalte, Reihenfolge, Tabellen, Links, Bilder und Prompts mit dem Original vergleichen.</li><li>Fehlende Originalbilder oder Dateien selbst ergänzen, sofern sie verfügbar sind und ihre Nutzung erlaubt ist. Rekonstruktionen kennzeichnen; die HTML-Datei offline testen.</li></ol><h3>Beispielprompt zum Kopieren</h3><pre>Erstelle eine eigenständige HTML-Datei des gesamten sichtbaren Gesprächs bis zu dieser Nachricht. Übernimm alle meine Prompts und deine Antworten wortgetreu, in chronologischer Reihenfolge, ohne Zusammenfassung oder sprachliche Überarbeitung.
