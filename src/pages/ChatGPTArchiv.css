@@ -1,5 +1,10 @@
 .chatgpt-archiv pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--color-bg-alt); border: 1px solid var(--color-border); padding: var(--space-6); margin: var(--space-4) 0; font: var(--text-sm)/var(--leading-relaxed) var(--font-mono); }
-.chatgpt-archiv iframe { display: block; width: 100%; height: 75vh; border: 1px solid var(--color-border); background: white; margin-top: var(--space-6); color-scheme: light; }
+.chatgpt-archiv .archive-preview { margin-top: var(--space-6); }
+.chatgpt-archiv .archive-preview__document { width: 100%; max-height: 75vh; overflow: auto; border: 1px solid var(--color-border); background: white; color-scheme: light; }
+.chatgpt-archiv .archive-preview__document[hidden] { display: none; }
+.chatgpt-archiv .archive-preview__document:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.chatgpt-archiv .archive-preview__hint { margin-top: var(--space-3); font-size: var(--text-sm); }
+@media (max-width: 560px) { .chatgpt-archiv .archive-preview__document { max-height: none; overflow: visible; } }
 .chatgpt-archiv ol { padding-left: var(--space-6); margin-bottom: var(--space-6); color: var(--color-text-secondary); }
 .chatgpt-archiv li { margin-bottom: var(--space-3); }
 .chatgpt-archiv h3 { margin-top: var(--space-6); }

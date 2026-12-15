@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import ArchivePreview from '../components/ArchivePreview'
 import './Wissensinfrastruktur.css'
 import './ChatGPTArchiv.css'
 
@@ -19,7 +20,7 @@ export default function ChatGPTArchiv() {
   return (
     <article className="research-report container chatgpt-archiv">
 <Link to="/ressourcen" className="research-report__back">Zur Ressourcenübersicht</Link><header><p className="section-label">Praxisdemo · 15. Dezember 2026 · KI-unterstützt erstellt</p><h1>ChatGPT-Gespräche als HTML sichern</h1><p className="research-report__lead">Ein Beispiel für die Dokumentation eines KI-Dialogs: von der Frage nach Dokumentvorlagen über Context Engineering bis zur Archivierung von Prompts, Antworten und Visualisierungen.</p></header>
-<section className="research-report__notes" aria-labelledby="demo"><h2 id="demo">Demo-Artefakt</h2><p>Das englischsprachige Gespräch wurde als eigenständige HTML-Datei mit eingebettetem CSS, SVG-Grafiken, Screenshots und einem Prompt-Register aufbereitet. Es lässt sich im Browser lesen und nach dem Download auch offline öffnen.</p><div className="research-report__actions"><a className="research-report__button" href="/ressourcen/document-templates-context-engineering.html">HTML im Browser öffnen</a><a className="research-report__button research-report__button--secondary" href="/ressourcen/document-templates-context-engineering.html" download="document-templates-context-engineering.html">HTML herunterladen</a></div><p><small>Rekonstruktion, kein nativer oder bitgenauer ChatGPT-Export: externe Suchbilder waren nicht im Original verfügbar und wurden durch gekennzeichnete Illustrationen ersetzt; Diagramme wurden rekonstruiert. Die Demo dokumentiert den damaligen Gesprächsstand; spätere Nachrichten sind nicht enthalten. Die darin genannten Lizenzen und Quellen sind vor einer Weiterverwendung separat zu prüfen.</small></p><iframe title="Vorschau des Gesprächsarchivs: Document Templates and Context Engineering" src="/ressourcen/document-templates-context-engineering.html" loading="lazy" sandbox="allow-top-navigation-by-user-activation"></iframe></section>
+<section className="research-report__notes" aria-labelledby="demo"><h2 id="demo">Demo-Artefakt</h2><p>Das englischsprachige Gespräch wurde als eigenständige HTML-Datei mit eingebettetem CSS, SVG-Grafiken, Screenshots und einem Prompt-Register aufbereitet. Es lässt sich im Browser lesen und nach dem Download auch offline öffnen.</p><div className="research-report__actions"><a className="research-report__button" href="/ressourcen/document-templates-context-engineering.html">HTML im Browser öffnen</a><a className="research-report__button research-report__button--secondary" href="/ressourcen/document-templates-context-engineering.html" download="document-templates-context-engineering.html">HTML herunterladen</a></div><p><small>Rekonstruktion, kein nativer oder bitgenauer ChatGPT-Export: externe Suchbilder waren nicht im Original verfügbar und wurden durch gekennzeichnete Illustrationen ersetzt; Diagramme wurden rekonstruiert. Die Demo dokumentiert den damaligen Gesprächsstand; spätere Nachrichten sind nicht enthalten. Die darin genannten Lizenzen und Quellen sind vor einer Weiterverwendung separat zu prüfen.</small></p><ArchivePreview title="Vorschau des Gesprächsarchivs: Document Templates and Context Engineering" href="/ressourcen/document-templates-context-engineering.html" /></section>
 <section className="research-report__notes" aria-labelledby="archive-register">
   <h2 id="archive-register">Weitere Gesprächsdokumentationen</h2>
   {archives.map((archive) => {
@@ -33,7 +34,7 @@ export default function ChatGPTArchiv() {
         <a className="research-report__button research-report__button--secondary" href={href} download={archive.file}>HTML herunterladen</a>
       </div>
       <p><small>{archive.note}</small></p>
-      <details><summary>Gesprächsvorschau anzeigen</summary><iframe title={'Gesprächsvorschau: ' + archive.title} src={href} loading="lazy" sandbox="allow-top-navigation-by-user-activation"></iframe></details>
+      <details><summary>Gesprächsvorschau anzeigen</summary><ArchivePreview title={'Gesprächsvorschau: ' + archive.title} href={href} /></details>
     </article>
   })}
 </section>
