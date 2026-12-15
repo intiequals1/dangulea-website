@@ -34,6 +34,18 @@ const resourceGroups: ResourceGroup[] = [
     ],
   },
   {
+    title: 'Praxisdemos',
+    description: 'Nachvollziehbare Beispiele für KI-gestützte Dokumentation und portable Wissensartefakte.',
+    items: [
+      {
+        title: 'ChatGPT-Gespräche als HTML sichern',
+        url: '/ressourcen/chatgpt-gespraech-als-html.html',
+        description: 'Praxisdemo mit deutschsprachiger Anleitung, Beispielprompt, eingebetteter Gesprächsvorschau und eigenständigem HTML-Download. KI-unterstützte Rekonstruktion mit ausgewiesenen Grenzen.',
+        linkLabel: 'Demo und HTML-Download ansehen',
+      },
+    ],
+  },
+  {
     title: 'New: Installing SAP',
     description: 'Aktuelle SAP-Installations- und Customizing-Notizen.',
     items: [
