@@ -2,6 +2,76 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-12-15-1",
+      "date": "2026-12-15",
+      "number": 1,
+      "title": "Google verbindet Agentensuche mit Identität und Ausführungsrechten",
+      "text": "Fakten: Google beschreibt am 14. Dezember einen offenen Ansatz zur Auffindbarkeit von KI-Agenten, MCP-Servern und weiteren KI-Ressourcen mit AI Catalog und Agentic Resource Discovery (ARD). AI Catalog veröffentlicht maschinenlesbare Bestandslisten, während ARD Suchanfragen und Verweise zwischen Verzeichnissen ermöglicht. Die ARD-Dokumentation trennt diese Suche ausdrücklich vom anschließenden Aufruf der gefundenen Ressource.\nEinordnung: Für ERP- und Unternehmensarchitekturen ist diese Trennung zentral: Ein gefundener Agent erhält damit noch keine Berechtigung für eine Buchung oder Datenänderung. Google empfiehlt getrennte Kontrollen für Herausgeberidentität, signierte Beschreibungen, Ausführungsfreigaben und Unternehmensrichtlinien. AI Catalog bezeichnet Version 0.9 als Release Candidate vor der endgültigen Version 1.0; Signaturen sind dort eine optionale Schicht. Die Quellen beschreiben Architektur und Implementierungsstand, keine unabhängige Sicherheitszertifizierung aller eingebundenen Dienste.\nQuellen: https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/ | https://ai-catalog.io/ | https://agenticresourcediscovery.org/",
+      "og": {
+        "og_kategorie": "GOOGLE · AGENTENARCHITEKTUR",
+        "og_titel": "Google trennt Agentensuche und Ausführungsrechte",
+        "og_fakten": [],
+        "og_icon": "schloss",
+        "og_alt": "Kubistische Karte mit Schlosssymbol zur Trennung von Agentensuche, Identität und Ausführungsrechten"
+      }
+    },
+    {
+      "id": "2026-12-15-2",
+      "date": "2026-12-15",
+      "number": 2,
+      "title": "IBM prüft Modellantworten mit erzeugten Programmen und lokalen Wiederholungen",
+      "text": "Fakten: IBM Research hat am 14. Dezember Programmatic Inference als Granite-Technologiedemonstration erläutert. Ein mit einem LoRA-Adapter trainierter Generator erstellt pro Anfrage ein Python-Programm mit Modellaufrufen, Prüfungen und begrenzten Wiederholungen fehlgeschlagener Schritte. Der Executor nutzt das Granite-Basismodell ohne diesen Adapter; die Antwort wird mit Programm und Ausführungsspur zurückgegeben.\nEinordnung: Für KI-gestützte Fachprozesse kann dieser Ansatz prüfbare Anforderungen wie Formate, Anzahl oder Rechenergebnisse sichtbar machen und Korrekturen auf betroffene Schritte begrenzen. Vom Modell erzeugte Prüfungen und Modellurteile garantieren jedoch keine sachliche Wahrheit. Die Ergebnisse stammen vom IBM-Forschungsteam; eine unabhängige Replikation wird hier nicht behauptet. Der Blog stellt eine Demonstration vor, während Adapter, Endpoint-Werkzeuge und weitere Integrationen noch angekündigt sind; das zugrunde liegende Preprint stammt vom 4. Dezember.\nQuellen: https://huggingface.co/blog/ibm-research/programmatic-inference | https://arxiv.org/pdf/2612.08326",
+      "og": {
+        "og_kategorie": "IBM · MODELLPRÜFUNG",
+        "og_titel": "IBM verknüpft Modellantworten mit ausführbaren Prüfungen",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zu Programmatic Inference und ausführbaren Prüfungen von Modellantworten"
+      }
+    },
+    {
+      "id": "2026-12-15-3",
+      "date": "2026-12-15",
+      "number": 3,
+      "title": "EU unterstellt AWS und Azure dem Gatekeeper-Regime für Cloud-Dienste",
+      "text": "Fakten: Die EU-Kommission hat am 8. Dezember Amazon für AWS und Microsoft für Azure als erste Gatekeeper für Cloud-Computing-Dienste nach dem Digital Markets Act benannt. Laut Kommission haben die Unternehmen sechs Monate, um die einschlägigen DMA-Pflichten für diese Dienste zu erfüllen. Eine gesonderte Untersuchung dazu, ob die bestehenden DMA-Pflichten den Besonderheiten des Cloud-Marktes ausreichend Rechnung tragen, läuft weiter.\nEinordnung: Für Cloud-ERP, Datenplattformen und KI-Infrastruktur betrifft das die Bewertung von Anbieterabhängigkeiten und Wechselhürden. Die Kommission begründet ihre Entscheidung unter anderem mit proprietären technischen Merkmalen und dauerhaften Marktpositionen. Die Benennung garantiert noch keinen reibungslosen Anbieterwechsel und ist nicht mit der Entscheidung über zusätzliche Cloud-Pflichten gleichzusetzen. Berichtet wird der behördliche Verfahrensstand vom 8. Dezember, keine heute neu eingeführte Pflicht für gewöhnliche Cloud-Kunden.\nQuellen: https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+      "og": {
+        "og_kategorie": "EU · CLOUDREGULIERUNG",
+        "og_titel": "EU benennt AWS und Azure als Cloud-Gatekeeper",
+        "og_fakten": [],
+        "og_icon": "cloud",
+        "og_alt": "Kubistische Karte mit Cloudsymbol zur DMA-Benennung von AWS und Azure als Cloud-Gatekeeper"
+      }
+    },
+    {
+      "id": "2026-12-15-4",
+      "date": "2026-12-15",
+      "number": 4,
+      "title": "Microsoft trennt KI-Verweigerung von der Wirksamkeit eines Schutztrainings",
+      "text": "Fakten: Microsoft Research hat am 14. Dezember Versuche zur Entfernung von Verweigerungsverhalten bei offenen Sprachmodellen veröffentlicht. Bei Qwen3-14B und Qwen3.5-27B konnten gezielte Gewichtsänderungen das Verweigern schädlicher Anfragen beseitigen. Die zusätzlich untersuchte Trainingsabwehr Fool’s Gold bewahrte in vielen nützlich wirkenden Antworten auf solche Anfragen einen entscheidenden Fehler, obwohl die Verweigerung entfernt war.\nEinordnung: Für Sicherheitsbewertungen von KI-Systemen zeigt das, warum eine niedrige Verweigerungsrate allein weder vollständigen Schutzverlust noch verlässlich nutzbare schädliche Antworten belegt. Bewertet werden müssen Antwortinhalt, Angriffsszenario und Fehlerfolgen. Die Aussagen stammen vom beteiligten Microsoft-Team und gelten für dessen Versuche; sie sind keine unabhängig bestätigte allgemeine Sicherheitsgarantie. Microsoft beschreibt eine Forschungsabwehr und verlangt für einen möglichen Produktionseinsatz zusätzliche Prüfung, ob die absichtlich fehlerhaften Antworten tatsächlich ungefährlich bleiben.\nQuellen: https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "og": {
+        "og_kategorie": "MICROSOFT · KI-SICHERHEIT",
+        "og_titel": "Microsoft prüft KI-Schutz jenseits bloßer Verweigerung",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zur Unterscheidung von KI-Verweigerung und wirksamem Schutztraining"
+      }
+    },
+    {
+      "id": "2026-12-15-5",
+      "date": "2026-12-15",
+      "number": 5,
+      "title": "AISI legt Entwürfe für überprüfbare Sicherheitsnachweise bei Frontier-KI vor",
+      "text": "Fakten: Das britische AI Security Institute hat am 10. Dezember erste technische Best-Practice-Entwürfe für die Entwicklung besonders leistungsfähiger KI veröffentlicht. Sie betreffen die Überwachung risikoreicher interner Einsätze, Transparenz über automatisierte KI-Forschung und die Risikodokumentation folgenreicher Aktivitäten. AISI bezeichnet sie ausdrücklich als Diskussionsdokumente und fordert überprüfbare Aussagen, Belege und unabhängige Gegenprüfung.\nEinordnung: Für KI-Governance ist relevant, dass die Bewertung vor einem risikoreichen Trainingslauf oder internen Einsatz beginnen soll und eine benannte leitende Person die Risikoannahme verantwortet. Eine Übertragung auf betriebliche KI-Projekte wäre eine eigene organisatorische Entscheidung. Es handelt sich um Entwürfe für Frontier-Entwickler, nicht um eine neue allgemein verbindliche Unternehmensnorm. AISI betont, dass die Befolgung allein Risiken nicht umfassend beherrscht und keinen Entwickler als sicher zertifiziert.\nQuellen: https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices | https://www.aisi.gov.uk/category/organisation",
+      "og": {
+        "og_kategorie": "AISI · KI-GOVERNANCE",
+        "og_titel": "AISI legt Entwürfe für überprüfbare KI-Sicherheit vor",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zu AISI-Entwürfen für überprüfbare Sicherheitsnachweise bei Frontier-KI"
+      }
+    },
+    {
       "id": "2026-12-14-1",
       "date": "2026-12-14",
       "number": 1,
