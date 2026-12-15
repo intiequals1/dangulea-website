@@ -13,6 +13,7 @@ const routes = [
   { path: '/news', title: `News · ${NAME}` },
   { path: '/aktuelle-themen', title: `Aktuelle Themen · ${NAME}` },
   { path: '/ressourcen', title: `Ressourcen · ${NAME}` },
+  { path: '/ressourcen/chatgpt-gespraech-als-html.html', title: `ChatGPT-Gespräche als HTML sichern · ${NAME}`, pageDescription: 'Praxisdemo zur KI-gestützten Archivierung von ChatGPT-Gesprächen mit Prompts, Grafiken, Vorschau und HTML-Download.' },
   {
     path: '/ressourcen/wissensinfrastruktur',
     title: `Von Chat-Verläufen zur Wissensinfrastruktur · ${NAME}`,
@@ -54,6 +55,10 @@ for (const route of routes) {
     .replace(/(<meta property="og:url" content=")[^"]*(")/, `$1${url}$2`)
     .replace(/(<meta property="og:title" content=")[^"]*(")/, `$1${esc(route.title)}$2`)
   html = html.replace(/\n\s*<\/head>/, `\n${dateTags}  </head>`)
+  if (route.pageDescription) {
+    html = html.replace(/(<meta name="description" content=")[^"]*(")/, `$1${esc(route.pageDescription)}$2`)
+      .replace(/(<meta property="og:description" content=")[^"]*(")/, `$1${esc(route.pageDescription)}$2`)
+  }
   if (route.description) {
     html = html
       .replace(/(<meta name="description" content=")[^"]*(")/, `$1${esc(route.description)}$2`)
@@ -74,7 +79,7 @@ for (const route of routes) {
   if (!app) throw new Error(`Leeres Rendering für ${route.path}`)
   html = html.replace('<div id="root"></div>', `<div id="root">${app}</div>`)
   if (!html.includes(app)) throw new Error(`#root nicht gefunden für ${route.path}`)
-  const file = route.path === '/' ? 'index.html' : `${route.path.slice(1)}.html`
+  const file = route.path === '/' ? 'index.html' : `${route.path.slice(1)}${route.path.endsWith('.html') ? '' : '.html'}`
   await mkdir(new URL('.', new URL(file, dist)), { recursive: true })
   await writeFile(new URL(file, dist), html)
   console.log(`vorgerendert: ${route.path} → dist/${file}`)
