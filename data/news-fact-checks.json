@@ -35134,6 +35134,970 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-15-1",
+      "contentHash": "8907e7431478c0f8cf9e6d96941028304dda4df8cfd78ce710fb3a2cae3f5442",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-15T09:06:21.725590+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Quellen beschreiben Architektur und Implementierungsstand, keine unabhängige Sicherheitszertifizierung aller eingebundenen Dienste."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Google verbindet Agentensuche mit Identität und Ausführungsrechten",
+              "verdict": "supported",
+              "reason": "Google verbindet Discovery ausdrücklich mit Identität, Provenienz und Ausführungsrechten.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+                "https://ai-catalog.io/",
+                "https://agenticresourcediscovery.org/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google beschreibt am 14. Dezember einen offenen Ansatz zur Auffindbarkeit von KI-Agenten, MCP-Servern und weiteren KI-Ressourcen mit AI Catalog und Agentic Resource Discovery (ARD).",
+              "verdict": "supported",
+              "reason": "Google-Beitrag datiert 14. Dezember; AI Catalog und ARD werden mit Agenten und MCP beschrieben.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+                "https://ai-catalog.io/",
+                "https://agenticresourcediscovery.org/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "AI Catalog veröffentlicht maschinenlesbare Bestandslisten, während ARD Suchanfragen und Verweise zwischen Verzeichnissen ermöglicht.",
+              "verdict": "supported",
+              "reason": "Google nennt JSON-Inventar, Suchschnittstelle und föderierte Verweise; Projektdokumentation bestätigt Funktionstrennung.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+                "https://ai-catalog.io/",
+                "https://agenticresourcediscovery.org/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die ARD-Dokumentation trennt diese Suche ausdrücklich vom anschließenden Aufruf der gefundenen Ressource.",
+              "verdict": "supported",
+              "reason": "ARD-Original sagt before invocation und kein execution runtime.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+                "https://ai-catalog.io/",
+                "https://agenticresourcediscovery.org/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "GOOGLE · AGENTENARCHITEKTUR",
+              "verdict": "supported",
+              "reason": "Google ist Autor des Architekturbeitrags; Agentenarchitektur ist Thema.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+                "https://ai-catalog.io/",
+                "https://agenticresourcediscovery.org/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Google trennt Agentensuche und Ausführungsrechte",
+              "verdict": "supported",
+              "reason": "Kurztitel fasst getrennte Metadaten und Ausführungsautorisierung zusammen.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+                "https://ai-catalog.io/",
+                "https://agenticresourcediscovery.org/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schlosssymbol zur Trennung von Agentensuche, Identität und Ausführungsrechten",
+              "verdict": "supported",
+              "reason": "Schloss illustriert Identität und Rechte, keine garantierte Sicherheitszertifizierung.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+                "https://ai-catalog.io/",
+                "https://agenticresourcediscovery.org/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-15T10:39:11.440656+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Quellen beschreiben Architektur und Implementierungsstand, keine unabhängige Sicherheitszertifizierung aller eingebundenen Dienste."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Google verbindet Agentensuche mit Identität und Ausführungsrechten",
+              "verdict": "supported",
+              "reason": "Discovery ist keine Zugriffsfreigabe; Titel fordert diese nicht automatisch.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+                "https://ai-catalog.io/",
+                "https://agenticresourcediscovery.org/",
+                "https://ai-catalog.io/spec/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google beschreibt am 14. Dezember einen offenen Ansatz zur Auffindbarkeit von KI-Agenten, MCP-Servern und weiteren KI-Ressourcen mit AI Catalog und Agentic Resource Discovery (ARD).",
+              "verdict": "supported",
+              "reason": "Kein Erststart von ARD am 14. Dezember behauptet: Vorläufer existierten bereits im Juni.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+                "https://ai-catalog.io/",
+                "https://agenticresourcediscovery.org/",
+                "https://ai-catalog.io/spec/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "AI Catalog veröffentlicht maschinenlesbare Bestandslisten, während ARD Suchanfragen und Verweise zwischen Verzeichnissen ermöglicht.",
+              "verdict": "supported",
+              "reason": "Inventar und Laufzeitsuche nicht mit Agentenausführung gleichgesetzt.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+                "https://ai-catalog.io/",
+                "https://agenticresourcediscovery.org/",
+                "https://ai-catalog.io/spec/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die ARD-Dokumentation trennt diese Suche ausdrücklich vom anschließenden Aufruf der gefundenen Ressource.",
+              "verdict": "supported",
+              "reason": "Original-ARD trennt Aufruf durch natives Protokoll; keine neue Ausführungsumgebung zugesagt.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+                "https://ai-catalog.io/",
+                "https://agenticresourcediscovery.org/",
+                "https://ai-catalog.io/spec/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "GOOGLE · AGENTENARCHITEKTUR",
+              "verdict": "supported",
+              "reason": "Version 0.9 RC bleibt Entwurf; Kategorie behauptet keine ratifizierte Endnorm.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+                "https://ai-catalog.io/",
+                "https://agenticresourcediscovery.org/",
+                "https://ai-catalog.io/spec/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Google trennt Agentensuche und Ausführungsrechte",
+              "verdict": "supported",
+              "reason": "Titel ist Architekturtrennung, keine Sicherheitsgarantie des Verzeichniseintrags.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+                "https://ai-catalog.io/",
+                "https://agenticresourcediscovery.org/",
+                "https://ai-catalog.io/spec/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schlosssymbol zur Trennung von Agentensuche, Identität und Ausführungsrechten",
+              "verdict": "supported",
+              "reason": "Alttext schildert Illustration und keine tatsächlich geprüfte Identität eines konkreten Dienstes.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+                "https://ai-catalog.io/",
+                "https://agenticresourcediscovery.org/",
+                "https://ai-catalog.io/spec/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"AI Catalog\" \"v0.9\" \"optional\" trust signatures",
+              "finding": "Original AI Catalog und Spezifikation gelesen: v0.9 Release Candidate vor v1.0, Trust Manifests und Signaturen optional; Vorhandensein eines Contributors ist kein Authentifizierungsbeweis. Finaler Text nennt diese Einschränkungen ausdrücklich.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+                "https://ai-catalog.io/",
+                "https://agenticresourcediscovery.org/",
+                "https://ai-catalog.io/spec/"
+              ]
+            },
+            {
+              "query": "\"Agentic Resource Discovery\" \"not\" \"execution\" \"June 2026\"",
+              "finding": "Original-ARD erneut gelesen: Discovery sitzt vor invocation und ersetzt MCP/A2A nicht. Recherche zeigt ältere Juni-Ankündigungen; aktueller Google-Beitrag ist Architektur- und Implementierungsübersicht, nicht Erfindung des Protokolls am 14. Dezember.",
+              "sourceUrls": [
+                "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+                "https://ai-catalog.io/",
+                "https://agenticresourcediscovery.org/",
+                "https://ai-catalog.io/spec/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "14. Dezember aktueller Google-Beitrag; kein ARD-Erstveröffentlichungsdatum erfunden. AI Catalog 0.9 RC von finaler 1.0 getrennt.",
+            "scopeAndQualifications": "Discovery und Ausführung getrennt, Signaturen optional, Richtlinienkontrollen bleiben Aufgabe des Betreibers.",
+            "sourceIndependence": "Google und beteiligte Spezifikationsprojekte sind Originalquellen; keine unabhängige Sicherheitszertifizierung daraus abgeleitet.",
+            "contradictions": "Googles Governance-Empfehlungen und optionale Signaturschicht widersprechen sich nicht: Empfehlung ist keine allgemeine verpflichtende Protokolleigenschaft."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-2",
+      "contentHash": "ae1f2f6477b799eb85c6772d17b9a34990b0ae5116523ecd791632d25d698800",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-15T09:06:21.725590+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Vom Modell erzeugte Prüfungen und Modellurteile garantieren jedoch keine sachliche Wahrheit.",
+            "Die Ergebnisse stammen vom IBM-Forschungsteam; eine unabhängige Replikation wird hier nicht behauptet."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "IBM prüft Modellantworten mit erzeugten Programmen und lokalen Wiederholungen",
+              "verdict": "supported",
+              "reason": "IBM erklärt Kombination von Modellaufrufen, ausführbaren Prüfungen und lokalen Reparaturen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/programmatic-inference",
+                "https://arxiv.org/pdf/2612.08326"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "IBM Research hat am 14. Dezember Programmatic Inference als Granite-Technologiedemonstration erläutert.",
+              "verdict": "supported",
+              "reason": "IBM-Beitrag auf Hugging Face trägt 14. Dezember und bezeichnet sich als Granite technology demonstration.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/programmatic-inference",
+                "https://arxiv.org/pdf/2612.08326"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Ein mit einem LoRA-Adapter trainierter Generator erstellt pro Anfrage ein Python-Programm mit Modellaufrufen, Prüfungen und begrenzten Wiederholungen fehlgeschlagener Schritte.",
+              "verdict": "supported",
+              "reason": "Architekturbeschreibung nennt LoRA, request-specific Python, Checks und fixed attempt budget.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/programmatic-inference",
+                "https://arxiv.org/pdf/2612.08326"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Executor nutzt das Granite-Basismodell ohne diesen Adapter; die Antwort wird mit Programm und Ausführungsspur zurückgegeben.",
+              "verdict": "supported",
+              "reason": "Blog und Paper beschreiben denselben Basismodell-Executor ohne Adapter sowie Rückgabe von answer, program und trace.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/programmatic-inference",
+                "https://arxiv.org/pdf/2612.08326"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "IBM · MODELLPRÜFUNG",
+              "verdict": "supported",
+              "reason": "IBM-Forschung behandelt Prüfung von Modellantworten.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/programmatic-inference",
+                "https://arxiv.org/pdf/2612.08326"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "IBM verknüpft Modellantworten mit ausführbaren Prüfungen",
+              "verdict": "supported",
+              "reason": "Grafiktitel beansprucht ausführbare Prüfungen, keine garantierte Wahrheit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/programmatic-inference",
+                "https://arxiv.org/pdf/2612.08326"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu Programmatic Inference und ausführbaren Prüfungen von Modellantworten",
+              "verdict": "supported",
+              "reason": "Dokumentmotiv stellt ausführbare Prüfungen dar, keine externe Zertifizierung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/programmatic-inference",
+                "https://arxiv.org/pdf/2612.08326"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-15T10:39:11.440656+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Vom Modell erzeugte Prüfungen und Modellurteile garantieren jedoch keine sachliche Wahrheit.",
+            "Die Ergebnisse stammen vom IBM-Forschungsteam; eine unabhängige Replikation wird hier nicht behauptet."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "IBM prüft Modellantworten mit erzeugten Programmen und lokalen Wiederholungen",
+              "verdict": "supported",
+              "reason": "Prüfprogramme können Anforderungen falsch erfassen; Titel behauptet keine vollständige Wahrheit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/programmatic-inference",
+                "https://arxiv.org/pdf/2612.08326"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "IBM Research hat am 14. Dezember Programmatic Inference als Granite-Technologiedemonstration erläutert.",
+              "verdict": "supported",
+              "reason": "Paper ist vom 4. Dezember, der Blog vom 14. Dezember. Text trennt beide Termine.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/programmatic-inference",
+                "https://arxiv.org/pdf/2612.08326"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Ein mit einem LoRA-Adapter trainierter Generator erstellt pro Anfrage ein Python-Programm mit Modellaufrufen, Prüfungen und begrenzten Wiederholungen fehlgeschlagener Schritte.",
+              "verdict": "supported",
+              "reason": "Omitted requirements lösen laut Limitations keine Reparatur aus; Versuchslimit ist keine Endloskorrektur.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/programmatic-inference",
+                "https://arxiv.org/pdf/2612.08326"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Executor nutzt das Granite-Basismodell ohne diesen Adapter; die Antwort wird mit Programm und Ausführungsspur zurückgegeben.",
+              "verdict": "supported",
+              "reason": "Generator und Executor sind Rollen desselben Basismodells; kein unabhängiger zweiter Modellanbieter behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/programmatic-inference",
+                "https://arxiv.org/pdf/2612.08326"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "IBM · MODELLPRÜFUNG",
+              "verdict": "supported",
+              "reason": "Forschung bleibt IBM, Hosting auf Hugging Face macht Ergebnisse nicht unabhängig.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/programmatic-inference",
+                "https://arxiv.org/pdf/2612.08326"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "IBM verknüpft Modellantworten mit ausführbaren Prüfungen",
+              "verdict": "supported",
+              "reason": "Ausführbare Prüfbarkeit ist von ausreichender oder korrekter Prüfung zu unterscheiden.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/programmatic-inference",
+                "https://arxiv.org/pdf/2612.08326"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu Programmatic Inference und ausführbaren Prüfungen von Modellantworten",
+              "verdict": "supported",
+              "reason": "Bildbeschreibung enthält kein Versprechen fehlerfreier Modellantworten.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/programmatic-inference",
+                "https://arxiv.org/pdf/2612.08326"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Programmatic Inference\" \"adapter\" \"soon\" limitations",
+              "finding": "Original-Blog Try it today erneut gelesen: Hosted-Demo verfügbar, Adapter, Toolkit und Agent-Harness-Integrationen erst geplant. Keine allgemeine Komplettfreigabe aus offenen Granite/Mellea-Bausteinen abgeleitet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/programmatic-inference",
+                "https://arxiv.org/pdf/2612.08326"
+              ]
+            },
+            {
+              "query": "\"Programmatic Inference\" \"December 4\" \"2026\" verification",
+              "finding": "Preprint-Deckblatt datiert 4. Dezember, aktuelle Kommunikation 14. Dezember. Limitations tatsächlich gelesen: fehlende Checks, fehlerhafte Python-Interpretation und gemeinsame Modellfehler möglich; bestandene Checks belegen nicht alle ursprünglichen Anforderungen. Finaler Artikel hält Wahrheitsgrenze sichtbar.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/programmatic-inference",
+                "https://arxiv.org/pdf/2612.08326"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "14. Dezember Blog, 4. Dezember Preprint; keine Benchmarkzahlen oder Tokenersparnisse als Laufzeit-/Kostenversprechen übernommen.",
+            "scopeAndQualifications": "Begrenzte Anfragen, generierte Prüfungen und lokale Wiederholungen; keine Garantie sachlicher Wahrheit.",
+            "sourceIndependence": "Blog und Paper stammen von IBM; keine unabhängige Replikation gefunden oder behauptet.",
+            "contradictions": "Demo und geplante Adapterfreigabe sauber getrennt; Paper-Limitations widerlegen eine universelle Selbstverifikationsgarantie, die der Text nicht behauptet."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-3",
+      "contentHash": "12d7762b890b9cd61354cf52bf756ed3a646bbb4553dba2eb4cdb4d2efd2e5a6",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-15T09:06:21.725590+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Benennung garantiert noch keinen reibungslosen Anbieterwechsel und ist nicht mit der Entscheidung über zusätzliche Cloud-Pflichten gleichzusetzen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU unterstellt AWS und Azure dem Gatekeeper-Regime für Cloud-Dienste",
+              "verdict": "supported",
+              "reason": "EU-Original meldet Benennung erster Cloud-Gatekeeper, nicht bloßen Untersuchungsbeginn.",
+              "sourceUrls": [
+                "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission hat am 8. Dezember Amazon für AWS und Microsoft für Azure als erste Gatekeeper für Cloud-Computing-Dienste nach dem Digital Markets Act benannt.",
+              "verdict": "supported",
+              "reason": "Kommissionsmeldung vom 8. Dezember nennt Amazon/AWS und Microsoft/Azure unter DMA.",
+              "sourceUrls": [
+                "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Laut Kommission haben die Unternehmen sechs Monate, um die einschlägigen DMA-Pflichten für diese Dienste zu erfüllen.",
+              "verdict": "supported",
+              "reason": "Next steps gibt sechs Monate für die einschlägigen Pflichten der benannten Dienste.",
+              "sourceUrls": [
+                "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Eine gesonderte Untersuchung dazu, ob die bestehenden DMA-Pflichten den Besonderheiten des Cloud-Marktes ausreichend Rechnung tragen, läuft weiter.",
+              "verdict": "supported",
+              "reason": "Background unterscheidet dritte, noch laufende Untersuchung zur Eignung bestehender Pflichten.",
+              "sourceUrls": [
+                "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · CLOUDREGULIERUNG",
+              "verdict": "supported",
+              "reason": "Cloudregulierung ist der konkrete Gegenstand der Behördenentscheidung.",
+              "sourceUrls": [
+                "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU benennt AWS und Azure als Cloud-Gatekeeper",
+              "verdict": "supported",
+              "reason": "Kurztitel trifft die Benennung ohne behaupteten sofortigen Anbieterwechsel.",
+              "sourceUrls": [
+                "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zur DMA-Benennung von AWS und Azure als Cloud-Gatekeeper",
+              "verdict": "supported",
+              "reason": "Cloudmotiv illustriert Behördenverfahren, keine neue Kundenpflicht.",
+              "sourceUrls": [
+                "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-15T10:39:11.440656+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Benennung garantiert noch keinen reibungslosen Anbieterwechsel und ist nicht mit der Entscheidung über zusätzliche Cloud-Pflichten gleichzusetzen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU unterstellt AWS und Azure dem Gatekeeper-Regime für Cloud-Dienste",
+              "verdict": "supported",
+              "reason": "Benennung ist nicht abgeschlossene Regelprüfung oder rechtskräftiger Ausschluss jedes Rechtsmittels.",
+              "sourceUrls": [
+                "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission hat am 8. Dezember Amazon für AWS und Microsoft für Azure als erste Gatekeeper für Cloud-Computing-Dienste nach dem Digital Markets Act benannt.",
+              "verdict": "supported",
+              "reason": "Entscheidung vom 8. Dezember von Ermittlungsbeginn November 2025 und Vorbefund Juni 2026 getrennt.",
+              "sourceUrls": [
+                "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Laut Kommission haben die Unternehmen sechs Monate, um die einschlägigen DMA-Pflichten für diese Dienste zu erfüllen.",
+              "verdict": "supported",
+              "reason": "Sechs Monate betreffen Amazon und Microsoft; keine neue heutige Frist für Kunden behauptet.",
+              "sourceUrls": [
+                "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Eine gesonderte Untersuchung dazu, ob die bestehenden DMA-Pflichten den Besonderheiten des Cloud-Marktes ausreichend Rechnung tragen, läuft weiter.",
+              "verdict": "supported",
+              "reason": "Zusatzuntersuchung bleibt offen; keine universelle Interoperabilitätspflicht aus dieser Meldung erfunden.",
+              "sourceUrls": [
+                "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · CLOUDREGULIERUNG",
+              "verdict": "supported",
+              "reason": "Kategorie benennt Rechtsgebiet, keine behauptete Preis- oder Ausstiegsgebührengarantie.",
+              "sourceUrls": [
+                "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU benennt AWS und Azure als Cloud-Gatekeeper",
+              "verdict": "supported",
+              "reason": "Grafiktitel begrenzt sich auf Benennung, keine verfrühte Compliance-Bestätigung.",
+              "sourceUrls": [
+                "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Cloudsymbol zur DMA-Benennung von AWS und Azure als Cloud-Gatekeeper",
+              "verdict": "supported",
+              "reason": "Alttext bleibt eine Illustration des Verfahrensstatus.",
+              "sourceUrls": [
+                "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"AWS\" \"Azure\" \"DMA\" \"8 December 2026\" appeal six months",
+              "finding": "Recherche findet angekündigte Anfechtung und Unternehmenswiderspruch. Kommissionsoriginal erneut gelesen: Benennung erfolgte, sechs Monate zur Umsetzung. Kein Nachweis einer aufgehobenen Entscheidung; Artikel behauptet weder Unanfechtbarkeit noch tatsächliche Compliance.",
+              "sourceUrls": [
+                "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+              ]
+            },
+            {
+              "query": "\"cloud\" \"DMA\" \"December 2026\" \"interoperability\" \"ongoing\"",
+              "finding": "Original Background bestätigt gesonderte laufende Untersuchung zur Angemessenheit der Pflichten. Sekundärtexte unterscheiden zusätzliche Interoperabilität. Finaler Text behandelt Benennung und weitere Untersuchung getrennt und verspricht weder sofortigen Wechsel noch neue heutige Kundenpflichten.",
+              "sourceUrls": [
+                "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "8. Dezember als Benennungsdatum; sechs Monate ohne selbst berechnetes angeblich rechtsverbindliches Enddatum.",
+            "scopeAndQualifications": "Behördlicher Verfahrensstand; keine allgemeine sofortige Kundenpflicht oder garantierte Multicloud-Interoperabilität.",
+            "sourceIndependence": "Kommission ist Primärquelle ihres Verfahrens, nicht unabhängiger Nachweis späterer Markt- oder Wechselwirkungen.",
+            "contradictions": "Anfechtungsabsicht widerspricht erfolgter Benennung nicht; gesonderte Untersuchung bleibt offen und ist keine schon beschlossene Erweiterung."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-4",
+      "contentHash": "cc560fee5a0c42461ad7cef94d89e805f2633d7af27cafa2dea2d08dc4f4be9d",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-15T09:06:21.725590+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Aussagen stammen vom beteiligten Microsoft-Team und gelten für dessen Versuche; sie sind keine unabhängig bestätigte allgemeine Sicherheitsgarantie."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Microsoft trennt KI-Verweigerung von der Wirksamkeit eines Schutztrainings",
+              "verdict": "supported",
+              "reason": "Microsoft unterscheidet Ablehnung und inhaltlich unbrauchbare schädliche Antworten.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Microsoft Research hat am 14. Dezember Versuche zur Entfernung von Verweigerungsverhalten bei offenen Sprachmodellen veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Microsoft-Blog ist auf 14. Dezember datiert und untersucht offene Modelle.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Bei Qwen3-14B und Qwen3.5-27B konnten gezielte Gewichtsänderungen das Verweigern schädlicher Anfragen beseitigen.",
+              "verdict": "supported",
+              "reason": "Original berichtet entfernte Verweigerung auf den beiden genannten Qwen-Modellen.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die zusätzlich untersuchte Trainingsabwehr Fool’s Gold bewahrte in vielen nützlich wirkenden Antworten auf solche Anfragen einen entscheidenden Fehler, obwohl die Verweigerung entfernt war.",
+              "verdict": "supported",
+              "reason": "Fool’s Gold-Befunde zeigen viele weiterhin fehlerhafte nützlich wirkende Antworten nach Entfernung der Verweigerung.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "MICROSOFT · KI-SICHERHEIT",
+              "verdict": "supported",
+              "reason": "Microsoft ist beteiligtes Forschungsteam; Thema KI-Sicherheit.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Microsoft prüft KI-Schutz jenseits bloßer Verweigerung",
+              "verdict": "supported",
+              "reason": "Grafiktitel bleibt bei Prüfung verschiedener Schutzmechanismen, keine Garantie.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zur Unterscheidung von KI-Verweigerung und wirksamem Schutztraining",
+              "verdict": "supported",
+              "reason": "Schildmotiv beschreibt Evaluationsunterscheidung, ohne generelle Sicherheit zu bescheinigen.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-15T10:39:11.440656+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Aussagen stammen vom beteiligten Microsoft-Team und gelten für dessen Versuche; sie sind keine unabhängig bestätigte allgemeine Sicherheitsgarantie."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Microsoft trennt KI-Verweigerung von der Wirksamkeit eines Schutztrainings",
+              "verdict": "supported",
+              "reason": "Niedrige Verweigerung ist kein vollständiger Nachweis jeder Schutzwirkung oder ihres Verlusts.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Microsoft Research hat am 14. Dezember Versuche zur Entfernung von Verweigerungsverhalten bei offenen Sprachmodellen veröffentlicht.",
+              "verdict": "supported",
+              "reason": "14. Dezember aktuelle Forschungskommunikation, nicht Behauptung erstmals möglicher Gewichtsänderungen.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Bei Qwen3-14B und Qwen3.5-27B konnten gezielte Gewichtsänderungen das Verweigern schädlicher Anfragen beseitigen.",
+              "verdict": "supported",
+              "reason": "Aussage auf untersuchte Qwen-Versionen begrenzt; keine Anleitung oder allgemeine Übertragbarkeit formuliert.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die zusätzlich untersuchte Trainingsabwehr Fool’s Gold bewahrte in vielen nützlich wirkenden Antworten auf solche Anfragen einen entscheidenden Fehler, obwohl die Verweigerung entfernt war.",
+              "verdict": "supported",
+              "reason": "Nicht jede schädliche Antwort ist fehlerhaft; Text sagt viele und nicht alle.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "MICROSOFT · KI-SICHERHEIT",
+              "verdict": "supported",
+              "reason": "Keine unabhängige Replikation durch Hosting oder Medienweitergabe.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Microsoft prüft KI-Schutz jenseits bloßer Verweigerung",
+              "verdict": "supported",
+              "reason": "Kurztitel vermeidet Erfolgsgarantie, nennt Forschung als Prüfung.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zur Unterscheidung von KI-Verweigerung und wirksamem Schutztraining",
+              "verdict": "supported",
+              "reason": "Alttext verspricht keinen zertifizierten Schutz; Motiv bleibt Illustration.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Fool’s Gold\" \"December 14, 2026\" limitations production",
+              "finding": "Original Result 2 nochmals gelesen: Forschungsfassung mit absichtlich ungefährlichen Ablenkfehlern; Produktion braucht zusätzliche Evaluation beider Eigenschaften. Fehlerquoten nicht hundertprozentig und bei größerem Modell schwächer. Artikel behauptet viele statt alle und keine Produktionsreife.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+              ]
+            },
+            {
+              "query": "\"Sparbliterate\" \"Fool\" \"independent\" evaluation",
+              "finding": "Suche liefert hauptsächlich Weitergabe des Microsoft-Befunds, keine belastbare unabhängige Replikation. Original nutzt Modellrichter zur Inhaltsbewertung; Ergebnis bleibt auf Versuche begrenzt. Keine allgemeine Sicherheitsgarantie oder Anleitung zur Entfernung von Schutzmaßnahmen im Artikel.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "14. Dezember Blog. Modellbezeichnungen Qwen3-14B und Qwen3.5-27B korrekt; keine Prozentwerte verschiedener Versuchsgruppen vermischt.",
+            "scopeAndQualifications": "Forschungsabwehr, viele statt alle Antworten; zusätzlicher Produktionsnachweis ausdrücklich erforderlich.",
+            "sourceIndependence": "Microsoft ist Entwickler und Evaluator; Sekundärberichte sind keine unabhängigen Wiederholungen.",
+            "contradictions": "Vollständig entfernte Verweigerung und verbleibende inhaltliche Fehler sind unterschiedliche Messgrößen, kein Widerspruch."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-5",
+      "contentHash": "d0939b0aaf612b5ddf8d6c0641c3a8a8328739c5042c83332c2971f7d87c1b3d",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-15T09:06:21.725590+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Es handelt sich um Entwürfe für Frontier-Entwickler, nicht um eine neue allgemein verbindliche Unternehmensnorm."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AISI legt Entwürfe für überprüfbare Sicherheitsnachweise bei Frontier-KI vor",
+              "verdict": "supported",
+              "reason": "AISI veröffentlicht Entwürfe für überprüfbare Sicherheitsnachweise.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+                "https://www.aisi.gov.uk/category/organisation"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Das britische AI Security Institute hat am 10. Dezember erste technische Best-Practice-Entwürfe für die Entwicklung besonders leistungsfähiger KI veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Offizielle Organisationskategorie datiert Veröffentlichung 10. Dezember; Blog nennt erste Versionen.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+                "https://www.aisi.gov.uk/category/organisation"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Sie betreffen die Überwachung risikoreicher interner Einsätze, Transparenz über automatisierte KI-Forschung und die Risikodokumentation folgenreicher Aktivitäten.",
+              "verdict": "supported",
+              "reason": "Blog zählt Monitoring, R&D-Transparenz und Risikodokumentation als drei Themen auf.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+                "https://www.aisi.gov.uk/category/organisation"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "AISI bezeichnet sie ausdrücklich als Diskussionsdokumente und fordert überprüfbare Aussagen, Belege und unabhängige Gegenprüfung.",
+              "verdict": "supported",
+              "reason": "Original sagt documents for discussion und fordert falsifizierbare Aussagen, Belege und unabhängige Verifizierung.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+                "https://www.aisi.gov.uk/category/organisation"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AISI · KI-GOVERNANCE",
+              "verdict": "supported",
+              "reason": "Frontier-Entwicklung und Governance sind ausdrücklicher Geltungsbereich.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+                "https://www.aisi.gov.uk/category/organisation"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AISI legt Entwürfe für überprüfbare KI-Sicherheit vor",
+              "verdict": "supported",
+              "reason": "Kurztitel bewahrt Entwurfsstatus statt neue bindende Norm zu behaupten.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+                "https://www.aisi.gov.uk/category/organisation"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu AISI-Entwürfen für überprüfbare Sicherheitsnachweise bei Frontier-KI",
+              "verdict": "supported",
+              "reason": "Dokumentmotiv illustriert die Entwürfe, kein Zertifikat.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+                "https://www.aisi.gov.uk/category/organisation"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-15T10:39:11.440656+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Es handelt sich um Entwürfe für Frontier-Entwickler, nicht um eine neue allgemein verbindliche Unternehmensnorm."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AISI legt Entwürfe für überprüfbare Sicherheitsnachweise bei Frontier-KI vor",
+              "verdict": "supported",
+              "reason": "Entwürfe sind keine bereits nachgewiesene wirksame Gesamtsicherheitslösung.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+                "https://www.aisi.gov.uk/category/organisation",
+                "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Das britische AI Security Institute hat am 10. Dezember erste technische Best-Practice-Entwürfe für die Entwicklung besonders leistungsfähiger KI veröffentlicht.",
+              "verdict": "supported",
+              "reason": "13./14. Dezember in Medien sind Berichtsdatum; offizielle Kategorie und GOV.UK nennen 10. Dezember.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+                "https://www.aisi.gov.uk/category/organisation",
+                "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Sie betreffen die Überwachung risikoreicher interner Einsätze, Transparenz über automatisierte KI-Forschung und die Risikodokumentation folgenreicher Aktivitäten.",
+              "verdict": "supported",
+              "reason": "Monitoring risikoreicher interner Einsätze nicht pauschal jedem kleinen KI-Projekt vorgeschrieben.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+                "https://www.aisi.gov.uk/category/organisation",
+                "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "AISI bezeichnet sie ausdrücklich als Diskussionsdokumente und fordert überprüfbare Aussagen, Belege und unabhängige Gegenprüfung.",
+              "verdict": "supported",
+              "reason": "AISI bittet um weitere Diskussion, nennt kein sicheres Zertifikat durch Befolgung.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+                "https://www.aisi.gov.uk/category/organisation",
+                "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AISI · KI-GOVERNANCE",
+              "verdict": "supported",
+              "reason": "Keine allgemeine neue gesetzliche Unternehmensnorm aus Kategorie abgeleitet.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+                "https://www.aisi.gov.uk/category/organisation",
+                "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AISI legt Entwürfe für überprüfbare KI-Sicherheit vor",
+              "verdict": "supported",
+              "reason": "Grafiktitel hält Entwürfe ausdrücklich fest.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+                "https://www.aisi.gov.uk/category/organisation",
+                "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu AISI-Entwürfen für überprüfbare Sicherheitsnachweise bei Frontier-KI",
+              "verdict": "supported",
+              "reason": "Alttext verspricht keinen Sicherheitsnachweis für konkrete Hersteller.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+                "https://www.aisi.gov.uk/category/organisation",
+                "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "site.aisi.gov.uk \"technical best practices\" \"December 10, 2026\" drafts",
+              "finding": "Offizielle Organisationskategorie und zusätzlich tatsächlich geöffnete GOV.UK-Veröffentlichung bestätigen 10. Dezember und voluntary first drafts. Medienberichte vom 13. Dezember sind keine neue Veröffentlichung. Finaler Text nennt den offiziellen Termin und behauptet keine neue Pflicht.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+                "https://www.aisi.gov.uk/category/organisation",
+                "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+              ]
+            },
+            {
+              "query": "\"AISI\" \"risk documentation\" \"named\" \"senior\" \"2026\"",
+              "finding": "AISI-Blog Risk documentation nochmals gelesen: Bewertung vor Beginn, unabhängige Prüfung und benannte leitende verantwortliche Person; What comes next erklärt unzureichende Gesamtabdeckung und keine Sicherheitszertifizierung. Keine Übernahme zusätzlicher Fristen aus Sekundärzusammenfassungen.",
+              "sourceUrls": [
+                "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+                "https://www.aisi.gov.uk/category/organisation",
+                "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "10. Dezember Originaldatum statt späterer Medien-/Crawlerdaten; drei Themen ohne erfundene Meldefristen.",
+            "scopeAndQualifications": "Entwürfe für Frontier-Entwickler, keine allgemeine bindende Unternehmensnorm; Übertragung auf betriebliche Projekte eigene Entscheidung.",
+            "sourceIndependence": "AISI/GOV.UK veröffentlichen dieselbe Initiative; deren Dokumentation belegt Status, nicht unabhängig gemessene Risikoreduktion.",
+            "contradictions": "Medien nennen teils Regeln oder Endorsement, Original sagt Diskussion und Beiträge bedeuten keine Zustimmung. Endgültiger Text bleibt bei Entwürfen und Grenzen."
+          }
+        }
+      ]
     }
   ]
 }
