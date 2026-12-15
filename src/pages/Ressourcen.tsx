@@ -43,6 +43,12 @@ const resourceGroups: ResourceGroup[] = [
         description: 'Praxisdemo mit deutschsprachiger Anleitung, Beispielprompt, eingebetteter Gesprächsvorschau und eigenständigem HTML-Download. KI-unterstützte Rekonstruktion mit ausgewiesenen Grenzen.',
         linkLabel: 'Demo und HTML-Download ansehen',
       },
+      {
+        title: 'Gesellschaftliche Beschleunigung, KI-Governance und Verantwortung',
+        url: '/ressourcen/gesellschaftliche-beschleunigung-ki-governance-2026-12-15.html',
+        description: 'Gesprächsdokumentation vom 15. Dezember 2026 zum Turiner KI-Fall: systemische Fehleranalyse, Context Engineering und Ethik als Infrastruktur. Mit Ausgangskommentaren, drei Tabellen, zwei rekonstruierten Grafiken, Quellen und Abrufzeit; keine privaten Screenshots.',
+        linkLabel: 'Gespräch als HTML öffnen',
+      },
     ],
   },
   {
