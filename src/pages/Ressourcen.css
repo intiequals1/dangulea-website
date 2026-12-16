@@ -393,3 +393,39 @@
   .resource-category { padding: var(--space-3); }
   .resource-group__header { padding: var(--space-4); }
 }
+
+
+/* Compact in-page navigation between the learning feature and resource list. */
+.ressourcen-quicknav {
+  padding-bottom: var(--space-6);
+}
+.ressourcen-quicknav__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.ressourcen-quicknav__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-alt);
+  color: var(--color-text-primary);
+  font: inherit;
+  font-size: var(--text-sm);
+  cursor: pointer;
+}
+.ressourcen-quicknav__button:hover {
+  border-color: var(--color-accent);
+  background: var(--color-surface);
+}
+.ressourcen-quicknav__button:focus-visible,
+.resource-group:focus-visible,
+#resource-prompting:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+.resource-group[id], #resource-prompting { scroll-margin-top: 120px; }
