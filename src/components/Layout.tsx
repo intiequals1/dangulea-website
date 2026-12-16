@@ -135,8 +135,8 @@ export default function Layout({ children }: LayoutProps) {
 
       {/* ── Page content ── */}
       <main className="main">
-        <aside className="site-notice" aria-label="Hinweis zum Entwicklungsstand">
-          <p><strong>Diese Website ist noch im Aufbau.</strong> Inhalte und Funktionen werden laufend ergänzt und verbessert.</p>
+        <aside className="site-notice" aria-label="Hinweis zum Entwicklungsstand und KI-Einsatz">
+          <p><strong>Diese Website ist noch im Aufbau.</strong> Inhalte und Funktionen werden laufend weiterentwickelt, teilweise auch vollständig mit KI umgesetzt. Fachliche Vorarbeit und Prüfung sind davon zu unterscheiden. {' '}<a href="/impressum#arbeitsweise">Arbeitsweise und KI-Einsatz</a></p>
         </aside>
         {isNews && <aside className="news-workflow-strip" aria-label="News als Proof of Concept" data-news-poc="persistent"><span>{disclosure.persistent}</span><a href="/news#news-workflow">Ablauf erklärt</a></aside>}
         {children}
