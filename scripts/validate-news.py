@@ -189,6 +189,18 @@ def main():
     for route in ['/', '/person', '/projekte', '/news', '/aktuelle-themen', '/ressourcen', '/impressum']:
         path = route if args.base_url or route == '/' else route + '.html'
         require('Diese Website ist noch im Aufbau.' in read(path, 'text/html').decode(), f'Aufbauhinweis fehlt auf {route}')
+    # Check the resource itself, not just the news manifest or successful deployment.
+    methods_path = '/ressourcen/ki-methoden.html'
+    methods = Page(read(methods_path, 'text/html').decode())
+    methods_text = ' '.join(''.join(methods.text).split())
+    require(''.join(methods.h1) == 'KI-Methoden im Arbeitsalltag', 'KI-Methoden: Seitenüberschrift fehlt/falsch')
+    require('Vollständig KI-generiert · ChatGPT (OpenAI)' in methods_text,
+            'KI-Methoden: sichtbare KI-Kennzeichnung fehlt oder veraltete Seite ausgeliefert')
+    require('KI-unterstützt erstellt' not in methods_text, 'KI-Methoden: alte Kennzeichnung vorhanden')
+    resources = Page(read('/ressourcen' if args.base_url else '/ressourcen.html', 'text/html').decode())
+    require(any(link.get('href') == methods_path for link in resources.links), 'KI-Methoden: Link in Ressourcenübersicht fehlt')
+    print(f'KI-METHODEN VALIDIERUNG OK: Kennzeichnung und Ressourcenlink. Quelle: {args.base_url or "dist"}')
+
     withdrawn_counts = json.loads((ROOT / 'data/news-withdrawn-editions.json').read_text())
     withdrawn_ids = {f'{date}-{number}' for date, count in withdrawn_counts.items()
                      for number in range(1, count + 1)}
