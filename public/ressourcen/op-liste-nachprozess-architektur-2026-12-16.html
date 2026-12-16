@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Angereicherte OP-Liste: Ablauf und Architektur mit Nachprozess · Claudiu Dangulea</title>
+<meta name="description" content="Konzeptskizze vom 16.12.2026: Jede Debitorenliste stößt einen Nachprozess an. Ablauf und Architektur in vier Grafiken, ermittelte gesetzliche Pflichten und Angaben zur KI-Generierung.">
+<meta name="author" content="Claudiu Dangulea">
+<link rel="canonical" href="https://dangulea.at/ressourcen/op-liste-nachprozess-architektur-2026-12-16.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Angereicherte OP-Liste: Ablauf und Architektur mit Nachprozess">
+<meta property="og:description" content="KI-generierte Konzeptskizze mit vier Grafiken, Festlegungen des Autors, ermittelten gesetzlichen Pflichten und Mindestangaben zur KI-Generierung.">
+<meta property="og:url" content="https://dangulea.at/ressourcen/op-liste-nachprozess-architektur-2026-12-16.html">
+<meta property="og:locale" content="de_AT">
+<meta property="article:published_time" content="2026-12-16">
+<meta name="twitter:card" content="summary">
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:300 500;font-display:swap;src:url(/fonts/inter-normal-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:300 500;font-display:swap;src:url(/fonts/inter-normal-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C4,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/playfair-display-normal-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/playfair-display-normal-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C4,U+2C60-2C7F,U+A720-A7FF}
+:root{--bg:#1a1714;--bg-alt:#221e1a;--surface:#2c2622;--accent:#c8935a;--accent-light:#dba878;--text:#e8e0d5;--text2:#a89880;--border:#3d3530;--border2:#4a4038}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:300 1rem/1.75 Inter,'Helvetica Neue',sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:960px;margin:0 auto;padding:40px 24px 96px}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:400;line-height:1.25;color:var(--text)}
+h1{font-size:clamp(2rem,5vw,3.2rem);margin:.35em 0 .5em}
+h2{font-size:clamp(1.35rem,2.6vw,1.7rem);margin:0 0 .6em}
+h3{font-size:1.15rem;margin:1.6em 0 .4em}
+p,li{max-width:78ch}
+ul,ol{padding-left:1.25rem}
+li{margin-bottom:.5em}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+a:hover{color:var(--accent-light)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+strong{font-weight:500}
+code{font-family:'JetBrains Mono','Courier New',monospace;font-size:.9em;color:var(--accent-light)}
+nav{display:flex;flex-wrap:wrap;gap:20px;padding-bottom:16px;border-bottom:1px solid var(--border);margin-bottom:32px;font-size:.95rem}
+.label{font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin:0}
+.lead{font-size:1.15rem}
+.meta{font-size:.9rem;color:var(--text2)}
+.disclosure{border:1px solid var(--border);border-left:4px solid var(--accent);background:var(--bg-alt);padding:24px;margin:32px 0}
+.disclosure h2{font-size:1.3rem}
+.disclosure p:last-child{margin-bottom:0}
+section{border-top:1px solid var(--border);padding-top:24px;margin-top:40px}
+figure{margin:24px 0;padding:16px;background:var(--bg-alt);border:1px solid var(--border)}
+figcaption{font-size:.9rem;color:var(--text2);margin-top:12px;line-height:1.6}
+.table{overflow-x:auto;margin:16px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.6}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--border)}
+thead th{font-weight:500;background:var(--surface)}
+tbody th{font-weight:500}
+.note{font-size:.9rem;color:var(--text2)}
+.tag{display:inline-block;font-size:.75rem;letter-spacing:.05em;padding:0 .5em;border:1px solid var(--border2);color:var(--text2);margin-right:.4em;white-space:nowrap}
+.dg{display:block;width:100%;height:auto;max-width:680px;margin:0 auto}
+.dg text{font-family:Inter,'Helvetica Neue',sans-serif}
+.dg .tt{font-size:14px;font-weight:500;fill:#e8e0d5}
+.dg .ts{font-size:12px;font-weight:400;fill:#a89880}
+.dg .n-rule rect{fill:#2c2622;stroke:#c8935a;stroke-width:1}
+.dg .n-model rect{fill:#2a2638;stroke:#a59de0;stroke-width:1;stroke-dasharray:6 3}
+.dg .n-model .tt{fill:#e6e2fb}
+.dg .n-model .ts{fill:#bcb6ea}
+.dg .n-human rect{fill:#221e1a;stroke:#7d6d5b;stroke-width:1}
+.dg .arr{fill:none;stroke:#a89880;stroke-width:1.2}
+.dg .back{stroke-dasharray:4 4}
+.dg .frame{fill:none;stroke:#5a4e44;stroke-width:1;stroke-dasharray:4 4}
+.dg .lg-rule{fill:#2c2622;stroke:#c8935a}
+.dg .lg-model{fill:#2a2638;stroke:#a59de0;stroke-dasharray:3 2}
+.dg .lg-human{fill:#221e1a;stroke:#7d6d5b}
+.deck__head{display:flex;justify-content:space-between;align-items:baseline;gap:8px 16px;flex-wrap:wrap}
+.deck__head h2{margin:0}
+.deck__head p{margin:0}
+.deck__track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;margin-top:16px;border:1px solid var(--border);background:var(--bg-alt);scrollbar-width:none}
+.deck__track::-webkit-scrollbar{display:none}
+.deck__track:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.slide{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:16/9;min-height:340px;padding:40px 56px;display:flex;flex-direction:column;justify-content:center;border-top:3px solid var(--accent)}
+.slide__no{font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin:0}
+.slide h3{font-size:clamp(1.4rem,3vw,2.1rem);margin:.35em 0 .7em}
+.slide ul{margin:0;padding-left:1.2rem}
+.slide li{font-size:1.05rem;max-width:62ch}
+.deck__controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;flex-wrap:wrap}
+.deck__btn{font:inherit;font-size:.95rem;min-height:44px;padding:.5rem 1rem;background:transparent;color:var(--text);border:1px solid var(--border2);cursor:pointer}
+.deck__btn:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+.deck__btn:disabled{opacity:.4;cursor:default}
+.deck__btn:focus-visible,.deck__dot:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.deck__middle{display:flex;align-items:center;gap:16px}
+.deck__dots{display:flex;gap:4px}
+.deck__dot{position:relative;width:24px;height:24px;padding:0;border:0;background:transparent;cursor:pointer}
+.deck__dot::before{content:'';position:absolute;inset:6px;border-radius:50%;border:1px solid var(--accent)}
+.deck__dot[aria-current="true"]::before{background:var(--accent)}
+.deck__status{font-size:.85rem;color:var(--text2);margin:0;min-width:11ch}
+@media (max-width:560px){.slide{aspect-ratio:auto;min-height:320px;padding:28px 20px}.deck__middle{order:3;width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){.deck__track{scroll-behavior:auto}}
+@media print{.deck__track{display:block;overflow:visible;border:0}.slide{aspect-ratio:auto;min-height:0;break-inside:avoid;margin-bottom:16px}.deck__controls{display:none}}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);font-size:.9rem;color:var(--text2)}
+@media (max-width:560px){main{padding:28px 16px 64px}.disclosure{padding:16px}figure{padding:8px}th,td{padding:8px}}
+@media print{figure,table{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Seitennavigation"><a href="/">Startseite</a><a href="/ressourcen">Ressourcen</a><a href="/impressum">Impressum und Datenschutz</a></nav>
+
+<header>
+<p class="label">Projektidee · Konzeptskizze · KI-generiert</p>
+<h1>Angereicherte OP-Liste: Ablauf und Architektur mit Nachprozess</h1>
+<p class="lead">Eine Liste offener Posten (OP-Liste) der Debitoren wird hier nicht nur erstellt: Jeder Posten stößt einen festgelegten Nachprozess an. Die Seite zeigt in vier Schritten, wie Ablauf und Architektur entstanden sind, welche Festlegungen gelten und welche gesetzlichen Pflichten dabei zu prüfen sind.</p>
+<p class="meta">Herausgeber: Claudiu Dangulea · Text und Grafiken KI-generiert mit Claude (Anthropic) · <time datetime="2026-12-16">16. Dezember 2026</time> · Version 0.1 · Deutsch</p>
+</header>
+
+<aside class="disclosure" aria-labelledby="ki-kennzeichnung">
+<h2 id="ki-kennzeichnung">KI-generiert mit Claude (Anthropic)</h2>
+<div class="table">
+<table>
+<caption class="note" style="text-align:left;caption-side:top;padding-bottom:8px">Mindestangaben zur KI-Generierung</caption>
+<thead><tr><th scope="col">Angabe</th><th scope="col">Inhalt</th></tr></thead>
+<tbody>
+<tr><th scope="row">Kennzeichnung</th><td>KI-generiert mit Claude (Anthropic)</td></tr>
+<tr><th scope="row">Modell und Zeitpunkt</th><td>Claude Opus 5.5; Gespräch vom 16. Dezember 2026</td></tr>
+<tr><th scope="row">KI-generierte Teile</th><td>Text, Gliederung, vier Grafiken (SVG), Recherche der rechtlichen Anknüpfungspunkte und Quellenangaben</td></tr>
+<tr><th scope="row">Menschlicher Anteil</th><td>Idee und Alleinstellungsmerkmal, fachliche Vorgaben (Freigabeliste vor der Zahlungsanweisung, Zurückstellung offener Posten, standardisiertes Statusvokabular, Verbraucher als Debitoren), Auswahl der Inhalte und Freigabe zur Veröffentlichung: Claudiu Dangulea</td></tr>
+<tr><th scope="row">Prüfung</th><td>Quellen am 16.12.2026 abgerufen; keine unabhängige fachliche oder rechtliche Prüfung</td></tr>
+<tr><th scope="row">Nicht veröffentlicht</th><td>Gesprächsverlauf, interne Konzeptdokumente und Kundendaten; alle Beispiele sind fiktiv</td></tr>
+<tr><th scope="row">Verantwortung</th><td>Redaktionelle Verantwortung: Claudiu Dangulea (Medieninhaber, siehe <a href="/impressum">Impressum</a>)</td></tr>
+</tbody>
+</table>
+</div>
+<p>Die Kennzeichnung als KI-generiert folgt Art. 50 Abs. 4 der <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener noreferrer">Verordnung (EU) 2024/1689 (KI-Verordnung)</a>; sie gilt unabhängig davon, dass ich den Text freigegeben habe. Die Angaben orientieren sich zusätzlich am Positionspapier des <a href="https://publicationethics.org/cope-position-statements/ai-author" target="_blank" rel="noopener noreferrer">Committee on Publication Ethics (2023)</a>, an Punkt 3.1 h der <a href="https://doi.org/10.5281/zenodo.21256974" target="_blank" rel="noopener noreferrer">Richtlinie der ÖAWI zur guten wissenschaftlichen Praxis (2026)</a> und an den <a href="https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en?filename=ec_rtd_ai-guidelines.pdf" target="_blank" rel="noopener noreferrer">Living Guidelines der Europäischen Kommission (4. Fassung, Oktober 2026)</a>. Claude und Anthropic werden ausschließlich zur Angabe des verwendeten Werkzeugs genannt; eine Prüfung oder Unterstützung durch Anthropic wird damit nicht behauptet.</p>
+</aside>
+
+<section class="deck" aria-labelledby="folien-titel">
+<div class="deck__head">
+<h2 id="folien-titel">Überblick in fünf Folien</h2>
+<p class="note">Blättern mit den Schaltflächen, den Pfeiltasten oder durch Wischen.</p>
+</div>
+<div class="deck__track" id="deck-track" tabindex="0" role="region" aria-roledescription="Folienreihe" aria-label="Überblick in fünf Folien">
+<article class="slide" role="group" aria-roledescription="Folie" aria-label="1 von 5">
+<p class="slide__no">01 / 05 · Ausgangslage</p>
+<h3>Absprachen stehen nicht im ERP</h3>
+<ul>
+<li>Das ERP-System zeigt Beleg, Betrag, Fälligkeit und Mahnstufe.</li>
+<li>Absprachen mit dem Kunden liegen in Notizen, E-Mails oder nur im Gedächtnis einzelner Personen.</li>
+<li>Ziel: keine Zahlungserinnerung, die einer Absprache widerspricht.</li>
+</ul>
+</article>
+<article class="slide" role="group" aria-roledescription="Folie" aria-label="2 von 5">
+<p class="slide__no">02 / 05 · Alleinstellungsmerkmal</p>
+<h3>Jeder Status stößt einen Nachprozess an</h3>
+<ul>
+<li>Eine Entscheidungstabelle ordnet jedem Status genau einen Nachprozess zu.</li>
+<li>Jeder Nachprozess hat Verantwortliche, Frist, Änderung im System und Abschlussprüfung.</li>
+<li>Beispiel: Anruf „Zahlung erst in sieben Tagen“ führt zu Sperre, verschobenem Eingang in der Liquiditätsvorschau, OP-Auszug und Wiedervorlage.</li>
+</ul>
+</article>
+<article class="slide" role="group" aria-roledescription="Folie" aria-label="3 von 5">
+<p class="slide__no">03 / 05 · Ablauf</p>
+<h3>Freigabe vor der Zahlungsanweisung</h3>
+<ul>
+<li>Kreditoren: Rechnungseingang, Validierung, Verbuchung, Freigabe.</li>
+<li>Debitoren: Statusvorschlag je Rechnung; annehmen oder bei Änderung begründen.</li>
+<li>Wartet ein Posten noch auf Freigabe, wird er zurückgestellt.</li>
+</ul>
+</article>
+<article class="slide" role="group" aria-roledescription="Folie" aria-label="4 von 5">
+<p class="slide__no">04 / 05 · Architektur</p>
+<h3>Das Modell schlägt vor, Regeln entscheiden</h3>
+<ul>
+<li>Modellschicht auf eigenem Server, nur Leserechte, pseudonymisierte Daten.</li>
+<li>Statusvorschläge nur aus dem standardisierten Vokabular, immer mit Fundstelle.</li>
+<li>Annahmen und begründete Änderungen werden zu Trainingsbeispielen.</li>
+</ul>
+</article>
+<article class="slide" role="group" aria-roledescription="Folie" aria-label="5 von 5">
+<p class="slide__no">05 / 05 · Pflichten und Grenzen</p>
+<h3>Vor einer Umsetzung zu prüfen</h3>
+<ul>
+<li>DSGVO: Zweckbindung, Pseudonymisierung, Information, keine ausschließlich automatisierte Entscheidung.</li>
+<li>ArbVG: Zustimmung des Betriebsrats für die Dokumentation von Mails und Calls der Beschäftigten.</li>
+<li>KI-VO: KI-Kompetenz des Personals; keine Bonitätsbewertung von Verbrauchern. Keine Rechtsberatung.</li>
+</ul>
+</article>
+</div>
+<div class="deck__controls" hidden>
+<button class="deck__btn" type="button" data-dir="-1" aria-controls="deck-track">← Zurück</button>
+<div class="deck__middle"><div class="deck__dots" role="group" aria-label="Folie wählen"></div><p class="deck__status" role="status" aria-live="polite"></p></div>
+<button class="deck__btn" type="button" data-dir="1" aria-controls="deck-track">Weiter →</button>
+</div>
+</section>
+
+<section aria-labelledby="ausgangslage">
+<h2 id="ausgangslage">Ausgangslage und Alleinstellungsmerkmal</h2>
+<p>Das Debitorenmanagement sieht im ERP-System Beleg, Betrag, Fälligkeit und Mahnstufe. Was Account Management, Sales, Helpdesk oder Buchhaltung mit dem Kunden vereinbart haben, steht verstreut in Notizen, E-Mails oder nur im Gedächtnis einzelner Personen. Die angereicherte OP-Liste holt dieses Wissen vor jedem Kundenkontakt strukturiert ein und lässt es freigeben.</p>
+<p><strong>Alleinstellungsmerkmal:</strong> Eine Debitorenliste stößt immer einen Nachprozess an, mit Verantwortlichen, Frist, Änderung im System und Abschlussprüfung. Das gilt auch, wenn ein Kunde anruft, weil eine Rechnung erst später bezahlt werden soll, oder wenn das Treasury die Zahlungen vornehmen will.</p>
+<p class="note">Ob Standardsoftware diesen Ablauf bereits abdeckt, ist nicht geprüft. Zahlungszusagen je Rechnung lassen sich etwa in SAP Collections Management erfassen und verfolgen (<a href="https://learning.sap.com/courses/detailing-dispute-and-collections-management/executing-the-sap-collections-management-process-collection-specialist" target="_blank" rel="noopener noreferrer">SAP Learning</a>); neu wäre die verpflichtende Kopplung jedes Status an einen abteilungsübergreifenden Nachprozess.</p>
+</section>
+
+<section aria-labelledby="schritt-1">
+<h2 id="schritt-1">Schritt 1: Modelle nur dort, wo sie nötig sind</h2>
+<p>Zuerst wird geprüft, ob eine Aufgabe ohne maschinelles Lernen lösbar ist; gewählt wird das einfachste Verfahren, das die Anforderungen nachweislich erfüllt. Die Stufen in den Grafiken beziehen sich auf eine Komplexitätsleiter: Stufe 0 sind Regeln, Stufe 1 klassisches maschinelles Lernen, Stufe 2 vortrainierte Modelle ohne eigenes Training, Stufe 3 feinjustierte Modelle, Stufe 4 eine eigene Architektur. Die Leiter stammt aus einem eigenen, unveröffentlichten Leitfadenentwurf und ist eine Einschätzung, gestützt unter anderem auf die <a href="https://developers.google.com/machine-learning/guides/rules-of-ml" target="_blank" rel="noopener noreferrer">„Rules of Machine Learning“ von Google</a>.</p>
+<p>Für die OP-Liste genügen für den größten Teil Regeln und ein festgelegter Arbeitsablauf. Modelle kommen an zwei Stellen in Frage: bei der Zuordnung von E-Mails zu Kunde und Anliegen und beim Statusvorschlag je Posten mit Fundstelle. Beide liefern nur Vorschläge.</p>
+<figure>
+<svg class="dg" viewBox="0 0 680 710" role="img" aria-labelledby="g1-t g1-d">
+<title id="g1-t">Grafik 1: Erste Architektur</title>
+<desc id="g1-d">Drei Quellsysteme ERP, CRM und Mailserver. Regeln gleichen ERP und CRM ab, ein lokales Encoder-Modell ordnet E-Mails zu. Daraus entsteht ein Statusvorschlag mit Fundstelle, den Account Management freigibt. Danach folgt die Validierung gegen Buchungen mit Rückfrage bei Abweichung und die Kundenansicht aus Vorlagen.</desc>
+<defs><marker id="p1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#a89880" stroke-width="1.5"/></marker></defs>
+<g class="n-human"><rect x="40" y="40" width="180" height="56" rx="6"/><text class="tt" x="130" y="58" text-anchor="middle" dominant-baseline="central">ERP-System</text><text class="ts" x="130" y="78" text-anchor="middle" dominant-baseline="central">OP-Liste zum Stichtag</text></g>
+<g class="n-human"><rect x="250" y="40" width="180" height="56" rx="6"/><text class="tt" x="340" y="58" text-anchor="middle" dominant-baseline="central">CRM-System</text><text class="ts" x="340" y="78" text-anchor="middle" dominant-baseline="central">Notizen, Zuständigkeit</text></g>
+<g class="n-human"><rect x="460" y="40" width="180" height="56" rx="6"/><text class="tt" x="550" y="58" text-anchor="middle" dominant-baseline="central">Mailserver</text><text class="ts" x="550" y="78" text-anchor="middle" dominant-baseline="central">Kundenkorrespondenz</text></g>
+<line class="arr" x1="130" y1="96" x2="130" y2="148" marker-end="url(#p1)"/>
+<path class="arr" d="M340 96 L340 120 L280 120 L280 148" marker-end="url(#p1)"/>
+<line class="arr" x1="550" y1="96" x2="550" y2="148" marker-end="url(#p1)"/>
+<g class="n-rule"><rect x="40" y="150" width="260" height="56" rx="6"/><text class="tt" x="170" y="168" text-anchor="middle" dominant-baseline="central">Abgleich ERP–CRM</text><text class="ts" x="170" y="188" text-anchor="middle" dominant-baseline="central">Regeln, Schlüsselabgleich</text></g>
+<g class="n-model"><rect x="380" y="150" width="260" height="56" rx="6"/><text class="tt" x="510" y="168" text-anchor="middle" dominant-baseline="central">E-Mail-Zuordnung</text><text class="ts" x="510" y="188" text-anchor="middle" dominant-baseline="central">Encoder, lokal, Stufe 3</text></g>
+<path class="arr" d="M170 206 L170 232 L300 232 L300 258" marker-end="url(#p1)"/>
+<path class="arr" d="M510 206 L510 232 L380 232 L380 258" marker-end="url(#p1)"/>
+<g class="n-model"><rect x="180" y="260" width="320" height="56" rx="6"/><text class="tt" x="340" y="278" text-anchor="middle" dominant-baseline="central">Statusvorschlag mit Fundstelle</text><text class="ts" x="340" y="298" text-anchor="middle" dominant-baseline="central">Retrieval und Klassifikator, Stufe 1–3</text></g>
+<line class="arr" x1="340" y1="316" x2="340" y2="368" marker-end="url(#p1)"/>
+<g class="n-human"><rect x="180" y="370" width="320" height="56" rx="6"/><text class="tt" x="340" y="388" text-anchor="middle" dominant-baseline="central">Freigabe durch Account Management</text><text class="ts" x="340" y="408" text-anchor="middle" dominant-baseline="central">Status setzen, Fundstelle Pflicht</text></g>
+<line class="arr" x1="340" y1="426" x2="340" y2="478" marker-end="url(#p1)"/>
+<g class="n-rule"><rect x="180" y="480" width="320" height="56" rx="6"/><text class="tt" x="340" y="498" text-anchor="middle" dominant-baseline="central">Validierung gegen Buchungen</text><text class="ts" x="340" y="518" text-anchor="middle" dominant-baseline="central">Regeln, Abweichung als Rückfrage</text></g>
+<path class="arr back" d="M500 508 L560 508 L560 398 L502 398" marker-end="url(#p1)"/>
+<line class="arr" x1="340" y1="536" x2="340" y2="588" marker-end="url(#p1)"/>
+<g class="n-rule"><rect x="180" y="590" width="320" height="56" rx="6"/><text class="tt" x="340" y="608" text-anchor="middle" dominant-baseline="central">Kundenansicht aus Vorlagen</text><text class="ts" x="340" y="628" text-anchor="middle" dominant-baseline="central">Festes Vokabular, WCAG 2.2</text></g>
+<rect class="lg-rule" x="40" y="672" width="14" height="14" rx="2"/><text class="ts" x="62" y="679" dominant-baseline="central">Regeln (Stufe 0)</text>
+<rect class="lg-model" x="200" y="672" width="14" height="14" rx="2"/><text class="ts" x="222" y="679" dominant-baseline="central">Modell als Vorschlag (Stufe 1–3)</text>
+<rect class="lg-human" x="470" y="672" width="14" height="14" rx="2"/><text class="ts" x="492" y="679" dominant-baseline="central">Systeme, Menschen</text>
+</svg>
+<figcaption>Grafik 1: Erste Architektur. Regeln bilden den Kern, zwei Modelle liefern nur Vorschläge. Die gestrichelte Linie ist die Rückfrage an Account Management, wenn eine Rückmeldung nicht zu den Buchungen passt. Modellkästen sind zusätzlich gestrichelt umrandet.</figcaption>
+</figure>
+</section>
+
+<section aria-labelledby="schritt-2">
+<h2 id="schritt-2">Schritt 2: Jeder Status stößt einen Nachprozess an</h2>
+<p>Eine Entscheidungstabelle ordnet jedem Status aus dem festgelegten Vokabular genau einen Nachprozess zu. Beispiel (fiktiv): Ein Kunde ruft an. Die Rechnung soll erst in sieben Tagen bezahlt beziehungsweise eingezogen werden, weil er in drei Tagen einen genauen Banksaldo und Forderungsbestand braucht. Gemeint sind beide Seiten: das eigene Treasury, das eine richtige Liquiditätsvorschau braucht, und das Treasury des Kunden, das die Zahlung selbst auslöst.</p>
+<figure>
+<svg class="dg" viewBox="0 0 680 720" role="img" aria-labelledby="g2-t g2-d">
+<title id="g2-t">Grafik 2: OP-Liste als Auslöser von Nachprozessen</title>
+<desc id="g2-d">Stichtagslauf und Kundenkontakt setzen einen Status je Posten. Eine Entscheidungstabelle ordnet jedem Status genau einen Nachprozess zu. Im Beispiel passt der Nachprozess das ERP an, verschiebt den Eingang in der Liquiditätsvorschau, liefert dem Treasury des Kunden einen genauen OP-Auszug und legt eine Wiedervorlage an. Die Abschlussprüfung führt zum Abschluss oder zur Eskalation mit neuem Status.</desc>
+<defs><marker id="p2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#a89880" stroke-width="1.5"/></marker></defs>
+<g class="n-human"><rect x="100" y="40" width="200" height="56" rx="6"/><text class="tt" x="200" y="58" text-anchor="middle" dominant-baseline="central">Stichtagslauf</text><text class="ts" x="200" y="78" text-anchor="middle" dominant-baseline="central">Jeder Posten der Liste</text></g>
+<g class="n-human"><rect x="380" y="40" width="200" height="56" rx="6"/><text class="tt" x="480" y="58" text-anchor="middle" dominant-baseline="central">Kundenkontakt</text><text class="ts" x="480" y="78" text-anchor="middle" dominant-baseline="central">Anruf: Zahlung erst T+7</text></g>
+<path class="arr" d="M200 96 L200 120 L300 120 L300 148" marker-end="url(#p2)"/>
+<path class="arr" d="M480 96 L480 120 L380 120 L380 148" marker-end="url(#p2)"/>
+<g class="n-human"><rect x="180" y="150" width="320" height="56" rx="6"/><text class="tt" x="340" y="168" text-anchor="middle" dominant-baseline="central">Status je Posten erfassen</text><text class="ts" x="340" y="188" text-anchor="middle" dominant-baseline="central">Zahlung vereinbart bis T+7</text></g>
+<line class="arr" x1="340" y1="206" x2="340" y2="258" marker-end="url(#p2)"/>
+<g class="n-rule"><rect x="180" y="260" width="320" height="56" rx="6"/><text class="tt" x="340" y="278" text-anchor="middle" dominant-baseline="central">Entscheidungstabelle</text><text class="ts" x="340" y="298" text-anchor="middle" dominant-baseline="central">Status → genau ein Nachprozess</text></g>
+<line class="arr" x1="340" y1="316" x2="340" y2="343" marker-end="url(#p2)"/>
+<rect class="frame" x="26" y="345" width="628" height="102" rx="10"/>
+<text class="ts" x="42" y="362" dominant-baseline="central">Nachprozess im Workflow, mit Frist und Verantwortlichen</text>
+<g class="n-rule"><rect x="40" y="377" width="135" height="56" rx="6"/><text class="tt" x="107" y="395" text-anchor="middle" dominant-baseline="central">ERP</text><text class="ts" x="107" y="415" text-anchor="middle" dominant-baseline="central">Sperre bis T+7</text></g>
+<g class="n-rule"><rect x="195" y="377" width="135" height="56" rx="6"/><text class="tt" x="262" y="395" text-anchor="middle" dominant-baseline="central">Liquidität</text><text class="ts" x="262" y="415" text-anchor="middle" dominant-baseline="central">Eingang auf T+7</text></g>
+<g class="n-rule"><rect x="350" y="377" width="135" height="56" rx="6"/><text class="tt" x="417" y="395" text-anchor="middle" dominant-baseline="central">Treasury Kunde</text><text class="ts" x="417" y="415" text-anchor="middle" dominant-baseline="central">OP-Auszug zu T+3</text></g>
+<g class="n-rule"><rect x="505" y="377" width="135" height="56" rx="6"/><text class="tt" x="572" y="395" text-anchor="middle" dominant-baseline="central">Wiedervorlage</text><text class="ts" x="572" y="415" text-anchor="middle" dominant-baseline="central">Eingang prüfen T+7</text></g>
+<line class="arr" x1="340" y1="447" x2="340" y2="488" marker-end="url(#p2)"/>
+<g class="n-rule"><rect x="180" y="490" width="320" height="56" rx="6"/><text class="tt" x="340" y="508" text-anchor="middle" dominant-baseline="central">Abschlussprüfung</text><text class="ts" x="340" y="528" text-anchor="middle" dominant-baseline="central">Zahlung eingegangen?</text></g>
+<path class="arr" d="M300 546 L300 570 L210 570 L210 598" marker-end="url(#p2)"/>
+<path class="arr" d="M380 546 L380 570 L470 570 L470 598" marker-end="url(#p2)"/>
+<g class="n-human"><rect x="100" y="600" width="220" height="56" rx="6"/><text class="tt" x="210" y="618" text-anchor="middle" dominant-baseline="central">Abschluss</text><text class="ts" x="210" y="638" text-anchor="middle" dominant-baseline="central">Posten ausgeglichen</text></g>
+<g class="n-rule"><rect x="360" y="600" width="220" height="56" rx="6"/><text class="tt" x="470" y="618" text-anchor="middle" dominant-baseline="central">Eskalation</text><text class="ts" x="470" y="638" text-anchor="middle" dominant-baseline="central">Neuer Status, neuer Prozess</text></g>
+<rect class="lg-rule" x="40" y="680" width="14" height="14" rx="2"/><text class="ts" x="62" y="687" dominant-baseline="central">Regeln und Workflow (Stufe 0)</text>
+<rect class="lg-human" x="300" y="680" width="14" height="14" rx="2"/><text class="ts" x="322" y="687" dominant-baseline="central">Auslöser, Menschen, Abschluss</text>
+</svg>
+<figcaption>Grafik 2: Jeder Status stößt genau einen Nachprozess an. Für den Nachprozess braucht es kein Modell; er besteht aus Regeln und einem Workflow. Den Anruf erfasst man strukturiert, nicht per Spracherkennung.</figcaption>
+</figure>
+<div class="table">
+<table>
+<caption class="note" style="text-align:left;caption-side:top;padding-bottom:8px">Beispiel Schritt für Schritt (fiktiv; T = Tag des Anrufs)</caption>
+<thead><tr><th scope="col">Zeitpunkt</th><th scope="col">Schritt</th><th scope="col">Wirkung</th></tr></thead>
+<tbody>
+<tr><td>T, Anruf</td><td>Status „Zahlung vereinbart bis T+7“ erfassen, mit der Gesprächsnotiz als Fundstelle</td><td>löst den Nachprozess aus</td></tr>
+<tr><td>vor dem nächsten Mahn- oder Zahllauf</td><td>Mahnsperre bis T+7; bei Lastschrift zusätzlich Zahlsperre</td><td>keine Mahnung, keine Abbuchung vor T+7</td></tr>
+<tr><td>T</td><td>erwarteten Eingang in der eigenen Liquiditätsvorschau von T auf T+7 verschieben</td><td>die Banksaldo-Prognose des eigenen Treasury stimmt</td></tr>
+<tr><td>spätestens T+3</td><td>OP-Auszug mit genauen Beträgen und vereinbarten Terminen an das Treasury des Kunden</td><td>der Kunde plant mit denselben Zahlen</td></tr>
+<tr><td>T+7</td><td>Zahlungseingang prüfen und ausgleichen</td><td>Abschluss</td></tr>
+<tr><td>T+7, kein Eingang</td><td>Erinnerung mit Bezug auf die Vereinbarung; Account Management informieren</td><td>neuer Status, neuer Nachprozess</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Prüfbare Regeln</h3>
+<ul>
+<li>Die Entscheidungstabelle ist vollständig und eindeutig: Zu jedem Status gibt es genau einen Nachprozess, und es gibt keinen Status ohne Nachprozess.</li>
+<li>Die Frist eines Nachprozesses ist der früheste maßgebliche Termin: der nächste Mahn- oder Zahllauf oder der Stichtag des Kunden.</li>
+<li>Offene Nachprozesse und überschrittene Fristen werden gemessen.</li>
+<li>Gegenprobe als Test: Ein Posten mit „Zahlung vereinbart bis X“ darf vor X weder im Mahnvorschlag noch im Lastschrift-Zahllauf erscheinen.</li>
+</ul>
+</section>
+
+<section aria-labelledby="schritt-3">
+<h2 id="schritt-3">Schritt 3: Gesamtablauf bis zur Zahlungsanweisung</h2>
+<p>Auf der Kreditorenseite laufen Rechnungseingang, Validierung, Verbuchung und Freigabe. Auf der Debitorenseite werden Mails, Calls und Notizen von Sales, Helpdesk und Buchhaltung nahezu in Echtzeit dokumentiert: pseudonymisiert, mit der Debitorennummer verknüpft und auf einem eigenen Server. Daraus entsteht je Rechnung ein Statusvorschlag, der auf Freigabe wartet. Beide Seiten treffen sich im Prüfpunkt vor der Zahlungsanweisung.</p>
+<figure>
+<svg class="dg" viewBox="0 0 680 640" role="img" aria-labelledby="g3-t g3-d">
+<title id="g3-t">Grafik 3: Ablauf bis zur Zahlungsanweisung</title>
+<desc id="g3-d">Links die Kreditorenseite mit Rechnungseingang, Validierung, Verbuchung und Freigabe. Rechts die Debitorenseite mit Kommunikation, Dokumentation und Statusvorschlag durch ein Modell, Freigabeliste mit Rückkopplung zum Modell und OP-Liste mit Nachprozess. Beide münden in einen Prüfpunkt vor der Zahlungsanweisung; freigegebene Posten gehen in die Zahlungsanweisung, wartende werden zurückgestellt.</desc>
+<defs><marker id="p3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#a89880" stroke-width="1.5"/></marker></defs>
+<g class="n-rule"><rect x="40" y="40" width="240" height="56" rx="6"/><text class="tt" x="160" y="58" text-anchor="middle" dominant-baseline="central">Rechnungseingang</text><text class="ts" x="160" y="78" text-anchor="middle" dominant-baseline="central">Kreditoren</text></g>
+<g class="n-rule"><rect x="40" y="130" width="240" height="56" rx="6"/><text class="tt" x="160" y="148" text-anchor="middle" dominant-baseline="central">Validierung</text><text class="ts" x="160" y="168" text-anchor="middle" dominant-baseline="central">Prüfregeln</text></g>
+<g class="n-rule"><rect x="40" y="220" width="240" height="56" rx="6"/><text class="tt" x="160" y="238" text-anchor="middle" dominant-baseline="central">Verbuchung</text><text class="ts" x="160" y="258" text-anchor="middle" dominant-baseline="central">ERP</text></g>
+<g class="n-human"><rect x="40" y="310" width="240" height="56" rx="6"/><text class="tt" x="160" y="328" text-anchor="middle" dominant-baseline="central">Freigabe</text><text class="ts" x="160" y="348" text-anchor="middle" dominant-baseline="central">Freigabe-Workflow</text></g>
+<line class="arr" x1="160" y1="96" x2="160" y2="128" marker-end="url(#p3)"/>
+<line class="arr" x1="160" y1="186" x2="160" y2="218" marker-end="url(#p3)"/>
+<line class="arr" x1="160" y1="276" x2="160" y2="308" marker-end="url(#p3)"/>
+<g class="n-human"><rect x="360" y="40" width="280" height="56" rx="6"/><text class="tt" x="500" y="58" text-anchor="middle" dominant-baseline="central">Kommunikation</text><text class="ts" x="500" y="78" text-anchor="middle" dominant-baseline="central">Mails, Calls, Notizen</text></g>
+<g class="n-model"><rect x="360" y="130" width="280" height="56" rx="6"/><text class="tt" x="500" y="148" text-anchor="middle" dominant-baseline="central">Dokumentation, Statusvorschlag</text><text class="ts" x="500" y="168" text-anchor="middle" dominant-baseline="central">Modell, nahezu Echtzeit, pseudonym</text></g>
+<g class="n-human"><rect x="360" y="220" width="280" height="56" rx="6"/><text class="tt" x="500" y="238" text-anchor="middle" dominant-baseline="central">Freigabeliste</text><text class="ts" x="500" y="258" text-anchor="middle" dominant-baseline="central">Annehmen oder begründet ändern</text></g>
+<g class="n-rule"><rect x="360" y="310" width="280" height="56" rx="6"/><text class="tt" x="500" y="328" text-anchor="middle" dominant-baseline="central">OP-Liste mit Status</text><text class="ts" x="500" y="348" text-anchor="middle" dominant-baseline="central">Nachprozess je Status</text></g>
+<line class="arr" x1="500" y1="96" x2="500" y2="128" marker-end="url(#p3)"/>
+<line class="arr" x1="500" y1="186" x2="500" y2="218" marker-end="url(#p3)"/>
+<line class="arr" x1="500" y1="276" x2="500" y2="308" marker-end="url(#p3)"/>
+<path class="arr back" d="M640 248 L660 248 L660 158 L642 158" marker-end="url(#p3)"/>
+<path class="arr" d="M160 366 L160 392 L300 392 L300 418" marker-end="url(#p3)"/>
+<path class="arr" d="M500 366 L500 392 L380 392 L380 418" marker-end="url(#p3)"/>
+<g class="n-rule"><rect x="180" y="420" width="320" height="56" rx="6"/><text class="tt" x="340" y="438" text-anchor="middle" dominant-baseline="central">Prüfpunkt vor Zahlungsanweisung</text><text class="ts" x="340" y="458" text-anchor="middle" dominant-baseline="central">Freigaben offen? Sperren aktiv?</text></g>
+<path class="arr" d="M300 476 L300 500 L210 500 L210 518" marker-end="url(#p3)"/>
+<path class="arr" d="M380 476 L380 500 L470 500 L470 518" marker-end="url(#p3)"/>
+<g class="n-rule"><rect x="100" y="520" width="220" height="56" rx="6"/><text class="tt" x="210" y="538" text-anchor="middle" dominant-baseline="central">Zahlungsanweisung</text><text class="ts" x="210" y="558" text-anchor="middle" dominant-baseline="central">Nur freigegebene Posten</text></g>
+<g class="n-rule"><rect x="360" y="520" width="220" height="56" rx="6"/><text class="tt" x="470" y="538" text-anchor="middle" dominant-baseline="central">Zurückgestellt</text><text class="ts" x="470" y="558" text-anchor="middle" dominant-baseline="central">Sperre bis zur Freigabe</text></g>
+<rect class="lg-rule" x="40" y="602" width="14" height="14" rx="2"/><text class="ts" x="62" y="609" dominant-baseline="central">ERP, Regeln, Workflow</text>
+<rect class="lg-model" x="240" y="602" width="14" height="14" rx="2"/><text class="ts" x="262" y="609" dominant-baseline="central">Modell, nur Vorschlag</text>
+<rect class="lg-human" x="430" y="602" width="14" height="14" rx="2"/><text class="ts" x="452" y="609" dominant-baseline="central">Menschen, Kommunikation</text>
+</svg>
+<figcaption>Grafik 3: Gesamtablauf. Die gestrichelte Linie ist die Rückkopplung: Jede Annahme und jede begründete Änderung in der Freigabeliste wird zum Trainingsbeispiel für das Modell.</figcaption>
+</figure>
+<ul>
+<li><strong>Freigabeliste:</strong> Der vorgeschlagene Status wird angenommen oder bei einer Änderung begründet. Bei Status mit sperrender Wirkung (Mahnsperre, Zahlsperre, verschobener Eingang) wird auch die Annahme mit „Fundstelle geprüft“ bestätigt, damit Annehmen nicht leichter ist als Prüfen.</li>
+<li><strong>Lernen aus der Freigabe:</strong> Annahmen und begründete Änderungen werden zu Trainingsbeispielen. Ein Clustering ohne Vorgaben bündelt Texte je Debitorennummer und zeigt neue Themen; die Status selbst ermittelt ein Klassifikator gegen das festgelegte Vokabular. Die Änderungsquote wird beobachtet, aber nicht als Ziel optimiert.</li>
+<li><strong>Zurückstellung:</strong> Wartet ein Posten noch auf Freigabe, wird er zurückgestellt. Eine vorläufige Zahl- und Mahnsperre gilt bis zur Freigabe; die Freigabeliste ist vor Erstellung der Zahlungsanweisung zu bearbeiten.</li>
+</ul>
+</section>
+
+<section aria-labelledby="schritt-4">
+<h2 id="schritt-4">Schritt 4: Architektur in Schichten</h2>
+<p>Die Architektur ordnet dieselben Bausteine nach Schichten. Das Modell liegt auf einem eigenen Server und darf nur lesen; Regeln und Vokabular sind vom Modell getrennt.</p>
+<figure>
+<svg class="dg" viewBox="0 0 680 720" role="img" aria-labelledby="g4-t g4-d">
+<title id="g4-t">Grafik 4: Schichtenarchitektur</title>
+<desc id="g4-d">Fünf Schichten von oben nach unten: Quellsysteme; geschützte Modellschicht mit Statusvorschlag, Retrieval, Pseudonymisierung und Clustering; Regeln und Wissen mit Vokabular, Entscheidungstabelle und Prüfregeln; Freigabe und Prozess mit Freigabeliste, Nachprozess und Zahllauf; Empfänger. Eine Rückkopplung führt von der Freigabeliste zum Statusvorschlag. Darunter Querschnittsfunktionen.</desc>
+<defs><marker id="p4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#a89880" stroke-width="1.5"/></marker></defs>
+<rect class="frame" x="30" y="40" width="620" height="84" rx="10"/>
+<text class="ts" x="42" y="56" dominant-baseline="central">Quellsysteme</text>
+<g class="n-human"><rect x="42" y="68" width="140" height="44" rx="6"/><text class="tt" x="112" y="90" text-anchor="middle" dominant-baseline="central">ERP</text></g>
+<g class="n-human"><rect x="194" y="68" width="140" height="44" rx="6"/><text class="tt" x="264" y="90" text-anchor="middle" dominant-baseline="central">CRM</text></g>
+<g class="n-human"><rect x="346" y="68" width="140" height="44" rx="6"/><text class="tt" x="416" y="90" text-anchor="middle" dominant-baseline="central">Mail, Telefonie</text></g>
+<g class="n-human"><rect x="498" y="68" width="140" height="44" rx="6"/><text class="tt" x="568" y="90" text-anchor="middle" dominant-baseline="central">Helpdesk</text></g>
+<line class="arr" x1="340" y1="124" x2="340" y2="146" marker-end="url(#p4)"/>
+<rect class="frame" x="30" y="148" width="620" height="100" rx="10"/>
+<text class="ts" x="42" y="164" dominant-baseline="central">Geschützte Modellschicht, eigener Server, nur Leserechte</text>
+<g class="n-model"><rect x="42" y="176" width="140" height="56" rx="6"/><text class="tt" x="112" y="194" text-anchor="middle" dominant-baseline="central">Statusvorschlag</text><text class="ts" x="112" y="214" text-anchor="middle" dominant-baseline="central">Nur Standardcodes</text></g>
+<g class="n-model"><rect x="194" y="176" width="140" height="56" rx="6"/><text class="tt" x="264" y="194" text-anchor="middle" dominant-baseline="central">Retrieval</text><text class="ts" x="264" y="214" text-anchor="middle" dominant-baseline="central">Erst Debitor</text></g>
+<g class="n-model"><rect x="346" y="176" width="140" height="56" rx="6"/><text class="tt" x="416" y="194" text-anchor="middle" dominant-baseline="central">Pseudonymisiert</text><text class="ts" x="416" y="214" text-anchor="middle" dominant-baseline="central">Merkmale, Verweis</text></g>
+<g class="n-model"><rect x="498" y="176" width="140" height="56" rx="6"/><text class="tt" x="568" y="194" text-anchor="middle" dominant-baseline="central">Clustering</text><text class="ts" x="568" y="214" text-anchor="middle" dominant-baseline="central">Neue Themen, Drift</text></g>
+<line class="arr" x1="340" y1="248" x2="340" y2="270" marker-end="url(#p4)"/>
+<rect class="frame" x="30" y="272" width="620" height="100" rx="10"/>
+<text class="ts" x="42" y="288" dominant-baseline="central">Regeln und Wissen</text>
+<g class="n-rule"><rect x="42" y="300" width="188" height="56" rx="6"/><text class="tt" x="136" y="318" text-anchor="middle" dominant-baseline="central">Vokabular</text><text class="ts" x="136" y="338" text-anchor="middle" dominant-baseline="central">Standardcodes, Synonyme</text></g>
+<g class="n-rule"><rect x="246" y="300" width="188" height="56" rx="6"/><text class="tt" x="340" y="318" text-anchor="middle" dominant-baseline="central">Entscheidungstabelle</text><text class="ts" x="340" y="338" text-anchor="middle" dominant-baseline="central">Status → Nachprozess</text></g>
+<g class="n-rule"><rect x="450" y="300" width="188" height="56" rx="6"/><text class="tt" x="544" y="318" text-anchor="middle" dominant-baseline="central">Prüfregeln</text><text class="ts" x="544" y="338" text-anchor="middle" dominant-baseline="central">Validierung, Prüfpunkt</text></g>
+<line class="arr" x1="340" y1="372" x2="340" y2="394" marker-end="url(#p4)"/>
+<rect class="frame" x="30" y="396" width="620" height="100" rx="10"/>
+<text class="ts" x="42" y="412" dominant-baseline="central">Freigabe und Prozess</text>
+<g class="n-human"><rect x="42" y="424" width="188" height="56" rx="6"/><text class="tt" x="136" y="442" text-anchor="middle" dominant-baseline="central">Freigabeliste</text><text class="ts" x="136" y="462" text-anchor="middle" dominant-baseline="central">Annehmen, begründen</text></g>
+<g class="n-rule"><rect x="246" y="424" width="188" height="56" rx="6"/><text class="tt" x="340" y="442" text-anchor="middle" dominant-baseline="central">Nachprozess</text><text class="ts" x="340" y="462" text-anchor="middle" dominant-baseline="central">Workflow mit Fristen</text></g>
+<g class="n-rule"><rect x="450" y="424" width="188" height="56" rx="6"/><text class="tt" x="544" y="442" text-anchor="middle" dominant-baseline="central">Zahllauf</text><text class="ts" x="544" y="462" text-anchor="middle" dominant-baseline="central">Nur freigegebene Posten</text></g>
+<path class="arr back" d="M42 452 L20 452 L20 204 L40 204" marker-end="url(#p4)"/>
+<line class="arr" x1="340" y1="496" x2="340" y2="518" marker-end="url(#p4)"/>
+<rect class="frame" x="30" y="520" width="620" height="84" rx="10"/>
+<text class="ts" x="42" y="536" dominant-baseline="central">Empfänger</text>
+<g class="n-human"><rect x="42" y="548" width="188" height="44" rx="6"/><text class="tt" x="136" y="570" text-anchor="middle" dominant-baseline="central">Eigenes Treasury</text></g>
+<g class="n-human"><rect x="246" y="548" width="188" height="44" rx="6"/><text class="tt" x="340" y="570" text-anchor="middle" dominant-baseline="central">Kunde, Treasury Kunde</text></g>
+<g class="n-human"><rect x="450" y="548" width="188" height="44" rx="6"/><text class="tt" x="544" y="570" text-anchor="middle" dominant-baseline="central">Account Management</text></g>
+<g class="n-human"><rect x="30" y="620" width="620" height="44" rx="6"/><text class="tt" x="340" y="642" text-anchor="middle" dominant-baseline="central">Querschnitt: RBAC und JIT, Protokolle, Drift-Überwachung, Delta-Tests</text></g>
+<rect class="lg-model" x="40" y="684" width="14" height="14" rx="2"/><text class="ts" x="62" y="691" dominant-baseline="central">Modell, nur Vorschlag</text>
+<rect class="lg-rule" x="230" y="684" width="14" height="14" rx="2"/><text class="ts" x="252" y="691" dominant-baseline="central">Regeln, Workflow</text>
+<rect class="lg-human" x="400" y="684" width="14" height="14" rx="2"/><text class="ts" x="422" y="691" dominant-baseline="central">Systeme, Menschen, Querschnitt</text>
+</svg>
+<figcaption>Grafik 4: Schichtenarchitektur. Das Modell steuert über keine Kante etwas direkt; alles, was auf Zahlung, Mahnung oder Kunden wirkt, läuft über Regeln und freigegebene Status.</figcaption>
+</figure>
+<ul>
+<li><strong>Retrieval:</strong> zuerst nach Debitorennummer filtern, dann nach Ähnlichkeit suchen, dann nach Datum ordnen; überholte Fundstellen werden gekennzeichnet. In umgekehrter Reihenfolge könnten Texte anderer Kunden in einen Vorschlag geraten.</li>
+<li><strong>Vokabular:</strong> Die Codes des Standards sind Vorzugsbezeichnungen, Ausdrücke aus Mails wie „zahlen später“ sind Synonyme, wie es SKOS mit <code>prefLabel</code> und <code>altLabel</code> vorsieht (<a href="https://www.w3.org/TR/skos-reference/" target="_blank" rel="noopener noreferrer">W3C, SKOS Reference</a>). Ausgegeben werden nur Codes; Änderungen am Standard werden versioniert und vorab getestet.</li>
+<li><strong>Datensparsamkeit:</strong> Gespiegelt werden abgeleitete Merkmale und ein Verweis auf die Fundstelle im Originalsystem, nicht der vollständige Inhalt. Auch Embeddings können Inhalte preisgeben.</li>
+<li><strong>Querschnitt:</strong> Rollenrechte und befristete erhöhte Rechte (Just-in-Time), Protokolle, Drift-Überwachung und Delta-Tests, etwa: Kein Posten mit „wartet auf Freigabe“ erscheint in einer Zahlungsanweisung.</li>
+</ul>
+</section>
+
+<section aria-labelledby="festlegungen">
+<h2 id="festlegungen">Festlegungen des Autors</h2>
+<ul>
+<li>Wartet ein Posten noch auf Freigabe, wird er zurückgestellt; die Freigabeliste ist vor Erstellung der Zahlungsanweisung zu bearbeiten.</li>
+<li>Das Statusvokabular ist durch ein standardisiertes Modell festgelegt; das Retrieval muss sich daran halten.</li>
+<li>Debitoren können auch Verbraucher sein, die auf Rechnung kaufen.</li>
+<li>Statusvorschläge entscheiden nicht über die Bonität, insbesondere nicht darüber, ob ein Verbraucher weiter auf Rechnung kaufen darf.</li>
+</ul>
+</section>
+
+<section aria-labelledby="pflichten">
+<h2 id="pflichten">Ermittelte gesetzliche Pflichten und Anknüpfungspunkte</h2>
+<p>Die Übersicht nennt die Pflichten, die bei der Ausarbeitung als einschlägig ermittelt wurden. Sie ist <strong>keine Rechtsberatung</strong> und nicht abschließend. Ob und wie eine Pflicht greift, hängt vom Einzelfall ab, etwa davon, ob ein Betriebsrat besteht oder ob Verbraucher betroffen sind.</p>
+<div class="table">
+<table>
+<thead><tr><th scope="col">Rechtsgrundlage</th><th scope="col">Pflicht oder Anknüpfung</th><th scope="col">Wo im Konzept</th></tr></thead>
+<tbody>
+<tr><td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=de" target="_blank" rel="noopener noreferrer">DSGVO</a> Art. 5 Abs. 1 lit. b und e, Art. 6</td><td>Zweckbindung, Speicherbegrenzung, Rechtsgrundlage</td><td>Auswertung von CRM-Notizen, E-Mails und Gesprächsnotizen für einen weiteren Zweck; gespiegelte Daten</td></tr>
+<tr><td>DSGVO Art. 4 Nr. 5, Erwägungsgrund 26</td><td>Pseudonymisierte Daten bleiben personenbezogene Daten</td><td>mit der Debitorennummer verknüpfte Texte auf dem eigenen Server</td></tr>
+<tr><td>DSGVO Art. 13</td><td>Information der betroffenen Personen</td><td>Dokumentation oder Transkription von Calls, insbesondere mit Verbrauchern</td></tr>
+<tr><td>DSGVO Art. 22</td><td>keine ausschließlich automatisierte Entscheidung mit rechtlicher oder ähnlich erheblicher Wirkung</td><td>Mahnung, Sperre, Abgabe an Inkasso; im Konzept nur über freigegebene Status</td></tr>
+<tr><td>DSGVO Art. 25, Art. 32</td><td>Datenschutz durch Voreinstellung; technische und organisatorische Maßnahmen</td><td>Rollenrechte, Trennung nach Debitor, Protokolle</td></tr>
+<tr><td>DSGVO Art. 28</td><td>Vertrag zur Auftragsverarbeitung</td><td>externes Hosting, Kanzlei oder Shared Service Center</td></tr>
+<tr><td><a href="https://www.jusline.at/gesetz/arbvg/paragraf/96" target="_blank" rel="noopener noreferrer">ArbVG § 96 Abs. 1 Z 3</a>, <a href="https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&amp;Gesetzesnummer=10008329&amp;Paragraf=96a" target="_blank" rel="noopener noreferrer">§ 96a Abs. 1 Z 1</a>; § 10 AVRAG</td><td>Zustimmung des Betriebsrats für Kontrollmaßnahmen, die die Menschenwürde berühren, und für Systeme zur automationsunterstützten Verarbeitung personenbezogener Daten der Beschäftigten (bei § 96a durch die Schlichtungsstelle ersetzbar); ohne Betriebsrat Zustimmung der Beschäftigten nach § 10 AVRAG (<a href="https://www.jusline.at/entscheidung/630730.pdf" target="_blank" rel="noopener noreferrer">OGH, zitiert bei JUSLINE</a>). Für eine automationsunterstützte Telefonregistrieranlage, soweit sie personenbezogene Daten erfasst, verlangt der OGH stets die Zustimmung des Betriebsrats (<a href="https://www.jusline.at/entscheidung/377545.pdf" target="_blank" rel="noopener noreferrer">8 ObA 288/01p</a>).</td><td>automatische Dokumentation der Mails und Calls von Sales, Helpdesk und Buchhaltung</td></tr>
+<tr><td>KI-VO Art. 4 in der Fassung der <a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj" target="_blank" rel="noopener noreferrer">Verordnung (EU) 2026/1744</a></td><td>Maßnahmen zur KI-Kompetenz des Personals von Anbietern und Betreibern</td><td>Betrieb der Modellschicht und der Freigabeliste</td></tr>
+<tr><td><a href="https://ai-act-service-desk.ec.europa.eu/de/ai-act/article-5" target="_blank" rel="noopener noreferrer">KI-VO Art. 5 Abs. 1 lit. a</a></td><td>Verbot manipulativer oder täuschender Techniken, die Verhalten wesentlich verändern und erheblichen Schaden verursachen</td><td>Mahntexte: keine Optimierung auf psychologischen Druck</td></tr>
+<tr><td><a href="https://artificialintelligenceact.eu/de/annex/3/" target="_blank" rel="noopener noreferrer">KI-VO Anhang III Nr. 5 lit. b</a></td><td>Hochrisiko-KI bei Kreditwürdigkeitsprüfung und Bonitätsbewertung natürlicher Personen; Pflichten nach der Digital-Omnibus-Verordnung ab 2.12.2027 (<a href="https://www.heuking.de/de/news-events/newsletter-fachbeitraege/artikel/ki-omnibus-2026-trilog-einigung-zur-aenderung-des-ai-act-bringt-laengere-fristen-und-weniger-buerokratie.html" target="_blank" rel="noopener noreferrer">Heuking, 2026</a>)</td><td>nur wenn Status zur Bonitätsbewertung von Verbrauchern verwendet würden; im Konzept ausgeschlossen</td></tr>
+<tr><td><a href="https://ai-act-service-desk.ec.europa.eu/de/ai-act/article-50" target="_blank" rel="noopener noreferrer">KI-VO Art. 50 Abs. 1</a></td><td>Information, dass mit einem KI-System interagiert wird</td><td>nur bei einem KI-Assistenten für Debitoren; derzeit nicht vorgesehen</td></tr>
+<tr><td>KI-VO Art. 50 Abs. 4</td><td>Offenlegung KI-generierter Texte, die die Öffentlichkeit über Angelegenheiten von öffentlichem Interesse informieren</td><td>diese Seite (Kennzeichnung oben)</td></tr>
+<tr><td><a href="https://ris.bka.gv.at/Dokumente/Bundesnormen/NOR40279747/NOR40279747.rtf" target="_blank" rel="noopener noreferrer">UWG § 1a</a></td><td>Verbot aggressiver Geschäftspraktiken</td><td>Mahntexte und Erinnerungen</td></tr>
+<tr><td><a href="https://www.jusline.at/gesetz/ugb/paragraf/456.pdf" target="_blank" rel="noopener noreferrer">§ 456 UGB</a>; Verbraucher: 4 % pro Jahr (<a href="https://www.wko.at/vertragsrecht/zahlungsverzug-des-geschaeftspartners-faqs" target="_blank" rel="noopener noreferrer">WKO</a>)</td><td>Verzugszinsen</td><td>getrennte Regeln und Vorlagen für Unternehmer und Verbraucher</td></tr>
+<tr><td><a href="https://www.sozialministerium.gv.at/Themen/Soziales/Menschen-mit-Behinderungen/Barrierefreiheitsgesetz.html" target="_blank" rel="noopener noreferrer">Barrierefreiheitsgesetz</a></td><td>Barrierefreiheit bestimmter Produkte und Dienstleistungen für Verbraucher seit 28.6.2025; reine B2B-Angebote nach Auskunft der <a href="https://www.wko.at/ooe/news/neue-regeln-zur-barrierefreiheit" target="_blank" rel="noopener noreferrer">WKO</a> nicht erfasst</td><td>Kundenansicht bei Verbraucherkunden; im Einzelfall zu prüfen</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">Die Rechtslage ist in Bewegung, unter anderem durch die Digital-Omnibus-Verfahren zur KI-Verordnung und zur DSGVO. Maßgeblich sind die jeweils geltenden Fassungen.</p>
+</section>
+
+<section aria-labelledby="grenzen">
+<h2 id="grenzen">Grenzen</h2>
+<ul>
+<li>Die Seite ist eine Konzeptskizze. Ablauf und Architektur sind nicht umgesetzt und nicht getestet; welches Modell sich empirisch bewährt, zeigt erst ein Vergleich mit echten Daten bei gleichem Aufwand je Kandidat.</li>
+<li>Alle Beispiele sind fiktiv; es werden keine Kundendaten verwendet.</li>
+<li>Die rechtliche Übersicht ist ohne anwaltliche Prüfung entstanden und nicht abschließend.</li>
+<li>Welches standardisierte Modell das Statusvokabular festlegt, wird hier nicht genannt.</li>
+<li>Ob Standardsoftware den Ablauf bereits abdeckt, ist nicht geprüft.</li>
+</ul>
+</section>
+
+<footer>
+<p>Idee, Alleinstellungsmerkmal, fachliche Vorgaben und Freigabe: Claudiu Dangulea. Text, Gliederung, Grafiken und Recherche der rechtlichen Anknüpfungspunkte KI-generiert mit Claude (Anthropic), Gespräch vom 16.12.2026. Quellenstand: 16.12.2026; keine unabhängige fachliche oder rechtliche Prüfung. Keine verbindliche Rechtsberatung.</p>
+<a href="/impressum">Impressum und Datenschutz</a> · <a href="/ressourcen">Ressourcen</a>
+</footer>
+</main>
+<script>
+(()=>{const t=document.getElementById('deck-track');if(!t)return;const s=[...t.querySelectorAll('.slide')];const c=document.querySelector('.deck__controls');const prev=c.querySelector('[data-dir="-1"]');const next=c.querySelector('[data-dir="1"]');const box=c.querySelector('.deck__dots');const st=c.querySelector('.deck__status');const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');let cur=-1;
+const dots=s.map((_,i)=>{const b=document.createElement('button');b.type='button';b.className='deck__dot';b.setAttribute('aria-label','Folie '+(i+1));b.setAttribute('aria-controls','deck-track');b.addEventListener('click',()=>go(i));box.appendChild(b);return b});
+function go(i){i=Math.max(0,Math.min(s.length-1,i));t.scrollTo({left:i*t.clientWidth,behavior:reduce.matches?'auto':'smooth'})}
+function update(){const i=Math.max(0,Math.min(s.length-1,Math.round(t.scrollLeft/t.clientWidth)));if(i===cur)return;cur=i;prev.disabled=i===0;next.disabled=i===s.length-1;dots.forEach((d,k)=>d.setAttribute('aria-current',k===i?'true':'false'));st.textContent='Folie '+(i+1)+' von '+s.length}
+let r=0;t.addEventListener('scroll',()=>{cancelAnimationFrame(r);r=requestAnimationFrame(update)},{passive:true});
+prev.addEventListener('click',()=>go(cur-1));next.addEventListener('click',()=>go(cur+1));
+t.addEventListener('keydown',e=>{const k={ArrowRight:cur+1,ArrowLeft:cur-1,Home:0,End:s.length-1}[e.key];if(k!==undefined){e.preventDefault();go(k)}});
+window.addEventListener('resize',()=>{t.scrollTo({left:cur*t.clientWidth,behavior:'auto'})});
+c.hidden=false;update()})();
+</script>
+</body>
+</html>
