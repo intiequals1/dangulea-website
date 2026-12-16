@@ -67,6 +67,31 @@ tbody th{font-weight:500}
 .dg .lg-rule{fill:#2c2622;stroke:#c8935a}
 .dg .lg-model{fill:#2a2638;stroke:#a59de0;stroke-dasharray:3 2}
 .dg .lg-human{fill:#221e1a;stroke:#7d6d5b}
+.deck__head{display:flex;justify-content:space-between;align-items:baseline;gap:8px 16px;flex-wrap:wrap}
+.deck__head h2{margin:0}
+.deck__head p{margin:0}
+.deck__track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;margin-top:16px;border:1px solid var(--border);background:var(--bg-alt);scrollbar-width:none}
+.deck__track::-webkit-scrollbar{display:none}
+.deck__track:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.slide{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:16/9;min-height:340px;padding:40px 56px;display:flex;flex-direction:column;justify-content:center;border-top:3px solid var(--accent)}
+.slide__no{font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin:0}
+.slide h3{font-size:clamp(1.4rem,3vw,2.1rem);margin:.35em 0 .7em}
+.slide ul{margin:0;padding-left:1.2rem}
+.slide li{font-size:1.05rem;max-width:62ch}
+.deck__controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;flex-wrap:wrap}
+.deck__btn{font:inherit;font-size:.95rem;min-height:44px;padding:.5rem 1rem;background:transparent;color:var(--text);border:1px solid var(--border2);cursor:pointer}
+.deck__btn:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+.deck__btn:disabled{opacity:.4;cursor:default}
+.deck__btn:focus-visible,.deck__dot:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.deck__middle{display:flex;align-items:center;gap:16px}
+.deck__dots{display:flex;gap:4px}
+.deck__dot{position:relative;width:24px;height:24px;padding:0;border:0;background:transparent;cursor:pointer}
+.deck__dot::before{content:'';position:absolute;inset:6px;border-radius:50%;border:1px solid var(--accent)}
+.deck__dot[aria-current="true"]::before{background:var(--accent)}
+.deck__status{font-size:.85rem;color:var(--text2);margin:0;min-width:11ch}
+@media (max-width:560px){.slide{aspect-ratio:auto;min-height:320px;padding:28px 20px}.deck__middle{order:3;width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){.deck__track{scroll-behavior:auto}}
+@media print{.deck__track{display:block;overflow:visible;border:0}.slide{aspect-ratio:auto;min-height:0;break-inside:avoid;margin-bottom:16px}.deck__controls{display:none}}
 footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);font-size:.9rem;color:var(--text2)}
 @media (max-width:560px){main{padding:28px 16px 64px}.disclosure{padding:16px}figure{padding:8px}th,td{padding:8px}}
 @media print{figure,table{break-inside:avoid}}
@@ -102,6 +127,65 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);font-
 </div>
 <p>Die Kennzeichnung als KI-generiert folgt Art. 50 Abs. 4 der <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener noreferrer">Verordnung (EU) 2024/1689 (KI-Verordnung)</a>; sie gilt unabhängig davon, dass ich den Text freigegeben habe. Die Angaben orientieren sich zusätzlich am Positionspapier des <a href="https://publicationethics.org/cope-position-statements/ai-author" target="_blank" rel="noopener noreferrer">Committee on Publication Ethics (2023)</a>, an Punkt 3.1 h der <a href="https://doi.org/10.5281/zenodo.21256974" target="_blank" rel="noopener noreferrer">Richtlinie der ÖAWI zur guten wissenschaftlichen Praxis (2026)</a> und an den <a href="https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en?filename=ec_rtd_ai-guidelines.pdf" target="_blank" rel="noopener noreferrer">Living Guidelines der Europäischen Kommission (4. Fassung, Oktober 2026)</a>. Claude und Anthropic werden ausschließlich zur Angabe des verwendeten Werkzeugs genannt; eine Prüfung oder Unterstützung durch Anthropic wird damit nicht behauptet.</p>
 </aside>
+
+<section class="deck" aria-labelledby="folien-titel">
+<div class="deck__head">
+<h2 id="folien-titel">Überblick in fünf Folien</h2>
+<p class="note">Blättern mit den Schaltflächen, den Pfeiltasten oder durch Wischen.</p>
+</div>
+<div class="deck__track" id="deck-track" tabindex="0" role="region" aria-roledescription="Folienreihe" aria-label="Überblick in fünf Folien">
+<article class="slide" role="group" aria-roledescription="Folie" aria-label="1 von 5">
+<p class="slide__no">01 / 05 · Ausgangslage</p>
+<h3>Absprachen stehen nicht im ERP</h3>
+<ul>
+<li>Das ERP-System zeigt Beleg, Betrag, Fälligkeit und Mahnstufe.</li>
+<li>Absprachen mit dem Kunden liegen in Notizen, E-Mails oder nur im Gedächtnis einzelner Personen.</li>
+<li>Ziel: keine Zahlungserinnerung, die einer Absprache widerspricht.</li>
+</ul>
+</article>
+<article class="slide" role="group" aria-roledescription="Folie" aria-label="2 von 5">
+<p class="slide__no">02 / 05 · Alleinstellungsmerkmal</p>
+<h3>Jeder Status stößt einen Nachprozess an</h3>
+<ul>
+<li>Eine Entscheidungstabelle ordnet jedem Status genau einen Nachprozess zu.</li>
+<li>Jeder Nachprozess hat Verantwortliche, Frist, Änderung im System und Abschlussprüfung.</li>
+<li>Beispiel: Anruf „Zahlung erst in sieben Tagen“ führt zu Sperre, verschobenem Eingang in der Liquiditätsvorschau, OP-Auszug und Wiedervorlage.</li>
+</ul>
+</article>
+<article class="slide" role="group" aria-roledescription="Folie" aria-label="3 von 5">
+<p class="slide__no">03 / 05 · Ablauf</p>
+<h3>Freigabe vor der Zahlungsanweisung</h3>
+<ul>
+<li>Kreditoren: Rechnungseingang, Validierung, Verbuchung, Freigabe.</li>
+<li>Debitoren: Statusvorschlag je Rechnung; annehmen oder bei Änderung begründen.</li>
+<li>Wartet ein Posten noch auf Freigabe, wird er zurückgestellt.</li>
+</ul>
+</article>
+<article class="slide" role="group" aria-roledescription="Folie" aria-label="4 von 5">
+<p class="slide__no">04 / 05 · Architektur</p>
+<h3>Das Modell schlägt vor, Regeln entscheiden</h3>
+<ul>
+<li>Modellschicht auf eigenem Server, nur Leserechte, pseudonymisierte Daten.</li>
+<li>Statusvorschläge nur aus dem standardisierten Vokabular, immer mit Fundstelle.</li>
+<li>Annahmen und begründete Änderungen werden zu Trainingsbeispielen.</li>
+</ul>
+</article>
+<article class="slide" role="group" aria-roledescription="Folie" aria-label="5 von 5">
+<p class="slide__no">05 / 05 · Pflichten und Grenzen</p>
+<h3>Vor einer Umsetzung zu prüfen</h3>
+<ul>
+<li>DSGVO: Zweckbindung, Pseudonymisierung, Information, keine ausschließlich automatisierte Entscheidung.</li>
+<li>ArbVG: Zustimmung des Betriebsrats für die Dokumentation von Mails und Calls der Beschäftigten.</li>
+<li>KI-VO: KI-Kompetenz des Personals; keine Bonitätsbewertung von Verbrauchern. Keine Rechtsberatung.</li>
+</ul>
+</article>
+</div>
+<div class="deck__controls" hidden>
+<button class="deck__btn" type="button" data-dir="-1" aria-controls="deck-track">← Zurück</button>
+<div class="deck__middle"><div class="deck__dots" role="group" aria-label="Folie wählen"></div><p class="deck__status" role="status" aria-live="polite"></p></div>
+<button class="deck__btn" type="button" data-dir="1" aria-controls="deck-track">Weiter →</button>
+</div>
+</section>
 
 <section aria-labelledby="ausgangslage">
 <h2 id="ausgangslage">Ausgangslage und Alleinstellungsmerkmal</h2>
@@ -353,5 +437,16 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);font-
 <a href="/impressum">Impressum und Datenschutz</a> · <a href="/ressourcen">Ressourcen</a>
 </footer>
 </main>
+<script>
+(()=>{const t=document.getElementById('deck-track');if(!t)return;const s=[...t.querySelectorAll('.slide')];const c=document.querySelector('.deck__controls');const prev=c.querySelector('[data-dir="-1"]');const next=c.querySelector('[data-dir="1"]');const box=c.querySelector('.deck__dots');const st=c.querySelector('.deck__status');const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');let cur=-1;
+const dots=s.map((_,i)=>{const b=document.createElement('button');b.type='button';b.className='deck__dot';b.setAttribute('aria-label','Folie '+(i+1));b.setAttribute('aria-controls','deck-track');b.addEventListener('click',()=>go(i));box.appendChild(b);return b});
+function go(i){i=Math.max(0,Math.min(s.length-1,i));t.scrollTo({left:i*t.clientWidth,behavior:reduce.matches?'auto':'smooth'})}
+function update(){const i=Math.max(0,Math.min(s.length-1,Math.round(t.scrollLeft/t.clientWidth)));if(i===cur)return;cur=i;prev.disabled=i===0;next.disabled=i===s.length-1;dots.forEach((d,k)=>d.setAttribute('aria-current',k===i?'true':'false'));st.textContent='Folie '+(i+1)+' von '+s.length}
+let r=0;t.addEventListener('scroll',()=>{cancelAnimationFrame(r);r=requestAnimationFrame(update)},{passive:true});
+prev.addEventListener('click',()=>go(cur-1));next.addEventListener('click',()=>go(cur+1));
+t.addEventListener('keydown',e=>{const k={ArrowRight:cur+1,ArrowLeft:cur-1,Home:0,End:s.length-1}[e.key];if(k!==undefined){e.preventDefault();go(k)}});
+window.addEventListener('resize',()=>{t.scrollTo({left:cur*t.clientWidth,behavior:'auto'})});
+c.hidden=false;update()})();
+</script>
 </body>
 </html>
