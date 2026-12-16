@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import './Ressourcen.css'
 
 type ResourceItem = {
@@ -145,6 +145,22 @@ const resourceGroups: ResourceGroup[] = [
   },
 ]
 
+const quickLinks = [
+  { label: 'Cybercrime', group: 'Cybercrime und Phishing' },
+  { label: 'Prompting', group: 'Praxisdemos', item: '/ressourcen/ki-methoden.html' },
+  { label: 'ERP & SAP', group: 'ERP' },
+  { label: 'Ethics', group: 'Ethics' },
+  { label: 'Business', group: 'Business' },
+  { label: 'Science', group: 'Science' },
+  { label: 'Tools', group: 'Tools' },
+  { label: 'Praxisdemos', group: 'Praxisdemos' },
+  { label: 'Veröffentlichungen', group: 'Eigene Veröffentlichungen' },
+] as const
+
+const researchGroups = ['Cybercrime und Phishing', 'Eigene Veröffentlichungen', 'Praxisdemos']
+const groupSection = (group: string) => researchGroups.includes(group) ? 'Recherche- und Arbeitsergebnisse' : 'Allgemeine Ressourcen'
+const groupAnchor = (group: string) => `resource-topic-${resourceGroups.findIndex(item => item.title === group)}`
+
 const groupTitles = ['Alle', ...resourceGroups.map((group) => group.title)]
 const totalResourceCount = resourceGroups.reduce((sum, group) => sum + group.items.length, 0)
 
@@ -152,9 +168,27 @@ export default function Ressourcen() {
   const [query, setQuery] = useState('')
   const [selectedGroup, setSelectedGroup] = useState('Alle')
   const [expanded, setExpanded] = useState<Record<string, boolean>>({})
+  const [scrollTarget, setScrollTarget] = useState<string | null>(null)
   const filtering = query.trim() !== '' || selectedGroup !== 'Alle'
   const isExpanded = (key: string) => expanded[key] ?? filtering
   const toggle = (key: string) => setExpanded(previous => ({ ...previous, [key]: !(previous[key] ?? filtering) }))
+
+  const jumpTo = (group: string, item?: string) => {
+    setQuery('')
+    setSelectedGroup('Alle')
+    setExpanded(previous => ({ ...previous, [groupSection(group)]: true, [group]: true }))
+    setScrollTarget(item ? 'resource-prompting' : groupAnchor(group))
+  }
+
+  useEffect(() => {
+    if (!scrollTarget) return
+    const target = document.getElementById(scrollTarget)
+    if (target) {
+      target.focus({ preventScroll: true })
+      target.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
+    }
+    setScrollTarget(null)
+  }, [scrollTarget])
 
   const filteredGroups = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase()
@@ -202,6 +236,17 @@ export default function Ressourcen() {
         </div>
       </section>
 
+      <nav className="container ressourcen-quicknav" aria-label="Schnellzugriff auf Ressourcen">
+        <p className="section-label">Direkt zu den Themen</p>
+        <div className="ressourcen-quicknav__links">
+          {quickLinks.map(link => (
+            <button type="button" className="ressourcen-quicknav__button" key={link.label} onClick={() => jumpTo(link.group, 'item' in link ? link.item : undefined)}>
+              {link.label} <span aria-hidden="true">↓</span>
+            </button>
+          ))}
+        </div>
+      </nav>
+
       <div className="container"><div className="divider" /></div>
 
       <section className="ressourcen-section ressourcen-section--last">
@@ -241,8 +286,8 @@ export default function Ressourcen() {
 
             <div className="resource-groups">
               {[
-                { title: 'Allgemeine Ressourcen', description: 'Hier finden Sie thematisch geordnete Lernmaterialien, Arbeitsnotizen und weiterführende Ressourcen.', groups: filteredGroups.filter(group => !['Cybercrime und Phishing', 'Eigene Veröffentlichungen', 'Praxisdemos'].includes(group.title)) },
-                { title: 'Recherche- und Arbeitsergebnisse', description: 'Hier finden Sie dokumentierte Recherchen, eigene Veröffentlichungen und praktische Beispiele.', groups: filteredGroups.filter(group => ['Cybercrime und Phishing', 'Eigene Veröffentlichungen', 'Praxisdemos'].includes(group.title)) },
+                { title: 'Allgemeine Ressourcen', description: 'Hier finden Sie thematisch geordnete Lernmaterialien, Arbeitsnotizen und weiterführende Ressourcen.', groups: filteredGroups.filter(group => !researchGroups.includes(group.title)) },
+                { title: 'Recherche- und Arbeitsergebnisse', description: 'Hier finden Sie dokumentierte Recherchen, eigene Veröffentlichungen und praktische Beispiele.', groups: filteredGroups.filter(group => researchGroups.includes(group.title)) },
               ].filter(section => section.groups.length > 0).map(section => (
                 <section key={section.title} className="resource-groups resource-category" aria-label={section.title}>
                   <h2 className="resource-accordion-heading">
@@ -255,7 +300,7 @@ export default function Ressourcen() {
                     {section.groups.map((group) => {
                       const groupId = `resource-group-${resourceGroups.findIndex(item => item.title === group.title)}`
                       return (
-                        <section className="resource-group" key={group.title}>
+                        <section className="resource-group" key={group.title} id={groupAnchor(group.title)} tabIndex={-1}>
                           <div className="resource-group__header">
                             <div>
                               <p className="resource-group__count">{group.items.length} direkt verlinkt</p>
@@ -270,7 +315,7 @@ export default function Ressourcen() {
                           <ul className="resource-page-list" id={groupId} hidden={!isExpanded(group.title)}>
                             {group.items.map((item) => (
                               <li key={`${group.title}-${item.title}`}>
-                                <a href={item.url} target="_blank" rel="noopener noreferrer">
+                                <a id={item.url === '/ressourcen/ki-methoden.html' ? 'resource-prompting' : undefined} href={item.url} target="_blank" rel="noopener noreferrer">
                                   <span>{item.title}</span>
                                   {item.description && <p className="resource-page-list__description">{item.description}</p>}
                                   <small>{item.linkLabel ?? 'Direktlink öffnen ↗'}</small>
