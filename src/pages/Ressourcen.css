@@ -344,3 +344,52 @@
 
 .resource-groups > section > h2 { margin: 0; font-size: var(--text-3xl); }
 @media (min-width: 901px) { .ressourcen-controls { grid-template-columns: 1fr minmax(150px, 190px); } }
+
+
+/* Collapsible resources: keep descriptions visible and honor the hidden attribute. */
+.resource-category {
+  border: 1px solid var(--color-border);
+  padding: var(--space-5);
+  gap: var(--space-3);
+}
+.resource-category-description {
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: var(--leading-relaxed);
+}
+.resource-category-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-top: var(--space-3);
+}
+.resource-category-content[hidden],
+.resource-page-list[hidden] {
+  display: none;
+}
+.resource-accordion-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: 44px;
+  padding: var(--space-1) 0;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.resource-accordion-toggle:hover { color: var(--color-accent); }
+.resource-accordion-toggle:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+.resource-chevron { flex-shrink: 0; font-size: 1.4em; line-height: 1; }
+.resource-group__header { grid-template-columns: 1fr; gap: var(--space-2); }
+@media (max-width: 480px) {
+  .resource-category { padding: var(--space-3); }
+  .resource-group__header { padding: var(--space-4); }
+}
