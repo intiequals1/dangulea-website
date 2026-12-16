@@ -13,6 +13,7 @@ const routes = [
   { path: '/news', title: `News · ${NAME}` },
   { path: '/aktuelle-themen', title: `Aktuelle Themen · ${NAME}` },
   { path: '/ressourcen', title: `Ressourcen · ${NAME}` },
+  { path: '/ressourcen/ki-methoden.html', title: `KI-Methoden im Arbeitsalltag · ${NAME}`, pageDescription: 'Interaktiver, anbieterunabhängiger Methodenassistent: CO-STAR, CLEAR und weitere Prompting-Methoden mit kopierbaren Beispielen und Quellen.' },
   { path: '/ressourcen/chatgpt-gespraech-als-html.html', title: `ChatGPT-Gespräche als HTML sichern · ${NAME}`, pageDescription: 'Praxisdemo zur KI-gestützten Archivierung von ChatGPT-Gesprächen mit Prompts, Grafiken, Vorschau und HTML-Download.' },
   {
     path: '/ressourcen/wissensinfrastruktur',

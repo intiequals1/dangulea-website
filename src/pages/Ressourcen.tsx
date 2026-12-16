@@ -35,8 +35,14 @@ const resourceGroups: ResourceGroup[] = [
   },
   {
     title: 'Praxisdemos',
-    description: 'Nachvollziehbare Beispiele für KI-gestützte Dokumentation und portable Wissensartefakte.',
+    description: 'Nachvollziehbare Beispiele für KI-gestützte Dokumentation, praktische KI-Kompetenz und portable Wissensartefakte.',
     items: [
+      {
+        title: 'KI-Methoden im Arbeitsalltag – interaktiver Methodenassistent',
+        url: '/ressourcen/ki-methoden.html',
+        description: 'Sieben Frameworks neben und einschließlich CO-STAR, zehn kopierbare Beispielprompts, interaktive Methodenauswahl, CLEAR und fünf grundlegende Schritte zur KI- und Informationskompetenz. Ohne KI-API oder zusätzliche Anmeldung.',
+        linkLabel: 'Methodenassistent öffnen',
+      },
       {
         title: 'ChatGPT-Gespräche als HTML sichern',
         url: '/ressourcen/chatgpt-gespraech-als-html.html',
