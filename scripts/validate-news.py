@@ -102,6 +102,7 @@ def check_page(html, article):
         require(ld.get(key) == value, f'Falsches JSON-LD: {key}')
     text = ' '.join(''.join(page.text).split())
     require('Diese Website ist noch im Aufbau.' in text, 'Hinweis zum Entwicklungsstand fehlt')
+    require('Arbeitsweise und KI-Einsatz' in text, 'Transparenzhinweis zur Arbeitsweise fehlt')
     require(sorted(page.pocs) == ['autonomous', 'persistent'], 'PoC-Hinweis fehlt: Artikel oder dauerhafte Kennzeichnung')
     for value in ['title', 'summary', 'review', 'limits']:
         require(DISCLOSURE[value] in text, f'PoC-Erklärung fehlt: {value}')
@@ -188,7 +189,11 @@ def main():
     require(manifest == expected, 'Veröffentlichtes Manifest gehört nicht zum geprüften Build')
     for route in ['/', '/person', '/projekte', '/news', '/aktuelle-themen', '/ressourcen', '/impressum']:
         path = route if args.base_url or route == '/' else route + '.html'
-        require('Diese Website ist noch im Aufbau.' in read(path, 'text/html').decode(), f'Aufbauhinweis fehlt auf {route}')
+        html = read(path, 'text/html').decode()
+        require('Diese Website ist noch im Aufbau.' in html, f'Aufbauhinweis fehlt auf {route}')
+        require('href="/impressum#arbeitsweise"' in html and 'Arbeitsweise und KI-Einsatz' in html, f'Transparenzhinweis zur Arbeitsweise fehlt auf {route}')
+        if route == '/impressum':
+            require('id="arbeitsweise"' in html, 'Ziel des Transparenzhinweises fehlt im Impressum')
     # Check the resource itself, not just the news manifest or successful deployment.
     methods_path = '/ressourcen/ki-methoden.html'
     methods = Page(read(methods_path, 'text/html').decode())
