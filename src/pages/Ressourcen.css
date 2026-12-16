@@ -266,7 +266,7 @@
   border-bottom: 1px solid var(--color-border);
 }
 
-.resource-group__header h2 {
+.resource-group__header h3 {
   font-size: var(--text-2xl);
   margin: 0;
 }
@@ -341,3 +341,6 @@
     grid-template-columns: 1fr;
   }
 }
+
+.resource-groups > section > h2 { margin: 0; font-size: var(--text-3xl); }
+@media (min-width: 901px) { .ressourcen-controls { grid-template-columns: 1fr minmax(150px, 190px); } }
