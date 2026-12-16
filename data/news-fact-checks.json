@@ -36098,6 +36098,968 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-16-1",
+      "contentHash": "58aedfc08ccce58eee6c8e66aa5a39cd31d31a3ab28f852083ba56bdd2a1caa5",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-16T09:11:07.865576+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Es handelt sich ausschließlich um Hersteller- und Kundenaussagen; daraus folgt kein unabhängiger Nachweis geringerer Komplexität oder bereits produktiv eingesetzter autonomer KI-Prozesse."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "SAP meldet ERP-Umstieg mit Stammdaten und 26 angebundenen Anwendungen",
+              "verdict": "supported",
+              "reason": "SAP beschreibt ERP-Upgrade, MDG und 26 angebundene Geschäftsanwendungen im Projektbericht.",
+              "sourceUrls": [
+                "https://news.sap.com/mena/2026/12/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "SAP berichtet in einer am 14. Dezember veröffentlichten Mitteilung über den Produktivstart von RAK Ceramics auf SAP S/4HANA 2025 unter RISE with SAP.",
+              "verdict": "supported",
+              "reason": "SAP-Seitenkopf nennt 14. Dezember; CEO-Zitat nennt S/4HANA 2025 unter RISE und erfolgten Go-live.",
+              "sourceUrls": [
+                "https://news.sap.com/mena/2026/12/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Nach Herstellerangaben wechselten neun Einheiten in fünf Ländern von einem ERP-Release von 2019 auf eine von SAP verwaltete Private Cloud.",
+              "verdict": "supported",
+              "reason": "Originalabsatz nennt neun Einheiten, fünf Länder, 2019 auf 2025 und SAP-managed private cloud.",
+              "sourceUrls": [
+                "https://news.sap.com/mena/2026/12/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Zum Projekt gehörten SAP Master Data Governance, die Anbindung von 26 Geschäftsanwendungen über SAP Integration Suite und die Systemüberwachung mit Cloud ALM.",
+              "verdict": "supported",
+              "reason": "Projektabsätze nennen ausdrücklich 26 Anwendungen über Integration Suite, Cloud ALM und MDG-Migration.",
+              "sourceUrls": [
+                "https://news.sap.com/mena/2026/12/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SAP · ERP-TRANSFORMATION",
+              "verdict": "supported",
+              "reason": "SAP berichtet über ERP-Transformation; Kategorie behauptet keine neue Produktfreigabe.",
+              "sourceUrls": [
+                "https://news.sap.com/mena/2026/12/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "SAP meldet ERP-Umstieg mit 26 angebundenen Anwendungen",
+              "verdict": "supported",
+              "reason": "Kurztitel bewahrt Zuschreibung und nennt die im Projektbericht belegten 26 Integrationen.",
+              "sourceUrls": [
+                "https://news.sap.com/mena/2026/12/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zum gemeldeten ERP-Umstieg von RAK Ceramics und seinen Integrationen",
+              "verdict": "supported",
+              "reason": "Zahnradsymbol illustriert den berichteten ERP-Umstieg, keine garantierten Effizienzgewinne.",
+              "sourceUrls": [
+                "https://news.sap.com/mena/2026/12/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-16T09:15:20.259984+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Es handelt sich ausschließlich um Hersteller- und Kundenaussagen; daraus folgt kein unabhängiger Nachweis geringerer Komplexität oder bereits produktiv eingesetzter autonomer KI-Prozesse."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "SAP meldet ERP-Umstieg mit Stammdaten und 26 angebundenen Anwendungen",
+              "verdict": "supported",
+              "reason": "Kundenoriginal bestätigt Projektumfang, ist aber dieselbe gemeinsame Mitteilung und keine unabhängige Prüfung.",
+              "sourceUrls": [
+                "https://news.sap.com/mena/2026/12/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/",
+                "https://corporate.rakceramics.com/fin_news/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "SAP berichtet in einer am 14. Dezember veröffentlichten Mitteilung über den Produktivstart von RAK Ceramics auf SAP S/4HANA 2025 unter RISE with SAP.",
+              "verdict": "supported",
+              "reason": "SAP veröffentlicht am 14. Dezember mit Textdateline 11. Dezember; Kundenfassung trägt 10. Dezember. Finaler Text benennt SAP-Veröffentlichung, kein exaktes technisches Go-live-Datum.",
+              "sourceUrls": [
+                "https://news.sap.com/mena/2026/12/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/",
+                "https://corporate.rakceramics.com/fin_news/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Nach Herstellerangaben wechselten neun Einheiten in fünf Ländern von einem ERP-Release von 2019 auf eine von SAP verwaltete Private Cloud.",
+              "verdict": "supported",
+              "reason": "Beide Originalfassungen nennen neun Einheiten in fünf Ländern; keine konzernweite Migration aller Einheiten daraus abgeleitet.",
+              "sourceUrls": [
+                "https://news.sap.com/mena/2026/12/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/",
+                "https://corporate.rakceramics.com/fin_news/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Zum Projekt gehörten SAP Master Data Governance, die Anbindung von 26 Geschäftsanwendungen über SAP Integration Suite und die Systemüberwachung mit Cloud ALM.",
+              "verdict": "supported",
+              "reason": "Kundenfassung nennt ebenfalls 26 Anwendungen, MDG und ALM. Marketing zu künftiger KI ist kein bereits produktiver autonomer Betrieb.",
+              "sourceUrls": [
+                "https://news.sap.com/mena/2026/12/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/",
+                "https://corporate.rakceramics.com/fin_news/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SAP · ERP-TRANSFORMATION",
+              "verdict": "supported",
+              "reason": "Kategorie bleibt beim ERP-Projekt, nicht bei einer Sicherheitszertifizierung.",
+              "sourceUrls": [
+                "https://news.sap.com/mena/2026/12/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/",
+                "https://corporate.rakceramics.com/fin_news/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "SAP meldet ERP-Umstieg mit 26 angebundenen Anwendungen",
+              "verdict": "supported",
+              "reason": "26 angebundene Anwendungen sind Projektumfang, kein gemessener Geschäftsnutzen.",
+              "sourceUrls": [
+                "https://news.sap.com/mena/2026/12/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/",
+                "https://corporate.rakceramics.com/fin_news/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zum gemeldeten ERP-Umstieg von RAK Ceramics und seinen Integrationen",
+              "verdict": "supported",
+              "reason": "Alttext schildert Illustration; keine unabhängig geprüfte Vereinfachung behauptet.",
+              "sourceUrls": [
+                "https://news.sap.com/mena/2026/12/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/",
+                "https://corporate.rakceramics.com/fin_news/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"RAK Ceramics\" \"S/4HANA 2025\" \"26\" December 2026",
+              "finding": "Tatsächlich geöffnete Kundenmitteilung nennt ebenfalls neun Einheiten, fünf Länder und 26 Anwendungen. Textgleichheit und gemeinsame Zitate zeigen Quellenabhängigkeit; Kundenfassung ist keine unabhängige Replikation.",
+              "sourceUrls": [
+                "https://news.sap.com/mena/2026/12/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/",
+                "https://corporate.rakceramics.com/fin_news/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/"
+              ]
+            },
+            {
+              "query": "\"RAK Ceramics\" \"RISE\" \"December 2026\" \"go live\" problems",
+              "finding": "Suche nach Problemen findet überwiegend Wiederveröffentlichungen derselben Mitteilung, keine belastbare unabhängige Projektprüfung. Unterschiedliche Kommunikationsdaten 10./11./14. Dezember geprüft. Finaler Text trennt SAP-Veröffentlichung von Textdateline und übernimmt keine Nutzen- oder autonome-KI-Garantie.",
+              "sourceUrls": [
+                "https://news.sap.com/mena/2026/12/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/",
+                "https://corporate.rakceramics.com/fin_news/rak-ceramics-goes-live-on-rise-with-sap-marking-a-major-erp-milestone/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "SAP-Seitenkopf 14. Dezember, Dateline 11. Dezember; Kundenfassung 10. Dezember. Neun Einheiten, fünf Länder, 26 Anwendungen und Releases 2019/2025 stimmen überein.",
+            "scopeAndQualifications": "Produktivstart nach Hersteller-/Kundenaussagen; keine unabhängig gemessene Komplexitätsreduktion oder schon produktive autonome KI behauptet.",
+            "sourceIndependence": "SAP und RAK sind beteiligte Parteien und geben dieselbe Mitteilung wieder; kein unabhängiger Nachweis.",
+            "contradictions": "Kommunikationsdaten unterscheiden sich; Text behauptet nur das SAP-Veröffentlichungsdatum, nicht einen auf den Tag festgestellten technischen Go-live. Keine offene Tatsachenbehauptung zum Nutzen übernommen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-2",
+      "contentHash": "350fd68966701fce940fd6c159f8cb44cdecfa4c100c0db2c6ec4c7c48f4a042",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-16T09:11:07.865576+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die veröffentlichten Vergleiche stammen vom beteiligten Forschungsteam und belegen keine allgemeine Überlegenheit auf beliebigen ERP-Daten."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "NVIDIA verknüpft Tabellenmodelle mit sprachlichem Fachkontext",
+              "verdict": "supported",
+              "reason": "NVIDIA-Blog beschreibt Kombination von Tabellenencoder und sprachlichem Fachkontext.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+                "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "NVIDIA erläutert in einem Beitrag vom 15. Dezember Kumo-Labs Tabular Language Prediction als Forschungsmodell für tabellarische Klassifikation.",
+              "verdict": "supported",
+              "reason": "Blogkopf nennt 15. Dezember 2026 und bezeichnet TLP als research model für tabellarische Vorhersagen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+                "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Es verbindet den Tabellenencoder Kumo Tabular mit Nemotron 3 Nano und verarbeitet neben Beispieldaten Beschreibungen der Tabelle, ihrer Spalten und der Vorhersageaufgabe.",
+              "verdict": "supported",
+              "reason": "Architekturabschnitt nennt KumoTabular, Nemotron 3 Nano und Textbeschreibungen von Tabelle, Spalten und Aufgabe.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+                "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut Beitrag ist das Modell nur für Klassifikation mit bis zu zehn Zielklassen trainiert; die Hauptversuche enthielten mindestens ein Beispiel jeder Klasse im Tabellenkontext.",
+              "verdict": "supported",
+              "reason": "Limitations nennt classification only, bis zehn Klassen und mindestens ein Beispiel jeder Klasse im Training und in Hauptversuchen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+                "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "NVIDIA · TABELLENMODELLE",
+              "verdict": "supported",
+              "reason": "NVIDIA ist Autor; Thema sind Tabellenmodelle.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+                "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "NVIDIA verbindet Tabellenmodelle mit sprachlichem Fachkontext",
+              "verdict": "supported",
+              "reason": "Kurztitel fasst zusätzliche Textmodalität zusammen, keine universelle Überlegenheit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+                "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu Kumo-Labs TLP und beschreibendem Fachkontext für Tabellendaten",
+              "verdict": "supported",
+              "reason": "Dokumentmotiv illustriert Fachkontext und Tabellendaten, keine Erfolgsquote.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+                "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-16T09:15:20.259984+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die veröffentlichten Vergleiche stammen vom beteiligten Forschungsteam und belegen keine allgemeine Überlegenheit auf beliebigen ERP-Daten."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "NVIDIA verknüpft Tabellenmodelle mit sprachlichem Fachkontext",
+              "verdict": "supported",
+              "reason": "Keine Übertragung des Basis-Kumo-Modells mit anderen Aufgaben auf TLP: dieses Modell ist für Klassifikation trainiert.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+                "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "NVIDIA erläutert in einem Beitrag vom 15. Dezember Kumo-Labs Tabular Language Prediction als Forschungsmodell für tabellarische Klassifikation.",
+              "verdict": "supported",
+              "reason": "15. Dezember ist Beitrag, nicht erfundener erstmaliger Modell-Release; Modellkarte verweist auf ältere Arbeiten.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+                "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Es verbindet den Tabellenencoder Kumo Tabular mit Nemotron 3 Nano und verarbeitet neben Beispieldaten Beschreibungen der Tabelle, ihrer Spalten und der Vorhersageaufgabe.",
+              "verdict": "supported",
+              "reason": "Modellkarte bestätigt beide Komponenten; Tabellen werden nicht bloß vollständig als Text serialisiert, sondern vom Encoder verarbeitet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+                "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut Beitrag ist das Modell nur für Klassifikation mit bis zu zehn Zielklassen trainiert; die Hauptversuche enthielten mindestens ein Beispiel jeder Klasse im Tabellenkontext.",
+              "verdict": "supported",
+              "reason": "Zehn Trainingsklassen und bis acht Klassen im genannten Benchmark sind verschiedene Grenzen, kein Widerspruch; ungezeigte Klassen nur Forschungsfall.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+                "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "NVIDIA · TABELLENMODELLE",
+              "verdict": "supported",
+              "reason": "Hosting auf Hugging Face ist keine unabhängige Bestätigung der NVIDIA-Ergebnisse.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+                "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "NVIDIA verbindet Tabellenmodelle mit sprachlichem Fachkontext",
+              "verdict": "supported",
+              "reason": "Titel verspricht weder geringere Kosten noch allgemeinen Genauigkeitsgewinn auf ERP-Daten.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+                "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu Kumo-Labs TLP und beschreibendem Fachkontext für Tabellendaten",
+              "verdict": "supported",
+              "reason": "Alttext stellt Modalitäten dar; keine garantierte Prognosequalität.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+                "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Kumo-Labs\" \"classification\" \"10\" \"license\"",
+              "finding": "Original Limitations und Modellkarte erneut gelesen: nur Klassifikation bis zehn Zielklassen; OpenMDW 1.1 gilt für Tabellenkomponenten, Nemotron-Anteile haben eigene Lizenz. Finaler Text trennt die Lizenzbedingungen und behauptet keine pauschale Komplettlizenz.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+                "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+              ]
+            },
+            {
+              "query": "\"Kumo-Labs\" \"Tabular Language\" \"limitations\" benchmark",
+              "finding": "Benchmark stammt vom beteiligten Team, nutzt 31 Tabellen bis acht Klassen; mindestens ein Beispiel je Klasse in Hauptresultaten. Älteres Kumo Tabular mit anderen Fähigkeiten ist nicht mit TLP gleichzusetzen. Keine unabhängige Replikation oder universelle ERP-Überlegenheit gefunden oder behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+                "https://huggingface.co/nvidia/Kumo-Labs-Tabular-Language-Predictor"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "15. Dezember als Blogdatum, bis zehn Trainingsklassen, mindestens ein Klassenbeispiel. Acht Benchmarkklassen sind eine andere Bezugsgröße.",
+            "scopeAndQualifications": "Forschungsmodell für Klassifikation mit notwendigen Textbeschreibungen; keine Garantie für beliebige Tabellen oder unbekannte Klassen.",
+            "sourceIndependence": "NVIDIA-Blog und Modellkarte sind dieselbe Anbieterquelle, keine unabhängigen Experimente.",
+            "contradictions": "Modellkarten-Lizenzen begrenzen pauschale Open-Source-Aussagen; Text nennt getrennte Komponentenbedingungen. Keine Verwechslung mit Fähigkeiten des Basismodells."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-3",
+      "contentHash": "bfbb0f0f01cb90b4d0ab3e5cec1ccb112524b57507de565ef03c1817dd7a9dc8",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-16T09:11:07.865576+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Ergebnisse stammen vom Forschungsteam; sie sind keine unabhängig bestätigte Garantie besserer Vorhersagen im eigenen Betrieb."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "IBM untersucht gezieltes Training gegen Schwächen bei fehlenden Tabellenwerten",
+              "verdict": "supported",
+              "reason": "IBM beschreibt gezieltes synthetisches Training und eine untersuchte Schwäche bei informativen Fehlstellen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/rad-tfm",
+                "https://arxiv.org/abs/2611.10230v1"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "IBM Research beschreibt am 15. Dezember RAD-TFM als Verfahren, das synthetische Trainingsaufgaben an Modellschwächen und eine Zieldomäne anpasst.",
+              "verdict": "supported",
+              "reason": "IBM-Blog datiert 15. Dezember; RAD-TFM richtet synthetische Generatorverteilungen an Modell und Domäne aus.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/rad-tfm",
+                "https://arxiv.org/abs/2611.10230v1"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Eine Suche gewichtet Aufgaben stärker, bei denen andere Lernverfahren bessere Vorhersagen liefern, und begrenzt zugleich die Abweichung von einer relevanten Referenzverteilung.",
+              "verdict": "supported",
+              "reason": "Methodenabschnitte erklären empirischen optimality gap relativ zu starken Lernverfahren sowie begrenzte Abweichung von Referenzverteilung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/rad-tfm",
+                "https://arxiv.org/abs/2611.10230v1"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "In ergänzenden Experimenten mit Kumo Tabular untersuchte das Team insbesondere fehlende Werte, deren Auftreten vom zugrunde liegenden Wert abhängt.",
+              "verdict": "supported",
+              "reason": "Abschnitt zu späteren Kumo-Experimenten nennt explizit fehlende Werte, deren Wahrscheinlichkeit von ihrem Wert abhängt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/rad-tfm",
+                "https://arxiv.org/abs/2611.10230v1"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "IBM · DATENQUALITÄT",
+              "verdict": "supported",
+              "reason": "IBM Research ist Autor; Datenqualität ist sachlicher Schwerpunkt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/rad-tfm",
+                "https://arxiv.org/abs/2611.10230v1"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "IBM untersucht Modellschwächen bei fehlenden Tabellenwerten",
+              "verdict": "supported",
+              "reason": "Kurztitel formuliert Forschung als Untersuchung, keine garantierte Reparatur.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/rad-tfm",
+                "https://arxiv.org/abs/2611.10230v1"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu RAD-TFM und informativen Fehlstellen in tabellarischen Daten",
+              "verdict": "supported",
+              "reason": "Dokumentmotiv illustriert informative Fehlstellen in Tabellen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/rad-tfm",
+                "https://arxiv.org/abs/2611.10230v1"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-16T09:15:20.259984+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Ergebnisse stammen vom Forschungsteam; sie sind keine unabhängig bestätigte Garantie besserer Vorhersagen im eigenen Betrieb."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "IBM untersucht gezieltes Training gegen Schwächen bei fehlenden Tabellenwerten",
+              "verdict": "supported",
+              "reason": "Kein allgemeines Heilen jeder Art fehlender Daten behauptet; kontrollierte value-dependent missingness ist spezifischer.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/rad-tfm",
+                "https://arxiv.org/abs/2611.10230v1"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "IBM Research beschreibt am 15. Dezember RAD-TFM als Verfahren, das synthetische Trainingsaufgaben an Modellschwächen und eine Zieldomäne anpasst.",
+              "verdict": "supported",
+              "reason": "Preprint vom 6. November enthält ursprüngliche TabPFN-/TabICL-Arbeit, Blog vom 15. Dezember ergänzt spätere Kumo-Experimente.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/rad-tfm",
+                "https://arxiv.org/abs/2611.10230v1"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Eine Suche gewichtet Aufgaben stärker, bei denen andere Lernverfahren bessere Vorhersagen liefern, und begrenzt zugleich die Abweichung von einer relevanten Referenzverteilung.",
+              "verdict": "supported",
+              "reason": "Optimality gap wird als untere Schranke mit Baselines geschätzt; kein Zugriff auf exakten Bayes-Oracle oder alle realen Verteilungen behauptet.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/rad-tfm",
+                "https://arxiv.org/abs/2611.10230v1"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "In ergänzenden Experimenten mit Kumo Tabular untersuchte das Team insbesondere fehlende Werte, deren Auftreten vom zugrunde liegenden Wert abhängt.",
+              "verdict": "supported",
+              "reason": "Blog trennt synthetische Tests, künstliche Fehlstellen in realen Daten und natürlich fehlende Daten; deren mittlere Gewinne sind nur modest.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/rad-tfm",
+                "https://arxiv.org/abs/2611.10230v1"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "IBM · DATENQUALITÄT",
+              "verdict": "supported",
+              "reason": "IBM-Paper und IBM-Blog stammen vom beteiligten Team, kein unabhängiger Nachweis.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/rad-tfm",
+                "https://arxiv.org/abs/2611.10230v1"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "IBM untersucht Modellschwächen bei fehlenden Tabellenwerten",
+              "verdict": "supported",
+              "reason": "Kurztitel bleibt bei Modellschwächen, ohne universelle Überlegenheit zu versprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/rad-tfm",
+                "https://arxiv.org/abs/2611.10230v1"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu RAD-TFM und informativen Fehlstellen in tabellarischen Daten",
+              "verdict": "supported",
+              "reason": "Alttext nennt informative Fehlstellen, nicht einen nachgewiesenen Erfolg auf allen Unternehmensdaten.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/rad-tfm",
+                "https://arxiv.org/abs/2611.10230v1"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"RAD-TFM\" \"Kumo\" \"missingness\" limitations",
+              "finding": "Original-Blog erneut vollständig gelesen: Kumo-Erweiterung nach Paper, value-dependent missingness kontrolliert isoliert. Übertragbarkeit begrenzt; auf natürlich unvollständigen Daten mittlere AUC-Gewinne modest. Sekundärberichte übernehmen große synthetische Gewinnzahlen, die final nicht als allgemeines Ergebnis erscheinen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/rad-tfm",
+                "https://arxiv.org/abs/2611.10230v1"
+              ]
+            },
+            {
+              "query": "\"RAD-TFM\" \"November\" \"2026\" \"real\" data",
+              "finding": "Original-Preprint v1 tatsächlich geöffnet: eingereicht 6. November, ursprüngliche Ergebnisse TabPFN V2/TabICL V2. Blog-Limitations erklärt, dass nicht-temporale Generatoren fehlende zeitliche Struktur nicht ersetzen. Finaler Text trennt ältere Studie, spätere Experimente und Generatorgrenze.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ibm-research/rad-tfm",
+                "https://arxiv.org/abs/2611.10230v1"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "15. Dezember Blog, 6. November Preprint; keine synthetischen Gewinnraten auf natürliche Daten übertragen.",
+            "scopeAndQualifications": "Erfolg hängt von darstellbaren Mustern der Generatorfamilie ab; fehlende Werte können informativ sein, müssen es nicht immer sein.",
+            "sourceIndependence": "IBM ist Entwickler und Evaluator, arXiv-Hosting ist keine unabhängige Replikation.",
+            "contradictions": "Kumo-Experimente stehen nicht im ursprünglichen Abstract, werden im Blog ausdrücklich als später bezeichnet. Text trennt dies; keine widersprüchliche Zuschreibung an November-Paper."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-4",
+      "contentHash": "a4d5d44ce1c1e7a540af3d732dbfa0106ef53ae44a30a6d5e86d8ba23cdb6846",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-16T09:11:07.865576+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Originalübersicht beschreibt den Testaufbau; sie belegt weder die Zuverlässigkeit eines bestimmten Agenten noch eine unabhängige Prüfung beliebiger realer Dokumente."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Microsoft bewertet Word-Agenten anhand editierbarer Dokumenteigenschaften",
+              "verdict": "supported",
+              "reason": "Microsoft beschreibt WordEval zur Prüfung editierbarer Objektzustände statt allein visueller Ähnlichkeit.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Microsoft beschreibt mit WordEval einen Benchmark für die Bearbeitung strukturierter Word-Dokumente durch KI-Agenten.",
+              "verdict": "supported",
+              "reason": "Originalabstract nennt strukturierte Word-Bearbeitung durch Agenten aus natürlichsprachlichen Anweisungen.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Forschungsübersicht nennt 642 Testfälle, darunter 546 einzelne Bearbeitungsaufgaben und 96 zusammengesetzte Fälle.",
+              "verdict": "supported",
+              "reason": "Releaseumfang in Originalübersicht: 642 Fälle = 546 Atomic und 96 Compositional.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Evaluator vergleicht das erzeugte Dokument mit einer Referenz über deterministische Prüfungen von Word-lesbaren Objekteigenschaften statt allein über Text- oder Bildähnlichkeit.",
+              "verdict": "supported",
+              "reason": "Original erklärt Referenzdokument und deterministische Prüfungen von Word-lesbaren Objekteigenschaften.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "MICROSOFT · AGENTENPRÜFUNG",
+              "verdict": "supported",
+              "reason": "Microsoft ist Autor; Thema Agentenevaluation.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Microsoft prüft Word-Agenten an Dokumenteigenschaften",
+              "verdict": "supported",
+              "reason": "Kurztitel bleibt beim Testprinzip, keine Garantie bestimmter Agenten.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu WordEval und prüfbaren Eigenschaften bearbeiteter Word-Dateien",
+              "verdict": "supported",
+              "reason": "Dokumentsymbol illustriert prüfbare Dateieigenschaften.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-16T09:15:20.259984+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Originalübersicht beschreibt den Testaufbau; sie belegt weder die Zuverlässigkeit eines bestimmten Agenten noch eine unabhängige Prüfung beliebiger realer Dokumente."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Microsoft bewertet Word-Agenten anhand editierbarer Dokumenteigenschaften",
+              "verdict": "supported",
+              "reason": "Benchmark prüft kontrollierte Operationstreue, nicht alle realen Büroprozesse oder jede Nutzeranforderung.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/",
+                "https://github.com/microsoft/WordEval"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Microsoft beschreibt mit WordEval einen Benchmark für die Bearbeitung strukturierter Word-Dokumente durch KI-Agenten.",
+              "verdict": "supported",
+              "reason": "Microsoft-Repository tatsächlich geöffnet bestätigt Word-native object state und Runtimevoraussetzungen; kein Erstveröffentlichungsdatum aus Such-/Crawlerdatum abgeleitet.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/",
+                "https://github.com/microsoft/WordEval"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Forschungsübersicht nennt 642 Testfälle, darunter 546 einzelne Bearbeitungsaufgaben und 96 zusammengesetzte Fälle.",
+              "verdict": "supported",
+              "reason": "546 plus 96 ergibt 642; Forschungsübersicht und Repository stimmen. Abweichende Website-Kacheln im Suchtreffer sind nicht Grundlage der Zahlen.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/",
+                "https://github.com/microsoft/WordEval"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Der Evaluator vergleicht das erzeugte Dokument mit einer Referenz über deterministische Prüfungen von Word-lesbaren Objekteigenschaften statt allein über Text- oder Bildähnlichkeit.",
+              "verdict": "supported",
+              "reason": "Objektprüfungen benötigen Word-Umgebung; Version, Fonts und Sprache können Ergebnisse beeinflussen, nicht allgemeine semantische Wahrheit.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/",
+                "https://github.com/microsoft/WordEval"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "MICROSOFT · AGENTENPRÜFUNG",
+              "verdict": "supported",
+              "reason": "Microsoft-Repo ist zusätzliche Originaldokumentation desselben Teams und keine unabhängige Evaluation.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/",
+                "https://github.com/microsoft/WordEval"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Microsoft prüft Word-Agenten an Dokumenteigenschaften",
+              "verdict": "supported",
+              "reason": "Kurztitel beschreibt Prüfverfahren, nicht eine gemessene Zuverlässigkeit eines bestimmten Agenten.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/",
+                "https://github.com/microsoft/WordEval"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu WordEval und prüfbaren Eigenschaften bearbeiteter Word-Dateien",
+              "verdict": "supported",
+              "reason": "Alttext illustriert Eigenschaften und enthält keine ungesicherte Leistungszahl.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/",
+                "https://github.com/microsoft/WordEval"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"WordEval\" \"642\" \"546\" \"96\"",
+              "finding": "Original-Microsoft-Übersicht und tatsächlich geöffnetes microsoft/WordEval-Repository bestätigen 642 = 546 + 96. Suchtreffer der Projektwebsite enthält intern abweichende Zählkacheln; verwendet werden übereinstimmende Zahlen von Originalabstract und Release-README, nicht Suchsnippet-Kacheln.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/",
+                "https://github.com/microsoft/WordEval"
+              ]
+            },
+            {
+              "query": "\"WordEval\" benchmark limitations reference deterministic Word",
+              "finding": "Gegenrecherche findet kontrolliert konstruierte Fälle und Umgebungsabhängigkeit. README verlangt Windows und aktiviertes Desktop-Word, Version/Fonts/Sprache beeinflussen Ergebnisse. Keine unabhängige Alltagszuverlässigkeit behauptet; unzugängliche Konferenzseite wird nicht als gelesen gewertet.",
+              "sourceUrls": [
+                "https://www.microsoft.com/en-us/research/publication/wordeval-evaluating-word-native-operation-fidelity-in-document-editing/",
+                "https://github.com/microsoft/WordEval"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "642 Gesamtfälle, 546 atomar, 96 kombiniert stimmen in Abstract und Release-README. Kein ungesichertes Erstveröffentlichungsdatum behauptet.",
+            "scopeAndQualifications": "Kontrollierter Benchmark mit Referenzen, keine Zufallsstichprobe realer Dokumente oder universelle Agentenbewertung.",
+            "sourceIndependence": "Microsoft-Forschungsseite und Microsoft-Repository sind Originalquellen desselben Teams; keine unabhängige Replikation.",
+            "contradictions": "Projektwebsite-Suchkacheln zeigen andere Zahlen; zwei direkt gelesene Originalbeschreibungen stimmen. Keine Aussage auf die nicht zugängliche Konferenzseite gestützt."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-5",
+      "contentHash": "ac63d7702323e3f2dd35604330282cd129d07b2e0dfc073233f8eac1f251e1b6",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-16T09:11:07.865576+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Termine und Alternativen stammen vom Anbieter und erfordern vor einer Umstellung Tests der eigenen Datenflüsse, Berechtigungen und Vertragsrechte."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS kündigt Abschaltung von Data Exchange und Firehose-Snowflake-Ziel an",
+              "verdict": "supported",
+              "reason": "AWS kündigt Ende von Data Exchange und Snowflake-Ziel an, nicht Ende des gesamten Firehose-Dienstes.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+                "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html",
+                "https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 15. Dezember das Auslaufen mehrerer Daten- und Integrationsfunktionen angekündigt.",
+              "verdict": "supported",
+              "reason": "Ankündigung trägt 15. Dezember und beschreibt Service-/Feature-Sunset.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+                "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html",
+                "https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Snowflake als Ziel von Amazon Data Firehose steht neuen Kunden ab 14. Januar 2027 nicht mehr offen und entfällt für bestehende Kunden nach dem 15. Dezember 2027.",
+              "verdict": "supported",
+              "reason": "Firehose-Dokumentation nennt neue Kunden ab 14. Januar 2027 und bestehende bis 15. Dezember 2027, danach kein Ziel Snowflake.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+                "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html",
+                "https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "AWS Data Exchange endet am 28. Februar 2028; Amazon Data Firehose selbst bleibt verfügbar.",
+              "verdict": "supported",
+              "reason": "Data-Exchange-Dokumentation nennt 28. Februar 2028; AWS-Ankündigung sagt Firehose remains available.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+                "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html",
+                "https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · DATENINTEGRATION",
+              "verdict": "supported",
+              "reason": "AWS-Datenintegrationsfunktionen sind konkreter Gegenstand.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+                "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html",
+                "https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS setzt Fristen für Data Exchange und Firehose-Snowflake",
+              "verdict": "supported",
+              "reason": "Kurztitel nennt Fristen für Data Exchange und Firehose-Snowflake, keine schon erfolgte Abschaltung.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+                "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html",
+                "https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Kalendersymbol zu den angekündigten Endterminen von AWS-Datenintegrationsangeboten",
+              "verdict": "supported",
+              "reason": "Kalendermotiv illustriert angekündigte Termine, keine zusätzlichen Fristen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+                "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html",
+                "https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-16T09:15:20.259984+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Termine und Alternativen stammen vom Anbieter und erfordern vor einer Umstellung Tests der eigenen Datenflüsse, Berechtigungen und Vertragsrechte."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS kündigt Abschaltung von Data Exchange und Firehose-Snowflake-Ziel an",
+              "verdict": "supported",
+              "reason": "Keine Abschaltung aller Firehose-Funktionen; Snowflake ist ein einzelnes Ziel.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+                "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html",
+                "https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS hat am 15. Dezember das Auslaufen mehrerer Daten- und Integrationsfunktionen angekündigt.",
+              "verdict": "supported",
+              "reason": "Ankündigung ist 15. Dezember 2026; Enddaten liegen 2027 beziehungsweise 2028.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+                "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html",
+                "https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Snowflake als Ziel von Amazon Data Firehose steht neuen Kunden ab 14. Januar 2027 nicht mehr offen und entfällt für bestehende Kunden nach dem 15. Dezember 2027.",
+              "verdict": "supported",
+              "reason": "14. Januar gilt Firehose-Snowflake, nicht 15. Januar der Data-Exchange-Neukundengrenze. Text vermischt beide nicht.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+                "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html",
+                "https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "AWS Data Exchange endet am 28. Februar 2028; Amazon Data Firehose selbst bleibt verfügbar.",
+              "verdict": "supported",
+              "reason": "ADX-Ende 28. Februar 2028, bestehende Datenabos bis dahin; Firehose-Original sagt alle anderen Quellen/Ziele nicht betroffen.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+                "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html",
+                "https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · DATENINTEGRATION",
+              "verdict": "supported",
+              "reason": "Kategorie behauptet keinen vollständigen AWS-Datendienst-Ausfall.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+                "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html",
+                "https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS setzt Fristen für Data Exchange und Firehose-Snowflake",
+              "verdict": "supported",
+              "reason": "Termine sind angekündigter Anbieterplan, keine allgemeine Migration aller Kunden in neues Produkt.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+                "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html",
+                "https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Kalendersymbol zu den angekündigten Endterminen von AWS-Datenintegrationsangeboten",
+              "verdict": "supported",
+              "reason": "Alttext enthält nur Verweis auf angekündigte Endtermine.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+                "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html",
+                "https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"AWS Data Exchange\" \"February 28, 2028\" automatic migration",
+              "finding": "AWS-Originaldokumentation erneut geöffnet und FAQ gelesen: keine automatische Migration zu DaaS; Anbieter müssen Produkte/Angebote neu anlegen, Käufer neu abonnieren und Datenzugriffe ändern. APIs und IaC können nach Enddatum scheitern; exportierte eigene S3-Daten unterliegen Vertragsrechten.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+                "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html",
+                "https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html"
+              ]
+            },
+            {
+              "query": "\"Firehose\" \"Snowflake\" \"January 14, 2027\" \"December 15, 2027\"",
+              "finding": "Firehose-Spezialdokumentation erneut gelesen: 14. Januar 2027 nur neue Snowflake-Zielkunden, nach 15. Dezember 2027 auch Bestandskunden betroffen. Alle anderen Firehose-Quellen/Ziele/Funktionen nicht betroffen. Ankündigung und Spezialdokumentation stimmen über Umfang und Enddatum überein.",
+              "sourceUrls": [
+                "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-service-availability-updates/",
+                "https://docs.aws.amazon.com/data-exchange/latest/userguide/data-exchange-end-of-support.html",
+                "https://docs.aws.amazon.com/firehose/latest/dev/firehose-snowflake-end-of-support.html"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "15. Dezember 2026 Ankündigung; 14. Januar 2027 Firehose-Snowflake neue Kunden, nach 15. Dezember 2027 alle; 28. Februar 2028 ADX-Ende.",
+            "scopeAndQualifications": "Feature- und Dienstende getrennt; Firehose bleibt, DaaS ist kein automatischer Ersatz mit identischer Datenzustellung.",
+            "sourceIndependence": "Alle Terminangaben sind AWS-Originalangaben, keine unabhängig bestätigte erfolgreiche Migration oder Servicegarantie.",
+            "contradictions": "14. Januar Firehose und 15. Januar ADX sind verschiedene Neukundenfristen. Der Text nennt nur erstere und vermischt sie nicht; keine offene Widerspruchsbehauptung."
+          }
+        }
+      ]
     }
   ]
 }
