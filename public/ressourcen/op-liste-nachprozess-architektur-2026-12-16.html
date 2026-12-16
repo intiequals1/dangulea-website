@@ -149,7 +149,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);font-
 <ul>
 <li>Eine Entscheidungstabelle ordnet jedem Status genau einen Nachprozess zu.</li>
 <li>Jeder Nachprozess hat Verantwortliche, Frist, Änderung im System und Abschlussprüfung.</li>
-<li>Beispiel: Anruf „Zahlung erst in sieben Tagen“ führt zu Sperre, verschobenem Eingang in der Liquiditätsvorschau, OP-Auszug und Wiedervorlage.</li>
+<li>Beispiel: Das Treasury eines Kunden verschiebt per Anruf die Zahlung um sieben Tage; das führt zu Sperre, verschobenem Eingang in der eigenen Liquiditätsvorschau, Bestätigung und Wiedervorlage.</li>
 </ul>
 </article>
 <article class="slide" role="group" aria-roledescription="Folie" aria-label="3 von 5">
@@ -190,7 +190,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);font-
 <section aria-labelledby="ausgangslage">
 <h2 id="ausgangslage">Ausgangslage und Alleinstellungsmerkmal</h2>
 <p>Das Debitorenmanagement sieht im ERP-System Beleg, Betrag, Fälligkeit und Mahnstufe. Was Account Management, Sales, Helpdesk oder Buchhaltung mit dem Kunden vereinbart haben, steht verstreut in Notizen, E-Mails oder nur im Gedächtnis einzelner Personen. Die angereicherte OP-Liste holt dieses Wissen vor jedem Kundenkontakt strukturiert ein und lässt es freigeben.</p>
-<p><strong>Alleinstellungsmerkmal:</strong> Eine Debitorenliste stößt immer einen Nachprozess an, mit Verantwortlichen, Frist, Änderung im System und Abschlussprüfung. Das gilt auch, wenn ein Kunde anruft, weil eine Rechnung erst später bezahlt werden soll, oder wenn das Treasury die Zahlungen vornehmen will.</p>
+<p><strong>Alleinstellungsmerkmal:</strong> Eine Debitorenliste stößt immer einen Nachprozess an, mit Verantwortlichen, Frist, Änderung im System und Abschlussprüfung. Das gilt etwa, wenn das Treasury eines Kunden, der dieses System nicht einsetzt, anruft, um den Zahlungstermin einer Rechnung zu verschieben.</p>
 <p class="note">Ob Standardsoftware diesen Ablauf bereits abdeckt, ist nicht geprüft. Zahlungszusagen je Rechnung lassen sich etwa in SAP Collections Management erfassen und verfolgen (<a href="https://learning.sap.com/courses/detailing-dispute-and-collections-management/executing-the-sap-collections-management-process-collection-specialist" target="_blank" rel="noopener noreferrer">SAP Learning</a>); neu wäre die verpflichtende Kopplung jedes Status an einen abteilungsübergreifenden Nachprozess.</p>
 </section>
 
@@ -231,11 +231,11 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);font-
 
 <section aria-labelledby="schritt-2">
 <h2 id="schritt-2">Schritt 2: Jeder Status stößt einen Nachprozess an</h2>
-<p>Eine Entscheidungstabelle ordnet jedem Status aus dem festgelegten Vokabular genau einen Nachprozess zu. Beispiel (fiktiv): Ein Kunde ruft an. Die Rechnung soll erst in sieben Tagen bezahlt beziehungsweise eingezogen werden, weil er in drei Tagen einen genauen Banksaldo und Forderungsbestand braucht. Gemeint sind beide Seiten: das eigene Treasury, das eine richtige Liquiditätsvorschau braucht, und das Treasury des Kunden, das die Zahlung selbst auslöst.</p>
+<p>Eine Entscheidungstabelle ordnet jedem Status aus dem festgelegten Vokabular genau einen Nachprozess zu. Beispiel (fiktiv): Das Treasury eines Kunden, der dieses System nicht einsetzt, ruft an, um den Zahlungstermin einer Rechnung um sieben Tage zu verschieben. Der Nachprozess sperrt den Posten für Mahnung und gegebenenfalls Lastschrift, verschiebt den erwarteten Eingang in der eigenen Liquiditätsvorschau, bestätigt dem Treasury des Kunden den neuen Termin und legt eine Wiedervorlage an. Auf der Kreditorenseite ist es spiegelbildlich: Ein Lieferant ruft an und bittet, noch nicht zu zahlen, etwa weil er in drei Tagen einen genauen Banksaldo und Forderungsbestand braucht. Dann sperrt der Nachprozess den Posten für den Zahllauf und verschiebt den Abfluss in der eigenen Liquiditätsvorschau.</p>
 <figure>
 <svg class="dg" viewBox="0 0 680 720" role="img" aria-labelledby="g2-t g2-d">
 <title id="g2-t">Grafik 2: OP-Liste als Auslöser von Nachprozessen</title>
-<desc id="g2-d">Stichtagslauf und Kundenkontakt setzen einen Status je Posten. Eine Entscheidungstabelle ordnet jedem Status genau einen Nachprozess zu. Im Beispiel passt der Nachprozess das ERP an, verschiebt den Eingang in der Liquiditätsvorschau, liefert dem Treasury des Kunden einen genauen OP-Auszug und legt eine Wiedervorlage an. Die Abschlussprüfung führt zum Abschluss oder zur Eskalation mit neuem Status.</desc>
+<desc id="g2-d">Stichtagslauf und Kundenkontakt setzen einen Status je Posten. Eine Entscheidungstabelle ordnet jedem Status genau einen Nachprozess zu. Im Beispiel verschiebt das Treasury eines Kunden den Zahlungstermin. Der Nachprozess setzt eine Sperre im ERP, verschiebt den erwarteten Eingang in der eigenen Liquiditätsvorschau, bestätigt dem Treasury des Kunden den neuen Termin und legt eine Wiedervorlage an. Die Abschlussprüfung führt zum Abschluss oder zur Eskalation mit neuem Status.</desc>
 <defs><marker id="p2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#a89880" stroke-width="1.5"/></marker></defs>
 <g class="n-human"><rect x="100" y="40" width="200" height="56" rx="6"/><text class="tt" x="200" y="58" text-anchor="middle" dominant-baseline="central">Stichtagslauf</text><text class="ts" x="200" y="78" text-anchor="middle" dominant-baseline="central">Jeder Posten der Liste</text></g>
 <g class="n-human"><rect x="380" y="40" width="200" height="56" rx="6"/><text class="tt" x="480" y="58" text-anchor="middle" dominant-baseline="central">Kundenkontakt</text><text class="ts" x="480" y="78" text-anchor="middle" dominant-baseline="central">Anruf: Zahlung erst T+7</text></g>
@@ -248,8 +248,8 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);font-
 <rect class="frame" x="26" y="345" width="628" height="102" rx="10"/>
 <text class="ts" x="42" y="362" dominant-baseline="central">Nachprozess im Workflow, mit Frist und Verantwortlichen</text>
 <g class="n-rule"><rect x="40" y="377" width="135" height="56" rx="6"/><text class="tt" x="107" y="395" text-anchor="middle" dominant-baseline="central">ERP</text><text class="ts" x="107" y="415" text-anchor="middle" dominant-baseline="central">Sperre bis T+7</text></g>
-<g class="n-rule"><rect x="195" y="377" width="135" height="56" rx="6"/><text class="tt" x="262" y="395" text-anchor="middle" dominant-baseline="central">Liquidität</text><text class="ts" x="262" y="415" text-anchor="middle" dominant-baseline="central">Eingang auf T+7</text></g>
-<g class="n-rule"><rect x="350" y="377" width="135" height="56" rx="6"/><text class="tt" x="417" y="395" text-anchor="middle" dominant-baseline="central">Treasury Kunde</text><text class="ts" x="417" y="415" text-anchor="middle" dominant-baseline="central">OP-Auszug zu T+3</text></g>
+<g class="n-rule"><rect x="195" y="377" width="135" height="56" rx="6"/><text class="tt" x="262" y="395" text-anchor="middle" dominant-baseline="central">Eigene Liquidität</text><text class="ts" x="262" y="415" text-anchor="middle" dominant-baseline="central">Eingang auf T+7</text></g>
+<g class="n-rule"><rect x="350" y="377" width="135" height="56" rx="6"/><text class="tt" x="417" y="395" text-anchor="middle" dominant-baseline="central">Treasury Kunde</text><text class="ts" x="417" y="415" text-anchor="middle" dominant-baseline="central">Termin bestätigen</text></g>
 <g class="n-rule"><rect x="505" y="377" width="135" height="56" rx="6"/><text class="tt" x="572" y="395" text-anchor="middle" dominant-baseline="central">Wiedervorlage</text><text class="ts" x="572" y="415" text-anchor="middle" dominant-baseline="central">Eingang prüfen T+7</text></g>
 <line class="arr" x1="340" y1="447" x2="340" y2="488" marker-end="url(#p2)"/>
 <g class="n-rule"><rect x="180" y="490" width="320" height="56" rx="6"/><text class="tt" x="340" y="508" text-anchor="middle" dominant-baseline="central">Abschlussprüfung</text><text class="ts" x="340" y="528" text-anchor="middle" dominant-baseline="central">Zahlung eingegangen?</text></g>
@@ -270,7 +270,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);font-
 <tr><td>T, Anruf</td><td>Status „Zahlung vereinbart bis T+7“ erfassen, mit der Gesprächsnotiz als Fundstelle</td><td>löst den Nachprozess aus</td></tr>
 <tr><td>vor dem nächsten Mahn- oder Zahllauf</td><td>Mahnsperre bis T+7; bei Lastschrift zusätzlich Zahlsperre</td><td>keine Mahnung, keine Abbuchung vor T+7</td></tr>
 <tr><td>T</td><td>erwarteten Eingang in der eigenen Liquiditätsvorschau von T auf T+7 verschieben</td><td>die Banksaldo-Prognose des eigenen Treasury stimmt</td></tr>
-<tr><td>spätestens T+3</td><td>OP-Auszug mit genauen Beträgen und vereinbarten Terminen an das Treasury des Kunden</td><td>der Kunde plant mit denselben Zahlen</td></tr>
+<tr><td>T</td><td>neuen Zahlungstermin dem Treasury des Kunden schriftlich bestätigen</td><td>beide Seiten planen mit demselben Termin</td></tr>
 <tr><td>T+7</td><td>Zahlungseingang prüfen und ausgleichen</td><td>Abschluss</td></tr>
 <tr><td>T+7, kein Eingang</td><td>Erinnerung mit Bezug auf die Vereinbarung; Account Management informieren</td><td>neuer Status, neuer Nachprozess</td></tr>
 </tbody>
@@ -279,7 +279,7 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--border);font-
 <h3>Prüfbare Regeln</h3>
 <ul>
 <li>Die Entscheidungstabelle ist vollständig und eindeutig: Zu jedem Status gibt es genau einen Nachprozess, und es gibt keinen Status ohne Nachprozess.</li>
-<li>Die Frist eines Nachprozesses ist der früheste maßgebliche Termin: der nächste Mahn- oder Zahllauf oder der Stichtag des Kunden.</li>
+<li>Die Frist eines Nachprozesses ist der früheste maßgebliche Termin: der nächste Mahn- oder Zahllauf oder der vereinbarte Zahlungstermin.</li>
 <li>Offene Nachprozesse und überschrittene Fristen werden gemessen.</li>
 <li>Gegenprobe als Test: Ein Posten mit „Zahlung vereinbart bis X“ darf vor X weder im Mahnvorschlag noch im Lastschrift-Zahllauf erscheinen.</li>
 </ul>
