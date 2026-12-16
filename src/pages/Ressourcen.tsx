@@ -16,6 +16,14 @@ type ResourceGroup = {
 
 const resourceGroups: ResourceGroup[] = [
   {
+    title: 'Cybercrime und Phishing',
+    description: 'Recherche vom 16. Dezember 2026 für Österreich: Soforthilfe, Meldestellen und rechtliche Orientierung. KI-generiert mit ChatGPT; keine unabhängige fachliche Prüfung.',
+    items: [
+      { title: 'Cybercrime – Soforthilfe und Meldestellen', url: '/ressourcen/cybercrime-soforthilfe-2026-12-16.html', description: 'Hotlines, Zuständigkeiten, Suchoperatoren und interaktiver Suchanfragen-Generator.', linkLabel: 'Recherche öffnen' },
+      { title: 'Phishing und Cyberangriffe – Was muss, kann, soll und darf gemeldet werden?', url: '/ressourcen/phishing-melden-2026-12-16.html', description: 'Meldepflichten, freiwillige Meldungen, Datenschutz, Entscheidungsbaum und Checkliste.', linkLabel: 'Recherche öffnen' },
+    ],
+  },
+  {
     title: 'Eigene Veröffentlichungen',
     description: 'Berichte aus meinem eigenen Datenbestand mit offengelegter KI-Unterstützung und methodischen Grenzen.',
     items: [
@@ -168,8 +176,7 @@ export default function Ressourcen() {
           <p className="section-label">Sammlung</p>
           <h1 className="ressourcen-header__title">Ressourcen</h1>
           <p className="ressourcen-header__lead">
-            Themenblöcke aus meinen Notion-Seiten, Arbeitsnotizen und Lernressourcen. Die Übersicht ist
-            durchsuchbar, filterbar und verweist auf direkte Pages, soweit die öffentlichen Page-Links verfügbar sind.
+            Allgemeine Lern- und Arbeitsressourcen sowie dokumentierte Recherche- und Arbeitsergebnisse. Die Übersicht ist durchsuchbar und filterbar.
           </p>
         </div>
       </section>
@@ -198,7 +205,7 @@ export default function Ressourcen() {
           <aside className="ressourcen-sidebar">
             <p className="section-label">Themenblöcke</p>
             <p>
-              Hier werden Themenblöcke mit direkt verlinkten Seiten.
+              Durchsuchbare Themenblöcke und dokumentierte Arbeitsergebnisse.
             </p>
           </aside>
 
@@ -229,12 +236,18 @@ export default function Ressourcen() {
             </p>
 
             <div className="resource-groups">
-              {filteredGroups.map((group) => (
+              {[
+                { title: 'Allgemeine Ressourcen', groups: filteredGroups.filter(group => !['Cybercrime und Phishing', 'Eigene Veröffentlichungen', 'Praxisdemos'].includes(group.title)) },
+                { title: 'Recherche- und Arbeitsergebnisse', groups: filteredGroups.filter(group => ['Cybercrime und Phishing', 'Eigene Veröffentlichungen', 'Praxisdemos'].includes(group.title)) },
+              ].filter(section => section.groups.length > 0).map(section => (
+                <section key={section.title} className="resource-groups" aria-label={section.title}>
+                  <h2>{section.title}</h2>
+                  {section.groups.map((group) => (
                 <section className="resource-group" key={group.title}>
                   <div className="resource-group__header">
                     <div>
                       <p className="resource-group__count">{group.items.length} direkt verlinkt</p>
-                      <h2>{group.title}</h2>
+                      <h3>{group.title}</h3>
                     </div>
                     <p>{group.description}</p>
                   </div>
@@ -251,9 +264,17 @@ export default function Ressourcen() {
                     ))}
                   </ul>
                 </section>
+                  ))}
+                </section>
               ))}
             </div>
           </div>
+        </div>
+      </section>
+      <section className="ressourcen-section" aria-labelledby="support-title">
+        <div className="container ressourcen-feature">
+          <div><h2 id="support-title">Freiwillige Unterstützung</h2><p>Wenn Ihnen die frei zugänglichen Ressourcen weiterhelfen, können Sie deren Weiterentwicklung freiwillig unterstützen.</p></div>
+          <a className="ressourcen-feature__link" href="https://ko-fi.com/danguleaclaudiu" target="_blank" rel="noopener noreferrer">Über Ko-fi unterstützen <span aria-hidden="true">↗</span></a>
         </div>
       </section>
     </div>
