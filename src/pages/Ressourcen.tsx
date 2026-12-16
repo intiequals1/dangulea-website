@@ -17,7 +17,7 @@ type ResourceGroup = {
 const resourceGroups: ResourceGroup[] = [
   {
     title: 'Cybercrime und Phishing',
-    description: 'Recherche vom 16. Dezember 2026 für Österreich: Soforthilfe, Meldestellen und rechtliche Orientierung. KI-generiert mit ChatGPT; keine unabhängige fachliche Prüfung.',
+    description: 'Hier finden Sie KI-generierte Recherchen zu Soforthilfe, Meldestellen und rechtlicher Orientierung bei Cyberangriffen in Österreich vom 16. Dezember 2026, ohne unabhängige fachliche Prüfung.',
     items: [
       { title: 'Cybercrime – Soforthilfe und Meldestellen', url: '/ressourcen/cybercrime-soforthilfe-2026-12-16.html', description: 'Hotlines, Zuständigkeiten, Suchoperatoren und interaktiver Suchanfragen-Generator.', linkLabel: 'Recherche öffnen' },
       { title: 'Phishing und Cyberangriffe – Was muss, kann, soll und darf gemeldet werden?', url: '/ressourcen/phishing-melden-2026-12-16.html', description: 'Meldepflichten, freiwillige Meldungen, Datenschutz, Entscheidungsbaum und Checkliste.', linkLabel: 'Recherche öffnen' },
@@ -25,7 +25,7 @@ const resourceGroups: ResourceGroup[] = [
   },
   {
     title: 'Eigene Veröffentlichungen',
-    description: 'Berichte aus meinem eigenen Datenbestand mit offengelegter KI-Unterstützung und methodischen Grenzen.',
+    description: 'Dieser Bereich enthält Berichte aus meinem eigenen Datenbestand mit offengelegter KI-Unterstützung und methodischen Grenzen.',
     items: [
       {
         title: 'Von Chat-Verläufen zur Wissensinfrastruktur',
@@ -43,7 +43,7 @@ const resourceGroups: ResourceGroup[] = [
   },
   {
     title: 'Praxisdemos',
-    description: 'Nachvollziehbare Beispiele für KI-gestützte Dokumentation, praktische KI-Kompetenz und portable Wissensartefakte.',
+    description: 'Diese Beispiele zeigen, wie sich KI-Methoden anwenden, Gespräche dokumentieren und Wissensartefakte weiterverwenden lassen.',
     items: [
       {
         title: 'KI-Methoden im Arbeitsalltag – interaktiver Methodenassistent',
@@ -67,7 +67,7 @@ const resourceGroups: ResourceGroup[] = [
   },
   {
     title: 'New: Installing SAP',
-    description: 'Aktuelle SAP-Installations- und Customizing-Notizen.',
+    description: 'Hier finden Sie Notizen zur Installation eigener SAP-Systeme und zu deren Customizing.',
     items: [
       { title: 'Ein eigenes ERP-System installieren', url: 'https://www.claudiu.at/35b5da070f38809f8da0f0f68e47e6a5?pvs=21' },
       { title: 'SAP R3 - Customization (vhcalnplci)', url: 'https://www.claudiu.at/SAP-R3-Customization-vhcalnplci-3645da070f38807a8cd3ee4df57c8b4c?pvs=21' },
@@ -75,7 +75,7 @@ const resourceGroups: ResourceGroup[] = [
   },
   {
     title: 'Current',
-    description: 'Laufende Denk- und Arbeitsnotizen.',
+    description: 'Dieser Bereich sammelt laufende Denk- und Arbeitsnotizen zu aktuellen Fragestellungen.',
     items: [
       { title: 'Bio- und Medienethik: Ressourcen zu Instrumentalisierung & Ressentiment', url: 'https://www.claudiu.at/Bio-und-Medienethik-Ressourcen-zu-Instrumentalisierung-Ressentiment-3585da070f38804dba95dd22ebdc7816?pvs=21' },
       { title: 'Die Wartekultur', url: 'https://www.claudiu.at/Die-Wartekultur-35a5da070f38807da932ef3ec1d66aa6?pvs=21' },
@@ -84,7 +84,7 @@ const resourceGroups: ResourceGroup[] = [
   },
   {
     title: 'ERP',
-    description: 'SAP, FI/CO, Prozessarchitektur, ERP-Governance und Transformationsnotizen.',
+    description: 'Hier finden Sie Lernmaterialien und Arbeitsnotizen zu SAP, Finanzprozessen, Prozessarchitektur und ERP-Transformation.',
     items: [
       { title: 'ERP-Berater (SAP FI/CO & SAP BTP) für Digitalisierung und Prozessoptimierung', url: 'https://www.claudiu.at/ERP-Berater-SAP-FI-CO-SAP-BTP-f-r-Digitalisierung-und-Prozessoptimierung-1b05da070f388003a8e8c45e6e707f40?pvs=21' },
       { title: 'Learning Path: SAP S/4HANA Cloud Public Edition', url: 'https://www.claudiu.at/Learning-Path-SAP-S-4HANA-Cloud-Public-Edition-1c55da070f3880e893ffcd3b33c7f467?pvs=21' },
@@ -93,7 +93,7 @@ const resourceGroups: ResourceGroup[] = [
   },
   {
     title: 'Science',
-    description: 'Forschung, Begriffsarbeit, digitale Kultur und sozio-technische Systeme.',
+    description: 'Dieser Bereich bündelt Forschungsnotizen und Begriffsarbeit zu digitaler Kultur, Nachhaltigkeit und sozio-technischen Systemen.',
     items: [
       { title: 'Ein Rahmenkonzept zum Verständnis von Reaktanz', url: 'https://www.claudiu.at/Ein-Rahmenkonzept-zum-Verst-ndnis-von-Reaktanz-1e25da070f388063bdb5eb8b34523029?pvs=21' },
       { title: 'Ein Rahmenkonzept zum Verständnis von Identität', url: 'https://www.claudiu.at/Ein-Rahmenkonzept-zum-Verst-ndnis-von-Identit-t-1e25da070f38802e931aebc0c7e7ab14?pvs=21' },
@@ -116,21 +116,21 @@ const resourceGroups: ResourceGroup[] = [
   },
   {
     title: 'Ethics',
-    description: 'Ethik, Moral, Governance, Regulierung und gesellschaftliche Verantwortung.',
+    description: 'Hier geht es um ethische Fragestellungen, Governance, Regulierung und gesellschaftliche Verantwortung.',
     items: [
       { title: 'Ethical debt and moral infrastructure in ERP systems: a structured literature synthesis', url: 'https://www.claudiu.at/Ethical-debt-and-moral-infrastructure-in-ERP-systems-a-structured-literature-synthesis-34a5da070f388083acd3f47edfbc8ba1?pvs=21' },
     ],
   },
   {
     title: 'Business',
-    description: 'Business-Modelle, Nachhaltigkeitsberichte, Organisation und wirtschaftliche Bewertung.',
+    description: 'Dieser Bereich behandelt Geschäftsmodelle, Organisation, Nachhaltigkeitsberichterstattung und wirtschaftliche Bewertung.',
     items: [
       { title: 'Whitepaper: Nachhaltigkeitsberichterstattung mit VSME – Praktische Umsetzung für KMU', url: 'https://www.claudiu.at/Whitepaper-Nachhaltigkeitsberichterstattung-mit-VSME-Praktische-Umsetzung-f-r-KMU-1c35da070f388053a49dc89f400b669d?pvs=21' },
     ],
   },
   {
     title: 'Tools',
-    description: 'Werkzeuge, Automatisierung, Entwicklung, KI-Agenten und technische Praxisnotizen.',
+    description: 'Hier finden Sie Methoden und Werkzeuge für Automatisierung, Softwareentwicklung, Prozessanalyse und KI-Systeme.',
     items: [
       { title: 'Task Mining vs. Process Mining', url: 'https://www.claudiu.at/Task-Mining-vs-Process-Mining-1bc5da070f3880efad59e4a30836073d?pvs=21' },
       { title: 'Context Engineering: Leitfaden für KI-Systeme (2026)', url: 'https://www.claudiu.at/Context-Engineering-Leitfaden-f-r-KI-Systeme-2026-38d5da070f3881048a1bde4ccf93a1cc?pvs=21' },
@@ -138,7 +138,7 @@ const resourceGroups: ResourceGroup[] = [
   },
   {
     title: 'Projektideen',
-    description: 'Projektideen, Prototypen und konzeptionelle Skizzen.',
+    description: 'Dieser Bereich dokumentiert konzeptionelle Skizzen, Projektideen und frühe Prototypen.',
     items: [
       { title: 'Prototyp eines Programms: „Begriffstrainer nach einem Curriculum“', url: 'https://www.claudiu.at/Prototyp-eines-Programms-Begriffstrainer-nach-einem-Curriculum-3995da070f3880408723dce27d4211d8?pvs=21' },
     ],
@@ -151,6 +151,10 @@ const totalResourceCount = resourceGroups.reduce((sum, group) => sum + group.ite
 export default function Ressourcen() {
   const [query, setQuery] = useState('')
   const [selectedGroup, setSelectedGroup] = useState('Alle')
+  const [expanded, setExpanded] = useState<Record<string, boolean>>({})
+  const filtering = query.trim() !== '' || selectedGroup !== 'Alle'
+  const isExpanded = (key: string) => expanded[key] ?? filtering
+  const toggle = (key: string) => setExpanded(previous => ({ ...previous, [key]: !(previous[key] ?? filtering) }))
 
   const filteredGroups = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase()
@@ -216,14 +220,14 @@ export default function Ressourcen() {
                 <input
                   type="search"
                   value={query}
-                  onChange={(event) => setQuery(event.target.value)}
+                  onChange={(event) => { setQuery(event.target.value); setExpanded({}) }}
                   placeholder="z. B. SAP, Ethik, Context Engineering"
                 />
               </label>
 
               <label>
                 <span>Themenblock</span>
-                <select value={selectedGroup} onChange={(event) => setSelectedGroup(event.target.value)}>
+                <select value={selectedGroup} onChange={(event) => { setSelectedGroup(event.target.value); setExpanded({}) }}>
                   {groupTitles.map((topic) => (
                     <option key={topic} value={topic}>{topic}</option>
                   ))}
@@ -237,34 +241,47 @@ export default function Ressourcen() {
 
             <div className="resource-groups">
               {[
-                { title: 'Allgemeine Ressourcen', groups: filteredGroups.filter(group => !['Cybercrime und Phishing', 'Eigene Veröffentlichungen', 'Praxisdemos'].includes(group.title)) },
-                { title: 'Recherche- und Arbeitsergebnisse', groups: filteredGroups.filter(group => ['Cybercrime und Phishing', 'Eigene Veröffentlichungen', 'Praxisdemos'].includes(group.title)) },
+                { title: 'Allgemeine Ressourcen', description: 'Hier finden Sie thematisch geordnete Lernmaterialien, Arbeitsnotizen und weiterführende Ressourcen.', groups: filteredGroups.filter(group => !['Cybercrime und Phishing', 'Eigene Veröffentlichungen', 'Praxisdemos'].includes(group.title)) },
+                { title: 'Recherche- und Arbeitsergebnisse', description: 'Hier finden Sie dokumentierte Recherchen, eigene Veröffentlichungen und praktische Beispiele.', groups: filteredGroups.filter(group => ['Cybercrime und Phishing', 'Eigene Veröffentlichungen', 'Praxisdemos'].includes(group.title)) },
               ].filter(section => section.groups.length > 0).map(section => (
-                <section key={section.title} className="resource-groups" aria-label={section.title}>
-                  <h2>{section.title}</h2>
-                  {section.groups.map((group) => (
-                <section className="resource-group" key={group.title}>
-                  <div className="resource-group__header">
-                    <div>
-                      <p className="resource-group__count">{group.items.length} direkt verlinkt</p>
-                      <h3>{group.title}</h3>
-                    </div>
-                    <p>{group.description}</p>
+                <section key={section.title} className="resource-groups resource-category" aria-label={section.title}>
+                  <h2 className="resource-accordion-heading">
+                    <button type="button" className="resource-accordion-toggle" aria-expanded={isExpanded(section.title)} aria-controls={`resource-category-${section.title === 'Allgemeine Ressourcen' ? 'general' : 'research'}`} onClick={() => toggle(section.title)}>
+                      <span>{section.title}</span><span className="resource-chevron" aria-hidden="true">{isExpanded(section.title) ? '−' : '+'}</span>
+                    </button>
+                  </h2>
+                  <p className="resource-category-description">{section.description}</p>
+                  <div className="resource-category-content" id={`resource-category-${section.title === 'Allgemeine Ressourcen' ? 'general' : 'research'}`} hidden={!isExpanded(section.title)}>
+                    {section.groups.map((group) => {
+                      const groupId = `resource-group-${resourceGroups.findIndex(item => item.title === group.title)}`
+                      return (
+                        <section className="resource-group" key={group.title}>
+                          <div className="resource-group__header">
+                            <div>
+                              <p className="resource-group__count">{group.items.length} direkt verlinkt</p>
+                              <h3 className="resource-accordion-heading">
+                                <button type="button" className="resource-accordion-toggle" aria-expanded={isExpanded(group.title)} aria-controls={groupId} onClick={() => toggle(group.title)}>
+                                  <span>{group.title}</span><span className="resource-chevron" aria-hidden="true">{isExpanded(group.title) ? '−' : '+'}</span>
+                                </button>
+                              </h3>
+                            </div>
+                            <p>{group.description}</p>
+                          </div>
+                          <ul className="resource-page-list" id={groupId} hidden={!isExpanded(group.title)}>
+                            {group.items.map((item) => (
+                              <li key={`${group.title}-${item.title}`}>
+                                <a href={item.url} target="_blank" rel="noopener noreferrer">
+                                  <span>{item.title}</span>
+                                  {item.description && <p className="resource-page-list__description">{item.description}</p>}
+                                  <small>{item.linkLabel ?? 'Direktlink öffnen ↗'}</small>
+                                </a>
+                              </li>
+                            ))}
+                          </ul>
+                        </section>
+                      )
+                    })}
                   </div>
-
-                  <ul className="resource-page-list">
-                    {group.items.map((item) => (
-                      <li key={`${group.title}-${item.title}`}>
-                        <a href={item.url} target="_blank" rel="noopener noreferrer">
-                          <span>{item.title}</span>
-                          {item.description && <p className="resource-page-list__description">{item.description}</p>}
-                          <small>{item.linkLabel ?? 'Direktlink öffnen ↗'}</small>
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </section>
-                  ))}
                 </section>
               ))}
             </div>
