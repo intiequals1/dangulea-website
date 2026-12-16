@@ -65,7 +65,26 @@ export default function Impressum() {
         <div className="divider" />
 
         <section className="legal-section">
-          <h2>Automatisierte Inhalte und KI-Unterstützung</h2>
+          <h2 id="arbeitsweise">Arbeitsweise, automatisierte Inhalte und KI-Unterstützung</h2>
+          <h3>Fachliche Vorarbeit und Umsetzung</h3>
+          <p>
+            Bei meinen eigenen fachlichen Vorhaben gehen der Umsetzung in der Regel Recherche,
+            die Auseinandersetzung mit Fachliteratur und wissenschaftlichen Quellen, eigene Notizen,
+            Reflexion und der Austausch mit Kolleginnen und Kollegen aus der Wirtschaftsinformatik voraus.
+            Daraus entwickle ich Fragestellungen, Ideen und Konzepte. Für deren Ausarbeitung und technische
+            Umsetzung setze ich auch künstliche Intelligenz ein. Texte, Grafiken und Programmcode können
+            dabei vollständig KI-generiert sein.
+          </p>
+          <p>
+            Ideengebung, fachliche Vorarbeit, Austausch, Konzeption, Umsetzung und Prüfung sind
+            unterschiedliche Arbeitsschritte. Ein KI-generiertes Ergebnis kann auf menschlicher Vorarbeit
+            beruhen; diese ersetzt jedoch weder die Prüfung des konkreten Ergebnisses noch eine unabhängige
+            wissenschaftliche Validierung. Fachlicher Austausch bedeutet auch keine Mitverantwortung oder
+            Freigabe durch die beteiligten Personen. Angaben zum KI-Einsatz und zum tatsächlichen Prüfstand
+            erfolgen, soweit für die Einordnung erforderlich, beim jeweiligen Inhalt. Automatisierte Angebote
+            wie der News-PoC sind davon gesondert zu betrachten.
+          </p>
+          <h3>Automatisierte Angebote und KI-generierte Inhalte</h3>
           <p>
             Auf dieser Website werden Inhalte ganz oder teilweise automatisiert und unter
             Einsatz künstlicher Intelligenz erstellt, zusammengefasst oder sprachlich
