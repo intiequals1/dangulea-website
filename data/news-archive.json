@@ -2,6 +2,76 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-12-17-1",
+      "date": "2026-12-17",
+      "number": 1,
+      "title": "Hugging Face veröffentlicht Tokenizers 1.0 mit Grenzen beim Umstieg",
+      "text": "Fakten: Hugging Face hat am 16. Dezember Version 1.0.0 seiner Tokenizers-Bibliothek vorgestellt. Die Veröffentlichung bringt unter anderem WebAssembly-Anbindungen für Browser und Edge-Laufzeiten. Laut Projekt fehlen in dieser Version noch eine Trainingsschnittstelle und einzelne Funktionen der Vorgängerversion; Transformers verwendet deshalb weiterhin Tokenizers 0.23.\nEinordnung: Die Textvorverarbeitung gehört zur technischen Reproduzierbarkeit von KI-Systemen: Geänderte Token-IDs können trotz gleichen Modellgewichten andere Ergebnisse erzeugen. Das Projekt dokumentiert gezielte Unterschiede durch aktualisierte Unicode-Tabellen und Korrekturen früherer Regressionen. Ein Wechsel benötigt daher Tests der eigenen Sprachen, Chatvorlagen und benötigten Funktionen. Die Leistungs- und Kompatibilitätsangaben stammen vom Projekt selbst und ersetzen keine Prüfung des eigenen Stacks.\nQuellen: https://huggingface.co/blog/tokenizers-v1-release",
+      "og": {
+        "og_kategorie": "HUGGING FACE · TOKENIZERS",
+        "og_titel": "Hugging Face zeigt Tokenizers 1.0 und seine Umstiegsgrenzen",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Karte mit Zahnradsymbol zu Tokenizers 1.0 und nötigen Kompatibilitätsprüfungen"
+      }
+    },
+    {
+      "id": "2026-12-17-2",
+      "date": "2026-12-17",
+      "number": 2,
+      "title": "Prosus beschreibt Modellverdichtung mit getrennten Qualitätstests",
+      "text": "Fakten: ProsusAI beschreibt in einem Beitrag vom 16. Dezember die Destillation seines Commerce-Modells Magnet 9B in Magnet 2B. Das kleinere Modell lernt die Wahrscheinlichkeitsverteilungen des Lehrermodells über Katalogkennungen; auf die Destillation folgen allgemeines Instruktionstraining und aufgabenspezifische LoRA-Anpassungen. Nach den veröffentlichten Versuchen blieben Ranking und Retrieval besser erhalten als katalogbezogenes Faktenwissen und die Übersetzung von Beschreibungen in Katalogkennungen.\nEinordnung: Für betriebliche KI ist der Fall ein Beispiel dafür, Modellgröße nach benötigten Fähigkeiten zu wählen. Gute Empfehlungswerte belegen weder gleichwertiges Faktenwissen noch unverändert gutes Befolgen von Anweisungen. Der Beitrag trennt Offline-Vergleiche, Produktionstests und spätere Modellfassungen. Es handelt sich um Angaben des beteiligten Unternehmens; eine unabhängige Replikation oder allgemeine Eignung für andere Unternehmensdaten wird hier nicht behauptet.\nQuellen: https://huggingface.co/blog/ProsusAI/commerce-model-distillation",
+      "og": {
+        "og_kategorie": "PROSUS · MODELLVERDICHTUNG",
+        "og_titel": "Prosus trennt Empfehlungen und Faktenwissen bei kleinen Modellen",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zur Verdichtung von Magnet-Modellen und getrennten Qualitätstests"
+      }
+    },
+    {
+      "id": "2026-12-17-3",
+      "date": "2026-12-17",
+      "number": 3,
+      "title": "Microsoft rückt Prüfaufwand und Prozessengpässe bei KI-Arbeit in den Fokus",
+      "text": "Fakten: Microsoft hat am 16. Dezember seinen New Future of Work Report 2026 kommuniziert. Der Bericht bündelt veröffentlichte Studien sowie neue Befunde und Perspektiven zu KI in der Arbeitswelt. Im Abschnitt zur Softwareentwicklung warnt er davor, schnellere Codeerstellung mit höherer Gesamtproduktivität gleichzusetzen, wenn Prüfung, Tests und Auslieferung den zusätzlichen Durchsatz nicht bewältigen.\nEinordnung: Bei Agenten- und ERP-Projekten sollten Verantwortliche deshalb neben erzeugten Ergebnissen auch Prüfzeit, Nacharbeit und tatsächlich ausgelieferte Verbesserungen betrachten. Der Bericht verweist selbst darauf, dass beobachtete Veränderungen von Review-Aktivität nicht automatisch einen kausalen KI-Effekt belegen und die genannten Kohorten keine Defekte gemessen haben. Er ist eine von Microsoft herausgegebene Forschungssynthese mit unterschiedlich belastbaren Einzelstudien, kein unabhängiger allgemeiner Produktivitätsnachweis für KI-Einführungen.\nQuellen: https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/ | https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf",
+      "og": {
+        "og_kategorie": "MICROSOFT · KI-ARBEIT",
+        "og_titel": "Microsoft zeigt Prüfaufwand hinter schnellerer KI-Codeerstellung",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zum Forschungsbericht über KI-Arbeit und Engpässe bei der Prüfung"
+      }
+    },
+    {
+      "id": "2026-12-17-4",
+      "date": "2026-12-17",
+      "number": 4,
+      "title": "Google öffnet Gemini Titanium für ausgewählte Cyberabwehr-Partner",
+      "text": "Fakten: Google hat am 16. Dezember Gemini Titanium als spezialisiertes Modell für Cybersicherheitsaufgaben vorgestellt. Zugang erhalten ausgewählte, zugelassene Partner über die neue Stufe Fairwind Beacon mit zusätzlichen Eignungs- und Sicherheitsprüfungen. Nach der Programmdokumentation müssen teilnehmende Organisationen unter anderem Nutzer authentifizieren, phishingresistente Mehrfaktor-Authentifizierung einsetzen und den Zugriff sowie die Nutzung durch Beschäftigte nachverfolgen.\nEinordnung: Für Unternehmensarchitektur und Sicherheitsbetrieb ist die Verbindung aus Modellfähigkeit, Berechtigungen und nachvollziehbarem Einsatz relevant. Eine Erprobung müsste autorisierte Testziele, Datenzugriffe, Prüfung erzeugter Änderungen und Verantwortlichkeiten festlegen. Titanium ist keine allgemein offene Freigabe; weitere Zugangswege werden schrittweise angekündigt. Die Leistungs- und Schutzangaben stammen von Google und beteiligten Partnern und sind keine unabhängig bestätigte Sicherheitsgarantie.\nQuellen: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ | https://deepmind.google/fairwind-program/",
+      "og": {
+        "og_kategorie": "GOOGLE · CYBERABWEHR",
+        "og_titel": "Google begrenzt Gemini Titanium auf geprüfte Cyberabwehr-Partner",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Karte mit Schildsymbol zu Gemini Titanium und kontrolliertem Zugang für Cyberabwehr-Partner"
+      }
+    },
+    {
+      "id": "2026-12-17-5",
+      "date": "2026-12-17",
+      "number": 5,
+      "title": "EU konkretisiert Melde- und Entscheidungsprozesse für Trusted Flagger",
+      "text": "Fakten: Die EU-Kommission hat am 16. Dezember Leitlinien für vertrauenswürdige Hinweisgeber unter dem Digital Services Act angenommen. Sie behandeln unter anderem Statusvergabe, Eignung, Aufsicht, Verarbeitung von Hinweisen und jährliche Transparenzberichte. Onlineplattformen müssen einschlägige Meldungen dieser Stellen vorrangig bearbeiten; die Bewertung und Entscheidung über eine Inhaltsmaßnahme verbleiben bei der Plattform.\nEinordnung: Für digitale Plattformen und automatisierte Moderationsabläufe ist die Trennung von priorisiertem Eingang und verantworteter Entscheidung entscheidend. Ein hoher Vertrauensstatus ist kein automatischer Löschbefehl. Die Kommissions-FAQ unterscheidet zudem Hinweise auf rechtswidrige Inhalte von Faktenchecks zur sachlichen Richtigkeit. Die Leitlinien erläutern den bestehenden DSA-Mechanismus; daraus wird hier keine pauschale neue Pflicht für jede Unternehmenswebsite oder jeden KI-Workflow abgeleitet.\nQuellen: https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act | https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act | https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance",
+      "og": {
+        "og_kategorie": "EU · PLATTFORM-GOVERNANCE",
+        "og_titel": "EU trennt priorisierte Hinweise von Moderationsentscheidungen",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Karte mit Dokumentsymbol zu EU-Leitlinien für Hinweisgeber und Plattformentscheidungen"
+      }
+    },
+    {
       "id": "2026-12-16-1",
       "date": "2026-12-16",
       "number": 1,

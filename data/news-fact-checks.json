@@ -37060,6 +37060,959 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-17-1",
+      "contentHash": "84f3e391f4a66bb8888f649f6da67482416a74d16c3080eca1c93ee9dd1fde5d",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-17T07:48:47.457663+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Leistungs- und Kompatibilitätsangaben stammen vom Projekt selbst und ersetzen keine Prüfung des eigenen Stacks."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Hugging Face veröffentlicht Tokenizers 1.0 mit Grenzen beim Umstieg",
+              "verdict": "supported",
+              "reason": "Projektankündigung beschreibt 1.0.0 und ausdrücklich noch fehlende Funktionen beim Umstieg.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/tokenizers-v1-release"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face hat am 16. Dezember Version 1.0.0 seiner Tokenizers-Bibliothek vorgestellt.",
+              "verdict": "supported",
+              "reason": "Blogkopf datiert 16. Dezember und stellt Version 1.0.0 vor.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/tokenizers-v1-release"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Veröffentlichung bringt unter anderem WebAssembly-Anbindungen für Browser und Edge-Laufzeiten.",
+              "verdict": "supported",
+              "reason": "Abschnitt On every device nennt neue WASM-Bindings für Browser und Edge.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/tokenizers-v1-release"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut Projekt fehlen in dieser Version noch eine Trainingsschnittstelle und einzelne Funktionen der Vorgängerversion; Transformers verwendet deshalb weiterhin Tokenizers 0.23.",
+              "verdict": "supported",
+              "reason": "What’s next nennt fehlende Trainings-API, windowing und byte offsets sowie weiterhin 0.23 in Transformers.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/tokenizers-v1-release"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "HUGGING FACE · TOKENIZERS",
+              "verdict": "supported",
+              "reason": "Hugging Face betreibt Tokenizers; Kategorie trifft Projekt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/tokenizers-v1-release"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Hugging Face zeigt Tokenizers 1.0 und seine Umstiegsgrenzen",
+              "verdict": "supported",
+              "reason": "Kurztitel verbindet neue Version mit beschriebenen Umstiegsgrenzen, ohne Leistungsversprechen.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/tokenizers-v1-release"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu Tokenizers 1.0 und nötigen Kompatibilitätsprüfungen",
+              "verdict": "supported",
+              "reason": "Zahnradsymbol illustriert Bibliothek und Kompatibilitätsprüfung, keine garantierte Austauschbarkeit.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/tokenizers-v1-release"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-17T07:51:05.436823+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Leistungs- und Kompatibilitätsangaben stammen vom Projekt selbst und ersetzen keine Prüfung des eigenen Stacks."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Hugging Face veröffentlicht Tokenizers 1.0 mit Grenzen beim Umstieg",
+              "verdict": "supported",
+              "reason": "Version ist veröffentlicht, aber nicht funktionsgleich mit 0.23; Titel wahrt diese Grenze.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/tokenizers-v1-release",
+                "https://github.com/huggingface/tokenizers"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Hugging Face hat am 16. Dezember Version 1.0.0 seiner Tokenizers-Bibliothek vorgestellt.",
+              "verdict": "supported",
+              "reason": "16. Dezember ist Vorstellung im Blog, nicht zwingend erster Paketupload; finaler Text behauptet keinen Uploadtag.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/tokenizers-v1-release",
+                "https://github.com/huggingface/tokenizers"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Veröffentlichung bringt unter anderem WebAssembly-Anbindungen für Browser und Edge-Laufzeiten.",
+              "verdict": "supported",
+              "reason": "README bestätigt WASM-Binding; andere geplante Sprachbindings werden nicht als verfügbar dargestellt.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/tokenizers-v1-release",
+                "https://github.com/huggingface/tokenizers"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut Projekt fehlen in dieser Version noch eine Trainingsschnittstelle und einzelne Funktionen der Vorgängerversion; Transformers verwendet deshalb weiterhin Tokenizers 0.23.",
+              "verdict": "supported",
+              "reason": "Erneut gelesene README und Blog bestätigen fehlende Trainingsexporte im Hauptpaket und offene Transformers-Integration; separate Rust-Trainingscrate ist keine vollständige 1.0-Trainings-API.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/tokenizers-v1-release",
+                "https://github.com/huggingface/tokenizers"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "HUGGING FACE · TOKENIZERS",
+              "verdict": "supported",
+              "reason": "GitHub und Blog gehören demselben Projekt, keine unabhängige Leistungsevaluation.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/tokenizers-v1-release",
+                "https://github.com/huggingface/tokenizers"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Hugging Face zeigt Tokenizers 1.0 und seine Umstiegsgrenzen",
+              "verdict": "supported",
+              "reason": "Titel verspricht weder exakt gleiche Token-IDs für jeden Text noch universellen Geschwindigkeitsgewinn.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/tokenizers-v1-release",
+                "https://github.com/huggingface/tokenizers"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Zahnradsymbol zu Tokenizers 1.0 und nötigen Kompatibilitätsprüfungen",
+              "verdict": "supported",
+              "reason": "Alttext nennt nötige Prüfungen und behauptet keine bestandenen Kompatibilitätstests im eigenen Betrieb.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/tokenizers-v1-release",
+                "https://github.com/huggingface/tokenizers"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"tokenizers\" \"1.0.0\" \"transformers\" \"missing\" training API",
+              "finding": "Gegenrecherche findet offene Transformers-Abhängigkeit und Trainingslücken. Tatsächlich erneut gelesener Projektblog und README sagen: nicht alle 0.23-Funktionen portiert, Training nicht aus Hauptcrate exportiert. Hinweise auf Resolver-Probleme nicht ungeprüft als eigene Reproduktion ausgegeben.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/tokenizers-v1-release",
+                "https://github.com/huggingface/tokenizers"
+              ]
+            },
+            {
+              "query": "\"tokenizers\" \"1.0\" \"Unicode\" \"0.23\" regression parity",
+              "finding": "Blogabschnitt Correct erneut gelesen: gezielte Unicode-/Regressionsunterschiede. Paritätsuntersuchung bezieht sich auf bestimmte Daten und Vorabbuilds; keine universelle Identität. Finale Fassung verzichtet auf pauschale 50x-/99,99%-Garantie und fordert eigene Regressionstests.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/tokenizers-v1-release",
+                "https://github.com/huggingface/tokenizers"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "16. Dezember als Blogvorstellung; 1.0.0 und 0.23 korrekt. Kein Paketuploaddatum oder garantierter Beschleunigungsfaktor behauptet.",
+            "scopeAndQualifications": "Vorhandene WASM-Anbindung getrennt von geplanter Trainings-API und noch offener Transformers-Integration.",
+            "sourceIndependence": "Alle Leistungs-/Kompatibilitätsangaben vom Projekt; keine unabhängige Replikation angenommen.",
+            "contradictions": "README nennt separate tk-train-Crate, Hauptbibliothek exportiert sie nicht. Dies widerspricht fehlender Trainingsschnittstelle in 1.0 nicht; Text auf diese Version begrenzt."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-2",
+      "contentHash": "4dee0d888db779812d35fb401ff719daca681d18fdb86931503177530c2f54c1",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-17T07:48:47.457663+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Es handelt sich um Angaben des beteiligten Unternehmens; eine unabhängige Replikation oder allgemeine Eignung für andere Unternehmensdaten wird hier nicht behauptet."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Prosus beschreibt Modellverdichtung mit getrennten Qualitätstests",
+              "verdict": "supported",
+              "reason": "Prosus beschreibt Verdichtung und getrennte Gruppen für Ranking, Retrieval, Domain QA und SID-Übersetzung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ProsusAI/commerce-model-distillation"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "ProsusAI beschreibt in einem Beitrag vom 16. Dezember die Destillation seines Commerce-Modells Magnet 9B in Magnet 2B.",
+              "verdict": "supported",
+              "reason": "Beitrag vom 16. Dezember nennt Magnet 9B als Lehrer und Magnet 2B als Student.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ProsusAI/commerce-model-distillation"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das kleinere Modell lernt die Wahrscheinlichkeitsverteilungen des Lehrermodells über Katalogkennungen; auf die Destillation folgen allgemeines Instruktionstraining und aufgabenspezifische LoRA-Anpassungen.",
+              "verdict": "supported",
+              "reason": "Trainingspipeline nennt Lehrer-Verteilungen über SIDs, anschließendes allgemeines SFT und nachgelagerte LoRA-Adapter.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ProsusAI/commerce-model-distillation"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Nach den veröffentlichten Versuchen blieben Ranking und Retrieval besser erhalten als katalogbezogenes Faktenwissen und die Übersetzung von Beschreibungen in Katalogkennungen.",
+              "verdict": "supported",
+              "reason": "Evaluation berichtet höheren Erhalt bei Ranking/Retrieval als bei Domain QA/SID translation.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ProsusAI/commerce-model-distillation"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "PROSUS · MODELLVERDICHTUNG",
+              "verdict": "supported",
+              "reason": "ProsusAI ist Autor; Thema ist Modellverdichtung.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ProsusAI/commerce-model-distillation"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Prosus trennt Empfehlungen und Faktenwissen bei kleinen Modellen",
+              "verdict": "supported",
+              "reason": "Kurztitel betont getrennte Bewertung, nicht Erhalt aller Fähigkeiten.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ProsusAI/commerce-model-distillation"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur Verdichtung von Magnet-Modellen und getrennten Qualitätstests",
+              "verdict": "supported",
+              "reason": "Dokumentmotiv stellt verdichtete Magnet-Modelle und Qualitätstests dar.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ProsusAI/commerce-model-distillation"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-17T07:51:05.436823+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Es handelt sich um Angaben des beteiligten Unternehmens; eine unabhängige Replikation oder allgemeine Eignung für andere Unternehmensdaten wird hier nicht behauptet."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Prosus beschreibt Modellverdichtung mit getrennten Qualitätstests",
+              "verdict": "supported",
+              "reason": "Getrennte Qualitätstests belegen Aufgabenabhängigkeit, keine universelle Ersetzbarkeit des Lehrers.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ProsusAI/commerce-model-distillation"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "ProsusAI beschreibt in einem Beitrag vom 16. Dezember die Destillation seines Commerce-Modells Magnet 9B in Magnet 2B.",
+              "verdict": "supported",
+              "reason": "16. Dezember ist Beitrag, keine behauptete erstmalige Veröffentlichung offener Modellgewichte.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ProsusAI/commerce-model-distillation"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Das kleinere Modell lernt die Wahrscheinlichkeitsverteilungen des Lehrermodells über Katalogkennungen; auf die Destillation folgen allgemeines Instruktionstraining und aufgabenspezifische LoRA-Anpassungen.",
+              "verdict": "supported",
+              "reason": "Original beschreibt off-policy vollständige Verteilungen und erst danach Instruktionstuning; keine Verwechslung mit bloßer Next-Action-Supervision oder Pruning.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ProsusAI/commerce-model-distillation"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Nach den veröffentlichten Versuchen blieben Ranking und Retrieval besser erhalten als katalogbezogenes Faktenwissen und die Übersetzung von Beschreibungen in Katalogkennungen.",
+              "verdict": "supported",
+              "reason": "99% gilt Ranking, nicht Gesamtfähigkeit. Tabellen zeigen geringeren Fakten-/SID-Erhalt und schwächeres IFEval vor weiterem Training.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ProsusAI/commerce-model-distillation"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "PROSUS · MODELLVERDICHTUNG",
+              "verdict": "supported",
+              "reason": "Hugging Face ist Hosting, Prosus bleibt beteiligte Unternehmensquelle.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ProsusAI/commerce-model-distillation"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Prosus trennt Empfehlungen und Faktenwissen bei kleinen Modellen",
+              "verdict": "supported",
+              "reason": "Grafiktitel beansprucht getrennte Aufgaben, keine unabhängige Überlegenheit kleiner Modelle.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ProsusAI/commerce-model-distillation"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zur Verdichtung von Magnet-Modellen und getrennten Qualitätstests",
+              "verdict": "supported",
+              "reason": "Alttext verspricht keinen verlustfreien Kompressionsprozess.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ProsusAI/commerce-model-distillation"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Prosus\" \"Magnet 2B\" \"instruction\" \"99%\"",
+              "finding": "Original Training/Evaluation erneut gelesen: Instruktionsbefolgung fällt nach Destillation und braucht SFT; 99% beschreibt nur Ranking. Finale Fassung macht diese Trennung sichtbar, übernimmt weder 99% als Gesamtqualität noch Preis-/Umsatzgarantien.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ProsusAI/commerce-model-distillation"
+              ]
+            },
+            {
+              "query": "\"Magnet 2B\" \"distillation\" \"A/B\" limitations",
+              "finding": "Original From benchmarks to production und What’s next erneut gelesen: zwei Produktions-A/B-Tests plus separater Offline-Benchmark; spätere Home-/Brand-Modelle nutzen neueren Lehrer. Keine Gleichsetzung aller Ergebnisse mit einer Modellfassung; keine unabhängige Replikation in der Recherche.",
+              "sourceUrls": [
+                "https://huggingface.co/blog/ProsusAI/commerce-model-distillation"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "16. Dezember Artikel, 9B-Lehrer und 2B-Student; keine Prozentpunkt- und relativen Effekte vermischt.",
+            "scopeAndQualifications": "Aufgabenspezifische Kompression; keine allgemeine Gleichwertigkeit bei Fakten, Anweisungen oder anderen Unternehmensdaten.",
+            "sourceIndependence": "Prosus-eigene Tests und wiedergebende Blogs sind keine unabhängigen Bestätigungen.",
+            "contradictions": "Ranking-Erhalt und Verlust anderer Fähigkeiten widersprechen sich nicht. Produktionstests beruhen teils auf späteren Fassungen; Artikel trennt dies ausdrücklich."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-3",
+      "contentHash": "1994b3f3ba3aa0281f01b4317741c4d97166b1fa353b6b349bdc17b8588bf1a3",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-17T07:48:47.457663+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Er ist eine von Microsoft herausgegebene Forschungssynthese mit unterschiedlich belastbaren Einzelstudien, kein unabhängiger allgemeiner Produktivitätsnachweis für KI-Einführungen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Microsoft rückt Prüfaufwand und Prozessengpässe bei KI-Arbeit in den Fokus",
+              "verdict": "supported",
+              "reason": "Bericht behandelt Prüfaufwand und nachgelagerte Prozessengpässe ausdrücklich.",
+              "sourceUrls": [
+                "https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/",
+                "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Microsoft hat am 16. Dezember seinen New Future of Work Report 2026 kommuniziert.",
+              "verdict": "supported",
+              "reason": "Source EMEA datiert Kommunikation zum NFW-Bericht auf 16. Dezember.",
+              "sourceUrls": [
+                "https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/",
+                "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Bericht bündelt veröffentlichte Studien sowie neue Befunde und Perspektiven zu KI in der Arbeitswelt.",
+              "verdict": "supported",
+              "reason": "PDF Seite 5 beschreibt veröffentlichte Forschung, emerging findings und Perspektiven als Grundlage.",
+              "sourceUrls": [
+                "https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/",
+                "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Im Abschnitt zur Softwareentwicklung warnt er davor, schnellere Codeerstellung mit höherer Gesamtproduktivität gleichzusetzen, wenn Prüfung, Tests und Auslieferung den zusätzlichen Durchsatz nicht bewältigen.",
+              "verdict": "supported",
+              "reason": "PDF Seite 11 erklärt Verlagerung der Engpässe zu Review, Test und Delivery statt gleicher Gesamtproduktivität.",
+              "sourceUrls": [
+                "https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/",
+                "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "MICROSOFT · KI-ARBEIT",
+              "verdict": "supported",
+              "reason": "Microsoft gibt Forschungsbericht zu KI-Arbeit heraus.",
+              "sourceUrls": [
+                "https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/",
+                "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Microsoft zeigt Prüfaufwand hinter schnellerer KI-Codeerstellung",
+              "verdict": "supported",
+              "reason": "Kurztitel fasst Berichtswarnung zusammen, keine universelle Messung von Produktivität.",
+              "sourceUrls": [
+                "https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/",
+                "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zum Forschungsbericht über KI-Arbeit und Engpässe bei der Prüfung",
+              "verdict": "supported",
+              "reason": "Dokumentmotiv illustriert Bericht und Prüfengpässe.",
+              "sourceUrls": [
+                "https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/",
+                "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-17T07:51:05.436823+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Er ist eine von Microsoft herausgegebene Forschungssynthese mit unterschiedlich belastbaren Einzelstudien, kein unabhängiger allgemeiner Produktivitätsnachweis für KI-Einführungen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Microsoft rückt Prüfaufwand und Prozessengpässe bei KI-Arbeit in den Fokus",
+              "verdict": "supported",
+              "reason": "Warnung als Berichtsaussage statt kausal bewiesene Verschlechterung aller KI-Projekte formuliert.",
+              "sourceUrls": [
+                "https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/",
+                "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Microsoft hat am 16. Dezember seinen New Future of Work Report 2026 kommuniziert.",
+              "verdict": "supported",
+              "reason": "16. Dezember Kommunikation belegt; PDF selbst Dezember 2026. Kein Erstveröffentlichungsdatum jeder Einzelstudie behauptet.",
+              "sourceUrls": [
+                "https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/",
+                "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Der Bericht bündelt veröffentlichte Studien sowie neue Befunde und Perspektiven zu KI in der Arbeitswelt.",
+              "verdict": "supported",
+              "reason": "PDF enthält auch unreleased manuscripts; finale Fassung benennt unterschiedlich belastbare Studien, keine pauschale Peer-Review-Freigabe.",
+              "sourceUrls": [
+                "https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/",
+                "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Im Abschnitt zur Softwareentwicklung warnt er davor, schnellere Codeerstellung mit höherer Gesamtproduktivität gleichzusetzen, wenn Prüfung, Tests und Auslieferung den zusätzlichen Durchsatz nicht bewältigen.",
+              "verdict": "supported",
+              "reason": "Seite 11 sagt ausdrücklich observed changes, not causal AI effect und no defects measured; keine Defektzunahme aus Review-Metriken abgeleitet.",
+              "sourceUrls": [
+                "https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/",
+                "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "MICROSOFT · KI-ARBEIT",
+              "verdict": "supported",
+              "reason": "Herausgeber Microsoft, verschiedene Beiträge sind Perspektiven der Forschenden; keine unabhängige Gesamtevaluation des Anbieters.",
+              "sourceUrls": [
+                "https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/",
+                "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Microsoft zeigt Prüfaufwand hinter schnellerer KI-Codeerstellung",
+              "verdict": "supported",
+              "reason": "Schnellere Codeerstellung und höhere Gesamtproduktivität werden nicht als identisch dargestellt.",
+              "sourceUrls": [
+                "https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/",
+                "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zum Forschungsbericht über KI-Arbeit und Engpässe bei der Prüfung",
+              "verdict": "supported",
+              "reason": "Alttext beschreibt Forschungsbericht, keine unternehmensweite empirische Garantie.",
+              "sourceUrls": [
+                "https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/",
+                "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"New Future of Work\" \"2026\" \"review\" \"causal\"",
+              "finding": "Recherche nach kausaler Absicherung und Gegenbefunden liefert keine unabhängig verifizierte allgemeine Produktivitätswirkung. PDF Seite 11 erneut gelesen: beobachtete Review-Veränderungen nicht kausal; Kohorten messen keine Defekte. Artikel benennt genau diese Grenzen und überträgt keine Effektzahl auf ERP-Projekte.",
+              "sourceUrls": [
+                "https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/",
+                "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+              ]
+            },
+            {
+              "query": "\"New Future of Work Report 2026\" \"unreleased\" productivity",
+              "finding": "Original-PDF Quellenliste Seite 11 nennt zwei unveröffentlichte Manuskripte, Übersicht Seite 5 mischt Studien und emerging findings. Daher Bericht als Forschungssynthese mit unterschiedlich belastbaren Einzelstudien beschrieben, nicht als universeller unabhängiger Produktivitätsnachweis.",
+              "sourceUrls": [
+                "https://news.microsoft.com/source/emea/2026/12/the-new-future-of-work/",
+                "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/12/New-Future-Of-Work2026.pdf"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "16. Dezember aktuelle Kommunikation und Berichtsjahr 2026 stimmen. Keine Review-Zeitwerte aus Kohorten auf gesamte Organisationen übertragen.",
+            "scopeAndQualifications": "Berichtswarnung und eigene organisatorische Ableitung getrennt; Beobachtung ist kein kausaler Effekt, Defekte nicht erfasst.",
+            "sourceIndependence": "Microsoft-Herausgabe, zugrunde liegende Studien unterschiedlicher Herkunft/Reife. Keine unabhängige Gesamtreplikation behauptet.",
+            "contradictions": "Mehr erzeugte/mergte Änderungen können mit Engpässen einhergehen, ohne dass daraus pauschal höhere oder niedrigere Gesamtproduktivität folgt. Artikel behauptet diese nicht."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-4",
+      "contentHash": "31ef6ced0c65b2f27c117e3ef7c0492ef9f988f619a200b7bb5b412bce3bf61e",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-17T07:48:47.457663+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Leistungs- und Schutzangaben stammen von Google und beteiligten Partnern und sind keine unabhängig bestätigte Sicherheitsgarantie."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Google öffnet Gemini Titanium für ausgewählte Cyberabwehr-Partner",
+              "verdict": "supported",
+              "reason": "Google stellt Titanium mit Zugang für ausgewählte zugelassene Partner vor.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "https://deepmind.google/fairwind-program/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google hat am 16. Dezember Gemini Titanium als spezialisiertes Modell für Cybersicherheitsaufgaben vorgestellt.",
+              "verdict": "supported",
+              "reason": "Blog datiert 16. Dezember und bezeichnet Modell als frontier cybersecurity model.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "https://deepmind.google/fairwind-program/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Zugang erhalten ausgewählte, zugelassene Partner über die neue Stufe Fairwind Beacon mit zusätzlichen Eignungs- und Sicherheitsprüfungen.",
+              "verdict": "supported",
+              "reason": "Blog und Programmseite unterscheiden neue Beacon-Stufe mit heightened governance und zusätzlichen Prüfstandards.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "https://deepmind.google/fairwind-program/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Nach der Programmdokumentation müssen teilnehmende Organisationen unter anderem Nutzer authentifizieren, phishingresistente Mehrfaktor-Authentifizierung einsetzen und den Zugriff sowie die Nutzung durch Beschäftigte nachverfolgen.",
+              "verdict": "supported",
+              "reason": "Programmabschnitt Best-practice security nennt user authentication, phishing-resistant MFA und track employee access and use.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "https://deepmind.google/fairwind-program/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "GOOGLE · CYBERABWEHR",
+              "verdict": "supported",
+              "reason": "Google ist Anbieter, Gegenstand Cyberabwehr.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "https://deepmind.google/fairwind-program/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Google begrenzt Gemini Titanium auf geprüfte Cyberabwehr-Partner",
+              "verdict": "supported",
+              "reason": "Kurztitel hält Zugangsbeschränkung fest, keine allgemein offene Freigabe.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "https://deepmind.google/fairwind-program/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zu Gemini Titanium und kontrolliertem Zugang für Cyberabwehr-Partner",
+              "verdict": "supported",
+              "reason": "Schildmotiv illustriert kontrollierten Cyberzugang, keine Zertifizierung.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "https://deepmind.google/fairwind-program/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-17T07:51:05.436823+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Leistungs- und Schutzangaben stammen von Google und beteiligten Partnern und sind keine unabhängig bestätigte Sicherheitsgarantie."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Google öffnet Gemini Titanium für ausgewählte Cyberabwehr-Partner",
+              "verdict": "supported",
+              "reason": "Öffnet für ausgewählte Partner ist kein allgemeiner öffentlicher Rollout.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "https://deepmind.google/fairwind-program/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google hat am 16. Dezember Gemini Titanium als spezialisiertes Modell für Cybersicherheitsaufgaben vorgestellt.",
+              "verdict": "supported",
+              "reason": "Datum 16. Dezember ist Modellankündigung; keine Übertragung älterer Carbon-/Neon-Befunde auf Titanium.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "https://deepmind.google/fairwind-program/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Zugang erhalten ausgewählte, zugelassene Partner über die neue Stufe Fairwind Beacon mit zusätzlichen Eignungs- und Sicherheitsprüfungen.",
+              "verdict": "supported",
+              "reason": "API-Zugang für ausgewählte Partner jetzt, CodeMender-Ausweitung erst kommende Wochen; finaler Text stellt nicht alle Zugänge als bereits verfügbar dar.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "https://deepmind.google/fairwind-program/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Nach der Programmdokumentation müssen teilnehmende Organisationen unter anderem Nutzer authentifizieren, phishingresistente Mehrfaktor-Authentifizierung einsetzen und den Zugriff sowie die Nutzung durch Beschäftigte nachverfolgen.",
+              "verdict": "supported",
+              "reason": "Fairwind-Basisanforderungen gelten auch Beacon; verschärfte Beacon-Standards ergänzen sie, ersetzen MFA und Zugriffsprotokollierung nicht.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "https://deepmind.google/fairwind-program/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "GOOGLE · CYBERABWEHR",
+              "verdict": "supported",
+              "reason": "Google und Partner sind interessierte Quellen, keine unabhängige Sicherheitsgarantie.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "https://deepmind.google/fairwind-program/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Google begrenzt Gemini Titanium auf geprüfte Cyberabwehr-Partner",
+              "verdict": "supported",
+              "reason": "Geprüfte Partner bedeutet Zulassungsprüfung, keine Garantie fehlerfreier Modellaktionen.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "https://deepmind.google/fairwind-program/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Schildsymbol zu Gemini Titanium und kontrolliertem Zugang für Cyberabwehr-Partner",
+              "verdict": "supported",
+              "reason": "Alttext verspricht keinen vollständigen Schutz vor Prompt Injection.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "https://deepmind.google/fairwind-program/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"Gemini Titanium\" \"Fairwind Beacon\" availability CodeMender",
+              "finding": "Originalabschnitt Securing your system erneut gelesen: ausgewählte API-Partner haben Zugang; zusätzliche Partner und CodeMender folgen schrittweise. Programmeignung und höhere Beacon-Sicherheitsstandards geprüft. Artikel spricht nicht von allgemeiner Verfügbarkeit.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "https://deepmind.google/fairwind-program/"
+              ]
+            },
+            {
+              "query": "\"Gemini Titanium\" safeguards \"0.3%\" independent",
+              "finding": "Gegenrecherche findet vor allem Anbieter-/Partnerbefunde und Sekundärwiedergaben. Original nennt weiter mögliche Prompt-Injection-Erfolge im härteren Test und konfigurierbare Cyber-Misuse-Kontrollen; kein universeller Schutz. Finale Fassung übernimmt keine Benchmark-Prozentwerte und keine Sicherheitsgarantie.",
+              "sourceUrls": [
+                "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+                "https://deepmind.google/fairwind-program/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "16. Dezember Ankündigung; keine Preise oder Ergebnisquoten verschiedener Modelle vermischt.",
+            "scopeAndQualifications": "Ausgewählte zugelassene Partner, schrittweiser Zugang; autorisierte Einsätze und Sicherheitsbedingungen, kein frei nutzbares Modell.",
+            "sourceIndependence": "Leistungs-/Schutzbefunde von Google und Partnern; keine unabhängige Verifizierung aller Nutzungen.",
+            "contradictions": "Gegenwärtiger eingeschränkter API-Zugang und angekündigte CodeMender-Ausweitung sind unterschiedliche Rolloutstufen. Kein Widerspruch bei begrenzter Formulierung."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-5",
+      "contentHash": "9fd5f60653bca0db7b9babd6dad3f6bd98e2a47994ddad07ed8d489abba80631",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-17T07:48:47.457663+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Leitlinien erläutern den bestehenden DSA-Mechanismus; daraus wird hier keine pauschale neue Pflicht für jede Unternehmenswebsite oder jeden KI-Workflow abgeleitet."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU konkretisiert Melde- und Entscheidungsprozesse für Trusted Flagger",
+              "verdict": "supported",
+              "reason": "Kommission erläutert Abläufe für vertrauenswürdige Hinweisgeber und Plattformverantwortung.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission hat am 16. Dezember Leitlinien für vertrauenswürdige Hinweisgeber unter dem Digital Services Act angenommen.",
+              "verdict": "supported",
+              "reason": "Pressemitteilung vom 16. Dezember sagt guidelines adopted unter DSA.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Sie behandeln unter anderem Statusvergabe, Eignung, Aufsicht, Verarbeitung von Hinweisen und jährliche Transparenzberichte.",
+              "verdict": "supported",
+              "reason": "Bibliotheksübersicht listet Statusvergabe, Eignung, Aufsicht, Verarbeitung und jährliche Transparenzberichte.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Onlineplattformen müssen einschlägige Meldungen dieser Stellen vorrangig bearbeiten; die Bewertung und Entscheidung über eine Inhaltsmaßnahme verbleiben bei der Plattform.",
+              "verdict": "supported",
+              "reason": "Pressemitteilung und FAQ sagen priorisierte Bearbeitung, abschließende Bewertung/Entscheidung bei Plattformen.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · PLATTFORM-GOVERNANCE",
+              "verdict": "supported",
+              "reason": "Kategorie trifft EU-Plattformregulierung, keine neue KI-Produktpflicht.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU trennt priorisierte Hinweise von Moderationsentscheidungen",
+              "verdict": "supported",
+              "reason": "Kurztitel fasst bestehende Trennung von Meldung und Entscheidung zusammen; keine Übertragung der Entscheidung an Hinweisgeber.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu EU-Leitlinien für Hinweisgeber und Plattformentscheidungen",
+              "verdict": "supported",
+              "reason": "Dokumentmotiv illustriert Leitlinien und Verantwortlichkeiten.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-17T07:51:05.436823+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Leitlinien erläutern den bestehenden DSA-Mechanismus; daraus wird hier keine pauschale neue Pflicht für jede Unternehmenswebsite oder jeden KI-Workflow abgeleitet."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU konkretisiert Melde- und Entscheidungsprozesse für Trusted Flagger",
+              "verdict": "supported",
+              "reason": "Leitlinien konkretisieren bestehenden Artikel 22; keine Neuerschaffung des Mechanismus am 16. Dezember.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission hat am 16. Dezember Leitlinien für vertrauenswürdige Hinweisgeber unter dem Digital Services Act angenommen.",
+              "verdict": "supported",
+              "reason": "Pressemitteilung und Publikationskopf geben 16. Dezember an; älteres Last-update-Feld der Bibliotheksseite ist nicht als Annahmedatum verwendet.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Sie behandeln unter anderem Statusvergabe, Eignung, Aufsicht, Verarbeitung von Hinweisen und jährliche Transparenzberichte.",
+              "verdict": "supported",
+              "reason": "Aufsicht umfasst auch Aussetzung/Entzug von Status; Priorisierung setzt Eignung und Fachgebiet voraus.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Onlineplattformen müssen einschlägige Meldungen dieser Stellen vorrangig bearbeiten; die Bewertung und Entscheidung über eine Inhaltsmaßnahme verbleiben bei der Plattform.",
+              "verdict": "supported",
+              "reason": "FAQ sagt keine eigene Lösch- oder Anordnungsbefugnis; andere Behördenbefugnisse sind getrennt zu behandeln.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · PLATTFORM-GOVERNANCE",
+              "verdict": "supported",
+              "reason": "Keine generelle Pflicht für jede Unternehmenswebsite oder alle KI-Workflows aus DSA-Plattformregeln abgeleitet.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU trennt priorisierte Hinweise von Moderationsentscheidungen",
+              "verdict": "supported",
+              "reason": "Priorisierung ist keine automatische Löschung, Titel behauptet dies nicht.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Karte mit Dokumentsymbol zu EU-Leitlinien für Hinweisgeber und Plattformentscheidungen",
+              "verdict": "supported",
+              "reason": "Alttext beschreibt Dokument und Plattformentscheidung, kein Zertifikat über inhaltliche Wahrheit.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "\"trusted flaggers\" \"16 December 2026\" \"remove\"",
+              "finding": "Kommissions-FAQ erneut tatsächlich gelesen: Hinweisgeber können weder selbst löschen noch Löschung anordnen; Plattform entscheidet. Status wird von nationalen DSCs verliehen, nicht von der Kommission. Finaler Text spricht nur von Leitlinienannahme durch Kommission.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance"
+              ]
+            },
+            {
+              "query": "\"trusted flaggers\" \"guidelines\" \"2026\" \"fact-checkers\"",
+              "finding": "Recherche zeigt teils Vermischung von Fact-Checking und Hinweisgebern; Original-FAQ trennt Rechtswidrigkeit von sachlicher Richtigkeit. Bibliotheksübersicht und FAQ bestätigen bestehenden Artikel-22-Mechanismus und safeguards; keine pauschale neue Websitepflicht im Artikel.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+                "https://digital-strategy.ec.europa.eu/en/faqs/trusted-flaggers-under-digital-services-act-glance"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "16. Dezember Annahme laut offizieller Pressemitteilung; keine neue Meldefrist oder neue automatische Löschfrist erfunden.",
+            "scopeAndQualifications": "Einschlägige Meldungen im Fachgebiet priorisiert, Entscheidung bei Plattform; keine Gleichsetzung mit Faktencheck oder allgemeiner KI-Governance-Pflicht.",
+            "sourceIndependence": "Kommissionsquellen belegen eigene Leitlinien und ihre Erläuterung, keinen unabhängigen Wirkungsnachweis aller Moderationsentscheidungen.",
+            "contradictions": "Veraltetes Last-update-Feld 7. Dezember auf Bibliotheksseite gegenüber Publikation 16. Dezember erkannt; Annahme über aktuelle Pressemitteilung bestätigt. Keine Entscheidungsbefugnis aus Hinweisgeberstatus abgeleitet."
+          }
+        }
+      ]
     }
   ]
 }
