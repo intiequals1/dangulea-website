@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import './Ressourcen.css'
 
 type ResourceItem = {
@@ -168,7 +168,7 @@ export default function Ressourcen() {
   const [query, setQuery] = useState('')
   const [selectedGroup, setSelectedGroup] = useState('Alle')
   const [expanded, setExpanded] = useState<Record<string, boolean>>({})
-  const [scrollTarget, setScrollTarget] = useState<string | null>(null)
+  const scrollTarget = useRef<string | null>(null)
   const filtering = query.trim() !== '' || selectedGroup !== 'Alle'
   const isExpanded = (key: string) => expanded[key] ?? filtering
   const toggle = (key: string) => setExpanded(previous => ({ ...previous, [key]: !(previous[key] ?? filtering) }))
@@ -177,18 +177,18 @@ export default function Ressourcen() {
     setQuery('')
     setSelectedGroup('Alle')
     setExpanded(previous => ({ ...previous, [groupSection(group)]: true, [group]: true }))
-    setScrollTarget(item ? 'resource-prompting' : groupAnchor(group))
+    scrollTarget.current = item ? 'resource-prompting' : groupAnchor(group)
   }
 
   useEffect(() => {
-    if (!scrollTarget) return
-    const target = document.getElementById(scrollTarget)
+    if (!scrollTarget.current) return
+    const target = document.getElementById(scrollTarget.current)
     if (target) {
       target.focus({ preventScroll: true })
       target.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
     }
-    setScrollTarget(null)
-  }, [scrollTarget])
+    scrollTarget.current = null
+  })
 
   const filteredGroups = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase()
