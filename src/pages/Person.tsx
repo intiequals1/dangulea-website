@@ -95,7 +95,7 @@ export default function Person() {
             <h2 className="person-section__heading">Zur Person</h2>
             <p>
               Ich bin Finance- und ERP-orientierter IT-Consultant in Wien. Meine
-              Erfahrung stammt aus dem Rechnungswesen, aus SAP FI/CO-Projekten und aus
+              Erfahrung stammt aus dem Rechnungswesen, aus ERP-Projekten mit Schwerpunkt SAP FI/CO und aus
               Prozessmanagement und Business Intelligence. Diese Verbindung ist der Kern
               meiner Arbeit: fachliches Verständnis für Buchhaltung, Controlling und
               Steuerprozesse, gepaart mit Systemlogik, Datenanalyse und strukturierter
@@ -104,7 +104,7 @@ export default function Person() {
             <p>
               Was mir an formalen akademischen Abschlüssen zeitweise fehlte, habe ich
               über Praxis und beständiges Weiterlernen aufgeholt. Der Weg vom
-              Buchhaltungsassistenten über die Buchhaltung bis zur SAP-Beratung war
+              Buchhaltungsassistenten über die Buchhaltung bis zur ERP-Beratung war
               keine gerade Linie, aber jede Station hat etwas beigetragen, das ich heute
               nutze.
             </p>
@@ -233,7 +233,7 @@ export default function Person() {
 
             <div className="expertise-list">
               <div className="expertise-item">
-                <h3 className="expertise-item__title">SAP und ERP</h3>
+                <h3 className="expertise-item__title">ERP und Finanzprozesse</h3>
                 <p>
                   SAP FI/CO-Customizing, S/4HANA, AIF und iDocs, Fiori.
                 </p>
