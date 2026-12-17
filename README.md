@@ -12,7 +12,7 @@ Die Seite stellt meinen beruflichen Hintergrund, meine fachlichen Schwerpunkte u
 
 ## Zur Person
 
-Finance- und ERP-orientierter IT-Consultant in Wien. Erfahrung in Rechnungswesen, SAP FI/CO, Prozessmanagement und Business Intelligence. Fachliches Verständnis aus Buchhaltung, Controlling und Steuerprozessen, verbunden mit Systemlogik, Datenanalyse und strukturierter Dokumentation.
+Finance- und ERP-orientierter IT-Consultant in Wien. Erfahrung in Rechnungswesen, ERP-Finanzprozessen, Prozessmanagement und Business Intelligence. Fachliches Verständnis aus Buchhaltung, Controlling und Steuerprozessen, verbunden mit Systemlogik, Datenanalyse und strukturierter Dokumentation.
 
 Universitätslehrgang Angewandte Ethik an der Universität Innsbruck und der PTH Brixen, abgeschlossen 2026. Ab September 2026 berufsbegleitender Bachelor Digital Business an der FH der WKW.
 

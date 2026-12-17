@@ -16,7 +16,7 @@ export default function Home() {
                 <em>Dangulea</em>
               </h1>
               <p className="hero__subtitle">
-                Rechnungswesen, SAP FI/CO und Business Intelligence. Ich verbinde
+                Rechnungswesen, ERP und Business Intelligence. Ich verbinde
                 fachliches Verständnis aus Buchhaltung und Controlling mit Systemlogik
                 und Datenanalyse.
               </p>
@@ -59,7 +59,7 @@ export default function Home() {
           <div className="cards">
             <article className="card">
               <div className="card__number" aria-hidden="true">01</div>
-              <h3 className="card__title">SAP und ERP</h3>
+              <h3 className="card__title">ERP und Finanzprozesse</h3>
               <p className="card__text">
                 Praktische Erfahrung in SAP FI/CO-Customizing, Transportwesen und
                 Closing Cockpit für Perioden- und Jahresabschlüsse.
