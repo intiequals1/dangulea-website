@@ -141,6 +141,12 @@ const resourceGroups: ResourceGroup[] = [
     description: 'Dieser Bereich dokumentiert konzeptionelle Skizzen, Projektideen und frühe Prototypen.',
     items: [
       { title: 'Prototyp eines Programms: „Begriffstrainer nach einem Curriculum“', url: 'https://www.claudiu.at/Prototyp-eines-Programms-Begriffstrainer-nach-einem-Curriculum-3995da070f3880408723dce27d4211d8?pvs=21' },
+      {
+        title: 'Angereicherte OP-Liste: Ablauf und Architektur mit Nachprozess',
+        url: '/ressourcen/op-liste-nachprozess-architektur-2026-12-16.html',
+        description: 'Konzeptskizze, Fassung 0.2 vom 17. Dezember 2026: Jede Debitorenliste stößt einen Nachprozess an. Vier Grafiken, eine Folienreihe, Festlegungen des Autors und berührte Rechtsrahmen; Urheberschaft je Abschnitt gekennzeichnet (KI-generiert mit Claude nach Vorgaben des Autors). Keine Rechtsberatung.',
+        linkLabel: 'Konzeptskizze öffnen',
+      },
     ],
   },
 ]
