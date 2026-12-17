@@ -10,6 +10,8 @@ import {
   rechtsBatchGetUrl, toAusgaben, toBetroffenheit, toRechtsFristen, toThemen, type RechtsData,
 } from '../utils/rechtsUpdate'
 import InternRechtsUpdate from '../components/InternRechtsUpdate'
+import { opBatchGetUrl, toOpData, type OpData } from '../utils/opListe'
+import InternOpListe from '../components/InternOpListe'
 
 // Öffentliche Kennungen, keine Geheimnisse: Die Firebase-Webkonfiguration und die Sheet-ID stehen ohnehin
 // im ausgelieferten JavaScript. Der Zugriff auf die Daten hängt allein an der Freigabe des Sheets und am
@@ -25,6 +27,8 @@ const FIREBASE_CONFIG = {
 const SHEET_ID = value(env.VITE_SKILL_SHEET_ID, '1jij3FFjdUiPuB6g3--m1PxzCQ9cWlRbYrg90QQLFkuw')
 // Privates Sheet „Rechts-Update Register“ für den zweiten Reiter. Ohne Leserecht bleibt der Reiter leer.
 const RECHTS_SHEET_ID = value(env.VITE_RECHTS_SHEET_ID, '1XvLZBRHXk9txwKyoh5GsGqyM1TKKADtLDc6NUJ05L70')
+// Privates Sheet „OP-Liste Konzeptskizze 0.2 – intern“ für den dritten Reiter. Ohne Leserecht bleibt der Reiter leer.
+const OP_SHEET_ID = value(env.VITE_OP_SHEET_ID, '1ifOY45UpdpOh7JFVeJ94koC9Z4ddCJ8vtMmnKdQLVFo')
 
 const KEY_TOKEN = 'skillradar.token'
 const KEY_EXPIRES = 'skillradar.expires'
@@ -54,8 +58,11 @@ const AUTH_ERRORS: Record<string, string> = {
 
 type Data = { skills: Skill[]; meldungen: Meldung[]; fristen: Frist[]; quellen: Quelle[]; trends: Trend[] }
 type Phase = 'init' | 'signedOut' | 'loading' | 'ready' | 'error' | 'framed'
-type Tab = 'skill' | 'recht'
-const initialTab = (): Tab => (typeof window !== 'undefined' && window.location.hash === '#rechts-update' ? 'recht' : 'skill')
+type Tab = 'skill' | 'recht' | 'op'
+const initialTab = (): Tab => {
+  const hash = typeof window !== 'undefined' ? window.location.hash : ''
+  return hash === '#rechts-update' ? 'recht' : hash === '#op-liste' ? 'op' : 'skill'
+}
 
 const EINORDNUNGEN = ['erneuern', 'veraltet', 'entwertet', 'Chance']
 const ENTSCHEIDUNGEN = ['offen', 'übernehmen', 'beobachten', 'verwerfen']
@@ -89,6 +96,8 @@ export default function Intern() {
   const [data, setData] = useState<Data | null>(null)
   const [rechts, setRechts] = useState<RechtsData | null>(null)
   const [rechtsError, setRechtsError] = useState('')
+  const [op, setOp] = useState<OpData | null>(null)
+  const [opError, setOpError] = useState('')
   const [tab, setTab] = useState<Tab>(initialTab)
   const [einordnung, setEinordnung] = useState('alle')
   const [entscheidung, setEntscheidung] = useState('alle')
@@ -101,9 +110,10 @@ export default function Intern() {
     setError('')
     try {
       const headers = { Authorization: `Bearer ${token}` }
-      const [res, rechtsRes] = await Promise.all([
+      const [res, rechtsRes, opRes] = await Promise.all([
         fetch(batchGetUrl(SHEET_ID), { headers }),
         RECHTS_SHEET_ID ? fetch(rechtsBatchGetUrl(RECHTS_SHEET_ID), { headers }).catch(() => null) : Promise.resolve(null),
+        OP_SHEET_ID ? fetch(opBatchGetUrl(OP_SHEET_ID), { headers }).catch(() => null) : Promise.resolve(null),
       ])
       if (res.status === 401) {
         clearToken()
@@ -144,6 +154,19 @@ export default function Intern() {
           fristen: toRechtsFristen(fri2 ?? []),
           betroffenheit: toBetroffenheit(bet ?? []),
         })
+      }
+      // Ebenso unabhängig: die interne Fassung der OP-Liste.
+      setOp(null)
+      setOpError('')
+      if (!opRes) {
+        setOpError('Die OP-Liste konnte nicht geladen werden.')
+      } else if (opRes.status === 403 || opRes.status === 404) {
+        setOpError('Dieses Konto hat keinen Zugriff auf die OP-Liste.')
+      } else if (!opRes.ok) {
+        setOpError(`OP-Liste: HTTP ${opRes.status}`)
+      } else {
+        const oj = await opRes.json() as { valueRanges?: { values?: unknown[][] }[] }
+        setOp(toOpData((oj.valueRanges ?? []).map(v => rowsToObjects(v.values))))
       }
       setPhase('ready')
     } catch (e) {
@@ -228,7 +251,7 @@ export default function Intern() {
           </p>
           <p className="intern-header__lead">
             Skills, ihre Abhängigkeiten und die wöchentlichen Meldungen dazu, außerdem das monatliche Rechts-Update für mein
-            Studium und meine Weiterbildung. Die Daten werden erst nach der Anmeldung geladen. Ohne Berechtigung bleibt die
+            Studium und meine Weiterbildung sowie die interne Fassung der Konzeptskizze zur OP-Liste. Die Daten werden erst nach der Anmeldung geladen. Ohne Berechtigung bleibt die
             Seite leer.
           </p>
           {phase === 'signedOut' && (
@@ -243,7 +266,7 @@ export default function Intern() {
             {phase === 'ready' || phase === 'loading' ? (
               <>
                 <button type="button" className="intern-btn" onClick={() => { const t = readToken(); if (t) void load(t); else setPhase('signedOut') }}>Neu laden</button>
-                <a className="intern-btn" href={sheetUrl(tab === 'recht' && RECHTS_SHEET_ID ? RECHTS_SHEET_ID : SHEET_ID)} target="_blank" rel="noopener noreferrer">Im Sheet bearbeiten</a>
+                <a className="intern-btn" href={sheetUrl(tab === 'recht' && RECHTS_SHEET_ID ? RECHTS_SHEET_ID : tab === 'op' && OP_SHEET_ID ? OP_SHEET_ID : SHEET_ID)} target="_blank" rel="noopener noreferrer">Im Sheet bearbeiten</a>
                 <button type="button" className="intern-btn intern-btn--ghost" onClick={() => void signOut()}>Abmelden</button>
                 {account && <span className="intern-account">Angemeldet als {account}</span>}
               </>
@@ -268,6 +291,7 @@ export default function Intern() {
             <div className="intern-tabs" role="tablist" aria-label="Bereiche">
               <button type="button" role="tab" id="tab-skill" aria-controls="panel-skill" aria-selected={tab === 'skill'} className="intern-tab" onClick={() => setTab('skill')}>Skill-Radar</button>
               <button type="button" role="tab" id="tab-recht" aria-controls="panel-recht" aria-selected={tab === 'recht'} className="intern-tab" onClick={() => setTab('recht')}>Rechts-Update</button>
+              <button type="button" role="tab" id="tab-op" aria-controls="panel-op" aria-selected={tab === 'op'} className="intern-tab" onClick={() => setTab('op')}>OP-Liste 0.2</button>
             </div>
             <div role="tabpanel" id="panel-skill" aria-labelledby="tab-skill" hidden={tab !== 'skill'}>
               <Dashboard
@@ -280,6 +304,10 @@ export default function Intern() {
             <div role="tabpanel" id="panel-recht" aria-labelledby="tab-recht" hidden={tab !== 'recht'}>
               {rechtsError && <p className="intern-note intern-note--error" role="alert">{rechtsError}</p>}
               {rechts && <InternRechtsUpdate data={rechts} />}
+            </div>
+            <div role="tabpanel" id="panel-op" aria-labelledby="tab-op" hidden={tab !== 'op'}>
+              {opError && <p className="intern-note intern-note--error" role="alert">{opError}</p>}
+              {op && <InternOpListe data={op} />}
             </div>
           </>
         )}
