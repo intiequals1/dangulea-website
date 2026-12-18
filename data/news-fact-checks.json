@@ -38013,6 +38013,938 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-18-1",
+      "contentHash": "2e00e08dbcc5420aac403d9ef3f1da815717c1cb693a7a4d7002761894a1c8ad",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-18T07:56:10.497876+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Kommission hat die ausführliche Entscheidung samt Belegen noch nicht veröffentlicht; ihre Feststellungen und TikToks Widerspruch sind getrennt zu lesen.",
+            "Aus dem Fall folgt keine identische Pflicht für jede Unternehmenswebsite."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU-Kommission sanktioniert TikTok wegen Risiken des Plattformdesigns",
+              "verdict": "supported",
+              "reason": "The Commission press release states a final DSA fine for TikTok arising from its addictive design risk assessment and mitigation failures.",
+              "sourceUrls": [
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf",
+                "https://newsroom.tiktok.com/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission hat am 17. Dezember gegen TikTok eine Geldbuße von 1,91 Milliarden Euro nach dem Digital Services Act verhängt.",
+              "verdict": "supported",
+              "reason": "Commission PDF p1 lines 2-6 gives Brussels 17 December 2026 and EUR 1.91 billion under the DSA.",
+              "sourceUrls": [
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Nach ihrer Entscheidung hat die Plattform Risiken ihrer Gestaltung, etwa durch endloses Scrollen, automatische Wiedergabe und personalisierte Feeds, nicht ausreichend bewertet und gemindert.",
+              "verdict": "supported",
+              "reason": "Commission PDF p1 lines 8-14 and 23-25 lists infinite scroll, autoplay, personalised feeds, and failures to assess and mitigate systemic risks.",
+              "sourceUrls": [
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf",
+                "https://newsroom.tiktok.com/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "TikTok soll bis Ende Mai 2027 einen Abhilfeplan vorlegen.",
+              "verdict": "supported",
+              "reason": "Commission PDF p2 lines 41-43 sets end of May 2027 for an action plan to remedy infringements.",
+              "sourceUrls": [
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf"
+              ]
+            },
+            {
+              "id": "fact-4",
+              "text": "Das Unternehmen bestreitet die Vorwürfe und kündigt eine Klage vor den EU-Gerichten an.",
+              "verdict": "supported",
+              "reason": "TikTok response states disagreement with the decision and intention to challenge before EU courts.",
+              "sourceUrls": [
+                "https://newsroom.tiktok.com/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · PLATTFORMDESIGN",
+              "verdict": "supported",
+              "reason": "EU DSA enforcement about TikTok design supports category platform design.",
+              "sourceUrls": [
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU-Kommission sanktioniert TikToks Plattformdesign",
+              "verdict": "supported",
+              "reason": "Commission fined TikTok for risks tied to platform design in its final DSA decision.",
+              "sourceUrls": [
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf",
+                "https://newsroom.tiktok.com/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zum DSA-Verfahren der EU-Kommission gegen TikTok.",
+              "verdict": "supported",
+              "reason": "Alt text describes only the graphic topic, the Commission DSA case against TikTok.",
+              "sourceUrls": [
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-18T07:56:10.498300+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Kommission hat die ausführliche Entscheidung samt Belegen noch nicht veröffentlicht; ihre Feststellungen und TikToks Widerspruch sind getrennt zu lesen.",
+            "Aus dem Fall folgt keine identische Pflicht für jede Unternehmenswebsite."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU-Kommission sanktioniert TikTok wegen Risiken des Plattformdesigns",
+              "verdict": "supported",
+              "reason": "The sanction is a Commission decision, not a final court judgment; TikTok disputes it, and headline does not claim uncontested wrongdoing.",
+              "sourceUrls": [
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf",
+                "https://newsroom.tiktok.com/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission hat am 17. Dezember gegen TikTok eine Geldbuße von 1,91 Milliarden Euro nach dem Digital Services Act verhängt.",
+              "verdict": "supported",
+              "reason": "The 1.91 figure and 17 December date were checked against the Commission PDF, not article snippets; no separate penalty amount inferred.",
+              "sourceUrls": [
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Nach ihrer Entscheidung hat die Plattform Risiken ihrer Gestaltung, etwa durch endloses Scrollen, automatische Wiedergabe und personalisierte Feeds, nicht ausreichend bewertet und gemindert.",
+              "verdict": "supported",
+              "reason": "This is explicitly attributed to the Commission decision; the full evidence base is still unpublished and TikTok disputes the assessment.",
+              "sourceUrls": [
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf",
+                "https://newsroom.tiktok.com/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "TikTok soll bis Ende Mai 2027 einen Abhilfeplan vorlegen.",
+              "verdict": "supported",
+              "reason": "Deadline applies to TikTok action plan, not completed implementation or to other platforms.",
+              "sourceUrls": [
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf"
+              ]
+            },
+            {
+              "id": "fact-4",
+              "text": "Das Unternehmen bestreitet die Vorwürfe und kündigt eine Klage vor den EU-Gerichten an.",
+              "verdict": "supported",
+              "reason": "Company rebuttal is presented only as its own position; an announced appeal is not proof the Commission finding is false.",
+              "sourceUrls": [
+                "https://newsroom.tiktok.com/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · PLATTFORMDESIGN",
+              "verdict": "supported",
+              "reason": "Category is a topical descriptor and adds no regulatory finding.",
+              "sourceUrls": [
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU-Kommission sanktioniert TikToks Plattformdesign",
+              "verdict": "supported",
+              "reason": "Short OG title preserves attribution to Commission, avoiding a claim of independent clinical proof.",
+              "sourceUrls": [
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf",
+                "https://newsroom.tiktok.com/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zum DSA-Verfahren der EU-Kommission gegen TikTok.",
+              "verdict": "supported",
+              "reason": "No factual effect or evidence is asserted by the illustrative cubist image description.",
+              "sourceUrls": [
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "TikTok EU Commission 1.91 billion 17 Dec 2026 DSA decision published evidence appeal",
+              "finding": "Commission primary PDF confirms amount/date while saying full evidence base will be published later; TikTok response disputes findings and plans appeal.",
+              "sourceUrls": [
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf",
+                "https://newsroom.tiktok.com/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations"
+              ]
+            },
+            {
+              "query": "TikTok response EU DSA fine December 17 2026 appeal addictive design",
+              "finding": "Company response confirms its contestation; it is not independent proof against Commission findings. Both sides are visibly distinguished.",
+              "sourceUrls": [
+                "https://newsroom.tiktok.com/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations",
+                "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "17 December 2026; EUR 1.91bn; plan due end May 2027, each in Commission PDF.",
+            "scopeAndQualifications": "DSA VLOP risk duties, not all websites; Commission findings and TikTok objections separately attributed.",
+            "sourceIndependence": "Commission primary decision announcement and TikTok original response represent different interested positions; evidence base not yet public.",
+            "contradictions": "No contradiction about existence of fine; substantive risk findings contested and full decision evidence pending."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-2",
+      "contentHash": "be000a23ef8be6b721ec4014285548ca578a54671707748953226c2cf82c7fe3",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-18T07:56:10.498316+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Leistungs- und Verfügbarkeitsangaben stammen von SAP und belegen keine allgemeine Wirkung bei allen Kunden."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "SAP erweitert Hilfen für Joule und Agenten in ERP-Landschaften",
+              "verdict": "supported",
+              "reason": "SAP release describes additions to success-plan assistance for Joule and ERP AI agents.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "SAP hat am 17. Dezember erläutert, dass der bereits im November veröffentlichte Servicekatalog 2611 fünf zusätzliche KI-Dienste enthält.",
+              "verdict": "supported",
+              "reason": "SAP article dated 17 December says service catalogue release 2611 in November added five AI services.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Dazu zählen die begleitete Migration zu SAP-managed Joule, Hilfe bei der Aktivierung allgemein verfügbarer Agenten für SAP ECC vor Ort bei berechtigten RISE-Kunden sowie Unterstützung bei Standarderweiterungen und der Planung von AI Units.",
+              "verdict": "supported",
+              "reason": "SAP article names SAP-managed Joule migration, GA agents on ECC on-prem for eligible RISE customers, standard extensions and AI Units planning.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Erweiterung bringt das Advanced-Success-Plan-Portfolio laut SAP auf 17 KI-Dienste.",
+              "verdict": "supported",
+              "reason": "SAP article says the Advanced Success Plan has 17 AI services following expansion.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SAP · KI-DIENSTE",
+              "verdict": "supported",
+              "reason": "SAP is the publishing manufacturer and AI services are the subject.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "SAP erweitert Hilfen für Joule und ERP-Agenten",
+              "verdict": "supported",
+              "reason": "SAP enumerates Joule and agent-related assistance in its expanded AI service portfolio.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zu SAP-Diensten für Joule und ERP-Agenten.",
+              "verdict": "supported",
+              "reason": "Illustrative alt text names SAP Joule and ERP agent services.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-18T07:56:10.498320+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Leistungs- und Verfügbarkeitsangaben stammen von SAP und belegen keine allgemeine Wirkung bei allen Kunden."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "SAP erweitert Hilfen für Joule und Agenten in ERP-Landschaften",
+              "verdict": "supported",
+              "reason": "Headline says SAP expands help, not that all customers receive agents or that outcomes are independently verified.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "SAP hat am 17. Dezember erläutert, dass der bereits im November veröffentlichte Servicekatalog 2611 fünf zusätzliche KI-Dienste enthält.",
+              "verdict": "supported",
+              "reason": "Countersearch confirmed release 2611 predates the December article; wording explicitly retains the November timing.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Dazu zählen die begleitete Migration zu SAP-managed Joule, Hilfe bei der Aktivierung allgemein verfügbarer Agenten für SAP ECC vor Ort bei berechtigten RISE-Kunden sowie Unterstützung bei Standarderweiterungen und der Planung von AI Units.",
+              "verdict": "supported",
+              "reason": "Eligibility and GA refer to applicable agent service, not every ECC installation; the sentence retains the customer limitation.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Erweiterung bringt das Advanced-Success-Plan-Portfolio laut SAP auf 17 KI-Dienste.",
+              "verdict": "supported",
+              "reason": "The number is an SAP portfolio statement, not an independent measure of effectiveness or availability per contract.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "SAP · KI-DIENSTE",
+              "verdict": "supported",
+              "reason": "Category implies neither third-party validation nor universal access.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "SAP erweitert Hilfen für Joule und ERP-Agenten",
+              "verdict": "supported",
+              "reason": "OG headline describes help rather than claiming fully autonomous ERP operations.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zu SAP-Diensten für Joule und ERP-Agenten.",
+              "verdict": "supported",
+              "reason": "Image description does not assert measured business benefit.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "SAP Advanced Success Plan release 2611 five AI services ECC on premise eligibility December 2026 limitations",
+              "finding": "SAP original gives five additions and eligibility caveat for ECC assistance; no evidence of universal access or measured customer benefit.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+              ]
+            },
+            {
+              "query": "SAP Joule ECC agents advanced success plan 2611 November 2026 already announced",
+              "finding": "Catalogue release 2611 appeared in November; final text does not misstate December article as initial release.",
+              "sourceUrls": [
+                "https://news.sap.com/2026/12/sap-expands-success-plan-ai-portfolio/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "17 December article, November release 2611, five new services, 17 total correctly separated.",
+            "scopeAndQualifications": "ECC-agent assistance limited to eligible RISE plans; company services are not independent effectiveness evidence.",
+            "sourceIndependence": "SAP is sole original source for its own service catalogue; manufacturer-only limitation is visible.",
+            "contradictions": "No contrary release identified; earlier November catalogue means December is explanation, not first launch."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-3",
+      "contentHash": "849be482ba335bfb897091a597950efbb52b87db48d63325ab190073c7d4c8df",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-18T07:56:10.498326+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Stellungnahme beschreibt Risikoszenarien und Empfehlungen, keine nachgewiesene baldige Selbstverbesserung und keine neue verbindliche Pflicht für gewöhnliche Unternehmens-KI."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU-Fachgremium bewertet Risiken automatisierter KI-Forschung",
+              "verdict": "supported",
+              "reason": "Commission library page reports the AI Scientific Panel opinion evaluating AI R&D automation and recursive self-improvement risks.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Das wissenschaftliche KI-Fachgremium der EU hat am 17. Dezember eine Stellungnahme zu automatisierter KI-Forschung und rekursiver Selbstverbesserung veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Official library page dated 17 December says the Scientific Panel published this opinion on AI R&D automation and RSI.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Es hält die kurzfristige Automatisierung besonders schwieriger Forschungsaufgaben ausdrücklich für ungewiss, sieht aber mögliche Kontrollrisiken und empfiehlt vorsorgliche internationale Abstimmung.",
+              "verdict": "supported",
+              "reason": "Official summary calls automation of the hardest research tasks uncertain near term, raises control risks and recommends international coordination.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+                "https://forecastingresearch.org/research/recursive-self-improvement"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Stellungnahme ist weder eine Position der Kommission noch eine qualifizierte Warnung nach Artikel 90 des AI Act.",
+              "verdict": "supported",
+              "reason": "Official page expressly says the opinion is not the Commission position and not an Article 90 qualified alert; Article 90 text defines that mechanism.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+                "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-90"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · KI-GOVERNANCE",
+              "verdict": "supported",
+              "reason": "EU scientific panel opinion directly concerns AI governance risk assessment.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU-Fachgremium prüft Risiken automatisierter KI-Forschung",
+              "verdict": "supported",
+              "reason": "Panel page describes review of risks from automated AI research.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zur EU-Stellungnahme über automatisierte KI-Forschung.",
+              "verdict": "supported",
+              "reason": "Alt text describes a card about the EU panel opinion on AI research automation.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-18T07:56:10.498330+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Stellungnahme beschreibt Risikoszenarien und Empfehlungen, keine nachgewiesene baldige Selbstverbesserung und keine neue verbindliche Pflicht für gewöhnliche Unternehmens-KI."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU-Fachgremium bewertet Risiken automatisierter KI-Forschung",
+              "verdict": "supported",
+              "reason": "A panel risk assessment is not a forecast of inevitable autonomous research or an EU binding rule.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Das wissenschaftliche KI-Fachgremium der EU hat am 17. Dezember eine Stellungnahme zu automatisierter KI-Forschung und rekursiver Selbstverbesserung veröffentlicht.",
+              "verdict": "supported",
+              "reason": "The date refers to publication of this opinion, not to an older forecasting study consulted for context.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Es hält die kurzfristige Automatisierung besonders schwieriger Forschungsaufgaben ausdrücklich für ungewiss, sieht aber mögliche Kontrollrisiken und empfiehlt vorsorgliche internationale Abstimmung.",
+              "verdict": "supported",
+              "reason": "Separate forecasting research notes sparse public evidence for imminent acceleration, reinforcing uncertainty; no impending capability claimed.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+                "https://forecastingresearch.org/research/recursive-self-improvement"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die Stellungnahme ist weder eine Position der Kommission noch eine qualifizierte Warnung nach Artikel 90 des AI Act.",
+              "verdict": "supported",
+              "reason": "No Article 90 notification or binding company duty is inferred from this panel opinion.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+                "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-90"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · KI-GOVERNANCE",
+              "verdict": "supported",
+              "reason": "Governance is a topic label, not a claim of legal force.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU-Fachgremium prüft Risiken automatisierter KI-Forschung",
+              "verdict": "supported",
+              "reason": "OG title does not convert contingent scenarios into established outcomes.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zur EU-Stellungnahme über automatisierte KI-Forschung.",
+              "verdict": "supported",
+              "reason": "Illustration contains no new research finding.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "EU AI scientific panel opinion recursive self improvement 17 December 2026 qualified alert not Commission position",
+              "finding": "Original panel page states opinion is neither Commission position nor qualified Article 90 alert; Article 90 text confirms separate process.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+                "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-90"
+              ]
+            },
+            {
+              "query": "AI scientific panel recursive self improvement December 2026 uncertain evidence 2027 2028",
+              "finding": "Older original forecasting research discusses thin public evidence and uncertainty; final text neither cites it as a new study nor gives a deadline forecast.",
+              "sourceUrls": [
+                "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+                "https://forecastingresearch.org/research/recursive-self-improvement"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "17 December opinion publication; no unsupported dates or figures from older forecasting research.",
+            "scopeAndQualifications": "Scientific panel opinion is neither Commission stance nor Article 90 qualified alert or binding duty.",
+            "sourceIndependence": "Panel primary page and Article 90 legal text checked; forecasting paper is separate older context only.",
+            "contradictions": "No contradiction in primary summary; uncertainty about near-term hardest-task automation retained."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-4",
+      "contentHash": "6284ae92cb5387f662ddb3880c418179c2ee5ef5f9b10adc1db8e6c4c023d82a",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-18T07:56:10.498336+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Die Angaben zu Funktion und Verfügbarkeit stammen vom Hersteller; eine unabhängig gemessene Verringerung von Fehlern oder Nacharbeit ist damit nicht belegt."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "IBM bringt KI-Prüfung für technische Anforderungen in DOORS",
+              "verdict": "supported",
+              "reason": "IBM announcement says AI Hub 1.5 brings requirements quality analysis to DOORS.",
+              "sourceUrls": [
+                "https://www.ibm.com/new/announcements/higher-quality-requirements-less-rework-ibm-engineering-ai-hub-expands-to-doors"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "IBM nennt den 17. Dezember als Termin der allgemeinen Verfügbarkeit von Engineering AI Hub 1.5.",
+              "verdict": "supported",
+              "reason": "IBM announcement published 16 December explicitly gives general availability on 17 December 2026.",
+              "sourceUrls": [
+                "https://www.ibm.com/new/announcements/higher-quality-requirements-less-rework-ibm-engineering-ai-hub-expands-to-doors"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Version ergänzt in DOORS 9.7.2.12 eine KI-gestützte Prüfung der Qualität von Anforderungen, erweitert MCP-Werkzeuge für Engineering-Artefakte und unterstützt OpenAI-kompatible Modellendpunkte.",
+              "verdict": "supported",
+              "reason": "IBM lines 8, 12-25 specify DOORS 9.7.2.12, requirements agent, expanded MCP tools and OpenAI-compatible endpoints.",
+              "sourceUrls": [
+                "https://www.ibm.com/new/announcements/higher-quality-requirements-less-rework-ibm-engineering-ai-hub-expands-to-doors"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut IBM ist die Produkttelemetrie standardmäßig aktiviert, kann aber abgeschaltet werden; die lokale Nutzungsanzeige bleibt dann verfügbar.",
+              "verdict": "supported",
+              "reason": "IBM lines 27-30 explicitly says telemetry enabled by default, can be disabled, local usage stays available.",
+              "sourceUrls": [
+                "https://www.ibm.com/new/announcements/higher-quality-requirements-less-rework-ibm-engineering-ai-hub-expands-to-doors"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "IBM · ENGINEERING AI",
+              "verdict": "supported",
+              "reason": "IBM Engineering AI Hub manufacturer announcement supports category.",
+              "sourceUrls": [
+                "https://www.ibm.com/new/announcements/higher-quality-requirements-less-rework-ibm-engineering-ai-hub-expands-to-doors"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "IBM erweitert DOORS um KI-Prüfung von Anforderungen",
+              "verdict": "supported",
+              "reason": "DOORS requirements quality analysis is the specific new product capability IBM describes.",
+              "sourceUrls": [
+                "https://www.ibm.com/new/announcements/higher-quality-requirements-less-rework-ibm-engineering-ai-hub-expands-to-doors"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zur KI-Prüfung technischer Anforderungen in IBM DOORS.",
+              "verdict": "supported",
+              "reason": "Alt text identifies IBM DOORS requirements-analysis news card.",
+              "sourceUrls": [
+                "https://www.ibm.com/new/announcements/higher-quality-requirements-less-rework-ibm-engineering-ai-hub-expands-to-doors"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-18T07:56:10.498340+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Die Angaben zu Funktion und Verfügbarkeit stammen vom Hersteller; eine unabhängig gemessene Verringerung von Fehlern oder Nacharbeit ist damit nicht belegt."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "IBM bringt KI-Prüfung für technische Anforderungen in DOORS",
+              "verdict": "supported",
+              "reason": "This is manufacturer release information, not independently measured improvement in requirements quality.",
+              "sourceUrls": [
+                "https://www.ibm.com/new/announcements/higher-quality-requirements-less-rework-ibm-engineering-ai-hub-expands-to-doors"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "IBM nennt den 17. Dezember als Termin der allgemeinen Verfügbarkeit von Engineering AI Hub 1.5.",
+              "verdict": "supported",
+              "reason": "Publication and GA dates are distinct and correctly separated.",
+              "sourceUrls": [
+                "https://www.ibm.com/new/announcements/higher-quality-requirements-less-rework-ibm-engineering-ai-hub-expands-to-doors"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Version ergänzt in DOORS 9.7.2.12 eine KI-gestützte Prüfung der Qualität von Anforderungen, erweitert MCP-Werkzeuge für Engineering-Artefakte und unterstützt OpenAI-kompatible Modellendpunkte.",
+              "verdict": "supported",
+              "reason": "MCP operations depend on connected application and tool; compatibility is connectivity, not all-model feature equivalence.",
+              "sourceUrls": [
+                "https://www.ibm.com/new/announcements/higher-quality-requirements-less-rework-ibm-engineering-ai-hub-expands-to-doors"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut IBM ist die Produkttelemetrie standardmäßig aktiviert, kann aber abgeschaltet werden; die lokale Nutzungsanzeige bleibt dann verfügbar.",
+              "verdict": "supported",
+              "reason": "Critical reading distinguishes external telemetry sharing from local usage reporting; does not claim telemetry starts disabled.",
+              "sourceUrls": [
+                "https://www.ibm.com/new/announcements/higher-quality-requirements-less-rework-ibm-engineering-ai-hub-expands-to-doors"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "IBM · ENGINEERING AI",
+              "verdict": "supported",
+              "reason": "No wider engineering standard approval suggested.",
+              "sourceUrls": [
+                "https://www.ibm.com/new/announcements/higher-quality-requirements-less-rework-ibm-engineering-ai-hub-expands-to-doors"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "IBM erweitert DOORS um KI-Prüfung von Anforderungen",
+              "verdict": "supported",
+              "reason": "Wording avoids promising fewer errors as proven effect.",
+              "sourceUrls": [
+                "https://www.ibm.com/new/announcements/higher-quality-requirements-less-rework-ibm-engineering-ai-hub-expands-to-doors"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zur KI-Prüfung technischer Anforderungen in IBM DOORS.",
+              "verdict": "supported",
+              "reason": "It is only image description, no performance claim.",
+              "sourceUrls": [
+                "https://www.ibm.com/new/announcements/higher-quality-requirements-less-rework-ibm-engineering-ai-hub-expands-to-doors"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "IBM Engineering AI Hub 1.5 DOORS generally available 17 December 2026 telemetry enabled by default",
+              "finding": "IBM original differentiates 16 December publication, 17 December GA, and telemetry default-on with opt-out.",
+              "sourceUrls": [
+                "https://www.ibm.com/new/announcements/higher-quality-requirements-less-rework-ibm-engineering-ai-hub-expands-to-doors"
+              ]
+            },
+            {
+              "query": "IBM Engineering AI Hub 1.5 MCP tool operations depends application risks model endpoints release notes",
+              "finding": "Original narrows MCP capabilities to connected apps and tools and says OpenAI-compatible endpoints; no claim of universal operations or independent quality gains.",
+              "sourceUrls": [
+                "https://www.ibm.com/new/announcements/higher-quality-requirements-less-rework-ibm-engineering-ai-hub-expands-to-doors"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "IBM announcement 16 December, GA 17 December, DOORS 9.7.2.12 correctly distinguished.",
+            "scopeAndQualifications": "MCP actions depend on app/tool; telemetry default on with opt-out, local usage survives.",
+            "sourceIndependence": "IBM is sole source for own product; no independent measured fewer-errors claim.",
+            "contradictions": "Older IBM support notes about earlier version not applied to 1.5; no conflict in cited original."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-5",
+      "contentHash": "c247ef5296a3fafa1c6b5e40467cd5841fa83f8bef955f2501fc6911f3eefecb",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-18T07:56:10.498345+00:00",
+          "reviewer": "Codex-Rechercheagent: tatsächlicher Quellenabgleich am endgültigen Meldungstext",
+          "limitations": [
+            "Funktionen und Grenzen sind Angaben des Anbieters."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS macht Einsätze des Ops Agent organisationsweit auswertbar",
+              "verdict": "supported",
+              "reason": "AWS documentation introduces OASIS as a consolidated Ops Agent operations dashboard.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS dokumentiert das neue Dashboard OASIS für seinen Ops Agent.",
+              "verdict": "supported",
+              "reason": "AWS OASIS documentation introduction explicitly describes this Ops Agent dashboard.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Es führt Agentenläufe, Untersuchungen und Nutzungswerte aus den Journalen der einbezogenen Konten und Regionen zusammen.",
+              "verdict": "supported",
+              "reason": "AWS introduction and dashboard sections list journal-based data across organizations, accounts, regions, agent runs, investigations and metered hours.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Für den Einsatz verlangt die Dokumentation den Data-Collection-Stack ab Version 3.14.13 mit aktiviertem Ops-Agent-Modul.",
+              "verdict": "supported",
+              "reason": "AWS prerequisites section specifies Data Collection Stack version 3.14.13 or higher with Ops Agent module.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            },
+            {
+              "id": "fact-4",
+              "text": "Die Sammlung kann standardmäßig auch gekürzte Chat- und Befundtexte speichern; eine Option unterbindet neue Freitextspeicherung.",
+              "verdict": "supported",
+              "reason": "AWS data schema and privacy notes document truncated chat/finding text by default and OpsAgentIncludeMessageText=no to stop new free-text capture.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · AGENTENBETRIEB",
+              "verdict": "supported",
+              "reason": "AWS Ops Agent documentation is about agent operations.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS zeigt Ops-Agent-Einsätze in einem Dashboard",
+              "verdict": "supported",
+              "reason": "OASIS dashboard shows Ops Agent runs across scoped organizations and accounts.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zum organisationsweiten Dashboard für AWS Ops Agent.",
+              "verdict": "supported",
+              "reason": "Alt text identifies AWS Ops Agent organization-wide dashboard card.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-18T07:56:10.498349+00:00",
+          "reviewer": "Codex-Rechercheagent: gesonderte kritische Gegenprüfung desselben KI-Systems; kein unabhängiges zweites Modell",
+          "limitations": [
+            "Funktionen und Grenzen sind Angaben des Anbieters."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "AWS macht Einsätze des Ops Agent organisationsweit auswertbar",
+              "verdict": "supported",
+              "reason": "The supplier documentation supports visibility functions, not proven cost savings or security outcomes.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "AWS dokumentiert das neue Dashboard OASIS für seinen Ops Agent.",
+              "verdict": "supported",
+              "reason": "No unsupported release day or GA date is asserted.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Es führt Agentenläufe, Untersuchungen und Nutzungswerte aus den Journalen der einbezogenen Konten und Regionen zusammen.",
+              "verdict": "supported",
+              "reason": "Coverage is limited to in-scope accounts/regions and available journal data; active hours are not equated with billed hours.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Für den Einsatz verlangt die Dokumentation den Data-Collection-Stack ab Version 3.14.13 mit aktiviertem Ops-Agent-Modul.",
+              "verdict": "supported",
+              "reason": "Version is a minimum deployment prerequisite, not a claim that every AWS account already has the dashboard.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            },
+            {
+              "id": "fact-4",
+              "text": "Die Sammlung kann standardmäßig auch gekürzte Chat- und Befundtexte speichern; eine Option unterbindet neue Freitextspeicherung.",
+              "verdict": "supported",
+              "reason": "Option governs new collection, not retrospective removal; privacy implication is therefore explicit and bounded.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "AWS · AGENTENBETRIEB",
+              "verdict": "supported",
+              "reason": "Category does not assert independent analysis of agent performance.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "AWS zeigt Ops-Agent-Einsätze in einem Dashboard",
+              "verdict": "supported",
+              "reason": "Concise title omits unsupported billing or quality improvements.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zum organisationsweiten Dashboard für AWS Ops Agent.",
+              "verdict": "supported",
+              "reason": "Only the described dashboard topic is asserted.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "AWS OASIS dashboard Ops Agent 17 December 2026 chat text default storage data collection",
+              "finding": "Dedicated AWS documentation verifies default truncated text capture and switch for new collection; final copy avoids an unverified exact release date.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            },
+            {
+              "query": "AWS Ops Agent OASIS active hours billed hours difference chats missing System Learning",
+              "finding": "AWS documentation separates journal active hours and metered billed hours and notes omitted/background runs; final copy does not conflate them.",
+              "sourceUrls": [
+                "https://docs.aws.amazon.com/guidance/latest/cloud-intelligence-dashboards/oasis-dashboard.html"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Data Collection Stack minimum 3.14.13; no exact rollout date asserted.",
+            "scopeAndQualifications": "Only scoped accounts/regions; new text capture opt-out does not erase historical data.",
+            "sourceIndependence": "AWS alone documents its dashboard and privacy behavior; no independent outcome claim.",
+            "contradictions": "Journal active hours and AWS billed hours differ; System Learning/background run gaps do not contradict stated scope."
+          }
+        }
+      ]
     }
   ]
 }
