@@ -4,9 +4,16 @@
 
 .intern {
   --radar-renew: #c8935a;
-  --radar-old: #8f8578;
+  --radar-old: #9a9083;
   --radar-loss: #d27a6a;
   --radar-chance: #8fb98a;
+}
+
+:root[data-theme="light"] .intern {
+  --radar-renew: #7c4f24;
+  --radar-old: #665d52;
+  --radar-loss: #a3402c;
+  --radar-chance: #366733;
 }
 
 .intern-header {

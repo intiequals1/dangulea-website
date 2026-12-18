@@ -3,6 +3,7 @@ import { NavLink, useLocation } from 'react-router-dom'
 import './Layout.css'
 import disclosure from '../content/news-disclosure.json'
 import PrivacyNotice from './PrivacyNotice'
+import ThemeSelect from './ThemeSelect'
 
 interface LayoutProps {
   children: ReactNode
@@ -78,6 +79,7 @@ export default function Layout({ children }: LayoutProps) {
             <NavLink to="/intern" aria-label="Privater Bereich" title="Privater Bereich" className={({ isActive }) => `nav__link nav__link--icon${isActive ? ' nav__link--active' : ''}`}>
               <LockIcon />
             </NavLink>
+            <ThemeSelect id="theme-select" />
           </nav>
 
           {/* Burger button */}
@@ -129,6 +131,7 @@ export default function Layout({ children }: LayoutProps) {
             <NavLink to="/intern" aria-label="Privater Bereich" title="Privater Bereich" className={({ isActive }) => `nav__link nav__link--mobile nav__link--icon${isActive ? ' nav__link--active' : ''}`} onClick={() => setMenuOpen(false)}>
               <LockIcon />
             </NavLink>
+            <ThemeSelect id="theme-select-mobile" />
           </nav>
         </div>
       )}

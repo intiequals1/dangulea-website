@@ -176,6 +176,14 @@ export default function Impressum() {
             Im internen Bereich wird nach der ausdrücklich gestarteten Anmeldung technisch erforderlicher
             Browser-Sitzungsspeicher verwendet. Es wird kein dauerhaftes Tracking-Profil auf dieser Website angelegt.
           </p>
+          <p>
+            Darstellung Hell/Dunkel: Ohne eigene Auswahl richtet sich die Darstellung nach der Einstellung
+            Ihres Betriebssystems oder Browsers; dabei wird nichts gespeichert. Erst wenn Sie unter
+            „Darstellung“ selbst Hell oder Dunkel wählen, wird diese Wahl im localStorage Ihres Browsers
+            unter dem Schlüssel <code>dangulea.theme</code> abgelegt (Wert „light“ oder „dark“). Der Eintrag wird
+            nicht an dangulea.at oder Dritte übermittelt und bleibt bis zum Löschen über die
+            Browser-Einstellungen für Websitedaten bestehen.
+          </p>
 
           <h3 id="datenschutzhinweis">Datenschutzhinweis</h3>
           <p>

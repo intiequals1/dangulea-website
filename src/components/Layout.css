@@ -20,7 +20,7 @@
 }
 
 .nav--scrolled {
-  background: rgba(26, 23, 20, 0.97);
+  background: var(--color-nav-scrolled);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   padding: var(--space-4) 0;
@@ -314,3 +314,42 @@
 }
 .nav__link--icon svg { display: block; }
 .nav__link--mobile.nav__link--icon svg { width: 26px; height: 26px; }
+
+/* Auswahl Hell/Dunkel */
+.theme-control {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+.theme-control label { cursor: pointer; }
+/* Desktop: Beschriftung nur für Screenreader, damit die Navigation einzeilig bleibt */
+.nav__links--desktop .theme-control label {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+.theme-control select {
+  min-height: 32px;
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  font: inherit;
+  text-transform: none;
+  letter-spacing: normal;
+  cursor: pointer;
+}
+.theme-control select:hover { border-color: var(--color-accent-muted); }
+.theme-control select:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+.nav__overlay-links .theme-control { font-size: var(--text-sm); }
+.nav__overlay-links .theme-control select { min-height: 44px; padding: var(--space-2) var(--space-3); }
+
+/* Mit der Darstellungsauswahl wird die Desktop-Navigation knapp: Abstände etwas enger, kein Zeilenumbruch */
+.nav__brand-name, .nav__link { white-space: nowrap; }
+@media (max-width: 1520px) {
+  .nav__links--desktop { gap: var(--space-5); }
+}

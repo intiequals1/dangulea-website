@@ -1,5 +1,27 @@
 # Änderungsprotokoll
 
+## 2026-12-18 – Darstellung Hell/Dunkel umschaltbar
+
+### Was geändert wurde
+
+- Auswahl „Darstellung“ (Hell/Dunkel) in der Navigation, am Desktop und im mobilen Menü; Aufbau wie auf learn.dangulea.at.
+- `public/theme.js` setzt `data-theme` blockierend im `<head>`, vor dem ersten Zeichnen; ohne eigene Wahl gilt die Systemeinstellung (`prefers-color-scheme`). Neue Komponente `src/components/ThemeSelect.tsx`.
+- `src/styles/variables.css`: helle Palette unter `:root[data-theme="light"]`, `color-scheme` für Formularfelder und Bildlaufleisten.
+- Fest kodierte Farben auf Variablen umgestellt: Navigation beim Scrollen, Hero-Verlauf, Porträtschatten, Fehlermeldung News, Kategorie-Farben Projekte, Farben Skill-Radar im internen Bereich.
+- Dunkle Darstellung: `--color-text-tertiary` von #6e5f4e auf #948469 und `--radar-old` aufgehellt, Fehlerfarbe News von #d32f2f auf #f07a7a.
+- Navigation: kein Zeilenumbruch beim Namen; zwischen 1281 und 1520 px etwas engere Abstände; Beschriftung „Darstellung“ am Desktop nur für Screenreader.
+- Impressum, Datenschutz: Absatz zur gespeicherten Darstellungswahl (`dangulea.theme` im localStorage).
+
+### Warum
+
+- Gleiches Bedienmuster wie im Lernbereich.
+- Lesbarkeit: Text in beiden Modi mit mindestens 4,5:1 Kontrast auf Seiten- und Kartenhintergrund (WCAG 2.2, 1.4.3). Metatext in der dunklen Darstellung lag vorher bei 2,9:1, die Fehlermeldung bei 3,6:1.
+- Gespeichert wird nur nach aktiver Wahl; das steht jetzt im Datenschutzteil.
+
+### Nicht umgestellt
+
+- Statische Seiten unter `public/ressourcen/*.html` haben eigene Stile und folgen der Auswahl nicht.
+
 ## 2026-11-27 – Eigene Veröffentlichung „Vom Dialog zur Werkzeugarbeit“
 
 ### Was geändert wurde

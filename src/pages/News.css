@@ -143,7 +143,7 @@
 }
 
 .news-error {
-  color: #d32f2f;
+  color: var(--color-error);
 }
 
 .news-rss {
