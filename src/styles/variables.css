@@ -4,6 +4,8 @@
    ============================================================ */
 
 :root {
+  color-scheme: dark;
+
   /* --- Colour Palette --- */
   /* Warm industrial base */
   --color-bg:           #1a1714;   /* deep charcoal-brown — like aged brick in shadow */
@@ -19,11 +21,23 @@
   /* Text */
   --color-text-primary:   #e8e0d5;  /* warm off-white — like aged paper */
   --color-text-secondary: #a89880;  /* muted warm grey */
-  --color-text-tertiary:  #6e5f4e;  /* very muted — captions, metadata */
+  --color-text-tertiary:  #948469;  /* muted — captions, metadata (≥ 4.5:1 auf --color-bg) */
 
   /* Structural */
   --color-border:       #3d3530;   /* subtle warm border */
   --color-border-light: #4a4038;   /* slightly lighter border */
+
+  /* Zustände & Kategorien */
+  --color-error:        #f07a7a;
+  --color-nav-scrolled: rgba(26, 23, 20, 0.97);
+  --color-hero-glow:    rgba(44, 38, 34, 0.6);
+  --shadow-portrait:    rgba(0, 0, 0, 0.55);
+  --color-cat-projektlabor: #d4a86b;
+  --color-cat-werkstatt:    #6bc4d4;
+  --color-cat-notizen:      #6b9fd4;
+  --color-cat-konzept:      #9d7fd4;
+  --color-cat-shop:         #7fd4a8;
+  --color-cat-entwurf:      #b0a08c;
 
   /* --- Typography --- */
   --font-serif:   'Playfair Display', 'Georgia', serif;
@@ -92,4 +106,43 @@
   /* --- Balkan ornament pattern (SVG data-uri) --- */
   /* A subtle geometric border motif inspired by Transylvanian kilim weaving */
   --pattern-kilim: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Crect width='24' height='24' fill='none'/%3E%3Cpath d='M0 12 L6 6 L12 12 L18 6 L24 12 L18 18 L12 12 L6 18 Z' fill='none' stroke='%238a6040' stroke-width='0.5' opacity='0.4'/%3E%3C/svg%3E");
+}
+
+/* ============================================================
+   HELLE DARSTELLUNG — gesetzt über data-theme (public/theme.js)
+   Kontraste geprüft: Fließ-/Metatext ≥ 4.5:1 auf bg, bg-alt und surface
+   ============================================================ */
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --color-bg:           #f7f2eb;   /* warmes Papier */
+  --color-bg-alt:       #efe7dc;
+  --color-surface:      #e9e0d3;
+  --color-surface-alt:  #e0d5c6;
+
+  --color-accent:       #7c4f24;   /* Terrakotta, abgedunkelt für hellen Grund */
+  --color-accent-light: #6d4420;   /* Hover: dunkler statt heller */
+  --color-accent-muted: #a8805a;   /* Ornamente, Linien */
+
+  --color-text-primary:   #241c16;
+  --color-text-secondary: #54443a;
+  --color-text-tertiary:  #6b5a49;
+
+  --color-border:       #d8cab8;
+  --color-border-light: #c9b7a2;
+
+  --color-error:        #b3261e;
+  --color-nav-scrolled: rgba(247, 242, 235, 0.97);
+  --color-hero-glow:    rgba(224, 213, 198, 0.7);
+  --shadow-portrait:    rgba(60, 40, 20, 0.22);
+  --color-cat-projektlabor: #77531a;
+  --color-cat-werkstatt:    #1b5f6b;
+  --color-cat-notizen:      #2d5a8f;
+  --color-cat-konzept:      #674597;
+  --color-cat-shop:         #286848;
+  --color-cat-entwurf:      #665847;
+
+  --shadow-sm:  0 1px 3px rgba(60, 40, 20, 0.12);
+  --shadow-md:  0 4px 12px rgba(60, 40, 20, 0.14);
+  --shadow-lg:  0 8px 32px rgba(60, 40, 20, 0.16);
 }

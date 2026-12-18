@@ -31,7 +31,7 @@
     ),
     radial-gradient(
       ellipse 120% 80% at 50% 100%,
-      rgba(44, 38, 34, 0.6) 0%,
+      var(--color-hero-glow) 0%,
       transparent 70%
     ),
     var(--color-bg);
@@ -70,7 +70,7 @@
   display: block;
   /* Background is transparent (AI-removed) — sits cleanly on dark bg */
   /* Subtle warm tone + soft drop-shadow for depth */
-  filter: grayscale(6%) contrast(1.02) brightness(0.96) sepia(5%) drop-shadow(0 8px 32px rgba(0, 0, 0, 0.55));
+  filter: grayscale(6%) contrast(1.02) brightness(0.96) sepia(5%) drop-shadow(0 8px 32px var(--shadow-portrait));
 }
 
 .hero__title {

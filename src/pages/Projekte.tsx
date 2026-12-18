@@ -22,12 +22,12 @@ const websites: Website[] = [
 
 const categoryColors: Record<string, string> = {
   'Persönlich': 'var(--color-accent)',
-  'Projektlabor': '#d4a86b',
-  'Werkstatt':  '#6bc4d4',
-  'Notizen':    '#6b9fd4',
-  'Konzept':    '#9d7fd4',
-  'Shop':       '#7fd4a8',
-  'Entwurf':    '#b0a08c',
+  'Projektlabor': 'var(--color-cat-projektlabor)',
+  'Werkstatt':  'var(--color-cat-werkstatt)',
+  'Notizen':    'var(--color-cat-notizen)',
+  'Konzept':    'var(--color-cat-konzept)',
+  'Shop':       'var(--color-cat-shop)',
+  'Entwurf':    'var(--color-cat-entwurf)',
 }
 
 export default function Projekte() {
