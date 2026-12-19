@@ -38945,6 +38945,988 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-19-1",
+      "contentHash": "a24e773834eaa21e8ee42dd3e4324a27e3d227c736eeaa16a513392eab8bfe83",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-19T09:54:10.725568+00:00",
+          "reviewer": "Codex: tatsächlicher Abgleich der endgültigen Aussagen mit Originalquellen",
+          "limitations": [
+            "Evaluation nur simuliert; Google-Blog und Paper sind keine unabhängigen Bestätigungen.",
+            "Papier nennt uneinheitlich 13 und 14 Datensätze; diese Zahl erscheint nicht im Artikel."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Google erprobt kontrollierte Modellanpassung für Fachdatensätze",
+              "verdict": "supported",
+              "reason": "Forschungsblog vom 18.12. stellt Model Specializer ausdrücklich als experimentelles System zur Modellanpassung vor.",
+              "sourceUrls": [
+                "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+                "https://arxiv.org/abs/2612.25603"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google Research beschreibt Model Specializer als experimentelles System zur Anpassung von Sprachmodellen an eigene Fachdatensätze.",
+              "verdict": "supported",
+              "reason": "Blog-Einleitung und Paper-Einleitung beschreiben Anpassung an eigene Daten und Forschungssystem, nicht veröffentlichtes Produkt.",
+              "sourceUrls": [
+                "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+                "https://arxiv.org/abs/2612.25603"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Vor Prompt-Optimierung oder Feintuning prüft es Datenaufteilung, Metriken und Baselines.",
+              "verdict": "supported",
+              "reason": "Paper Abschnitte Einleitung und Workflow nennen Data Splits, Metrikwahl, Baseline-Evaluation vor SFT oder APO.",
+              "sourceUrls": [
+                "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+                "https://arxiv.org/abs/2612.25603"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "In 50 Durchläufen auf fünf Aufgaben verbesserte sich die Leistung auf zurückgehaltenen Testdaten in 76 Prozent der Fälle.",
+              "verdict": "supported",
+              "reason": "Paper-Abstract und Abschnitt 1 berichten 50 Durchläufe, fünf Hauptaufgaben und Verbesserung der Held-out-Leistung in 76 Prozent.",
+              "sourceUrls": [
+                "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+                "https://arxiv.org/abs/2612.25603"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "GOOGLE · DATA SCIENCE",
+              "verdict": "supported",
+              "reason": "Google Research ist der Urheber; Thema ist Data Science und Modellanpassung.",
+              "sourceUrls": [
+                "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+                "https://arxiv.org/abs/2612.25603"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Google erprobt kontrollierte Modellanpassung",
+              "verdict": "supported",
+              "reason": "Der Forschungstext beschreibt einen prototypischen Ansatz zur kontrollierten Modellanpassung.",
+              "sourceUrls": [
+                "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+                "https://arxiv.org/abs/2612.25603"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zu Googles experimenteller Modellanpassung mit Datenprüfungen.",
+              "verdict": "supported",
+              "reason": "Der Alttext nennt nur Forschungsgegenstand und Datenprüfungen, keine zusätzliche Ergebnisbehauptung.",
+              "sourceUrls": [
+                "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+                "https://arxiv.org/abs/2612.25603"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-19T09:54:10.725714+00:00",
+          "reviewer": "Codex: gesonderter kritischer Gegenprüfungsdurchgang desselben KI-Systems",
+          "limitations": [
+            "Evaluation nur simuliert; Google-Blog und Paper sind keine unabhängigen Bestätigungen.",
+            "Papier nennt uneinheitlich 13 und 14 Datensätze; diese Zahl erscheint nicht im Artikel."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Google erprobt kontrollierte Modellanpassung für Fachdatensätze",
+              "verdict": "supported",
+              "reason": "Gezielte Gegenrecherche ergab Forschungsprototyp, keine allgemeine Produkteinführung; Überschrift erprobt ist begrenzt.",
+              "sourceUrls": [
+                "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+                "https://arxiv.org/abs/2612.25603"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google Research beschreibt Model Specializer als experimentelles System zur Anpassung von Sprachmodellen an eigene Fachdatensätze.",
+              "verdict": "supported",
+              "reason": "Paper nennt ausdrücklich Not a released product; experimentell und eigene Daten bleiben korrekt.",
+              "sourceUrls": [
+                "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+                "https://arxiv.org/abs/2612.25603"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Vor Prompt-Optimierung oder Feintuning prüft es Datenaufteilung, Metriken und Baselines.",
+              "verdict": "supported",
+              "reason": "Der Workflow dokumentiert Gates vor der Optimierung; Prüfung ist innerhalb des Forschungsablaufs, keine Garantie für valide externe Daten.",
+              "sourceUrls": [
+                "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+                "https://arxiv.org/abs/2612.25603"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "In 50 Durchläufen auf fünf Aufgaben verbesserte sich die Leistung auf zurückgehaltenen Testdaten in 76 Prozent der Fälle.",
+              "verdict": "supported",
+              "reason": "Paper/Blog stimmen bei 50, fünf und 76 Prozent überein; 13/14 Datensätze weichen ab und werden nicht genannt.",
+              "sourceUrls": [
+                "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+                "https://arxiv.org/abs/2612.25603"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "GOOGLE · DATA SCIENCE",
+              "verdict": "supported",
+              "reason": "Keine unzutreffende Produktverfügbarkeit oder unabhängige Forschung behauptet.",
+              "sourceUrls": [
+                "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+                "https://arxiv.org/abs/2612.25603"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Google erprobt kontrollierte Modellanpassung",
+              "verdict": "supported",
+              "reason": "Erprobt grenzt die Forschungsergebnisse gegen produktive Einführung ab.",
+              "sourceUrls": [
+                "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+                "https://arxiv.org/abs/2612.25603"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zu Googles experimenteller Modellanpassung mit Datenprüfungen.",
+              "verdict": "supported",
+              "reason": "Alttext beansprucht keinen realen Einsatz.",
+              "sourceUrls": [
+                "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+                "https://arxiv.org/abs/2612.25603"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "Model Specializer Google paper 76% 50 runs limitations 13 14 datasets 2026",
+              "finding": "Originalpaper bestätigt 50/fünf/76; Abstract erwähnt 14 Datensätze, Text 13. Diese inkonsistente Zahl fehlt im Artikel.",
+              "sourceUrls": [
+                "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+                "https://arxiv.org/abs/2612.25603"
+              ]
+            },
+            {
+              "query": "Model Specializer independent evaluation Google research leakage failure",
+              "finding": "Keine unabhängige produktive Validierung gefunden; Blog kennzeichnet simulierte Evaluation und Forschungsprototyp.",
+              "sourceUrls": [
+                "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+                "https://arxiv.org/abs/2612.25603"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "18.12. Blog; Paper 15.12.2026. 50 Durchläufe, fünf Aufgaben, 76 Prozent stimmen; widersprüchliche 13/14 Datensätze bewusst nicht erwähnt.",
+            "scopeAndQualifications": "Simulierte Forschungsumgebung, keine allgemeine Produktverfügbarkeit oder klinische Validierung.",
+            "sourceIndependence": "Blog und Paper stammen von derselben Google-Gruppe; keine unabhängige Bestätigung der Leistungswerte.",
+            "contradictions": "13/14-Datensatz-Differenz im Paper/Blog bleibt offen, beeinflusst die genannten Messwerte nicht."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-2",
+      "contentHash": "355ca85831dc0605643fa07d446a9dd4471a2a45a5009e46f153ce53f39a9de5",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-19T09:54:10.725721+00:00",
+          "reviewer": "Codex: tatsächlicher Abgleich der endgültigen Aussagen mit Originalquellen",
+          "limitations": [
+            "Alle Produkt- und Sicherheitsfunktionen sind Herstellerangaben; keine unabhängig gemessene Sicherheitswirkung.",
+            "Vor-Ort-Bereitstellung für 2027 geplant."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Cohere kündigt zentral gesteuerte KI-Coding-Plattform an",
+              "verdict": "supported",
+              "reason": "Cohere kündigt North Code am 17.12. als zentral gesteuerte Coding-Plattform an.",
+              "sourceUrls": [
+                "https://cohere.com/blog/introducing-north-code"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Cohere hat am 17. Dezember North Code für Unternehmensbereitstellungen vorgestellt.",
+              "verdict": "supported",
+              "reason": "Ankündigung Zeilen 156-185 bestätigt Datum, Unternehmensverfügbarkeit, Coding-Agenten und optionale PR-Sicherheitsprüfung.",
+              "sourceUrls": [
+                "https://cohere.com/blog/introducing-north-code"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Laut Anbieter vereint die Plattform Coding-Agenten, eine optionale Sicherheitsprüfung von Pull Requests sowie zentrale Vorgaben für Modelle, Werkzeuge, Befehle und MCP-Server.",
+              "verdict": "supported",
+              "reason": "Abschnitt Control deployment nennt zentrale Regeln für Modelle, Tools, Commands und MCP-Server.",
+              "sourceUrls": [
+                "https://cohere.com/blog/introducing-north-code"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Eine Bereitstellung auf eigener Infrastruktur vor Ort ist erst für 2027 geplant.",
+              "verdict": "supported",
+              "reason": "Abschnitt Sovereign deployment unterscheidet aktuelle dedizierte Cohere-Infrastruktur von für 2027 geplantem On-Premises.",
+              "sourceUrls": [
+                "https://cohere.com/blog/introducing-north-code"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "COHERE · NORTH CODE",
+              "verdict": "supported",
+              "reason": "Cohere ist Anbieter und North Code Produktname.",
+              "sourceUrls": [
+                "https://cohere.com/blog/introducing-north-code"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Cohere stellt gesteuerte KI-Coding-Plattform vor",
+              "verdict": "supported",
+              "reason": "Ankündigung bezeichnet die neue zentral verwaltete Coding-Plattform.",
+              "sourceUrls": [
+                "https://cohere.com/blog/introducing-north-code"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zu Cohere North Code und zentralen Regeln für Coding-Agenten.",
+              "verdict": "supported",
+              "reason": "Alttext beschreibt Produkt und Governance, ohne Wirksamkeit zu versprechen.",
+              "sourceUrls": [
+                "https://cohere.com/blog/introducing-north-code"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-19T09:54:10.725724+00:00",
+          "reviewer": "Codex: gesonderter kritischer Gegenprüfungsdurchgang desselben KI-Systems",
+          "limitations": [
+            "Alle Produkt- und Sicherheitsfunktionen sind Herstellerangaben; keine unabhängig gemessene Sicherheitswirkung.",
+            "Vor-Ort-Bereitstellung für 2027 geplant."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Cohere kündigt zentral gesteuerte KI-Coding-Plattform an",
+              "verdict": "supported",
+              "reason": "Weitere Treffer wiederholen überwiegend Cohere; keine unabhängigen Leistungsbelege gefunden.",
+              "sourceUrls": [
+                "https://cohere.com/blog/introducing-north-code"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Cohere hat am 17. Dezember North Code für Unternehmensbereitstellungen vorgestellt.",
+              "verdict": "supported",
+              "reason": "Sicherheitsprüfung ist optional; keine Erkennungsquote und keine unabhängige Wirksamkeitsmessung in Originalquelle.",
+              "sourceUrls": [
+                "https://cohere.com/blog/introducing-north-code"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Laut Anbieter vereint die Plattform Coding-Agenten, eine optionale Sicherheitsprüfung von Pull Requests sowie zentrale Vorgaben für Modelle, Werkzeuge, Befehle und MCP-Server.",
+              "verdict": "supported",
+              "reason": "Administrative Regeln sind Herstellerbeschreibung, nicht nachgewiesene vollständige Durchsetzung für jede Integration.",
+              "sourceUrls": [
+                "https://cohere.com/blog/introducing-north-code"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Eine Bereitstellung auf eigener Infrastruktur vor Ort ist erst für 2027 geplant.",
+              "verdict": "supported",
+              "reason": "2027 ist Plan, kein zugesagter allgemeiner Verfügbarkeitstermin; eigene Cloud-Option wird nicht als bereits geliefert behauptet.",
+              "sourceUrls": [
+                "https://cohere.com/blog/introducing-north-code"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "COHERE · NORTH CODE",
+              "verdict": "supported",
+              "reason": "Kategorie ist Produktzuordnung, keine Qualitätsbewertung.",
+              "sourceUrls": [
+                "https://cohere.com/blog/introducing-north-code"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Cohere stellt gesteuerte KI-Coding-Plattform vor",
+              "verdict": "supported",
+              "reason": "Stellt vor behauptet nur Ankündigung.",
+              "sourceUrls": [
+                "https://cohere.com/blog/introducing-north-code"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zu Cohere North Code und zentralen Regeln für Coding-Agenten.",
+              "verdict": "supported",
+              "reason": "Alttext ohne Sicherheitsgarantie.",
+              "sourceUrls": [
+                "https://cohere.com/blog/introducing-north-code"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "Cohere North Code December 2026 on premises available 2027 independent security review",
+              "finding": "Hersteller nennt On-Premises erst 2027; keine unabhängige Erkennungsquote für PR-Sicherheitsprüfung.",
+              "sourceUrls": [
+                "https://cohere.com/blog/introducing-north-code"
+              ]
+            },
+            {
+              "query": "Cohere North Code launch security claims vulnerability accuracy limitations",
+              "finding": "Gegenrecherche fand nur Anbieterangaben/sekundäre Wiedergaben, keine eigenständige Sicherheitsmessung.",
+              "sourceUrls": [
+                "https://cohere.com/blog/introducing-north-code"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "Cohere-Launch 17.12.2026; Vor-Ort-Bereitstellung als Plan für 2027, nicht aktuelle Funktion.",
+            "scopeAndQualifications": "Enterprise-Bereitstellung und optionale PR-Prüfung; keine behauptete Erkennungsqualität.",
+            "sourceIndependence": "Nur Hersteller-Originalquelle für Produktfunktionen; andere Treffer wiederholen Launch.",
+            "contradictions": "Keine Gegenquelle zur Ankündigung, aber fehlende unabhängige Leistungsbelege explizit genannt."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-3",
+      "contentHash": "c9f4512bf74aad40ed42ad4a8116ffe87a39fe7449e0a6ded73cc28b33990c4f",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-19T09:54:10.725728+00:00",
+          "reviewer": "Codex: tatsächlicher Abgleich der endgültigen Aussagen mit Originalquellen",
+          "limitations": [
+            "Funktionen und Verfügbarkeit beruhen auf Herstellerquellen; Wirkung hängt von Konfiguration und Gateway-Abdeckung ab."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Kong bündelt Zugriffs- und Budgetregeln für KI-Agenten",
+              "verdict": "supported",
+              "reason": "Produktblog vom 17.12. beschreibt Bündelung von Access- und Spend-Policies.",
+              "sourceUrls": [
+                "https://konghq.com/blog/product-releases/policies-in-konnect",
+                "https://developer.konghq.com/ai-gateway/changelog/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Kong hat am 17. Dezember Policies in Konnect vorgestellt.",
+              "verdict": "supported",
+              "reason": "Produktblog Zeilen 159-173 und 192-200 nennt Datum, Cedar, Modelle, MCP-Tools, Budgets und Laufzeitprüfung im AI Gateway.",
+              "sourceUrls": [
+                "https://konghq.com/blog/product-releases/policies-in-konnect",
+                "https://developer.konghq.com/ai-gateway/changelog/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Funktion soll Zugriffsregeln für Modelle und MCP-Werkzeuge sowie Ausgabenlimits in einer auf Cedar basierenden Policy-Engine zusammenführen und Anfragen im AI Gateway zur Laufzeit prüfen.",
+              "verdict": "supported",
+              "reason": "Produktblog beschreibt Cedar-Regeln für Modelle, MCP-Tools und Budgets sowie Laufzeitprüfung im AI Gateway.",
+              "sourceUrls": [
+                "https://konghq.com/blog/product-releases/policies-in-konnect",
+                "https://developer.konghq.com/ai-gateway/changelog/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut Produktdokumentation ist sie in Kong AI Gateway 2.4 für die Enterprise-Edition verfügbar.",
+              "verdict": "supported",
+              "reason": "Get started nennt AI Gateway 2.4 und Enterprise-Edition; Changelog bestätigt 17.12. Release.",
+              "sourceUrls": [
+                "https://konghq.com/blog/product-releases/policies-in-konnect",
+                "https://developer.konghq.com/ai-gateway/changelog/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "KONG · KI-GOVERNANCE",
+              "verdict": "supported",
+              "reason": "Kong ist Hersteller; Gegenstand sind KI-Governance-Policies.",
+              "sourceUrls": [
+                "https://konghq.com/blog/product-releases/policies-in-konnect",
+                "https://developer.konghq.com/ai-gateway/changelog/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Kong bündelt KI-Zugriff und Budgets im Gateway",
+              "verdict": "supported",
+              "reason": "Der veröffentlichte Policy-Dienst bündelt KI-Zugriff und Budgetregeln im Gateway.",
+              "sourceUrls": [
+                "https://konghq.com/blog/product-releases/policies-in-konnect",
+                "https://developer.konghq.com/ai-gateway/changelog/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zu Kong Policies in Konnect für KI-Zugriff und Budgets.",
+              "verdict": "supported",
+              "reason": "Alttext nennt genau das Produkt und Regelbereiche.",
+              "sourceUrls": [
+                "https://konghq.com/blog/product-releases/policies-in-konnect",
+                "https://developer.konghq.com/ai-gateway/changelog/"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-19T09:54:10.725731+00:00",
+          "reviewer": "Codex: gesonderter kritischer Gegenprüfungsdurchgang desselben KI-Systems",
+          "limitations": [
+            "Funktionen und Verfügbarkeit beruhen auf Herstellerquellen; Wirkung hängt von Konfiguration und Gateway-Abdeckung ab."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Kong bündelt Zugriffs- und Budgetregeln für KI-Agenten",
+              "verdict": "supported",
+              "reason": "Kong-Changelog belegt 2.4-Release; keine unabhängige Sicherheitswirksamkeit verifiziert.",
+              "sourceUrls": [
+                "https://konghq.com/blog/product-releases/policies-in-konnect",
+                "https://developer.konghq.com/ai-gateway/changelog/"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Kong hat am 17. Dezember Policies in Konnect vorgestellt.",
+              "verdict": "supported",
+              "reason": "Kong-Produktseite und API-Dokumentation beschreiben Cedar-Regeln; Durchsetzung gilt für den über Gateway abgewickelten Verkehr.",
+              "sourceUrls": [
+                "https://konghq.com/blog/product-releases/policies-in-konnect",
+                "https://developer.konghq.com/ai-gateway/changelog/"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Funktion soll Zugriffsregeln für Modelle und MCP-Werkzeuge sowie Ausgabenlimits in einer auf Cedar basierenden Policy-Engine zusammenführen und Anfragen im AI Gateway zur Laufzeit prüfen.",
+              "verdict": "supported",
+              "reason": "Über Cedar-Regeln werden Modelle, MCP-Tools und Budgets für Gateway-Anfragen geprüft; kein Verkehr außerhalb des Gateways erfasst.",
+              "sourceUrls": [
+                "https://konghq.com/blog/product-releases/policies-in-konnect",
+                "https://developer.konghq.com/ai-gateway/changelog/"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Laut Produktdokumentation ist sie in Kong AI Gateway 2.4 für die Enterprise-Edition verfügbar.",
+              "verdict": "supported",
+              "reason": "Enterprise-Edition und Konnect-Bereitstellungen sind explizite Beschränkungen, kein universeller Rollout.",
+              "sourceUrls": [
+                "https://konghq.com/blog/product-releases/policies-in-konnect",
+                "https://developer.konghq.com/ai-gateway/changelog/"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "KONG · KI-GOVERNANCE",
+              "verdict": "supported",
+              "reason": "Kennzeichnung entspricht Hersteller und Policy-Thema.",
+              "sourceUrls": [
+                "https://konghq.com/blog/product-releases/policies-in-konnect",
+                "https://developer.konghq.com/ai-gateway/changelog/"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Kong bündelt KI-Zugriff und Budgets im Gateway",
+              "verdict": "supported",
+              "reason": "Bündelt ist auf die zentral beschriebene Gateway-Funktion beschränkt.",
+              "sourceUrls": [
+                "https://konghq.com/blog/product-releases/policies-in-konnect",
+                "https://developer.konghq.com/ai-gateway/changelog/"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zu Kong Policies in Konnect für KI-Zugriff und Budgets.",
+              "verdict": "supported",
+              "reason": "Alttext behauptet keine verifizierte Wirkung.",
+              "sourceUrls": [
+                "https://konghq.com/blog/product-releases/policies-in-konnect",
+                "https://developer.konghq.com/ai-gateway/changelog/"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "Kong Policies in Konnect AI Gateway 2.4 Cedar available Dec 17 2026 limitations fail safe",
+              "finding": "Herstellerblog und technischer Changelog bestätigen 2.4-Datum und auf Enterprise-Konnect begrenzte Verfügbarkeit.",
+              "sourceUrls": [
+                "https://konghq.com/blog/product-releases/policies-in-konnect",
+                "https://developer.konghq.com/ai-gateway/changelog/"
+              ]
+            },
+            {
+              "query": "Kong Konnect Policies Cedar default deny documentation AI Gateway Dec 2026",
+              "finding": "API-Dokumentation erläutert deny/allow; die Meldung verspricht keine universelle Sicherheit außerhalb des Gateway.",
+              "sourceUrls": [
+                "https://konghq.com/blog/product-releases/policies-in-konnect",
+                "https://developer.konghq.com/ai-gateway/changelog/"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "17.12.2026 und AI Gateway 2.4 aus Kong-Produktblog und Kong-Changelog.",
+            "scopeAndQualifications": "Enterprise AI Gateway via Konnect in genannten Deployments; Zugriff nur für über Gateway geführte Requests.",
+            "sourceIndependence": "Blog und Changelog beide Kong, keine externe Wirkungsmessung; Herstellergrenze sichtbar.",
+            "contradictions": "Kein Widerspruch zwischen Release und Dokumentation; pauschale Sicherheitsgarantie vermieden."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-4",
+      "contentHash": "90634591aef96da37f9162d9ef597bc61de29d15cf122e097f584dbb3d41e948",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-19T09:54:10.725734+00:00",
+          "reviewer": "Codex: tatsächlicher Abgleich der endgültigen Aussagen mit Originalquellen",
+          "limitations": [
+            "Leitfaden ist eine nichtbindende Umsetzungsunterstützung; keine bereits abgeschlossenen Messungen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU veröffentlicht Leitfaden für vergleichbare Bodendaten",
+              "verdict": "supported",
+              "reason": "Kommissionsmeldung vom 17.12. kündigt Leitfaden für EU-Bodenüberwachung an.",
+              "sourceUrls": [
+                "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+                "https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+                "https://green-forum.ec.europa.eu/green-business/implementation-soil-monitoring-law_en"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission hat am 17. Dezember einen ersten Leitfaden zur Umsetzung des Bodenüberwachungsgesetzes veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Kommissionsmeldung Zeilen 50-54 nennt Datum, ersten Leitfaden, Bodenbezirke/-einheiten sowie Zahl und Lage von Stichproben.",
+              "sourceUrls": [
+                "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+                "https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+                "https://green-forum.ec.europa.eu/green-business/implementation-soil-monitoring-law_en"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Er beschreibt die Festlegung von Bodenbezirken und Bodeneinheiten sowie die Zahl und Lage von Probenahmepunkten.",
+              "verdict": "supported",
+              "reason": "Meldung Zeilen 58-61 erläutert Bodenbezirke, Bodeneinheiten sowie Zahl und Lage der Messpunkte.",
+              "sourceUrls": [
+                "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+                "https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+                "https://green-forum.ec.europa.eu/green-business/implementation-soil-monitoring-law_en"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Ein technischer Bericht und ein Softwarewerkzeug der Gemeinsamen Forschungsstelle unterstützen die Planung.",
+              "verdict": "supported",
+              "reason": "Meldung Zeile 64 nennt technischen JRC-Bericht und Softwarewerkzeug für Stichprobendesign.",
+              "sourceUrls": [
+                "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+                "https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+                "https://green-forum.ec.europa.eu/green-business/implementation-soil-monitoring-law_en"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · UMWELTDATEN",
+              "verdict": "supported",
+              "reason": "EU-Kommission veröffentlicht Leitfaden für Umwelt- und Bodendaten.",
+              "sourceUrls": [
+                "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+                "https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+                "https://green-forum.ec.europa.eu/green-business/implementation-soil-monitoring-law_en"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU legt Leitfaden für vergleichbare Bodendaten vor",
+              "verdict": "supported",
+              "reason": "Die Kommission hat den Leitfaden veröffentlicht; Vergleichbarkeit ist das erklärte Ziel.",
+              "sourceUrls": [
+                "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+                "https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+                "https://green-forum.ec.europa.eu/green-business/implementation-soil-monitoring-law_en"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zum EU-Leitfaden für die Planung vergleichbarer Bodendaten.",
+              "verdict": "supported",
+              "reason": "Alttext bezeichnet nur Leitfaden und Bodendatenplanung.",
+              "sourceUrls": [
+                "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+                "https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+                "https://green-forum.ec.europa.eu/green-business/implementation-soil-monitoring-law_en"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-19T09:54:10.725737+00:00",
+          "reviewer": "Codex: gesonderter kritischer Gegenprüfungsdurchgang desselben KI-Systems",
+          "limitations": [
+            "Leitfaden ist eine nichtbindende Umsetzungsunterstützung; keine bereits abgeschlossenen Messungen."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "EU veröffentlicht Leitfaden für vergleichbare Bodendaten",
+              "verdict": "supported",
+              "reason": "Gegenrecherche ergab unterstützenden, nicht bindenden Leitfaden; kein neues unmittelbar geltendes Messgebot.",
+              "sourceUrls": [
+                "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+                "https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+                "https://green-forum.ec.europa.eu/green-business/implementation-soil-monitoring-law_en"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Die EU-Kommission hat am 17. Dezember einen ersten Leitfaden zur Umsetzung des Bodenüberwachungsgesetzes veröffentlicht.",
+              "verdict": "supported",
+              "reason": "Amtliche Guidance-Seite datiert Dokument-Datei 17.12.; Seiten-Metadatum 14.12. wird nicht als Veröffentlichungstag behauptet.",
+              "sourceUrls": [
+                "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+                "https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+                "https://green-forum.ec.europa.eu/green-business/implementation-soil-monitoring-law_en"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Er beschreibt die Festlegung von Bodenbezirken und Bodeneinheiten sowie die Zahl und Lage von Probenahmepunkten.",
+              "verdict": "supported",
+              "reason": "Kommissionsmeldung beschreibt Bodenbezirke, Bodeneinheiten und Zahl/Lage der Messpunkte.",
+              "sourceUrls": [
+                "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+                "https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+                "https://green-forum.ec.europa.eu/green-business/implementation-soil-monitoring-law_en"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Ein technischer Bericht und ein Softwarewerkzeug der Gemeinsamen Forschungsstelle unterstützen die Planung.",
+              "verdict": "supported",
+              "reason": "JRC-Bericht und Softwarewerkzeug helfen Stichprobendesign; tatsächliche Datenerhebung bleibt Aufgabe der Staaten.",
+              "sourceUrls": [
+                "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+                "https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+                "https://green-forum.ec.europa.eu/green-business/implementation-soil-monitoring-law_en"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · UMWELTDATEN",
+              "verdict": "supported",
+              "reason": "Kommissionsquelle bestätigt EU-Umweltdatenbezug.",
+              "sourceUrls": [
+                "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+                "https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+                "https://green-forum.ec.europa.eu/green-business/implementation-soil-monitoring-law_en"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "EU legt Leitfaden für vergleichbare Bodendaten vor",
+              "verdict": "supported",
+              "reason": "Leitfaden ist veröffentlicht, Vergleichbarkeit ist Ziel und keine bereits erzielte Datenharmonisierung.",
+              "sourceUrls": [
+                "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+                "https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+                "https://green-forum.ec.europa.eu/green-business/implementation-soil-monitoring-law_en"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zum EU-Leitfaden für die Planung vergleichbarer Bodendaten.",
+              "verdict": "supported",
+              "reason": "Keine Behauptung fertiger Datensätze.",
+              "sourceUrls": [
+                "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+                "https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+                "https://green-forum.ec.europa.eu/green-business/implementation-soil-monitoring-law_en"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "EU soil monitoring guidance December 17 2026 sampling locations voluntary binding timeline JRC",
+              "finding": "Amtliche Guidance als nichtbindende Unterstützung identifiziert, keine neue direkte Verpflichtung.",
+              "sourceUrls": [
+                "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+                "https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+                "https://green-forum.ec.europa.eu/green-business/implementation-soil-monitoring-law_en"
+              ]
+            },
+            {
+              "query": "Directive 2025/2360 soil monitoring guidance December 2026 national transposition portal 2027",
+              "finding": "Offizielle Umsetzungstimeline trennt Leitfaden 2026, Datenportal 2027 und nationale Umsetzung 2028.",
+              "sourceUrls": [
+                "https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en",
+                "https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+                "https://green-forum.ec.europa.eu/green-business/implementation-soil-monitoring-law_en"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "17.12.2026 Meldung und PDF-Datei; Guidance-Webmetadatum 14.12. ist nicht als eigenständiger Veröffentlichungszeitpunkt behauptet.",
+            "scopeAndQualifications": "Nicht bindender Leitfaden und Planungswerkzeug, keine bereits erhobenen EU-weit vergleichbaren Messdaten.",
+            "sourceIndependence": "Kommissionsmeldung, Guidance und Green Forum sind amtliche Quellen; für den Verwaltungsakt ausreichend, kein unabhängiger Wirkungsnachweis.",
+            "contradictions": "Keine inhaltliche Kollision; Metadaten-Datumsabweichung durch Bezug auf Meldung und PDF eingegrenzt."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-5",
+      "contentHash": "f58843c5b95bb3a3803aaa90a4a480c1dc55fa5c06ef605c4214a55a88102a5d",
+      "stages": [
+        {
+          "method": "source-evidence-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-19T09:54:10.725740+00:00",
+          "reviewer": "Codex: tatsächlicher Abgleich der endgültigen Aussagen mit Originalquellen",
+          "limitations": [
+            "Google ist als von der DMA-Regel betroffener Anbieter interessengeleitet; seine Studienbewertung ist nicht unabhängig bestätigt.",
+            "Kommission beurteilt die Schutzmaßnahmen anders; kein tatsächlicher Datenabfluss belegt."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Google-Studie stellt EU-Anonymisierung von Suchdaten infrage",
+              "verdict": "supported",
+              "reason": "Google Research erläutert am 18.12. die eigene DMA-Datenschutzstudie und stellt Anonymisierung infrage.",
+              "sourceUrls": [
+                "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+                "https://arxiv.org/abs/2612.02344",
+                "https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google Research hat am 18. Dezember eine eigene Untersuchung zur Weitergabe von Suchdaten nach dem Digital Markets Act erläutert.",
+              "verdict": "supported",
+              "reason": "Google-Blog datiert 18.12. und verlinkt Autoren-Paper; es beschreibt vier behauptete Angriffspfade auf die Anonymisierung.",
+              "sourceUrls": [
+                "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+                "https://arxiv.org/abs/2612.02344",
+                "https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Autoren sehen in den von der EU-Kommission festgelegten Anonymisierungsmaßnahmen vier mögliche Angriffswege: identifizierende Suchanfragen, Rückschlüsse aus Metadaten, Verknüpfung von Suchvorgängen und Abgleich mit fremden Datensätzen.",
+              "verdict": "supported",
+              "reason": "Blog Zeilen 110-114 und Paper-Abstract nennen identifizierende Queries, Metadaten-Inferenz, Sessionisierung und externe Verknüpfung.",
+              "sourceUrls": [
+                "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+                "https://arxiv.org/abs/2612.02344",
+                "https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die EU-Kommission verweist dagegen auf zusätzliche technische und vertragliche Schutzmaßnahmen sowie Prüfungen der Empfänger.",
+              "verdict": "supported",
+              "reason": "Offizielle Kommissionsseite Zeilen 67-69 und 103-114 beschreibt technische Datenänderung, vertragliche Bedingungen und unabhängige Empfängeraudits.",
+              "sourceUrls": [
+                "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+                "https://arxiv.org/abs/2612.02344",
+                "https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · DATENSCHUTZ",
+              "verdict": "supported",
+              "reason": "Gegenstand ist EU-DMA-Datenschutz, nicht ein bestätigter Datenabfluss.",
+              "sourceUrls": [
+                "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+                "https://arxiv.org/abs/2612.02344",
+                "https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Google-Studie prüft Risiken geteilter Suchdaten",
+              "verdict": "supported",
+              "reason": "Google-eigene Untersuchung prüft Risiken; Titel stellt keine unabhängige Feststellung dar.",
+              "sourceUrls": [
+                "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+                "https://arxiv.org/abs/2612.02344",
+                "https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zur Google-Studie über Datenschutz bei geteilten Suchdaten.",
+              "verdict": "supported",
+              "reason": "Alttext beschreibt nur die Studie und den Gegenstand.",
+              "sourceUrls": [
+                "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+                "https://arxiv.org/abs/2612.02344",
+                "https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en"
+              ]
+            }
+          ]
+        },
+        {
+          "method": "counter-check-v1",
+          "status": "passed",
+          "checkedAt": "2026-12-19T09:54:10.725743+00:00",
+          "reviewer": "Codex: gesonderter kritischer Gegenprüfungsdurchgang desselben KI-Systems",
+          "limitations": [
+            "Google ist als von der DMA-Regel betroffener Anbieter interessengeleitet; seine Studienbewertung ist nicht unabhängig bestätigt.",
+            "Kommission beurteilt die Schutzmaßnahmen anders; kein tatsächlicher Datenabfluss belegt."
+          ],
+          "claims": [
+            {
+              "id": "headline",
+              "text": "Google-Studie stellt EU-Anonymisierung von Suchdaten infrage",
+              "verdict": "supported",
+              "reason": "Gegenquelle Kommission widerspricht Googles Risikobewertung; Überschrift ordnet Studie ausdrücklich Google zu.",
+              "sourceUrls": [
+                "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+                "https://arxiv.org/abs/2612.02344",
+                "https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en"
+              ]
+            },
+            {
+              "id": "fact-1",
+              "text": "Google Research hat am 18. Dezember eine eigene Untersuchung zur Weitergabe von Suchdaten nach dem Digital Markets Act erläutert.",
+              "verdict": "supported",
+              "reason": "Paper wurde bereits Anfang Dezember vorgelegt, Blog am 18.12. erläutert es; keine Behauptung einer neuen Paper-Veröffentlichung am 18.12.",
+              "sourceUrls": [
+                "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+                "https://arxiv.org/abs/2612.02344",
+                "https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en"
+              ]
+            },
+            {
+              "id": "fact-2",
+              "text": "Die Autoren sehen in den von der EU-Kommission festgelegten Anonymisierungsmaßnahmen vier mögliche Angriffswege: identifizierende Suchanfragen, Rückschlüsse aus Metadaten, Verknüpfung von Suchvorgängen und Abgleich mit fremden Datensätzen.",
+              "verdict": "supported",
+              "reason": "Vier Angriffsklassen sind die Autorenbewertung; keine unabhängig bestätigte tatsächliche Datenpanne behauptet.",
+              "sourceUrls": [
+                "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+                "https://arxiv.org/abs/2612.02344",
+                "https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en"
+              ]
+            },
+            {
+              "id": "fact-3",
+              "text": "Die EU-Kommission verweist dagegen auf zusätzliche technische und vertragliche Schutzmaßnahmen sowie Prüfungen der Empfänger.",
+              "verdict": "supported",
+              "reason": "Kommissions-Q&A dokumentiert Einschränkungen, Zweckbindung und Audits; beschreibt Rest-Risiko als gering, anders als Google.",
+              "sourceUrls": [
+                "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+                "https://arxiv.org/abs/2612.02344",
+                "https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en"
+              ]
+            },
+            {
+              "id": "og-category",
+              "text": "EU · DATENSCHUTZ",
+              "verdict": "supported",
+              "reason": "EU-Datenschutz ist Gegenstand der Kontroverse, keine Rechtsfolge behauptet.",
+              "sourceUrls": [
+                "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+                "https://arxiv.org/abs/2612.02344",
+                "https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en"
+              ]
+            },
+            {
+              "id": "og-headline",
+              "text": "Google-Studie prüft Risiken geteilter Suchdaten",
+              "verdict": "supported",
+              "reason": "Google-Studie bleibt klar als interessengeleitete Quelle bezeichnet.",
+              "sourceUrls": [
+                "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+                "https://arxiv.org/abs/2612.02344",
+                "https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en"
+              ]
+            },
+            {
+              "id": "og-alt",
+              "text": "Kubistische Nachrichtenkarte zur Google-Studie über Datenschutz bei geteilten Suchdaten.",
+              "verdict": "supported",
+              "reason": "Alttext übertreibt die Studienbefunde nicht.",
+              "sourceUrls": [
+                "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+                "https://arxiv.org/abs/2612.02344",
+                "https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en"
+              ]
+            }
+          ],
+          "searches": [
+            {
+              "query": "Google How Not to Anonymize Search Logs December 2026 limitations conflicts Commission safeguards",
+              "finding": "Google-Paper vor Blog veröffentlicht; Interessenkonflikt und nicht unabhängig validierte Angriffsaussagen sind sichtbar begrenzt.",
+              "sourceUrls": [
+                "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+                "https://arxiv.org/abs/2612.02344",
+                "https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en"
+              ]
+            },
+            {
+              "query": "European Commission Google search data anonymisation Article 6(11) DMA contractual audit reidentification 2026",
+              "finding": "Kommission nennt technische/vertragliche Sicherungen und Audits; Gegenposition im Beitrag dargestellt.",
+              "sourceUrls": [
+                "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+                "https://arxiv.org/abs/2612.02344",
+                "https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en"
+              ]
+            }
+          ],
+          "checks": {
+            "datesAndNumbers": "18.12. Google-Blog bespricht älteres Dezember-Paper; vier Risiko-Kategorien in Paper und Blog.",
+            "scopeAndQualifications": "Risiko-Studie, keine bestätigte reale Offenlegung; EU-Maßnahmen beschränken Empfänger und verbieten Reidentifizierung.",
+            "sourceIndependence": "Google hat Eigeninteresse als reguliertes Unternehmen. Kommission ist unabhängige Originalquelle für Recht/Schutzmaßnahmen, nicht Bestätigung von Googles Angriffsresultaten.",
+            "contradictions": "Google bewertet Schutz als unzureichend, Kommission als ausreichend; Kontroverse und beide Positionen explizit benannt."
+          }
+        }
+      ]
     }
   ]
 }

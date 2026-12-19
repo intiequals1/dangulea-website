@@ -2,6 +2,76 @@
   "version": 1,
   "articles": [
     {
+      "id": "2026-12-19-1",
+      "date": "2026-12-19",
+      "number": 1,
+      "title": "Google erprobt kontrollierte Modellanpassung für Fachdatensätze",
+      "text": "Fakten: Google Research beschreibt Model Specializer als experimentelles System zur Anpassung von Sprachmodellen an eigene Fachdatensätze. Vor Prompt-Optimierung oder Feintuning prüft es Datenaufteilung, Metriken und Baselines. In 50 Durchläufen auf fünf Aufgaben verbesserte sich die Leistung auf zurückgehaltenen Testdaten in 76 Prozent der Fälle.\nEinordnung: Die Ergebnisse stammen aus simulierten Forschungsabläufen; ein Nutzen im produktiven Einsatz ist damit nicht belegt. Für Data-Science-Teams ist besonders die vorgelagerte Prüfung auf Datenleckage und ungeeignete Metriken relevant.\nQuellen: https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/ | https://arxiv.org/abs/2612.25603",
+      "og": {
+        "og_kategorie": "GOOGLE · DATA SCIENCE",
+        "og_titel": "Google erprobt kontrollierte Modellanpassung",
+        "og_fakten": [],
+        "og_icon": "zahnrad",
+        "og_alt": "Kubistische Nachrichtenkarte zu Googles experimenteller Modellanpassung mit Datenprüfungen."
+      }
+    },
+    {
+      "id": "2026-12-19-2",
+      "date": "2026-12-19",
+      "number": 2,
+      "title": "Cohere kündigt zentral gesteuerte KI-Coding-Plattform an",
+      "text": "Fakten: Cohere hat am 17. Dezember North Code für Unternehmensbereitstellungen vorgestellt. Laut Anbieter vereint die Plattform Coding-Agenten, eine optionale Sicherheitsprüfung von Pull Requests sowie zentrale Vorgaben für Modelle, Werkzeuge, Befehle und MCP-Server. Eine Bereitstellung auf eigener Infrastruktur vor Ort ist erst für 2027 geplant.\nEinordnung: Für Entwicklungsorganisationen sind Freigaben, Modellwahl und Prüfprotokolle relevante Architekturfragen. Verfügbarkeit und Sicherheitswirkung beruhen hier auf Herstellerangaben; unabhängige Messungen zur Fehlererkennung nennt die Ankündigung nicht.\nQuellen: https://cohere.com/blog/introducing-north-code",
+      "og": {
+        "og_kategorie": "COHERE · NORTH CODE",
+        "og_titel": "Cohere stellt gesteuerte KI-Coding-Plattform vor",
+        "og_fakten": [],
+        "og_icon": "schild",
+        "og_alt": "Kubistische Nachrichtenkarte zu Cohere North Code und zentralen Regeln für Coding-Agenten."
+      }
+    },
+    {
+      "id": "2026-12-19-3",
+      "date": "2026-12-19",
+      "number": 3,
+      "title": "Kong bündelt Zugriffs- und Budgetregeln für KI-Agenten",
+      "text": "Fakten: Kong hat am 17. Dezember Policies in Konnect vorgestellt. Die Funktion soll Zugriffsregeln für Modelle und MCP-Werkzeuge sowie Ausgabenlimits in einer auf Cedar basierenden Policy-Engine zusammenführen und Anfragen im AI Gateway zur Laufzeit prüfen. Laut Produktdokumentation ist sie in Kong AI Gateway 2.4 für die Enterprise-Edition verfügbar.\nEinordnung: Für Unternehmensarchitekturen lassen sich damit Regeln an einem Gateway statt in jedem Agenten einzeln verwalten. Die Wirkung der Kontrollen ist eine Herstellerangabe und hängt von korrektem Identitätsbezug, Konfiguration und erfasstem Datenverkehr ab.\nQuellen: https://konghq.com/blog/product-releases/policies-in-konnect | https://developer.konghq.com/ai-gateway/changelog/",
+      "og": {
+        "og_kategorie": "KONG · KI-GOVERNANCE",
+        "og_titel": "Kong bündelt KI-Zugriff und Budgets im Gateway",
+        "og_fakten": [],
+        "og_icon": "schloss",
+        "og_alt": "Kubistische Nachrichtenkarte zu Kong Policies in Konnect für KI-Zugriff und Budgets."
+      }
+    },
+    {
+      "id": "2026-12-19-4",
+      "date": "2026-12-19",
+      "number": 4,
+      "title": "EU veröffentlicht Leitfaden für vergleichbare Bodendaten",
+      "text": "Fakten: Die EU-Kommission hat am 17. Dezember einen ersten Leitfaden zur Umsetzung des Bodenüberwachungsgesetzes veröffentlicht. Er beschreibt die Festlegung von Bodenbezirken und Bodeneinheiten sowie die Zahl und Lage von Probenahmepunkten. Ein technischer Bericht und ein Softwarewerkzeug der Gemeinsamen Forschungsstelle unterstützen die Planung.\nEinordnung: Die Vorgaben schaffen eine gemeinsame Datenarchitektur für Umweltmessungen und deren Vergleich zwischen Mitgliedstaaten. Der Leitfaden unterstützt die Umsetzung, ersetzt aber weder nationale Messungen noch die spätere gesetzliche Umsetzung.\nQuellen: https://environment.ec.europa.eu/news/commission-adopts-guidance-help-monitor-soil-health-2026-12-17_en | https://environment.ec.europa.eu/publications/guidance-establishment-soil-monitoring-framework_en",
+      "og": {
+        "og_kategorie": "EU · UMWELTDATEN",
+        "og_titel": "EU legt Leitfaden für vergleichbare Bodendaten vor",
+        "og_fakten": [],
+        "og_icon": "dokument",
+        "og_alt": "Kubistische Nachrichtenkarte zum EU-Leitfaden für die Planung vergleichbarer Bodendaten."
+      }
+    },
+    {
+      "id": "2026-12-19-5",
+      "date": "2026-12-19",
+      "number": 5,
+      "title": "Google-Studie stellt EU-Anonymisierung von Suchdaten infrage",
+      "text": "Fakten: Google Research hat am 18. Dezember eine eigene Untersuchung zur Weitergabe von Suchdaten nach dem Digital Markets Act erläutert. Die Autoren sehen in den von der EU-Kommission festgelegten Anonymisierungsmaßnahmen vier mögliche Angriffswege: identifizierende Suchanfragen, Rückschlüsse aus Metadaten, Verknüpfung von Suchvorgängen und Abgleich mit fremden Datensätzen. Die EU-Kommission verweist dagegen auf zusätzliche technische und vertragliche Schutzmaßnahmen sowie Prüfungen der Empfänger.\nEinordnung: Die Studie stammt von Google, dem unmittelbar regulierten Unternehmen, und ist keine unabhängige Bestätigung eines tatsächlichen Datenabflusses. Für Daten-Governance ist die Frage relevant, ob Anonymisierung und Zugangskontrollen auch gegen Verknüpfungsangriffe tragen.\nQuellen: https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/ | https://arxiv.org/abs/2612.02344 | https://digital-markets-act.ec.europa.eu/businesses-portal/data-access/alphabet-specification-proceedings-sharing-google-search-data_en",
+      "og": {
+        "og_kategorie": "EU · DATENSCHUTZ",
+        "og_titel": "Google-Studie prüft Risiken geteilter Suchdaten",
+        "og_fakten": [],
+        "og_icon": "warnung",
+        "og_alt": "Kubistische Nachrichtenkarte zur Google-Studie über Datenschutz bei geteilten Suchdaten."
+      }
+    },
+    {
       "id": "2026-12-18-1",
       "date": "2026-12-18",
       "number": 1,
